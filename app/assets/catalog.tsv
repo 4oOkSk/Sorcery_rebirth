@@ -313,7 +313,7 @@ rebirth_gitlab	GitLab	Global	pwa.package
 rebirth_glassdoor	Glassdoor	Global	com.glassdoor.app
 rebirth_glovo	Glovo	Global	com.glovo
 rebirth_gmail	Gmail	Global	com.google.android.gm
-rebirth_go	Яндекс Go ~~ Yandex Go	Global	ru.yandex.taxi
+rebirth_go	Яндекс Go · Yandex Go	Global	ru.yandex.taxi
 rebirth_gojek	Gojek	Global	com.gojek.app
 rebirth_goodreads	Goodreads	Global	com.goodreads
 rebirth_google	Google	Global	com.android.quicksearchbox com.google.android.apps.searchlite com.google.android.googlequicksearchbox
@@ -447,13 +447,13 @@ rebirth_keenetic	Keenetic	Global	com.keenetic.kn
 rebirth_keeper	Keeper	Global	com.callpod.android_apps.keeper
 rebirth_kernelsu	KernelSU	Global	me.weishu.kernelsu
 rebirth_keybase	Keybase	Global	io.keybase.ossifrage
-rebirth_kfc	肯德基 ~~ KFC	JP	com.aamra.kfc.bd.kfc_bd com.by.kfc com.cts.kfcthailand com.foodbooking.kfcsuriname com.gr.kfc com.grupoatwork.uq.kfc.pt.release com.kfc.bahrain com.kfc.de.mobileapp com.kfc.dominicanrepublic com.kfc.egypt com.kfc.it.mobileapp com.kfc.jordan com.kfc.ksa com.kfc.kwt com.kfc.malaysia com.kfc.me com.kfc.mexico com.kfc.mobile com.kfc.nl.mobileapp com.kfc.oman com.kfc.panama com.kfc.philippines com.kfc.qatar com.kfc.sa com.kfc.tt com.kfc.us.mobile com.kfc_cs com.kfc_hu com.kfc_polska com.kfc_rs com.kfcapp.gt com.kfcaus.ordering com.kfcecuador.kfc com.kfchk.app.and2021 com.kfcnz.orderserv com.kfctn com.kfcturkiye.app com.kineticcafe.kfccolonelsclub com.kz.kfc com.lsretail.omni.hospitality.loyalty.android.kfc com.nanoequipment.kfc com.phonegap.kfcchile com.restogroupsarl.kfcgabon com.sirma.kfc com.telexpress.kfctaiwanapps com.yek.android.kfc.activitys com.yum.colonelsclub com.yum.kfc com.yum.kfc.ro es.kfc.spain fr.kfc.mobileapp io.bramerz.kfc jp.dreambrain.adiorama kfc.vietnam kfc_ko.kore.kg.kfc_korea
+rebirth_kfc	肯德基 · KFC	JP	com.aamra.kfc.bd.kfc_bd com.by.kfc com.cts.kfcthailand com.foodbooking.kfcsuriname com.gr.kfc com.grupoatwork.uq.kfc.pt.release com.kfc.bahrain com.kfc.de.mobileapp com.kfc.dominicanrepublic com.kfc.egypt com.kfc.it.mobileapp com.kfc.jordan com.kfc.ksa com.kfc.kwt com.kfc.malaysia com.kfc.me com.kfc.mexico com.kfc.mobile com.kfc.nl.mobileapp com.kfc.oman com.kfc.panama com.kfc.philippines com.kfc.qatar com.kfc.sa com.kfc.tt com.kfc.us.mobile com.kfc_cs com.kfc_hu com.kfc_polska com.kfc_rs com.kfcapp.gt com.kfcaus.ordering com.kfcecuador.kfc com.kfchk.app.and2021 com.kfcnz.orderserv com.kfctn com.kfcturkiye.app com.kineticcafe.kfccolonelsclub com.kz.kfc com.lsretail.omni.hospitality.loyalty.android.kfc com.nanoequipment.kfc com.phonegap.kfcchile com.restogroupsarl.kfcgabon com.sirma.kfc com.telexpress.kfctaiwanapps com.yek.android.kfc.activitys com.yum.colonelsclub com.yum.kfc com.yum.kfc.ro es.kfc.spain fr.kfc.mobileapp io.bramerz.kfc jp.dreambrain.adiorama kfc.vietnam kfc_ko.kore.kg.kfc_korea
 rebirth_khanacademy	Khan Academy	Global	org.khanacademy.android
 rebirth_kick	Kick	Global	com.kick.mobile com.kick.streaming
 rebirth_kickstarter	Kickstarter	Global	com.kickstarter.kickstarter
 rebirth_kik	Kik	Global	kik.android
 rebirth_kimi	KIMI	Global	com.moonshot.kimichat
-rebirth_kinopoisk	Кинопоиск ~~ Kinopoisk	Global	ru.kinopoisk
+rebirth_kinopoisk	Кинопоиск · Kinopoisk	Global	ru.kinopoisk
 rebirth_klarna	Klarna	Global	com.myklarnamobile
 rebirth_kleinanzeigen	Kleinanzeigen	Global	com.ebay.kleinanzeigen
 rebirth_klm	KLM	Global	com.afklm.mobile.android.gomobile.klm
@@ -485,7 +485,7 @@ rebirth_logseq	Logseq	Global	com.logseq.app
 rebirth_lyft	Lyft	Global	me.lyft.android
 rebirth_macys	Macy's	Global	com.macys.android
 rebirth_maildotcom	mail.com	Global	com.mail.mobile.android.mail
-rebirth_maildotru	Облако Mail.Ru ~~ Cloud Mail.Ru	Global	ru.mail.cloud
+rebirth_maildotru	Облако Mail.Ru · Cloud Mail.Ru	Global	ru.mail.cloud
 rebirth_malwarebytes	Malwarebytes	Global	org.malwarebytes.antimalware
 rebirth_mapillary	Mapillary	Global	com.mapillary.app
 rebirth_mastodon	Mastodon	Global	org.joinmastodon.android
@@ -501,7 +501,7 @@ rebirth_medibangpaint	MediBang Paint	Global	com.medibang.android.paint.tablet
 rebirth_medium	Medium	Global	com.medium.reader
 rebirth_meetup	Meetup	Global	com.meetup
 rebirth_mega	MEGA	Global	mega.privacy.android.app mega.privacy.android.apq
-rebirth_meituan	美团 ~~ Meituan	CN	com.sankuai.meituan
+rebirth_meituan	美团 · Meituan	CN	com.sankuai.meituan
 rebirth_mercadopago	Mercado Pago	Global	com.mercadopago.wallet
 rebirth_messenger	Messenger	Global	com.facebook.mlite com.facebook.orca com.facebook.orca.morphe
 rebirth_meta	Boundo (Meta)	Global	com.madness.collision
@@ -520,7 +520,7 @@ rebirth_mixcloud	Mixcloud	Global	com.mixcloud.player
 rebirth_mlb	MLB	Global	com.bamnetworks.mobile.android.gameday.atbat
 rebirth_monzo	Monzo	Global	co.uk.getmondo
 rebirth_moodle	Moodle	Global	com.moodle.moodlemobile
-rebirth_moscowmetro	Метро Москвы ~~ Moscow Metro	Global	ru.involta.metro ru.mosmetro.metro
+rebirth_moscowmetro	Метро Москвы · Moscow Metro	Global	ru.involta.metro ru.mosmetro.metro
 rebirth_movistar	Movistar	Global	cl.movistar.android com.movistar.android.mimovistar.es com.movistarmx.mx.app com.otecel.mimovistar com.services.movistar.ar com.telefonica.movistar movistar.android.app sv.telefonica.mimovistar tdp.app.col
 rebirth_mubi	MUBI	Global	com.mubi
 rebirth_muller	Müller	Global	at.helloagain.muellerde
@@ -529,7 +529,7 @@ rebirth_musescore	MuseScore	Global	com.musescore.playerlite
 rebirth_myanimelist	MyAnimeList	Global	net.myanimelist.app
 rebirth_n26	N26	Global	com.n26brasil.app de.number26.android
 rebirth_nationalrail	National Rail	Global	uk.co.nationalrail.google
-rebirth_naver	네이버 ~~ NAVER	Global	com.nhn.android.search
+rebirth_naver	네이버 · NAVER	Global	com.nhn.android.search
 rebirth_nebula	Nebula	Global	ai.nreal.nebula.universal
 rebirth_neon	Neon	Global	br.com.neon
 rebirth_netflix	Netflix	Global	com.netflix.mediaclient com.netflix.mediaclieog
@@ -541,11 +541,11 @@ rebirth_nextcloud	Nextcloud	Global	com.nextcloud.client
 rebirth_nextdns	NextDNS	Global	com.example.nextdns io.nextdns.NextDNS
 rebirth_nextdoor	Nextdoor	Global	com.nextdoor
 rebirth_nicehash	NiceHash	Global	com.nicehash.metallum
-rebirth_niconico	ニコニコ ~~ Niconico	JP	jp.co.dwango.nicocas
+rebirth_niconico	ニコニコ · Niconico	JP	jp.co.dwango.nicocas
 rebirth_nike	Nike	Global	br.com.gruposbf.nike com.nike.omega
 rebirth_nintendoswitch	Nintendo Switch	Global	com.nintendo.znca
 rebirth_nordvpn	NordVPN	Global	com.nordvpn.android
-rebirth_note	ノート ~~ note	Global	mu.note
+rebirth_note	ノート · note	Global	mu.note
 rebirth_notesnook	Notesnook	Global	com.streetwriters.notesnook
 rebirth_notion	Notion	Global	notion.id
 rebirth_ntfy	ntfy	Global	io.heckel.ntfy
@@ -591,7 +591,7 @@ rebirth_picsart	Picsart	Global	com.picsart.studio com.picsart.studio.light
 rebirth_pinetwork	Pi Network	Global	com.blockchainvault
 rebirth_pinterest	Pinterest	Global	com.pinterest
 rebirth_pixelfed	Pixelfed	Global	com.pixelfed
-rebirth_pixiv	pixiv ~~ ピクシブ	JP	jp.pxv.android
+rebirth_pixiv	pixiv · ピクシブ	JP	jp.pxv.android
 rebirth_plex	Plex	Global	com.plexapp.android
 rebirth_pocket	Pocket	Global	com.ideashower.readitlater.pro
 rebirth_pocketcasts	Pocket Casts	Global	au.com.shiftyjelly.pocketcasts
@@ -614,7 +614,7 @@ rebirth_quizlet	Quizlet	Global	com.quizlet.quizletandroid
 rebirth_quora	Quora	Global	com.quora.android
 rebirth_radarr	Radarr	Global	org.chromium.webapk.a502d325b396f89ec_v2
 rebirth_radiofrance	Radio France	Global	com.radiofrance.radio.radiofrance.android
-rebirth_rakuten	楽天 ~~ Rakuten	JP	com.ebates com.priceminister.buyerapp jp.co.rakuten.android
+rebirth_rakuten	楽天 · Rakuten	JP	com.ebates com.priceminister.buyerapp jp.co.rakuten.android
 rebirth_redbubble	Redbubble	Global	com.redbubble
 rebirth_removedotbg	remove.bg	Global	bg.remove.android
 rebirth_replit	Replit	Global	com.replit.app
@@ -634,14 +634,14 @@ rebirth_rustdesk	RustDesk	Global	com.carriez.flutter_hbb
 rebirth_ryanair	Ryanair	Global	com.ryanair.cheapflights
 rebirth_sahibinden	Sahibinden	Global	com.sahibinden
 rebirth_salesforce	Salesforce	Global	com.salesforce.chatter
-rebirth_samsclub	山姆会员商店 ~~ Sam's Club	CN	air.SamsClubMexico cn.samsclub.app com.rfi.sams.android com.samsclub.scanandgobr
+rebirth_samsclub	山姆会员商店 · Sam's Club	CN	air.SamsClubMexico cn.samsclub.app com.rfi.sams.android com.samsclub.scanandgobr
 rebirth_saopaulometro	São Paulo Metro	Global	br.com.metrosp.appmetro
 rebirth_sc_luup_luup	LUUP	JP	sc.luup.luup
 rebirth_scan	scan	Global	com.mediatek.camera.scan
 rebirth_session	Session	Global	network.loki.messenger network.loki.messenger.fdroid
 rebirth_shazam	Shazam	Global	com.shazam.android
 rebirth_shikimori	Shikimori	Global	com.gnoemes.shikimori
-rebirth_shopee	蝦皮購物 ~~ Shopee	Global	com.shopee.ar com.shopee.br com.shopee.co com.shopee.id com.shopee.mx com.shopee.my com.shopee.ph com.shopee.pl com.shopee.sg com.shopee.th com.shopee.tw com.shopee.vn
+rebirth_shopee	蝦皮購物 · Shopee	Global	com.shopee.ar com.shopee.br com.shopee.co com.shopee.id com.shopee.mx com.shopee.my com.shopee.ph com.shopee.pl com.shopee.sg com.shopee.th com.shopee.tw com.shopee.vn
 rebirth_shopify	Shopify	Global	com.shopify.mobile
 rebirth_sidequest	SideQuest	Global	quest.side.vr side.quest.mobile
 rebirth_signal	Signal	Global	org.thoughtcrime.securesms
@@ -664,7 +664,7 @@ rebirth_spond	Spond	Global	com.spond.spond
 rebirth_spotify	Spotify	Global	com.spotify.music com.spotify.music.revanced com.spotify.musix
 rebirth_square	Square	Global	com.squareup
 rebirth_stackexchange	Stack Exchange	Global	com.stackexchange.marvin
-rebirth_starbucks	스타벅스 ~~ Starbucks	Global	com.starbucks.ae com.starbucks.ar com.starbucks.at com.starbucks.au com.starbucks.bh com.starbucks.br com.starbucks.cee com.starbucks.ch com.starbucks.cl com.starbucks.cn com.starbucks.co com.starbucks.de com.starbucks.fr com.starbucks.hk com.starbucks.id com.starbucks.ie com.starbucks.in com.starbucks.jp com.starbucks.kh com.starbucks.kw com.starbucks.kz com.starbucks.mobilecard com.starbucks.mx com.starbucks.my com.starbucks.nz com.starbucks.pe com.starbucks.peru com.starbucks.ph com.starbucks.pt com.starbucks.ru com.starbucks.sa com.starbucks.se com.starbucks.singapore com.starbucks.thailand com.starbucks.tr com.starbucks.tw com.starbucks.uk com.starbucks.vn com.starbucks.za
+rebirth_starbucks	스타벅스 · Starbucks	Global	com.starbucks.ae com.starbucks.ar com.starbucks.at com.starbucks.au com.starbucks.bh com.starbucks.br com.starbucks.cee com.starbucks.ch com.starbucks.cl com.starbucks.cn com.starbucks.co com.starbucks.de com.starbucks.fr com.starbucks.hk com.starbucks.id com.starbucks.ie com.starbucks.in com.starbucks.jp com.starbucks.kh com.starbucks.kw com.starbucks.kz com.starbucks.mobilecard com.starbucks.mx com.starbucks.my com.starbucks.nz com.starbucks.pe com.starbucks.peru com.starbucks.ph com.starbucks.pt com.starbucks.ru com.starbucks.sa com.starbucks.se com.starbucks.singapore com.starbucks.thailand com.starbucks.tr com.starbucks.tw com.starbucks.uk com.starbucks.vn com.starbucks.za
 rebirth_startpage	Startpage	Global	com.startpage.app
 rebirth_statista	Statista	Global	com.statista.dailydata
 rebirth_steam	Steam	Global	com.valvesoftware.android.steam.community
@@ -682,7 +682,7 @@ rebirth_symbolab	Symbolab	Global	com.devsense.symbolab
 rebirth_syncthing	Syncthing	Global	com.github.catfriend1.syncthingandroid com.github.catfriend1.syncthingfork com.nutomic.syncthingandroid
 rebirth_tacobell	Taco Bell	Global	com.bhpl.tacobell com.qmsoluciones.tacobellcrapp com.qmsoluciones.tacobellguatemala com.tacobell.canada com.tacobell.ordering com.tacobellromania.app com.tacobelluk.app es.tacobell.app
 rebirth_tado	tado	Global	com.tado
-rebirth_taobao	淘宝 ~~ Taobao	CN	com.taobao.taobao
+rebirth_taobao	淘宝 · Taobao	CN	com.taobao.taobao
 rebirth_target	Target	Global	com.lasoo.android.target com.target.ui
 rebirth_teamspeak	TeamSpeak	Global	com.teamspeak.ts3client
 rebirth_teamviewer	TeamViewer	Global	com.teamviewer.teamviewer.market.mobile
@@ -697,7 +697,7 @@ rebirth_theweatherchannel	The Weather Channel	Global	com.weather.Weather com.wea
 rebirth_threema	Threema	Global	ch.threema.app ch.threema.app.fdroid ch.threema.app.hws
 rebirth_thunderbird	Thunderbird	Global	net.thunderbird.android
 rebirth_ticketmaster	Ticketmaster	Global	com.ticketmaster.mobile.android.mx com.ticketmaster.mobile.android.na com.ticketmaster.mobile.android.uk com.ticketmaster.tickets.international
-rebirth_ticktick	滴答清单 ~~ TickTick	CN	cn.ticktick.task com.ticktick.task
+rebirth_ticktick	滴答清单 · TickTick	CN	cn.ticktick.task com.ticktick.task
 rebirth_tidal	TIDAL	Global	com.android.tidal.campaigninstaller com.aspiro.tidal
 rebirth_tile	Tile	Global	com.thetileapp.tile
 rebirth_tinder	Tinder	Global	com.tinder
@@ -743,7 +743,7 @@ rebirth_vinted	Vinted	Global	fr.vinted
 rebirth_virustotal	VirusTotal	Global	com.funnycat.virustotal
 rebirth_vivino	Vivino	Global	vivino.web.app
 rebirth_vivo	Vivo	Global	br.com.vivo
-rebirth_vk	ВКонтакте ~~ VK	Global	com.vkontakte.android
+rebirth_vk	ВКонтакте · VK	Global	com.vkontakte.android
 rebirth_vodafone	Vodafone	Global	com.vodafone.selfservis
 rebirth_volkswagen	Volkswagen	Global	com.volkswagen.weconnect
 rebirth_vrchat	VRChat	Global	com.vrchat.mobile.playstore
@@ -758,7 +758,7 @@ rebirth_webdotde	WEB.DE	Global	de.web.mobile.android.mail
 rebirth_webtoon	WEBTOON	Global	com.naver.linewebtoon
 rebirth_wechat	WeChat	CN	com.tencent.mm
 rebirth_wellsfargo	Wells Fargo	Global	com.wf.wellsfargomobile
-rebirth_weread	微信读书 ~~ WeRead	CN	com.tencent.weread
+rebirth_weread	微信读书 · WeRead	CN	com.tencent.weread
 rebirth_wetransfer	WeTransfer	Global	com.wetransfer.transfer
 rebirth_what3words	what3words	Global	com.what3words.android
 rebirth_whatsapp	WhatsApp	Global	com.sathwbg.easymessager com.somessenger.site com.whatsapp
@@ -775,7 +775,7 @@ rebirth_wyze	Wyze	Global	com.hualai
 rebirth_x	X	Global	com.twitter.android com.twitter.androie
 rebirth_xbox	Xbox	Global	com.microsoft.xboxone.smartglass
 rebirth_xdadevelopers	XDA Developers	Global	com.xda.developers.hifueiayevvxlaovwza
-rebirth_xiaohongshu	小红书 ~~ Xiaohongshu	CN	com.xingin.xhs
+rebirth_xiaohongshu	小红书 · Xiaohongshu	CN	com.xingin.xhs
 rebirth_yelp	Yelp	Global	com.yelp.android
 rebirth_youtube	YouTube	Global	anddea.youtube app.morphe.android.youtube com.gbox.com.google.android.youtube com.google.android.youtube com.morphe.youtube com.rve.android.youtube com.rvx.android.youtube
 rebirth_youtubekids	YouTube Kids	Global	com.google.android.apps.youtube.kids
@@ -798,581 +798,581 @@ rebirth_pi_installer	PI · Package Installer	Global	dev.sanmer.pi
 rebirth_cosmote_box	BOX · Food delivery	Global	gr.cosmote.box
 rebirth_tinkoff_mvno	Т-Мобайл	Global	ru.tinkoff.mvno
 rebirth_sumup_ai	Sum Up · AI Summary	Global	com.gustavoas.sumup
-a10086	a10086	Original	
-a115	a115	Original	
+a10086	a10086	Original	com.ailk.ech.woxin com.bmcc.ms.ui com.example.businesshall com.jsmcc com.kingpoint.gmcchh com.kingpoint.gmcchh_cm com.lncmcc.sjyyt com.sh.cm.busihall com.sinovatech.gxmobile.ui com.sitech.ac com.sunrise.scmbhc com.xinhang.mobileclient com.xinyue.gsmobilewxzt com.xwtec.sd.mobileclient
+a115	a115	Original	com.ylmf.androidclient
 a12306	a12306	Original	
-a17	a17	Original	
-a360	a360	Original	
-a360_clean_master	a360 clean master	Original	
-a360_cloud	a360 cloud	Original	
-a360_free_wifi	a360 free wifi	Original	
-a360_geek	a360 geek	Original	
-a360_liuliang	a360 liuliang	Original	
-a360_super_root	a360 super root	Original	
-a365_calendar	a365 calendar	Original	
-a365_calendar_1	a365 calendar 1	Original	
-a365_calendar_10	a365 calendar 10	Original	
-a365_calendar_11	a365 calendar 11	Original	
-a365_calendar_12	a365 calendar 12	Original	
-a365_calendar_13	a365 calendar 13	Original	
-a365_calendar_14	a365 calendar 14	Original	
-a365_calendar_15	a365 calendar 15	Original	
-a365_calendar_16	a365 calendar 16	Original	
-a365_calendar_17	a365 calendar 17	Original	
-a365_calendar_18	a365 calendar 18	Original	
-a365_calendar_19	a365 calendar 19	Original	
-a365_calendar_2	a365 calendar 2	Original	
-a365_calendar_20	a365 calendar 20	Original	
-a365_calendar_21	a365 calendar 21	Original	
-a365_calendar_22	a365 calendar 22	Original	
-a365_calendar_23	a365 calendar 23	Original	
-a365_calendar_24	a365 calendar 24	Original	
-a365_calendar_25	a365 calendar 25	Original	
-a365_calendar_26	a365 calendar 26	Original	
-a365_calendar_27	a365 calendar 27	Original	
-a365_calendar_28	a365 calendar 28	Original	
-a365_calendar_29	a365 calendar 29	Original	
-a365_calendar_3	a365 calendar 3	Original	
-a365_calendar_30	a365 calendar 30	Original	
-a365_calendar_31	a365 calendar 31	Original	
-a365_calendar_4	a365 calendar 4	Original	
-a365_calendar_5	a365 calendar 5	Original	
-a365_calendar_6	a365 calendar 6	Original	
-a365_calendar_7	a365 calendar 7	Original	
-a365_calendar_8	a365 calendar 8	Original	
-a365_calendar_9	a365 calendar 9	Original	
-a36kr	a36kr	Original	
+a17	a17	Original	com.machipopo.media17
+a360	a360	Original	com.qihoo360.mobilesafe
+a360_clean_master	a360 clean master	Original	com.qihoo.cleandroid_cn
+a360_cloud	a360 cloud	Original	com.qihoo.yunpan com.qihoo.yunpannew
+a360_free_wifi	a360 free wifi	Original	com.qihoo.freewifi
+a360_geek	a360 geek	Original	com.qihoo.antivirus
+a360_liuliang	a360 liuliang	Original	com.qihoo.vpnmaster
+a360_super_root	a360 super root	Original	com.qihoo.permmgr
+a365_calendar	a365 calendar	Original	com.when.coco
+a365_calendar_1	a365 calendar 1	Original	com.when.coco
+a365_calendar_10	a365 calendar 10	Original	com.when.coco
+a365_calendar_11	a365 calendar 11	Original	com.when.coco
+a365_calendar_12	a365 calendar 12	Original	com.when.coco
+a365_calendar_13	a365 calendar 13	Original	com.when.coco
+a365_calendar_14	a365 calendar 14	Original	com.when.coco
+a365_calendar_15	a365 calendar 15	Original	com.when.coco
+a365_calendar_16	a365 calendar 16	Original	com.when.coco
+a365_calendar_17	a365 calendar 17	Original	com.when.coco
+a365_calendar_18	a365 calendar 18	Original	com.when.coco
+a365_calendar_19	a365 calendar 19	Original	com.when.coco
+a365_calendar_2	a365 calendar 2	Original	com.when.coco
+a365_calendar_20	a365 calendar 20	Original	com.when.coco
+a365_calendar_21	a365 calendar 21	Original	com.when.coco
+a365_calendar_22	a365 calendar 22	Original	com.when.coco
+a365_calendar_23	a365 calendar 23	Original	com.when.coco
+a365_calendar_24	a365 calendar 24	Original	com.when.coco
+a365_calendar_25	a365 calendar 25	Original	com.when.coco
+a365_calendar_26	a365 calendar 26	Original	com.when.coco
+a365_calendar_27	a365 calendar 27	Original	com.when.coco
+a365_calendar_28	a365 calendar 28	Original	com.when.coco
+a365_calendar_29	a365 calendar 29	Original	com.when.coco
+a365_calendar_3	a365 calendar 3	Original	com.when.coco
+a365_calendar_30	a365 calendar 30	Original	com.when.coco
+a365_calendar_31	a365 calendar 31	Original	com.when.coco
+a365_calendar_4	a365 calendar 4	Original	com.when.coco
+a365_calendar_5	a365 calendar 5	Original	com.when.coco
+a365_calendar_6	a365 calendar 6	Original	com.when.coco
+a365_calendar_7	a365 calendar 7	Original	com.when.coco
+a365_calendar_8	a365 calendar 8	Original	com.when.coco
+a365_calendar_9	a365 calendar 9	Original	com.when.coco
+a36kr	a36kr	Original	com.android36kr.app
 a3c_system_tunner	a3c system tunner	Original	
-a3c_system_tunner_pro	a3c system tunner pro	Original	
+a3c_system_tunner_pro	a3c system tunner pro	Original	ccc71.pmw.pro
 a3c_toolbox	a3c toolbox	Original	
-a3c_toolbox_pro	a3c toolbox pro	Original	
-a3dmark	a3dmark	Original	
+a3c_toolbox_pro	a3c toolbox pro	Original	ccc71.at
+a3dmark	a3dmark	Original	com.futuremark.dmandroid.application
 a500px	a500px	Original	
 a500px_alt	a500px alt	Original	
-a51_credit_card_manager	a51 credit card manager	Original	
-a51job	a51job	Original	
-a51offer	a51offer	Original	
-a5sing	a5sing	Original	
-a94_percent	a94 percent	Original	
+a51_credit_card_manager	a51 credit card manager	Original	com.zhangdan.app
+a51job	a51job	Original	com.job.android
+a51offer	a51offer	Original	com.horizon.offer
+a5sing	a5sing	Original	com.sing.client
+a94_percent	a94 percent	Original	com.scimob.ninetyfour.percent
 abcchina_bank	abcchina bank	Original	
-accuweather	accuweather	Original	
-acdisplay	acdisplay	Original	
-acfun	acfun	Original	
-action_launcher	action launcher	Original	
-adaway	adaway	Original	
+accuweather	accuweather	Original	com.accuweather.paid.android
+acdisplay	acdisplay	Original	com.achep.acdisplay com.achep.activedisplay
+acfun	acfun	Original	tv.acfundanmaku.video
+action_launcher	action launcher	Original	com.actionlauncher.playstore
+adaway	adaway	Original	org.adawaycn
 adobe_acrobat	adobe acrobat	Original	
-adobe_air	adobe air	Original	
-adobe_brush	adobe brush	Original	
-adobe_capture	adobe capture	Original	
-adobe_color	adobe color	Original	
-adobe_connect	adobe connect	Original	
-adobe_fill	adobe fill	Original	
-adobe_flash	adobe flash	Original	
+adobe_air	adobe air	Original	com.adobe.air
+adobe_brush	adobe brush	Original	com.adobe.creativeapps.brush
+adobe_capture	adobe capture	Original	com.adobe.creativeapps.gather
+adobe_color	adobe color	Original	com.adobe.creativeapps.colorapp
+adobe_connect	adobe connect	Original	air.com.adobe.connectpro
+adobe_fill	adobe fill	Original	com.adobe.fas
+adobe_flash	adobe flash	Original	com.adobe.flashplayer
 adobe_flash_alt	adobe flash alt	Original	
-adobe_illustrator_draw	adobe illustrator draw	Original	
-adobe_lightroom	adobe lightroom	Original	
-adobe_mix	adobe mix	Original	
-adobe_photoshop	adobe photoshop	Original	
-adobe_premiere_clip	adobe premiere clip	Original	
-adobe_shape	adobe shape	Original	
-adobe_sign_manager	adobe sign manager	Original	
-adsafe	adsafe	Original	
-advance_download_manager	advance download manager	Original	
-ai_type_keyboard	ai type keyboard	Original	
-aibizhi	aibizhi	Original	
-aida64	aida64	Original	
-aimp	aimp	Original	
-air_matters	air matters	Original	
+adobe_illustrator_draw	adobe illustrator draw	Original	com.adobe.creativeapps.draw
+adobe_lightroom	adobe lightroom	Original	com.adobe.lrmobile
+adobe_mix	adobe mix	Original	com.adobe.photoshopmix
+adobe_photoshop	adobe photoshop	Original	air.com.adobe.pstouch air.com.adobe.pstouchphone
+adobe_premiere_clip	adobe premiere clip	Original	com.adobe.premiereclip
+adobe_shape	adobe shape	Original	com.adobe.creativeapps.shape
+adobe_sign_manager	adobe sign manager	Original	com.adobe.echosign
+adsafe	adsafe	Original	com.adsafe
+advance_download_manager	advance download manager	Original	com.dv.adm com.dv.adm.pay
+ai_type_keyboard	ai type keyboard	Original	com.aitype.android
+aibizhi	aibizhi	Original	com.lovebizhi.wallpaper
+aida64	aida64	Original	com.finalwire.aida64
+aimp	aimp	Original	com.aimp.player
+air_matters	air matters	Original	com.freshideas.airindex
 airbnb	airbnb	Original	
-airbrush	airbrush	Original	
-airdroid	airdroid	Original	
-airfrozen	airfrozen	Original	
-aisen	aisen	Original	
-ali_antfortune	ali antfortune	Original	
+airbrush	airbrush	Original	com.magicv.airbrush
+airdroid	airdroid	Original	com.sand.airdroid
+airfrozen	airfrozen	Original	me.yourbay.airfrozen
+aisen	aisen	Original	org.aisen.weibo.sina
+ali_antfortune	ali antfortune	Original	com.antfortune.wealth
 ali_cainiao_guoguo	ali cainiao guoguo	Original	
 ali_dingding	ali dingding	Original	
-ali_jiankang	ali jiankang	Original	
-ali_koubei_waimai	ali koubei waimai	Original	
+ali_jiankang	ali jiankang	Original	com.citic21.user
+ali_koubei_waimai	ali koubei waimai	Original	com.taobao.mobile.dipei
 ali_koubei_waimai_alt	ali koubei waimai alt	Original	
-ali_miaojie	ali miaojie	Original	
-ali_mybank	ali mybank	Original	
-ali_newjob	ali newjob	Original	
+ali_miaojie	ali miaojie	Original	com.taobao.shoppingstreets
+ali_mybank	ali mybank	Original	com.mybank.android.phone
+ali_newjob	ali newjob	Original	com.taobao.newjob
 ali_qua	ali qua	Original	
-ali_taobao	ali taobao	Original	
-ali_taobao_dianying	ali taobao dianying	Original	
-ali_taobao_etao	ali taobao etao	Original	
-ali_taobao_nongcun	ali taobao nongcun	Original	
-ali_tmall	ali tmall	Original	
+ali_taobao	ali taobao	Original	com.taobao.htao.android
+ali_taobao_dianying	ali taobao dianying	Original	com.taobao.movie.android
+ali_taobao_etao	ali taobao etao	Original	com.taobao.etao
+ali_taobao_nongcun	ali taobao nongcun	Original	com.taobao.cun
+ali_tmall	ali tmall	Original	com.tmall.wireless
 ali_tmall_alt	ali tmall alt	Original	
 ali_trip	ali trip	Original	
-ali_tv_helper	ali tv helper	Original	
-ali_wangxin	ali wangxin	Original	
+ali_tv_helper	ali tv helper	Original	com.yunos.tvhelper
+ali_wangxin	ali wangxin	Original	com.alibaba.mobileim
 ali_wangxin_alt	ali wangxin alt	Original	
-ali_xianyu	ali xianyu	Original	
-ali_xiaohao	ali xiaohao	Original	
-ali_zhineng	ali zhineng	Original	
+ali_xianyu	ali xianyu	Original	com.taobao.fleamarket
+ali_xiaohao	ali xiaohao	Original	com.alicom.smartdail
+ali_zhineng	ali zhineng	Original	com.aliyun.alink
 alibaba	alibaba	Original	
 alipay	alipay	Original	
 alipay_qr_code	alipay qr code	Original	
-aliyun	aliyun	Original	
+aliyun	aliyun	Original	com.alibaba.aliyun
 aliyun_alt	aliyun alt	Original	
-almalence_camera	almalence camera	Original	
-aloha	aloha	Original	
+almalence_camera	almalence camera	Original	com.almalence.opencam_plus
+aloha	aloha	Original	com.wealoha.social
 amap	amap	Original	
 amazon_alexa	amazon alexa	Original	
-amazon_cloud	amazon cloud	Original	
-amazon_shopping	amazon shopping	Original	
-ami_album	ami album	Original	
-ampere	ampere	Original	
-android_authority	android authority	Original	
-android_central	android central	Original	
-android_nify	android nify	Original	
-anime_taste	anime taste	Original	
-ankidroid	ankidroid	Original	
-antutu_3d	antutu 3d	Original	
-antutu_benchmark	antutu benchmark	Original	
-anydo	anydo	Original	
-anydo_calendar	anydo calendar	Original	
-anyview	anyview	Original	
-apex_launcher	apex launcher	Original	
-apk_editor	apk editor	Original	
-apkpure	apkpure	Original	
-app_backup_restore_transfer	app backup restore transfer	Original	
+amazon_cloud	amazon cloud	Original	com.amazon.drive
+amazon_shopping	amazon shopping	Original	cn.amazon.mShop.android com.amazon.mShop.android.shopping
+ami_album	ami album	Original	com.gionee.freya.gallery
+ampere	ampere	Original	com.gombosdev.ampere
+android_authority	android authority	Original	com.androidauthority.app
+android_central	android central	Original	com.androidcentral.app
+android_nify	android nify	Original	tk.wasdennnoch.androidn_ify
+anime_taste	anime taste	Original	com.zhan_dui.animetaste
+ankidroid	ankidroid	Original	com.ichi2.anki
+antutu_3d	antutu 3d	Original	com.antutu.benchmark.full
+antutu_benchmark	antutu benchmark	Original	com.antutu.ABenchMark
+anydo	anydo	Original	com.anydo
+anydo_calendar	anydo calendar	Original	com.anydo.cal
+anyview	anyview	Original	com.anyview
+apex_launcher	apex launcher	Original	com.anddoes.launcher
+apk_editor	apk editor	Original	com.gmail.heagoo.apkeditor.pro
+apkpure	apkpure	Original	com.apkpure.aegon
+app_backup_restore_transfer	app backup restore transfer	Original	mobi.infolife.appbackup mobi.infolife.appbackuppro
 app_drawer	app drawer	Original	
 app_drawer_alt	app drawer alt	Original	
-app_lock	app lock	Original	
-app_settings	app settings	Original	
-appchina_yingyonghui_market	appchina yingyonghui market	Original	
-appenv	appenv	Original	
+app_lock	app lock	Original	com.getkeepsafe.applock
+app_settings	app settings	Original	de.robv.android.xposed.mods.appsettings
+appchina_yingyonghui_market	appchina yingyonghui market	Original	com.yingyonghui.market
+appenv	appenv	Original	com.sollyu.android.appenv.dev com.sollyu.xposed.hook.model com.sollyu.xposed.hook.model.dev
 apple_music	apple music	Original	
-appso	appso	Original	
-arrow_launcher	arrow launcher	Original	
-atom_vpn	atom vpn	Original	
-autodesk_pixlr	autodesk pixlr	Original	
-autodesk_sketchbook	autodesk sketchbook	Original	
-autohome	autohome	Original	
-autohome_mycar	autohome mycar	Original	
-automatag	automatag	Original	
+appso	appso	Original	com.ifanr.appso
+arrow_launcher	arrow launcher	Original	com.microsoft.launcher
+atom_vpn	atom vpn	Original	com.atom.socks5
+autodesk_pixlr	autodesk pixlr	Original	com.pixlr.express
+autodesk_sketchbook	autodesk sketchbook	Original	com.adsk.sketchbook com.adsk.sketchbookhd com.sketchbook
+autohome	autohome	Original	com.cubic.autohome
+autohome_mycar	autohome mycar	Original	com.autohome.mycar
+automatag	automatag	Original	com.fillobotto.mp3tagger
 aviate_launcher	aviate launcher	Original	
-b612	b612	Original	
-backdrops	backdrops	Original	
-baicizhan	baicizhan	Original	
-baidu	baidu	Original	
-baidu_appsearch	baidu appsearch	Original	
-baidu_browser	baidu browser	Original	
-baidu_chuanke	baidu chuanke	Original	
-baidu_hi	baidu hi	Original	
-baidu_homework	baidu homework	Original	
-baidu_iknow	baidu iknow	Original	
-baidu_imgae	baidu imgae	Original	
+b612	b612	Original	com.linecorp.b612.android
+backdrops	backdrops	Original	com.backdrops.wallpapers
+baicizhan	baicizhan	Original	com.jiongji.andriod.card
+baidu	baidu	Original	com.baidu.searchbox
+baidu_appsearch	baidu appsearch	Original	com.baidu.appsearch
+baidu_browser	baidu browser	Original	com.baidu.browser.apps
+baidu_chuanke	baidu chuanke	Original	com.chuanke.ikk
+baidu_hi	baidu hi	Original	com.baidu.hi
+baidu_homework	baidu homework	Original	com.baidu.homework
+baidu_iknow	baidu iknow	Original	com.baidu.iknow
+baidu_imgae	baidu imgae	Original	com.baidu.image
 baidu_imgae_alt	baidu imgae alt	Original	
-baidu_keyboard	baidu keyboard	Original	
+baidu_keyboard	baidu keyboard	Original	com.baidu.input com.baidu.input_yijia com.baidu.padinput
 baidu_maps	baidu maps	Original	
-baidu_navigate	baidu navigate	Original	
-baidu_nuomi	baidu nuomi	Original	
+baidu_navigate	baidu navigate	Original	com.baidu.navi
+baidu_nuomi	baidu nuomi	Original	com.nuomi
 baidu_nuomi_alt	baidu nuomi alt	Original	
-baidu_pan	baidu pan	Original	
-baidu_patient	baidu patient	Original	
-baidu_security_center	baidu security center	Original	
-baidu_simeji_keyboard	baidu simeji keyboard	Original	
-baidu_tieba	baidu tieba	Original	
-baidu_translate	baidu translate	Original	
-baidu_travel	baidu travel	Original	
-baidu_waimai	baidu waimai	Original	
-baidu_wallet	baidu wallet	Original	
-baidu_wear	baidu wear	Original	
-baidu_wenku	baidu wenku	Original	
-baidu_yuedu	baidu yuedu	Original	
-baisibudejie	baisibudejie	Original	
-baixingwang	baixingwang	Original	
-bamboo_paper	bamboo paper	Original	
-banciyuan	banciyuan	Original	
-bank_of_china	bank of china	Original	
-bank_of_communications	bank of communications	Original	
-barcode_scanner	barcode scanner	Original	
-battery_taskmaster	battery taskmaster	Original	
-battlefield_companion	battlefield companion	Original	
+baidu_pan	baidu pan	Original	com.baidu.netdisk_sony com.baidu.netdisk_ss com.baidu.xcloud.netdisk
+baidu_patient	baidu patient	Original	com.baidu.patient
+baidu_security_center	baidu security center	Original	com.baidu.passport.securitycenter
+baidu_simeji_keyboard	baidu simeji keyboard	Original	com.adamrocker.android.input.simeji
+baidu_tieba	baidu tieba	Original	com.baidu.tieba.noAD com.baidu.tieba_mini com.baidu.tiebar
+baidu_translate	baidu translate	Original	com.baidu.baidutranslate
+baidu_travel	baidu travel	Original	com.baidu.travel
+baidu_waimai	baidu waimai	Original	com.baidu.lbs.waimai
+baidu_wallet	baidu wallet	Original	com.baidu.wallet
+baidu_wear	baidu wear	Original	com.baidu.wearsearchapp
+baidu_wenku	baidu wenku	Original	com.baidu.wenku
+baidu_yuedu	baidu yuedu	Original	com.baidu.yuedu
+baisibudejie	baisibudejie	Original	com.budejie.www
+baixingwang	baixingwang	Original	com.quanleimu.activity
+bamboo_paper	bamboo paper	Original	com.wacom.bamboopapertab
+banciyuan	banciyuan	Original	com.banciyuan.bcywebview
+bank_of_china	bank of china	Original	com.forms
+bank_of_communications	bank of communications	Original	com.bankcomm com.bankcomm.Bankcomm
+barcode_scanner	barcode scanner	Original	com.google.zxing.client.android
+battery_taskmaster	battery taskmaster	Original	cn.jianyu.taskmaster
+battlefield_companion	battlefield companion	Original	com.ea.bf3bl.bv
 battlefield_companion_alt	battlefield companion alt	Original	
 behance	behance	Original	
-behance_display	behance display	Original	
-beiyue	beiyue	Original	
-ben_colorpicker	ben colorpicker	Original	
-best_buy	best buy	Original	
-between	between	Original	
-biaozhunribenyu	biaozhunribenyu	Original	
+behance_display	behance display	Original	com.behance.portfolio
+beiyue	beiyue	Original	me.zheteng.cbreader.beiyue
+ben_colorpicker	ben colorpicker	Original	com.ben.colorpicker
+best_buy	best buy	Original	com.bestbuy.android
+between	between	Original	kr.co.vcnc.android.couple
+biaozhunribenyu	biaozhunribenyu	Original	com.PEP.biaori
 bilibili	bilibili	Original	
 bilibili_alt	bilibili alt	Original	
 bilibili_blue	bilibili blue	Original	
 bilibili_live	bilibili live	Original	
-birthday_manager	birthday manager	Original	
-bittorrent_sync	bittorrent sync	Original	
-blacklight	blacklight	Original	
-blizzard_authenticator	blizzard authenticator	Original	
-blizzard_wow_armory	blizzard wow armory	Original	
-blizzard_wow_helper	blizzard wow helper	Original	
-block_launcher_pro	block launcher pro	Original	
-blud_mail	blud mail	Original	
-blued	blued	Original	
-bluelight_filter	bluelight filter	Original	
-boc_container	boc container	Original	
-book_mark_life	book mark life	Original	
-booking	booking	Original	
-boomerang	boomerang	Original	
-boost_plus	boost plus	Original	
-bootmanager	bootmanager	Original	
+birthday_manager	birthday manager	Original	com.octinn.birthdayplus
+bittorrent_sync	bittorrent sync	Original	com.bittorrent.sync com.resilio.sync
+blacklight	blacklight	Original	us.shandian.blacklight
+blizzard_authenticator	blizzard authenticator	Original	com.blizzard.bma com.blizzard.bma.cn
+blizzard_wow_armory	blizzard wow armory	Original	com.blizzard.wow
+blizzard_wow_helper	blizzard wow helper	Original	com.blizzard.wowcompanion
+block_launcher_pro	block launcher pro	Original	net.zhuoweizhang.mcpelauncher.pro
+blud_mail	blud mail	Original	me.bluemail.mail
+blued	blued	Original	com.soft.blued
+bluelight_filter	bluelight filter	Original	com.geekslab.eyeprotection jp.ne.hardyinfinity.bluelightfilter.free jp.ne.hardyinfinity.bluelightfilter.nightmode
+boc_container	boc container	Original	com.boc.bocop.container
+book_mark_life	book mark life	Original	com.shouqu.bookmarklife
+booking	booking	Original	com.booking
+boomerang	boomerang	Original	com.instagram.boomerang
+boost_plus	boost plus	Original	com.htc.pitroad
+bootmanager	bootmanager	Original	de.defim.apk.bootmanager
 bootmanager_alt	bootmanager alt	Original	
 boss_zhipin	boss zhipin	Original	
 box	box	Original	
-breadtrip	breadtrip	Original	
-brevent	brevent	Original	
-bridge	bridge	Original	
-browser	browser	Original	
-bu_bei_lang_easy_lexis	bu bei lang easy lexis	Original	
-budingdonghua	budingdonghua	Original	
-bughd	bughd	Original	
-bukamanhua	bukamanhua	Original	
+breadtrip	breadtrip	Original	com.breadtrip.trip
+brevent	brevent	Original	me.piebridge.prevent
+bridge	bridge	Original	moe.shizuku.bridge
+browser	browser	Original	com.android.browser com.google.android.browser
+bu_bei_lang_easy_lexis	bu bei lang easy lexis	Original	cn.com.langeasy.LangEasyLexis
+budingdonghua	budingdonghua	Original	in.huohua.Yuki
+bughd	bughd	Original	com.bughd.client
+bukamanhua	bukamanhua	Original	cn.ibuka.manga.hd cn.ibuka.manga.ui
 burgerking	burgerking	Original	
-butter_camera	butter camera	Original	
-calc_plus	calc plus	Original	
-calculator	calculator	Original	
-call_vibrator	call vibrator	Original	
-caller_info	caller info	Original	
-cam_card	cam card	Original	
-cam_scanner	cam scanner	Original	
-camera	camera	Original	
-camera_360	camera 360	Original	
-camera_fv_5	camera fv 5	Original	
-camera_mx	camera mx	Original	
-card_news	card news	Original	
-careland	careland	Original	
-castbox	castbox	Original	
+butter_camera	butter camera	Original	com.by.butter.camera
+calc_plus	calc plus	Original	mobi.appplus.calculator.plus
+calculator	calculator	Original	com.android.calculator2 com.android2.calculator3 com.google.android.calculator
+call_vibrator	call vibrator	Original	cn.yo2.aquarium.callvibrator
+caller_info	caller info	Original	org.xdty.callerinfo
+cam_card	cam card	Original	com.intsig.BizCardReader
+cam_scanner	cam scanner	Original	com.intsig.camscanner
+camera	camera	Original	com.android.camera com.android.camera2 com.android.gallery3d
+camera_360	camera 360	Original	camera360.lite.beauty.selfie.camera vStudio.Android.Camera360
+camera_fv_5	camera fv 5	Original	com.flavionet.android.camera.pro
+camera_mx	camera mx	Original	com.magix.camera_mx
+card_news	card news	Original	com.xio.cardnews
+careland	careland	Original	cld.navi.mainframe
+castbox	castbox	Original	com.podcast.podcasts
 castbox_audiobook	castbox audiobook	Original	
-ccb_atm_mobilepay	ccb atm mobilepay	Original	
+ccb_atm_mobilepay	ccb atm mobilepay	Original	com.ccb.atms.mobilepay_forsd
 ccb_bank	ccb bank	Original	
 ccleaner	ccleaner	Original	
-changba	changba	Original	
-chaojikechengbiao	chaojikechengbiao	Original	
-chaojishipin	chaojishipin	Original	
+changba	changba	Original	com.changba
+chaojikechengbiao	chaojikechengbiao	Original	com.xtuone.android.syllabus
+chaojishipin	chaojishipin	Original	com.chaojishipin.sarrs
 chaojishipin_alt	chaojishipin alt	Original	
-charity_miles	charity miles	Original	
-chelaile	chelaile	Original	
-chromer	chromer	Original	
-chufaba	chufaba	Original	
-cib_bank	cib bank	Original	
-cilikanpian	cilikanpian	Original	
-citymapper	citymapper	Original	
-clean_master	clean master	Original	
-clean_master_lite	clean master lite	Original	
-clip_stack	clip stack	Original	
-clipboard_plus	clipboard plus	Original	
-clock	clock	Original	
-cloud_vpn	cloud vpn	Original	
-cmbc_bank	cmbc bank	Original	
+charity_miles	charity miles	Original	com.charitymilescm.android
+chelaile	chelaile	Original	com.ygkj.chelaile.standard
+chromer	chromer	Original	arun.com.chromer
+chufaba	chufaba	Original	com.jianlv.chufaba
+cib_bank	cib bank	Original	com.cib.cibmb
+cilikanpian	cilikanpian	Original	com.appshenqi.cilikanpian
+citymapper	citymapper	Original	com.citymapper.app.release
+clean_master	clean master	Original	com.cleanmaster.mguard com.cleanmaster.mguard_cn
+clean_master_lite	clean master lite	Original	com.cmcm.lite
+clip_stack	clip stack	Original	com.catchingnow.tinyclipboardmanager
+clipboard_plus	clipboard plus	Original	cn.cyt.clipboardplus
+clock	clock	Original	com.android.deskclock com.google.android.deskclock com.motorola.blur
+cloud_vpn	cloud vpn	Original	net.bypass.vpn
+cmbc_bank	cmbc bank	Original	cn.com.cmbc.newmbank
 cmbchina_bank	cmbchina bank	Original	
-cmcc_wifi	cmcc wifi	Original	
+cmcc_wifi	cmcc wifi	Original	com.aspire.g3wlan.client
 cnn_news	cnn news	Original	
-cntv	cntv	Original	
-contacts	contacts	Original	
+cntv	cntv	Original	cn.cntv
+contacts	contacts	Original	cn.nubia.contacts com.android.contacts com.asus.contacts com.chinamobile.contacts.im com.google.android.contacts com.lenovo.ideafriend com.yulong.android.contacts com.zui.contacts
 contacts_alt	contacts alt	Original	
-convertbee	convertbee	Original	
+convertbee	convertbee	Original	com.convertbee
 coolapk	coolapk	Original	
 coolapk_alt	coolapk alt	Original	
 coolapk_alt_2	coolapk alt 2	Original	
-coolapk_daily_picture	coolapk daily picture	Original	
-copas	copas	Original	
-couplete	couplete	Original	
+coolapk_daily_picture	coolapk daily picture	Original	com.by_syk.cooldp
+copas	copas	Original	mark.compass
+couplete	couplete	Original	com.wonderabbit.couplete
 coursera	coursera	Original	
-cpuz	cpuz	Original	
+cpuz	cpuz	Original	com.cpuid.cpu_z
 ct_client	ct client	Original	
 ctrip	ctrip	Original	
 ctrip_alt	ctrip alt	Original	
 ctrip_alt_2	ctrip alt 2	Original	
-current_activity	current activity	Original	
-custom_share	custom share	Original	
-cyanogenmod_audiofx	cyanogenmod audiofx	Original	
-cyanogenmod_camera	cyanogenmod camera	Original	
+current_activity	current activity	Original	com.willme.topactivity
+custom_share	custom share	Original	de.defim.apk.customshare
+cyanogenmod_audiofx	cyanogenmod audiofx	Original	org.cyanogenmod.audiofx
+cyanogenmod_camera	cyanogenmod camera	Original	org.cyanogenmod.snap
 cyanogenmod_camera_alt	cyanogenmod camera alt	Original	
-cyanogenmod_file_manager	cyanogenmod file manager	Original	
-cyanogenmod_screencast	cyanogenmod screencast	Original	
-cyanogenmod_theme_chooser	cyanogenmod theme chooser	Original	
-dailycost	dailycost	Original	
-dandu	dandu	Original	
-dangdang	dangdang	Original	
-dangle	dangle	Original	
-daxianggonghui	daxianggonghui	Original	
-dayima	dayima	Original	
-days_matter	days matter	Original	
-ddcat	ddcat	Original	
-dealmoon	dealmoon	Original	
+cyanogenmod_file_manager	cyanogenmod file manager	Original	com.cyanogenmod.filemanager
+cyanogenmod_screencast	cyanogenmod screencast	Original	org.cyanogenmod.screencast
+cyanogenmod_theme_chooser	cyanogenmod theme chooser	Original	org.cyanogenmod.theme.chooser org.cyanogenmod.theme.chooser2
+dailycost	dailycost	Original	com.sevendosoft.tools.everydayaccount
+dandu	dandu	Original	com.onewaystreet.weread
+dangdang	dangdang	Original	com.dangdang.buy2
+dangle	dangle	Original	com.diguayouxi
+daxianggonghui	daxianggonghui	Original	org.idaxiang.android org.idaxiang.app
+dayima	dayima	Original	com.yoloho.dayima
+days_matter	days matter	Original	com.clover.daysmatter
+ddcat	ddcat	Original	org.noear.ddcat
+dealmoon	dealmoon	Original	com.dealmoon.android
 deviantart	deviantart	Original	
-dgtle	dgtle	Original	
-dialer	dialer	Original	
+dgtle	dgtle	Original	com.funinput.digit
+dialer	dialer	Original	cn.nubia.contacts com.android.contacts com.android.dialer com.android.phone com.asus.contacts com.google.android.dialer com.lenovo.ideafriend com.motorola.blur com.yulong.android.contacts com.zui.contacts
 dianping	dianping	Original	
 dianping_alt	dianping alt	Original	
-dice	dice	Original	
+dice	dice	Original	de.topobyte.games.dice
 didaqingdan	didaqingdan	Original	
 didi	didi	Original	
 didi_alt	didi alt	Original	
-digit	digit	Original	
-dingxiangyisheng	dingxiangyisheng	Original	
-dir	dir	Original	
+digit	digit	Original	digit.android
+dingxiangyisheng	dingxiangyisheng	Original	cn.dxy.android.aspirin
+dir	dir	Original	kh.android.dir
 discord	discord	Original	
-ditietong	ditietong	Original	
-domino_pizza	domino pizza	Original	
+ditietong	ditietong	Original	com.tc.cm
+domino_pizza	domino pizza	Original	com.dominospizza jp.dominos.android.orderapp
 domino_pizza_alt	domino pizza alt	Original	
-dongdong	dongdong	Original	
-dongmanzhijia	dongmanzhijia	Original	
-dongqiudi	dongqiudi	Original	
-douban	douban	Original	
-douban_daily	douban daily	Original	
-douban_fm	douban fm	Original	
-douban_movie	douban movie	Original	
-douban_read	douban read	Original	
-douguomeishi	douguomeishi	Original	
-doutushenqi	doutushenqi	Original	
-douyu	douyu	Original	
-download	download	Original	
-dreamdays	dreamdays	Original	
-droidddle	droidddle	Original	
+dongdong	dongdong	Original	com.mandian.android.dongdong
+dongmanzhijia	dongmanzhijia	Original	com.dmzj.manhua
+dongqiudi	dongqiudi	Original	com.dongqiudi.news
+douban	douban	Original	com.douban.frodo
+douban_daily	douban daily	Original	com.douban.daily
+douban_fm	douban fm	Original	com.douban.radio
+douban_movie	douban movie	Original	com.douban.movie
+douban_read	douban read	Original	com.douban.book.reader
+douguomeishi	douguomeishi	Original	com.douguo.recipe
+doutushenqi	doutushenqi	Original	com.bugua.fight
+douyu	douyu	Original	air.tv.douyu.android tv.douyu
+download	download	Original	com.android.documentsui com.android.providers.downloads com.android.providers.downloads.ui com.google.android.documentsui
+dreamdays	dreamdays	Original	com.guxiu.dreamdays_l
+droidddle	droidddle	Original	org.goodev.droidddle
 duckduckgo	duckduckgo	Original	
-duduribao	duduribao	Original	
-duitang	duitang	Original	
-duokan	duokan	Original	
+duduribao	duduribao	Original	com.zhihu.circlely.android
+duitang	duitang	Original	com.duitang.main
+duokan	duokan	Original	com.duokan.hdreader com.duokan.reader
 ebay	ebay	Original	
-echo	echo	Original	
+echo	echo	Original	com.kibey.echo
 echo_alt	echo alt	Original	
-ecitic_bank	ecitic bank	Original	
+ecitic_bank	ecitic bank	Original	com.citiccard.mobilebank com.ecitic.bank.mobile
 edx	edx	Original	
-ehviewer	ehviewer	Original	
+ehviewer	ehviewer	Original	com.hippo.ehviewer
 eleme	eleme	Original	
 eleme_alt	eleme alt	Original	
-email	email	Original	
-english_tick	english tick	Original	
-enjoy	enjoy	Original	
-es_explorer	es explorer	Original	
-esbook_read	esbook read	Original	
-eudic	eudic	Original	
-eusoft_ting	eusoft ting	Original	
-evermemo	evermemo	Original	
-evernote	evernote	Original	
+email	email	Original	com.android.email com.google.android.email com.htc.android.mail com.motorola.blur.email com.motorola.motoemail
+english_tick	english tick	Original	com.zjp.translateit
+enjoy	enjoy	Original	com.ricebook.highgarden
+es_explorer	es explorer	Original	com.estrongs.android.pop com.estrongs.android.pop.pro
+esbook_read	esbook read	Original	com.esbook.reader
+eudic	eudic	Original	com.eusoft.eudic com.qianyan.eudic
+eusoft_ting	eusoft ting	Original	com.eusoft.ting.en
+evermemo	evermemo	Original	com.zhan_dui.evermemo
+evernote	evernote	Original	com.evernote.world
 evernote_alt	evernote alt	Original	
 evernote_alt_2	evernote alt 2	Original	
-everphoto	everphoto	Original	
-every_wiki	every wiki	Original	
-everything_done	everything done	Original	
-evie_launcher	evie launcher	Original	
-express_100	express 100	Original	
-fabulous	fabulous	Original	
+everphoto	everphoto	Original	tc.everphoto
+every_wiki	every wiki	Original	net.nebulium.wiki
+everything_done	everything done	Original	com.ywwynm.everythingdone
+evie_launcher	evie launcher	Original	is.shortcut
+express_100	express 100	Original	com.Kingdee.Express
+fabulous	fabulous	Original	co.thefabulous.app
 facebook	facebook	Original	
-facebook_lite	facebook lite	Original	
+facebook_lite	facebook lite	Original	com.facebook.lite
 facebook_messenger	facebook messenger	Original	
 facebook_messenger_lite	facebook messenger lite	Original	
-faceq	faceq	Original	
-faceu	faceu	Original	
-fake_baidu_yun	fake baidu yun	Original	
-fancy	fancy	Original	
-fangdai_calculator	fangdai calculator	Original	
-fanliwang	fanliwang	Original	
-fasthub	fasthub	Original	
+faceq	faceq	Original	com.miantan.myoface
+faceu	faceu	Original	com.lemon.faceu
+fake_baidu_yun	fake baidu yun	Original	com.downloading.main.baiduyundownload
+fancy	fancy	Original	com.thefancy.app
+fangdai_calculator	fangdai calculator	Original	org.zcb.calculator
+fanliwang	fanliwang	Original	com.fanli.android.apps
+fasthub	fasthub	Original	com.fastaccess.github
 feedly	feedly	Original	
-feichangzhun	feichangzhun	Original	
-fenghuang	fenghuang	Original	
-fenghuang_fm	fenghuang fm	Original	
-fenqile	fenqile	Original	
-fetion	fetion	Original	
-fifth_third_bank	fifth third bank	Original	
-file_commander	file commander	Original	
-firefox	firefox	Original	
-firefox_beta	firefox beta	Original	
-fit_time	fit time	Original	
+feichangzhun	feichangzhun	Original	vz.com
+fenghuang	fenghuang	Original	com.ifeng.news2
+fenghuang_fm	fenghuang fm	Original	com.ifeng.fhdt
+fenqile	fenqile	Original	com.fenqile.fenqile
+fetion	fetion	Original	cn.com.fetion
+fifth_third_bank	fifth third bank	Original	com.clairmail.fth
+file_commander	file commander	Original	com.mobisystems.fileman
+firefox	firefox	Original	cn.mozilla.firefox
+firefox_beta	firefox beta	Original	org.mozilla.firefox_beta
+fit_time	fit time	Original	com.fittimellc.fittime com.rjfittime.app
 fitbit	fitbit	Original	
-flat_style_bar_indicators	flat style bar indicators	Original	
-flat_style_colored_bars	flat style colored bars	Original	
-flickr	flickr	Original	
+flat_style_bar_indicators	flat style bar indicators	Original	com.bocharov.xposed.fsbi
+flat_style_colored_bars	flat style colored bars	Original	com.bocharov.xposed.fscb
+flickr	flickr	Original	com.yahoo.mobile.client.android.flickr
 flipboard	flipboard	Original	
-flipboard_china	flipboard china	Original	
+flipboard_china	flipboard china	Original	flipboard.cn
 flipboard_lite	flipboard lite	Original	
-floatify	floatify	Original	
-flow_bank	flow bank	Original	
-flux	flux	Original	
-flyme	flyme	Original	
-flyme_account	flyme account	Original	
-flyme_appcenter	flyme appcenter	Original	
+floatify	floatify	Original	com.jamworks.floatify
+flow_bank	flow bank	Original	com.flowbank.wo
+flux	flux	Original	com.justgetflux.flux
+flyme	flyme	Original	com.meizu.flyme.launcher
+flyme_account	flyme account	Original	com.meizu.account com.meizu.compaign
+flyme_appcenter	flyme appcenter	Original	com.meizu.mstore
 flyme_appcenter_alt	flyme appcenter alt	Original	
 flyme_browser	flyme browser	Original	
-flyme_calculator	flyme calculator	Original	
-flyme_calendar	flyme calendar	Original	
-flyme_calendar_1	flyme calendar 1	Original	
-flyme_calendar_10	flyme calendar 10	Original	
-flyme_calendar_11	flyme calendar 11	Original	
-flyme_calendar_12	flyme calendar 12	Original	
-flyme_calendar_13	flyme calendar 13	Original	
-flyme_calendar_14	flyme calendar 14	Original	
-flyme_calendar_15	flyme calendar 15	Original	
-flyme_calendar_16	flyme calendar 16	Original	
-flyme_calendar_17	flyme calendar 17	Original	
-flyme_calendar_18	flyme calendar 18	Original	
-flyme_calendar_19	flyme calendar 19	Original	
-flyme_calendar_2	flyme calendar 2	Original	
-flyme_calendar_20	flyme calendar 20	Original	
-flyme_calendar_21	flyme calendar 21	Original	
-flyme_calendar_22	flyme calendar 22	Original	
-flyme_calendar_23	flyme calendar 23	Original	
-flyme_calendar_24	flyme calendar 24	Original	
-flyme_calendar_25	flyme calendar 25	Original	
-flyme_calendar_26	flyme calendar 26	Original	
-flyme_calendar_27	flyme calendar 27	Original	
-flyme_calendar_28	flyme calendar 28	Original	
-flyme_calendar_29	flyme calendar 29	Original	
-flyme_calendar_3	flyme calendar 3	Original	
-flyme_calendar_30	flyme calendar 30	Original	
-flyme_calendar_31	flyme calendar 31	Original	
-flyme_calendar_4	flyme calendar 4	Original	
-flyme_calendar_5	flyme calendar 5	Original	
-flyme_calendar_6	flyme calendar 6	Original	
-flyme_calendar_7	flyme calendar 7	Original	
-flyme_calendar_8	flyme calendar 8	Original	
-flyme_calendar_9	flyme calendar 9	Original	
-flyme_camera	flyme camera	Original	
-flyme_clock	flyme clock	Original	
-flyme_customizecenter	flyme customizecenter	Original	
+flyme_calculator	flyme calculator	Original	com.meizu.flyme.calculator
+flyme_calendar	flyme calendar	Original	com.android.calendar
+flyme_calendar_1	flyme calendar 1	Original	com.android.calendar
+flyme_calendar_10	flyme calendar 10	Original	com.android.calendar
+flyme_calendar_11	flyme calendar 11	Original	com.android.calendar
+flyme_calendar_12	flyme calendar 12	Original	com.android.calendar
+flyme_calendar_13	flyme calendar 13	Original	com.android.calendar
+flyme_calendar_14	flyme calendar 14	Original	com.android.calendar
+flyme_calendar_15	flyme calendar 15	Original	com.android.calendar
+flyme_calendar_16	flyme calendar 16	Original	com.android.calendar
+flyme_calendar_17	flyme calendar 17	Original	com.android.calendar
+flyme_calendar_18	flyme calendar 18	Original	com.android.calendar
+flyme_calendar_19	flyme calendar 19	Original	com.android.calendar
+flyme_calendar_2	flyme calendar 2	Original	com.android.calendar
+flyme_calendar_20	flyme calendar 20	Original	com.android.calendar
+flyme_calendar_21	flyme calendar 21	Original	com.android.calendar
+flyme_calendar_22	flyme calendar 22	Original	com.android.calendar
+flyme_calendar_23	flyme calendar 23	Original	com.android.calendar
+flyme_calendar_24	flyme calendar 24	Original	com.android.calendar
+flyme_calendar_25	flyme calendar 25	Original	com.android.calendar
+flyme_calendar_26	flyme calendar 26	Original	com.android.calendar
+flyme_calendar_27	flyme calendar 27	Original	com.android.calendar
+flyme_calendar_28	flyme calendar 28	Original	com.android.calendar
+flyme_calendar_29	flyme calendar 29	Original	com.android.calendar
+flyme_calendar_3	flyme calendar 3	Original	com.android.calendar
+flyme_calendar_30	flyme calendar 30	Original	com.android.calendar
+flyme_calendar_31	flyme calendar 31	Original	com.android.calendar
+flyme_calendar_4	flyme calendar 4	Original	com.android.calendar
+flyme_calendar_5	flyme calendar 5	Original	com.android.calendar
+flyme_calendar_6	flyme calendar 6	Original	com.android.calendar
+flyme_calendar_7	flyme calendar 7	Original	com.android.calendar
+flyme_calendar_8	flyme calendar 8	Original	com.android.calendar
+flyme_calendar_9	flyme calendar 9	Original	com.android.calendar
+flyme_camera	flyme camera	Original	com.meizu.media.camera
+flyme_clock	flyme clock	Original	com.android.alarmclock
+flyme_customizecenter	flyme customizecenter	Original	com.meizu.customizecenter
 flyme_dialer	flyme dialer	Original	
 flyme_download	flyme download	Original	
-flyme_ebook	flyme ebook	Original	
+flyme_ebook	flyme ebook	Original	com.meizu.media.ebook
 flyme_email	flyme email	Original	
 flyme_email_alt	flyme email alt	Original	
-flyme_feedback	flyme feedback	Original	
-flyme_filemanager	flyme filemanager	Original	
-flyme_find_phone	flyme find phone	Original	
-flyme_gallery	flyme gallery	Original	
-flyme_game	flyme game	Original	
-flyme_life	flyme life	Original	
-flyme_lifekit	flyme lifekit	Original	
+flyme_feedback	flyme feedback	Original	com.meizu.feedback
+flyme_filemanager	flyme filemanager	Original	com.meizu.filemanager
+flyme_find_phone	flyme find phone	Original	com.meizu.flyme.find
+flyme_gallery	flyme gallery	Original	com.meizu.media.gallery
+flyme_game	flyme game	Original	com.meizu.flyme.gamecenter
+flyme_life	flyme life	Original	com.meizu.media.life
+flyme_lifekit	flyme lifekit	Original	com.meizu.lifekit
 flyme_lifekit_alt	flyme lifekit alt	Original	
-flyme_map	flyme map	Original	
+flyme_map	flyme map	Original	com.meizu.net.map
 flyme_map_alt	flyme map alt	Original	
-flyme_music	flyme music	Original	
-flyme_notepaper	flyme notepaper	Original	
-flyme_painter	flyme painter	Original	
+flyme_music	flyme music	Original	com.meizu.media.music
+flyme_notepaper	flyme notepaper	Original	com.meizu.notepaper com.meizu.notes
+flyme_painter	flyme painter	Original	com.meizu.media.painter
 flyme_painter_alt	flyme painter alt	Original	
-flyme_read	flyme read	Original	
+flyme_read	flyme read	Original	com.meizu.media.reader
 flyme_read_alt	flyme read alt	Original	
-flyme_safe	flyme safe	Original	
+flyme_safe	flyme safe	Original	com.meizu.safe
 flyme_safe_alt	flyme safe alt	Original	
-flyme_scanner	flyme scanner	Original	
+flyme_scanner	flyme scanner	Original	com.meizu.flyme.scanner
 flyme_scanner_alt	flyme scanner alt	Original	
 flyme_security_alt_2	flyme security alt 2	Original	
 flyme_settings	flyme settings	Original	
 flyme_sms	flyme sms	Original	
 flyme_sms_alt	flyme sms alt	Original	
-flyme_soundrecorder	flyme soundrecorder	Original	
-flyme_toolbox	flyme toolbox	Original	
+flyme_soundrecorder	flyme soundrecorder	Original	com.android.soundrecorder
+flyme_toolbox	flyme toolbox	Original	com.meizu.flyme.toolbox
 flyme_toolbox_alt	flyme toolbox alt	Original	
-flyme_tools	flyme tools	Original	
-flyme_update	flyme update	Original	
-flyme_video	flyme video	Original	
-flyme_voice_assistant	flyme voice assistant	Original	
+flyme_tools	flyme tools	Original	com.zhixin.flyme.tools
+flyme_update	flyme update	Original	com.meizu.flyme.update
+flyme_video	flyme video	Original	com.meizu.media.video
+flyme_voice_assistant	flyme voice assistant	Original	com.meizu.voiceassistant
 flyme_voice_assistant_alt	flyme voice assistant alt	Original	
-flyme_wallet	flyme wallet	Original	
-flyme_weather	flyme weather	Original	
+flyme_wallet	flyme wallet	Original	com.meizu.flyme.wallet
+flyme_weather	flyme weather	Original	com.meizu.flyme.weather
 flyme_weather_alt	flyme weather alt	Original	
-fm_radio	fm radio	Original	
-foodie	foodie	Original	
-force_doze	force doze	Original	
-forest	forest	Original	
-foursquare	foursquare	Original	
-fulimanman	fulimanman	Original	
-funny_tools_video	funny tools video	Original	
-fx_file_explorer	fx file explorer	Original	
-gallery	gallery	Original	
-game_altos_adventure	game altos adventure	Original	
-game_arrow_io	game arrow io	Original	
-game_asphalt_8	game asphalt 8	Original	
-game_bob_qiuqiudazuozhan	game bob qiuqiudazuozhan	Original	
-game_carrot_3	game carrot 3	Original	
-game_clash_of_clans	game clash of clans	Original	
-game_clash_royale	game clash royale	Original	
-game_dont_starve	game dont starve	Original	
-game_dots_and_co	game dots and co	Original	
-game_dots_out	game dots out	Original	
-game_heartstone	game heartstone	Original	
-game_human_resource_machine	game human resource machine	Original	
-game_maestria	game maestria	Original	
-game_mekorama	game mekorama	Original	
-game_mihoyo_bh_3	game mihoyo bh 3	Original	
+fm_radio	fm radio	Original	com.android.fmradio
+foodie	foodie	Original	com.linecorp.foodcam.android
+force_doze	force doze	Original	com.suyashsrijan.forcedoze
+forest	forest	Original	cc.forestapp
+foursquare	foursquare	Original	com.joelapenna.foursquared
+fulimanman	fulimanman	Original	cn.soloho.fuli
+funny_tools_video	funny tools video	Original	com.funny.tools.video
+fx_file_explorer	fx file explorer	Original	nextapp.fx
+gallery	gallery	Original	com.android.camera com.android.gallery com.android.gallery3d com.google.android.gallery3d com.sec.android.gallery3d
+game_altos_adventure	game altos adventure	Original	com.noodlecake.altosadventure
+game_arrow_io	game arrow io	Original	com.cmcm.arrowio
+game_asphalt_8	game asphalt 8	Original	com.gameloft.android.ANMP.GloftA8HM com.gameloft.android.GAND.GloftA8SS
+game_bob_qiuqiudazuozhan	game bob qiuqiudazuozhan	Original	com.ztgame.bob
+game_carrot_3	game carrot 3	Original	com.tencent.tmgp.carrot3
+game_clash_of_clans	game clash of clans	Original	com.supercell.clashofclans com.supercell.clashofclans.baidu com.supercell.clashofclans.ewan.kaopu com.supercell.clashofclans.kunlun com.supercell.clashofclans.lenovo com.supercell.clashofclans.mi com.supercell.clashofclans.nearme.gamecenter com.supercell.clashofclans.qihoo com.supercell.clashofclans.uc com.supercell.clashofclans.wdj
+game_clash_royale	game clash royale	Original	com.supercell.clashroyale com.supercell.clashroyale.baidu com.supercell.clashroyale.guopan com.supercell.clashroyale.huawei com.supercell.clashroyale.kunlun com.supercell.clashroyale.lenovo com.supercell.clashroyale.mi com.supercell.clashroyale.mz com.supercell.clashroyale.nearme.gamecenter com.supercell.clashroyale.qihoo com.supercell.clashroyale.uc com.supercell.clashroyale.wdj com.tencent.tmgp.supercell.clashroyale
+game_dont_starve	game dont starve	Original	com.kleientertainment.doNotStarvePocket
+game_dots_and_co	game dots and co	Original	com.weplaydots.plus
+game_dots_out	game dots out	Original	com.maxnick.dotsout
+game_heartstone	game heartstone	Original	com.blizzard.wtcg.hearthstone
+game_human_resource_machine	game human resource machine	Original	com.tomorrowcorporation.humanresourcemachine
+game_maestria	game maestria	Original	com.Latour.Maestria
+game_mekorama	game mekorama	Original	com.martinmagni.mekorama
+game_mihoyo_bh_3	game mihoyo bh 3	Original	com.miHoYo.bh3.bilibili com.miHoYo.bh3.huawei com.miHoYo.bh3.lenovo com.miHoYo.bh3.mz com.miHoYo.bh3.nearme.gamecenter com.miHoYo.bh3.uc com.miHoYo.bh3.wdj com.miHoYo.bh3rdJP com.miHoYo.enterprise.NGHSoD com.tencent.tmgp.bh3
 game_minecraft	game minecraft	Original	
-game_mini_metro	game mini metro	Original	
-game_netease_onmyoji	game netease onmyoji	Original	
-game_olo	game olo	Original	
-game_prune	game prune	Original	
-game_reaper	game reaper	Original	
-game_reigns	game reigns	Original	
-game_shadowmatic	game shadowmatic	Original	
-game_snake	game snake	Original	
-game_solitaire_decked_out	game solitaire decked out	Original	
-game_sometimes_you_die	game sometimes you die	Original	
-game_tencent_hlddz	game tencent hlddz	Original	
-game_tencent_xiangqi	game tencent xiangqi	Original	
-game_the_last_banacat	game the last banacat	Original	
-game_vainglory	game vainglory	Original	
-game_virtua_tennis	game virtua tennis	Original	
-game_wangzherongyao	game wangzherongyao	Original	
-gamecores	gamecores	Original	
-gamersky	gamersky	Original	
-gaotieguanjia	gaotieguanjia	Original	
-geometric_weather	geometric weather	Original	
-gewala_movie	gewala movie	Original	
-gg_assistant	gg assistant	Original	
-gitskarios	gitskarios	Original	
-glasswire	glasswire	Original	
-globalcash	globalcash	Original	
-go_google_installer	go google installer	Original	
-go_host	go host	Original	
-golden_dict	golden dict	Original	
+game_mini_metro	game mini metro	Original	nz.co.codepoint.minimetro
+game_netease_onmyoji	game netease onmyoji	Original	com.netease.onmyoji com.netease.onmyoji.baidu com.netease.onmyoji.bili com.netease.onmyoji.downjoy com.netease.onmyoji.gh com.netease.onmyoji.huawei com.netease.onmyoji.kaopu.xmw com.netease.onmyoji.lenovo com.netease.onmyoji.m4399 com.netease.onmyoji.mi com.netease.onmyoji.mz com.netease.onmyoji.na com.netease.onmyoji.nearme.gamecenter com.netease.onmyoji.qihoo com.netease.onmyoji.sumsung com.netease.onmyoji.uc com.netease.onmyoji.vivo com.netease.onmyoji.wdj com.tencent.tmgp.yys.zqb
+game_olo	game olo	Original	com.Sennep.OLOgame
+game_prune	game prune	Original	com.Polyculture.Prune
+game_reaper	game reaper	Original	net.hexage.reaper
+game_reigns	game reigns	Original	com.devolver.reigns com.devolver.reigns.st
+game_shadowmatic	game shadowmatic	Original	com.triadastudio.shadowmatic
+game_snake	game snake	Original	com.wepie.snake com.wepie.snake.aligames com.wepie.snake.huawei com.wepie.snake.mi com.wepie.snake.mz com.wepie.snake.nearme.gamecenter com.wepie.snake.new.mi com.wepie.snake.qihoo com.wepie.snake.tencent
+game_solitaire_decked_out	game solitaire decked out	Original	com.devsisters.SolitaireDeckedOut
+game_sometimes_you_die	game sometimes you die	Original	de.stollenmayer.philipp.SometimesYouDie
+game_tencent_hlddz	game tencent hlddz	Original	com.qqgame.hlddz
+game_tencent_xiangqi	game tencent xiangqi	Original	com.tencent.qqgame.xq
+game_the_last_banacat	game the last banacat	Original	com.StudioHORANG.TheLastBanacat
+game_vainglory	game vainglory	Original	com.superevilmegacorp.game
+game_virtua_tennis	game virtua tennis	Original	jp.co.sega.vtc
+game_wangzherongyao	game wangzherongyao	Original	com.tencent.tmgp.sgame com.tencent.tmgp.sgame_cm
+gamecores	gamecores	Original	me.tangke.gamecores
+gamersky	gamersky	Original	com.gamersky
+gaotieguanjia	gaotieguanjia	Original	com.gtgj.view
+geometric_weather	geometric weather	Original	wangdaye.com.geometricweather
+gewala_movie	gewala movie	Original	com.gewara
+gg_assistant	gg assistant	Original	com.iplay.assistant
+gitskarios	gitskarios	Original	com.alorma.github
+glasswire	glasswire	Original	com.glasswire.android
+globalcash	globalcash	Original	epaylinks.global.payment
+go_google_installer	go google installer	Original	com.goplaycn.googleinstall
+go_host	go host	Original	com.lerist.ghosts com.lerist.gohosts
+golden_dict	golden dict	Original	mobi.goldendict.android mobi.goldendict.android.free
 google	google	Original	
-google_allo	google allo	Original	
-google_android_pay	google android pay	Original	
+google_allo	google allo	Original	com.google.android.apps.fireball
+google_android_pay	google android pay	Original	com.google.android.apps.walletnfcrel
 google_android_wear	google android wear	Original	
-google_arts_culture	google arts culture	Original	
+google_arts_culture	google arts culture	Original	com.google.android.apps.cultural
 google_authenticator	google authenticator	Original	
-google_calendar	google calendar	Original	
-google_calendar_1	google calendar 1	Original	
-google_calendar_10	google calendar 10	Original	
-google_calendar_11	google calendar 11	Original	
-google_calendar_12	google calendar 12	Original	
-google_calendar_13	google calendar 13	Original	
-google_calendar_14	google calendar 14	Original	
-google_calendar_15	google calendar 15	Original	
-google_calendar_16	google calendar 16	Original	
-google_calendar_17	google calendar 17	Original	
-google_calendar_18	google calendar 18	Original	
-google_calendar_19	google calendar 19	Original	
-google_calendar_2	google calendar 2	Original	
-google_calendar_20	google calendar 20	Original	
-google_calendar_21	google calendar 21	Original	
-google_calendar_22	google calendar 22	Original	
-google_calendar_23	google calendar 23	Original	
-google_calendar_24	google calendar 24	Original	
-google_calendar_25	google calendar 25	Original	
-google_calendar_26	google calendar 26	Original	
-google_calendar_27	google calendar 27	Original	
-google_calendar_28	google calendar 28	Original	
-google_calendar_29	google calendar 29	Original	
-google_calendar_3	google calendar 3	Original	
-google_calendar_30	google calendar 30	Original	
-google_calendar_31	google calendar 31	Original	
-google_calendar_4	google calendar 4	Original	
-google_calendar_5	google calendar 5	Original	
-google_calendar_6	google calendar 6	Original	
-google_calendar_7	google calendar 7	Original	
-google_calendar_8	google calendar 8	Original	
-google_calendar_9	google calendar 9	Original	
-google_camera	google camera	Original	
+google_calendar	google calendar	Original	com.android.calendar
+google_calendar_1	google calendar 1	Original	com.android.calendar com.google.android.calendar
+google_calendar_10	google calendar 10	Original	com.android.calendar com.google.android.calendar
+google_calendar_11	google calendar 11	Original	com.android.calendar com.google.android.calendar
+google_calendar_12	google calendar 12	Original	com.android.calendar com.google.android.calendar
+google_calendar_13	google calendar 13	Original	com.android.calendar com.google.android.calendar
+google_calendar_14	google calendar 14	Original	com.android.calendar com.google.android.calendar
+google_calendar_15	google calendar 15	Original	com.android.calendar com.google.android.calendar
+google_calendar_16	google calendar 16	Original	com.android.calendar com.google.android.calendar
+google_calendar_17	google calendar 17	Original	com.android.calendar com.google.android.calendar
+google_calendar_18	google calendar 18	Original	com.android.calendar com.google.android.calendar
+google_calendar_19	google calendar 19	Original	com.android.calendar com.google.android.calendar
+google_calendar_2	google calendar 2	Original	com.android.calendar com.google.android.calendar
+google_calendar_20	google calendar 20	Original	com.android.calendar com.google.android.calendar
+google_calendar_21	google calendar 21	Original	com.android.calendar com.google.android.calendar
+google_calendar_22	google calendar 22	Original	com.android.calendar com.google.android.calendar
+google_calendar_23	google calendar 23	Original	com.android.calendar com.google.android.calendar
+google_calendar_24	google calendar 24	Original	com.android.calendar com.google.android.calendar
+google_calendar_25	google calendar 25	Original	com.android.calendar com.google.android.calendar
+google_calendar_26	google calendar 26	Original	com.android.calendar com.google.android.calendar
+google_calendar_27	google calendar 27	Original	com.android.calendar com.google.android.calendar
+google_calendar_28	google calendar 28	Original	com.android.calendar com.google.android.calendar
+google_calendar_29	google calendar 29	Original	com.android.calendar com.google.android.calendar
+google_calendar_3	google calendar 3	Original	com.android.calendar com.google.android.calendar
+google_calendar_30	google calendar 30	Original	com.android.calendar com.google.android.calendar
+google_calendar_31	google calendar 31	Original	com.android.calendar com.google.android.calendar
+google_calendar_4	google calendar 4	Original	com.android.calendar com.google.android.calendar
+google_calendar_5	google calendar 5	Original	com.android.calendar com.google.android.calendar
+google_calendar_6	google calendar 6	Original	com.android.calendar com.google.android.calendar
+google_calendar_7	google calendar 7	Original	com.android.calendar com.google.android.calendar
+google_calendar_8	google calendar 8	Original	com.android.calendar com.google.android.calendar
+google_calendar_9	google calendar 9	Original	com.android.calendar com.google.android.calendar
+google_camera	google camera	Original	com.google.android.GoogleCamera com.sec.android.app.camera
 google_chrome	google chrome	Original	
-google_chrome_beta	google chrome beta	Original	
-google_chrome_dev	google chrome dev	Original	
-google_chromium	google chromium	Original	
-google_device_policy	google device policy	Original	
+google_chrome_beta	google chrome beta	Original	com.chrome.beta
+google_chrome_dev	google chrome dev	Original	com.chrome.dev
+google_chromium	google chromium	Original	org.chromium.chrome
+google_device_policy	google device policy	Original	com.google.android.apps.enterprise.dmagent
 google_docs	google docs	Original	
 google_docs_alt	google docs alt	Original	
 google_drive	google drive	Original	
@@ -1382,1102 +1382,1102 @@ google_earth_alt	google earth alt	Original
 google_fit	google fit	Original	
 google_gmail	google gmail	Original	
 google_hangouts	google hangouts	Original	
-google_inbox	google inbox	Original	
-google_io	google io	Original	
+google_inbox	google inbox	Original	com.google.android.apps.inbox
+google_io	google io	Original	com.google.samples.apps.iosched
 google_keep	google keep	Original	
 google_keep_alt	google keep alt	Original	
-google_keyboard	google keyboard	Original	
+google_keyboard	google keyboard	Original	com.google.android.inputmethod.latin
 google_maps	google maps	Original	
 google_maps_local_guide	google maps local guide	Original	
 google_messenger	google messenger	Original	
 google_messenger_alt	google messenger alt	Original	
 google_messenger_alt_2	google messenger alt 2	Original	
-google_news_weather	google news weather	Original	
-google_now_enabler	google now enabler	Original	
-google_now_launcher	google now launcher	Original	
-google_opinion_rewards	google opinion rewards	Original	
-google_photo_scan	google photo scan	Original	
+google_news_weather	google news weather	Original	com.google.android.apps.genie.geniewidget
+google_now_enabler	google now enabler	Original	com.czbix.nowenabler
+google_now_launcher	google now launcher	Original	com.google.android.launcher
+google_opinion_rewards	google opinion rewards	Original	com.google.android.apps.paidtasks
+google_photo_scan	google photo scan	Original	com.google.android.apps.photos.scanner
 google_photos	google photos	Original	
 google_photos_alt	google photos alt	Original	
 google_photos_alt_2	google photos alt 2	Original	
-google_pinyin_keyboard	google pinyin keyboard	Original	
+google_pinyin_keyboard	google pinyin keyboard	Original	com.google.android.inputmethod.pinyin
 google_pixel_launcher	google pixel launcher	Original	
-google_play_books	google play books	Original	
-google_play_console	google play console	Original	
-google_play_games	google play games	Original	
+google_play_books	google play books	Original	com.google.android.apps.books
+google_play_console	google play console	Original	com.google.android.apps.playconsole
+google_play_games	google play games	Original	com.google.android.play.games
 google_play_movies	google play movies	Original	
-google_play_music	google play music	Original	
+google_play_music	google play music	Original	com.google.android.music
 google_play_newsstand	google play newsstand	Original	
-google_play_service	google play service	Original	
-google_play_store	google play store	Original	
-google_plus	google plus	Original	
+google_play_service	google play service	Original	com.google.android.gms
+google_play_store	google play store	Original	com.android.vending com.dv.marketmod.installer com.gau.diy.recomendcenter com.google.android.finsky
+google_plus	google plus	Original	com.google.android.apps.plus
 google_sheets	google sheets	Original	
 google_sheets_alt	google sheets alt	Original	
 google_slides	google slides	Original	
 google_slides_alt	google slides alt	Original	
-google_snapseed	google snapseed	Original	
-google_spotlight_stories	google spotlight stories	Original	
+google_snapseed	google snapseed	Original	com.niksoftware.snapseed
+google_spotlight_stories	google spotlight stories	Original	com.google.android.spotlightstories
 google_translate	google translate	Original	
-google_voice	google voice	Original	
+google_voice	google voice	Original	com.google.android.apps.googlevoice
 google_voice_search	google voice search	Original	
-google_wallpapers	google wallpapers	Original	
+google_wallpapers	google wallpapers	Original	com.google.android.apps.wallpaper
 google_wallpapers_alt	google wallpapers alt	Original	
 google_weather	google weather	Original	
 google_youtube	google youtube	Original	
 google_youtube_music	google youtube music	Original	
-gravity_box	gravity box	Original	
-greenify	greenify	Original	
-guaguamanhua	guaguamanhua	Original	
-guangdiu	guangdiu	Original	
-gudong	gudong	Original	
-guokr	guokr	Original	
-guokr_fenda	guokr fenda	Original	
-h5_browser	h5 browser	Original	
-habitica	habitica	Original	
-haibei_music	haibei music	Original	
-haici_dict	haici dict	Original	
+gravity_box	gravity box	Original	com.ceco.gm2.gravitybox com.ceco.kitkat.gravitybox com.ceco.lollipop.gravitybox com.ceco.marshmallow.gravitybox
+greenify	greenify	Original	com.oasisfeng.greenify
+guaguamanhua	guaguamanhua	Original	com.manhuazhushou.app
+guangdiu	guangdiu	Original	com.guangdiu.guangdiu
+gudong	gudong	Original	com.codoon.gps
+guokr	guokr	Original	com.guokr.android
+guokr_fenda	guokr fenda	Original	com.guokr.fanta
+h5_browser	h5 browser	Original	org.noear.h5
+habitica	habitica	Original	com.habitrpg.android.habitica
+haibei_music	haibei music	Original	com.hiby.music
+haici_dict	haici dict	Original	cn.dict.android.pro
 handle_external_storage	handle external storage	Original	
-hanglvzongheng	hanglvzongheng	Original	
-hangout_dialer	hangout dialer	Original	
-hangzhou_smk	hangzhou smk	Original	
-haodaifu	haodaifu	Original	
-hello_english	hello english	Original	
-hideable_vav_bar	hideable vav bar	Original	
-himail	himail	Original	
-hiwifi	hiwifi	Original	
-hj_word_games	hj word games	Original	
+hanglvzongheng	hanglvzongheng	Original	com.umetrip.android.msky.app
+hangout_dialer	hangout dialer	Original	com.google.android.apps.hangoutsdialer
+hangzhou_smk	hangzhou smk	Original	com.smk
+haodaifu	haodaifu	Original	com.haodf.android
+hello_english	hello english	Original	com.CultureAlley.japanese.english
+hideable_vav_bar	hideable vav bar	Original	ztc1997.hideablenavbar
+himail	himail	Original	cn.jadenine.himail
+hiwifi	hiwifi	Original	com.hiwifi
+hj_word_games	hj word games	Original	com.hjwordgames
 holo	holo	Original	
-homelink	homelink	Original	
-hooked	hooked	Original	
-houzz	houzz	Original	
-hua_timetravel	hua timetravel	Original	
-huaban	huaban	Original	
+homelink	homelink	Original	com.homelink.android
+hooked	hooked	Original	tv.telepathic.hooked
+houzz	houzz	Original	com.houzz.app
+hua_timetravel	hua timetravel	Original	com.example.jiaqichen.timetravel
+huaban	huaban	Original	com.huaban.android
 huawei_appmarket	huawei appmarket	Original	
-huawei_backup	huawei backup	Original	
+huawei_backup	huawei backup	Original	com.huawei.KoBackup
 huawei_backup_alt	huawei backup alt	Original	
-huawei_camera	huawei camera	Original	
-huawei_club	huawei club	Original	
-huawei_compass	huawei compass	Original	
-huawei_crowdtest	huawei crowdtest	Original	
-huawei_driving_mode	huawei driving mode	Original	
-huawei_file_manager_hidisk	huawei file manager hidisk	Original	
-huawei_find_my_phone	huawei find my phone	Original	
-huawei_flashlight	huawei flashlight	Original	
-huawei_health	huawei health	Original	
-huawei_hicloud	huawei hicloud	Original	
-huawei_higame	huawei higame	Original	
-huawei_hilink	huawei hilink	Original	
-huawei_hilives	huawei hilives	Original	
-huawei_hireader	huawei hireader	Original	
-huawei_hiwallet	huawei hiwallet	Original	
-huawei_honor_read	huawei honor read	Original	
+huawei_camera	huawei camera	Original	com.huawei.camera
+huawei_club	huawei club	Original	com.huawei.fans
+huawei_compass	huawei compass	Original	com.huawei.compass
+huawei_crowdtest	huawei crowdtest	Original	com.huawei.deveco.crowdtest
+huawei_driving_mode	huawei driving mode	Original	com.huawei.vdrive
+huawei_file_manager_hidisk	huawei file manager hidisk	Original	com.huawei.hidisk
+huawei_find_my_phone	huawei find my phone	Original	com.huawei.android.remotecontrol
+huawei_flashlight	huawei flashlight	Original	com.huawei.flashlight
+huawei_health	huawei health	Original	com.huawei.health
+huawei_hicloud	huawei hicloud	Original	com.huawei.android.ds
+huawei_higame	huawei higame	Original	com.huawei.gamebox
+huawei_hilink	huawei hilink	Original	com.huawei.mw
+huawei_hilives	huawei hilives	Original	com.huawei.lives
+huawei_hireader	huawei hireader	Original	com.huawei.hwireader
+huawei_hiwallet	huawei hiwallet	Original	com.huawei.wallet
+huawei_honor_read	huawei honor read	Original	com.huawei.hnreader
 huawei_huaying_club	huawei huaying club	Original	
 huawei_memo	huawei memo	Original	
-huawei_music	huawei music	Original	
-huawei_payment_center	huawei payment center	Original	
-huawei_phone_clone	huawei phone clone	Original	
-huawei_phone_manager	huawei phone manager	Original	
-huawei_phone_service	huawei phone service	Original	
-huawei_theme	huawei theme	Original	
-huawei_updater	huawei updater	Original	
-huawei_video	huawei video	Original	
-huawei_vmall	huawei vmall	Original	
-huawei_voice_assist	huawei voice assist	Original	
-huawei_wear	huawei wear	Original	
-huawei_weather	huawei weather	Original	
-huaxia_bank	huaxia bank	Original	
-huaxiong	huaxiong	Original	
-huluxia_gametools	huluxia gametools	Original	
-huobi	huobi	Original	
-huochaihe	huochaihe	Original	
-huputiyu	huputiyu	Original	
-huya	huya	Original	
-hviewer	hviewer	Original	
-hydrogen_wallpager	hydrogen wallpager	Original	
-ia_writer	ia writer	Original	
+huawei_music	huawei music	Original	com.android.mediacenter
+huawei_payment_center	huawei payment center	Original	com.huawei.trustspace
+huawei_phone_clone	huawei phone clone	Original	com.hicloud.android.clone
+huawei_phone_manager	huawei phone manager	Original	com.huawei.systemmanager
+huawei_phone_service	huawei phone service	Original	com.huawei.phoneservice
+huawei_theme	huawei theme	Original	com.huawei.android.thememanager
+huawei_updater	huawei updater	Original	com.huawei.android.hwouc
+huawei_video	huawei video	Original	com.huawei.himovie
+huawei_vmall	huawei vmall	Original	com.vmall.client
+huawei_voice_assist	huawei voice assist	Original	com.huawei.vassistant
+huawei_wear	huawei wear	Original	com.huawei.bone
+huawei_weather	huawei weather	Original	com.huawei.android.totemweather
+huaxia_bank	huaxia bank	Original	com.rytong.app.bankhx
+huaxiong	huaxiong	Original	cn.toput.hx
+huluxia_gametools	huluxia gametools	Original	com.huluxia.gametools
+huobi	huobi	Original	com.huobi
+huochaihe	huochaihe	Original	cc.huochaihe.app
+huputiyu	huputiyu	Original	com.hupu.games
+huya	huya	Original	com.duowan.kiwi
+hviewer	hviewer	Original	ml.puredark.hviewer
+hydrogen_wallpager	hydrogen wallpager	Original	cn.zhj.hydrogenwallpager
+ia_writer	ia writer	Original	net.ia.iawriter
 icbc_bank	icbc bank	Original	
-icbc_bank_im	icbc bank im	Original	
-icebox	icebox	Original	
+icbc_bank_im	icbc bank im	Original	com.icbc.im
+icebox	icebox	Original	com.catchingnow.icebox
 icebox_alt	icebox alt	Original	
-icourse163	icourse163	Original	
-ifanr	ifanr	Original	
-ifanr_sudu	ifanr sudu	Original	
-ifengwoo	ifengwoo	Original	
-iflat	iflat	Original	
-ifont	ifont	Original	
+icourse163	icourse163	Original	com.netease.edu.ucmooc
+ifanr	ifanr	Original	com.ifanr.activitys
+ifanr_sudu	ifanr sudu	Original	com.ifanr.android
+ifengwoo	ifengwoo	Original	com.cyjh.gundam
+iflat	iflat	Original	com.theme.mumu.flat
+ifont	ifont	Original	com.kapp.ifont
 ifttt	ifttt	Original	
 ifttt_alt	ifttt alt	Original	
-ikea	ikea	Original	
-ilike_cartoon	ilike cartoon	Original	
-imooc	imooc	Original	
-ingress	ingress	Original	
+ikea	ikea	Original	com.ikea.kompis
+ilike_cartoon	ilike cartoon	Original	com.ilike.cartoon
+imooc	imooc	Original	cn.com.open.mooc
+ingress	ingress	Original	com.nianticproject.ingress
 ingress_alt	ingress alt	Original	
 inoreader	inoreader	Original	
 instagram	instagram	Original	
 instagram_alt	instagram alt	Original	
 iqiyi	iqiyi	Original	
 iqiyi_alt	iqiyi alt	Original	
-ireader	ireader	Original	
-island	island	Original	
-issuu	issuu	Original	
-it_home	it home	Original	
-jandan	jandan	Original	
+ireader	ireader	Original	com.chaozh.iReader com.chaozh.iReaderFree
+island	island	Original	com.oasisfeng.island
+issuu	issuu	Original	com.issuu.android.app
+it_home	it home	Original	com.ruanmei.ithome
+jandan	jandan	Original	com.danielstudio.app.wowtu
 jd	jd	Original	
-jd_jinrong	jd jinrong	Original	
-jd_wallet	jd wallet	Original	
-jiakaobaodian	jiakaobaodian	Original	
-jianjie_calendar	jianjie calendar	Original	
-jianshu	jianshu	Original	
-jiecao_news	jiecao news	Original	
-jiemian_news	jiemian news	Original	
-jike	jike	Original	
+jd_jinrong	jd jinrong	Original	com.jd.jrapp
+jd_wallet	jd wallet	Original	com.wangyin.payment
+jiakaobaodian	jiakaobaodian	Original	com.handsgo.jiakao.android
+jianjie_calendar	jianjie calendar	Original	com.scliang.bqcalendar
+jianshu	jianshu	Original	com.jianshu.haruki
+jiecao_news	jiecao news	Original	com.jiecao.news.jiecaonews
+jiemian_news	jiemian news	Original	com.jiemian.news
+jike	jike	Original	com.ruguoapp.jike
 jike_alt	jike alt	Original	
-jingdong_reader	jingdong reader	Original	
-jinritoutiao	jinritoutiao	Original	
-jinsanciba	jinsanciba	Original	
-jotterpad	jotterpad	Original	
+jingdong_reader	jingdong reader	Original	com.jingdong.app.reader
+jinritoutiao	jinritoutiao	Original	com.ss.android.article.news
+jinsanciba	jinsanciba	Original	com.kingsoft
+jotterpad	jotterpad	Original	com.jotterpad.x
 jotterpad_alt	jotterpad alt	Original	
-journey	journey	Original	
-joyrun	joyrun	Original	
-jswarts_browser	jswarts browser	Original	
-juejin	juejin	Original	
-juice_ssh	juice ssh	Original	
-kaifazhetoutiao	kaifazhetoutiao	Original	
-kaixiaohao	kaixiaohao	Original	
-kaomanfen_tuofu	kaomanfen tuofu	Original	
-kaoyanbang	kaoyanbang	Original	
-kechenggezi	kechenggezi	Original	
-keep_health	keep health	Original	
-kejimeixue	kejimeixue	Original	
-keke_english	keke english	Original	
-kernel_adiutor	kernel adiutor	Original	
+journey	journey	Original	com.journey.app
+joyrun	joyrun	Original	co.runner.app
+jswarts_browser	jswarts browser	Original	org.notphenom.swe.browser
+juejin	juejin	Original	com.daimajia.gold
+juice_ssh	juice ssh	Original	com.sonelli.juicessh
+kaifazhetoutiao	kaifazhetoutiao	Original	io.manong.developerdaily
+kaixiaohao	kaixiaohao	Original	com.cmcm.multiaccount
+kaomanfen_tuofu	kaomanfen tuofu	Original	com.kaomanfen.kaotuofu
+kaoyanbang	kaoyanbang	Original	com.tal.kaoyan
+kechenggezi	kechenggezi	Original	fm.jihua.kecheng
+keep_health	keep health	Original	com.gotokeep.keep
+kejimeixue	kejimeixue	Original	com.hoge.appivihzh1g4k
+keke_english	keke english	Original	com.kekeclient_
+kernel_adiutor	kernel adiutor	Original	com.grarak.kerneladiutor
 kfc	kfc	Original	
-kindle	kindle	Original	
-kingmaster	kingmaster	Original	
-kingroot	kingroot	Original	
-kitchen_stories	kitchen stories	Original	
-kkbox	kkbox	Original	
-kmplayer	kmplayer	Original	
-kmplayer_pro	kmplayer pro	Original	
-koudaijizhang	koudaijizhang	Original	
-kuaikan_comic	kuaikan comic	Original	
-kuaikuaicha_xinhuazidian	kuaikuaicha xinhuazidian	Original	
-kuaipan	kuaipan	Original	
-kuaiya	kuaiya	Original	
+kindle	kindle	Original	com.amazon.kindle com.amazon.kindlefc com.amazon.kindlefs
+kingmaster	kingmaster	Original	com.kingroot.master
+kingroot	kingroot	Original	com.kingroot.kinguser
+kitchen_stories	kitchen stories	Original	com.ajnsnewmedia.kitchenstories
+kkbox	kkbox	Original	com.skysoft.kkbox.android
+kmplayer	kmplayer	Original	com.kmplayer
+kmplayer_pro	kmplayer pro	Original	com.kmplayerpro
+koudaijizhang	koudaijizhang	Original	com.qeeniao.mobile.kdjz
+kuaikan_comic	kuaikan comic	Original	com.kuaikan.comic
+kuaikuaicha_xinhuazidian	kuaikuaicha xinhuazidian	Original	com.kk.dict
+kuaipan	kuaipan	Original	cn.kuaipan.google
+kuaiya	kuaiya	Original	com.dewmobile.kuaiya com.dewmobile.kuaiya.play
 kugou	kugou	Original	
-kuwo_music_player	kuwo music player	Original	
-lagatgram	lagatgram	Original	
-lagou	lagou	Original	
-lanrenzhoumo	lanrenzhoumo	Original	
-lantern	lantern	Original	
-lavaradio	lavaradio	Original	
-layout	layout	Original	
-lbe	lbe	Original	
-lbe_parallel_space	lbe parallel space	Original	
-ledongli	ledongli	Original	
-ledongli_run	ledongli run	Original	
-lenovo_calendar	lenovo calendar	Original	
-lenovo_calendar_1	lenovo calendar 1	Original	
-lenovo_calendar_10	lenovo calendar 10	Original	
-lenovo_calendar_11	lenovo calendar 11	Original	
-lenovo_calendar_12	lenovo calendar 12	Original	
-lenovo_calendar_13	lenovo calendar 13	Original	
-lenovo_calendar_14	lenovo calendar 14	Original	
-lenovo_calendar_15	lenovo calendar 15	Original	
-lenovo_calendar_16	lenovo calendar 16	Original	
-lenovo_calendar_17	lenovo calendar 17	Original	
-lenovo_calendar_18	lenovo calendar 18	Original	
-lenovo_calendar_19	lenovo calendar 19	Original	
-lenovo_calendar_2	lenovo calendar 2	Original	
-lenovo_calendar_20	lenovo calendar 20	Original	
-lenovo_calendar_21	lenovo calendar 21	Original	
-lenovo_calendar_22	lenovo calendar 22	Original	
-lenovo_calendar_23	lenovo calendar 23	Original	
-lenovo_calendar_24	lenovo calendar 24	Original	
-lenovo_calendar_25	lenovo calendar 25	Original	
-lenovo_calendar_26	lenovo calendar 26	Original	
-lenovo_calendar_27	lenovo calendar 27	Original	
-lenovo_calendar_28	lenovo calendar 28	Original	
-lenovo_calendar_29	lenovo calendar 29	Original	
-lenovo_calendar_3	lenovo calendar 3	Original	
-lenovo_calendar_30	lenovo calendar 30	Original	
-lenovo_calendar_31	lenovo calendar 31	Original	
-lenovo_calendar_4	lenovo calendar 4	Original	
-lenovo_calendar_5	lenovo calendar 5	Original	
-lenovo_calendar_6	lenovo calendar 6	Original	
-lenovo_calendar_7	lenovo calendar 7	Original	
-lenovo_calendar_8	lenovo calendar 8	Original	
-lenovo_calendar_9	lenovo calendar 9	Original	
-lenovo_gt_browser	lenovo gt browser	Original	
-letv	letv	Original	
-letv_sport	letv sport	Original	
-lg_health	lg health	Original	
-lifesum	lifesum	Original	
-lightning_wall	lightning wall	Original	
+kuwo_music_player	kuwo music player	Original	cn.kuwo.player
+lagatgram	lagatgram	Original	org.ilwt.lagatgram
+lagou	lagou	Original	com.alpha.lagouapk
+lanrenzhoumo	lanrenzhoumo	Original	com.lanrenzhoumo.weekend
+lantern	lantern	Original	org.getlantern.lantern org.getlantern.lantern.Xbaidu org.getlantern.lantern.lax
+lavaradio	lavaradio	Original	com.lovinc.radio
+layout	layout	Original	com.instagram.layout
+lbe	lbe	Original	com.lbe.security com.lbe.security.prime
+lbe_parallel_space	lbe parallel space	Original	com.lbe.parallel com.lbe.parallel.intl
+ledongli	ledongli	Original	cn.ledongli.ldl
+ledongli_run	ledongli run	Original	cn.ledongli.runner
+lenovo_calendar	lenovo calendar	Original	com.lenovo.android.calendar com.lenovo.calendar
+lenovo_calendar_1	lenovo calendar 1	Original	com.lenovo.calendar
+lenovo_calendar_10	lenovo calendar 10	Original	com.lenovo.calendar
+lenovo_calendar_11	lenovo calendar 11	Original	com.lenovo.calendar
+lenovo_calendar_12	lenovo calendar 12	Original	com.lenovo.calendar
+lenovo_calendar_13	lenovo calendar 13	Original	com.lenovo.calendar
+lenovo_calendar_14	lenovo calendar 14	Original	com.lenovo.calendar
+lenovo_calendar_15	lenovo calendar 15	Original	com.lenovo.calendar
+lenovo_calendar_16	lenovo calendar 16	Original	com.lenovo.calendar
+lenovo_calendar_17	lenovo calendar 17	Original	com.lenovo.calendar
+lenovo_calendar_18	lenovo calendar 18	Original	com.lenovo.calendar
+lenovo_calendar_19	lenovo calendar 19	Original	com.lenovo.calendar
+lenovo_calendar_2	lenovo calendar 2	Original	com.lenovo.calendar
+lenovo_calendar_20	lenovo calendar 20	Original	com.lenovo.calendar
+lenovo_calendar_21	lenovo calendar 21	Original	com.lenovo.calendar
+lenovo_calendar_22	lenovo calendar 22	Original	com.lenovo.calendar
+lenovo_calendar_23	lenovo calendar 23	Original	com.lenovo.calendar
+lenovo_calendar_24	lenovo calendar 24	Original	com.lenovo.calendar
+lenovo_calendar_25	lenovo calendar 25	Original	com.lenovo.calendar
+lenovo_calendar_26	lenovo calendar 26	Original	com.lenovo.calendar
+lenovo_calendar_27	lenovo calendar 27	Original	com.lenovo.calendar
+lenovo_calendar_28	lenovo calendar 28	Original	com.lenovo.calendar
+lenovo_calendar_29	lenovo calendar 29	Original	com.lenovo.calendar
+lenovo_calendar_3	lenovo calendar 3	Original	com.lenovo.calendar
+lenovo_calendar_30	lenovo calendar 30	Original	com.lenovo.calendar
+lenovo_calendar_31	lenovo calendar 31	Original	com.lenovo.calendar
+lenovo_calendar_4	lenovo calendar 4	Original	com.lenovo.calendar
+lenovo_calendar_5	lenovo calendar 5	Original	com.lenovo.calendar
+lenovo_calendar_6	lenovo calendar 6	Original	com.lenovo.calendar
+lenovo_calendar_7	lenovo calendar 7	Original	com.lenovo.calendar
+lenovo_calendar_8	lenovo calendar 8	Original	com.lenovo.calendar
+lenovo_calendar_9	lenovo calendar 9	Original	com.lenovo.calendar
+lenovo_gt_browser	lenovo gt browser	Original	com.lenovo.browser com.zui.browser
+letv	letv	Original	com.letv.android.client
+letv_sport	letv sport	Original	com.lesports.glivesports
+lg_health	lg health	Original	com.lge.lifetracker
+lifesum	lifesum	Original	com.sillens.shapeupclub
+lightning_wall	lightning wall	Original	de.defim.apk.lightningwall
 line	line	Original	
-line_at	line at	Original	
-line_camera	line camera	Original	
-line_deco	line deco	Original	
-line_dict	line dict	Original	
-lineageos_recorder	lineageos recorder	Original	
-lingshengduoduo	lingshengduoduo	Original	
-linguee	linguee	Original	
-lingxi	lingxi	Original	
+line_at	line at	Original	com.linecorp.lineat.android
+line_camera	line camera	Original	jp.naver.linecamera.android
+line_deco	line deco	Original	com.campmobile.android.linedeco
+line_dict	line dict	Original	com.naver.android.globaldictcnen
+lineageos_recorder	lineageos recorder	Original	org.lineageos.recorder
+lingshengduoduo	lingshengduoduo	Original	com.shoujiduoduo.ringtone
+linguee	linguee	Original	com.linguee.linguee
+lingxi	lingxi	Original	com.iflytek.cmcc
 linkedin	linkedin	Original	
-little_sleep	little sleep	Original	
-lizhi_fm	lizhi fm	Original	
-lol	lol	Original	
-los_changelog	los changelog	Original	
-love_best_wallpapers	love best wallpapers	Original	
-lucky_patcher	lucky patcher	Original	
-luckymoney	luckymoney	Original	
-luobo_shuzhai	luobo shuzhai	Original	
-luyinbao	luyinbao	Original	
-lvmamalvyou	lvmamalvyou	Original	
-maidanba	maidanba	Original	
-maimai	maimai	Original	
-mangguo_tv	mangguo tv	Original	
-maoyan	maoyan	Original	
-mark	mark	Original	
-max_plus	max plus	Original	
-mayiwo_roadbook	mayiwo roadbook	Original	
-mbalib_wiki	mbalib wiki	Original	
+little_sleep	little sleep	Original	com.psyone.brainmusic
+lizhi_fm	lizhi fm	Original	com.yibasan.lizhifm
+lol	lol	Original	com.tencent.qt.qtl
+los_changelog	los changelog	Original	com.vasudevrb.cmchangelog
+love_best_wallpapers	love best wallpapers	Original	com.my.lovebestapplication
+lucky_patcher	lucky patcher	Original	com.android.vending.billing.InAppBillingService.LACK com.android.vending.billing.InAppBillingService.LOCK com.android.vending.billing.InAppBillingService.LUCK com.dimonvideo.luckypatcher
+luckymoney	luckymoney	Original	com.wuxianlin.luckymoney
+luobo_shuzhai	luobo shuzhai	Original	com.bloomlife.luobo
+luyinbao	luyinbao	Original	com.iflytek.recinbox
+lvmamalvyou	lvmamalvyou	Original	com.gift.android
+maidanba	maidanba	Original	com.bankcomm.maidanba
+maimai	maimai	Original	com.taou.maimai
+mangguo_tv	mangguo tv	Original	com.hunantv.imgo.activity
+maoyan	maoyan	Original	com.sankuai.movie
+mark	mark	Original	com.intlime.mark
+max_plus	max plus	Original	com.dotamax.app
+mayiwo_roadbook	mayiwo roadbook	Original	com.mfw.roadbook
+mbalib_wiki	mbalib wiki	Original	com.mbalib.android.wiki
 mcdonald	mcdonald	Original	
-mctools	mctools	Original	
-media_converter	media converter	Original	
+mctools	mctools	Original	com.duowan.groundhog.mctools
+media_converter	media converter	Original	com.springwalk.mediaconverter
 medium	medium	Original	
 mega	mega	Original	
-meiriyiwen	meiriyiwen	Original	
-meiriyujia	meiriyujia	Original	
+meiriyiwen	meiriyiwen	Original	com.meiriyiwen.app
+meiriyujia	meiriyujia	Original	com.dailyyoga.cn
 meituan	meituan	Original	
 meituan_alt	meituan alt	Original	
 meituan_alt_2	meituan alt 2	Original	
 meituan_waimai	meituan waimai	Original	
-meituxiuxiu	meituxiuxiu	Original	
-meiyanxiangji	meiyanxiangji	Original	
-memory_cleaner	memory cleaner	Original	
-memrise	memrise	Original	
-mengniangbaike	mengniangbaike	Original	
-merriam_webster_dictionary	merriam webster dictionary	Original	
-messaging	messaging	Original	
-mi_remote	mi remote	Original	
-microsoft_account	microsoft account	Original	
-microsoft_bing_dict	microsoft bing dict	Original	
-microsoft_bing_keyboard	microsoft bing keyboard	Original	
+meituxiuxiu	meituxiuxiu	Original	com.mt.mtxx.mtxx
+meiyanxiangji	meiyanxiangji	Original	com.meitu.meiyancamera
+memory_cleaner	memory cleaner	Original	com.drpe26.MemoryCleaner
+memrise	memrise	Original	com.memrise.android.memrisecompanion
+mengniangbaike	mengniangbaike	Original	org.moegirl.moegirlview org.moegirl.moepad
+merriam_webster_dictionary	merriam webster dictionary	Original	com.merriamwebster com.merriamwebster.premium
+messaging	messaging	Original	com.android.messaging com.android.mms com.mms.ics.ext
+mi_remote	mi remote	Original	com.duokan.phone.remotecontroller
+microsoft_account	microsoft account	Original	com.microsoft.msa.authenticator
+microsoft_bing_dict	microsoft bing dict	Original	bingdic.android.activity
+microsoft_bing_keyboard	microsoft bing keyboard	Original	com.bingime.ime
 microsoft_bing_search	microsoft bing search	Original	
-microsoft_cortana	microsoft cortana	Original	
+microsoft_cortana	microsoft cortana	Original	com.microsoft.cortana
 microsoft_cortana_alt	microsoft cortana alt	Original	
-microsoft_groove_music	microsoft groove music	Original	
-microsoft_hyperlapse	microsoft hyperlapse	Original	
-microsoft_mimicker_alarm	microsoft mimicker alarm	Original	
-microsoft_office_excel	microsoft office excel	Original	
-microsoft_office_lens	microsoft office lens	Original	
-microsoft_office_onenote	microsoft office onenote	Original	
+microsoft_groove_music	microsoft groove music	Original	com.microsoft.xboxmusic
+microsoft_hyperlapse	microsoft hyperlapse	Original	com.microsoft.hyperlapsemobile
+microsoft_mimicker_alarm	microsoft mimicker alarm	Original	com.microsoft.mimickeralarm
+microsoft_office_excel	microsoft office excel	Original	com.microsoft.office.excel
+microsoft_office_lens	microsoft office lens	Original	com.microsoft.office.officelens
+microsoft_office_onenote	microsoft office onenote	Original	com.microsoft.office.onenote
 microsoft_office_outlook	microsoft office outlook	Original	
-microsoft_office_powerpoint	microsoft office powerpoint	Original	
-microsoft_office_remote	microsoft office remote	Original	
-microsoft_office_word	microsoft office word	Original	
-microsoft_onedrive	microsoft onedrive	Original	
-microsoft_remote_desktop	microsoft remote desktop	Original	
-microsoft_solitaire	microsoft solitaire	Original	
+microsoft_office_powerpoint	microsoft office powerpoint	Original	com.microsoft.office.powerpoint
+microsoft_office_remote	microsoft office remote	Original	com.microsoft.office.officeremote
+microsoft_office_word	microsoft office word	Original	com.microsoft.office.word
+microsoft_onedrive	microsoft onedrive	Original	com.microsoft.skydrive
+microsoft_remote_desktop	microsoft remote desktop	Original	com.microsoft.rdc.android com.microsoft.rdc.android.beta
+microsoft_solitaire	microsoft solitaire	Original	com.microsoft.microsoftsolitairecollection
 microsoft_translator	microsoft translator	Original	
 microsoft_xbox	microsoft xbox	Original	
 microsoft_xbox_alt	microsoft xbox alt	Original	
-microsoft_xbox_beta	microsoft xbox beta	Original	
+microsoft_xbox_beta	microsoft xbox beta	Original	com.microsoft.xboxone.smartglass.beta
 microsoft_xbox_beta_alt	microsoft xbox beta alt	Original	
-mindly	mindly	Original	
+mindly	mindly	Original	com.dripgrind.mindly
 minecraft_toolbox	minecraft toolbox	Original	
-minminguard	minminguard	Original	
-mioji_trip	mioji trip	Original	
-misfit	misfit	Original	
-miwifi	miwifi	Original	
-mixplorer	mixplorer	Original	
-mobike	mobike	Original	
-moji_weather	moji weather	Original	
-mojian	mojian	Original	
-mokee_aegis	mokee aegis	Original	
-momo	momo	Original	
-momobeidanci	momobeidanci	Original	
-money_lover	money lover	Original	
-mono	mono	Original	
-moon_phase	moon phase	Original	
-moonreader	moonreader	Original	
+minminguard	minminguard	Original	tw.fatminmin.xposed.minminguard
+mioji_trip	mioji trip	Original	com.mioji
+misfit	misfit	Original	com.misfitwearables.prometheus
+miwifi	miwifi	Original	com.xiaomi.router
+mixplorer	mixplorer	Original	com.mixplorer
+mobike	mobike	Original	com.mobike.mobikeapp
+moji_weather	moji weather	Original	com.moji.mjweather
+mojian	mojian	Original	net.roocky.mojian
+mokee_aegis	mokee aegis	Original	com.mokee.aegis
+momo	momo	Original	com.immomo.momo
+momobeidanci	momobeidanci	Original	com.maimemo.android.momo
+money_lover	money lover	Original	com.bookmark.money
+mono	mono	Original	com.mmmono.mono
+moon_phase	moon phase	Original	de.kiwittsoft.mp
+moonreader	moonreader	Original	com.flyersoft.moonreaderp
 moonreader_pro	moonreader pro	Original	
 mora	mora	Original	
-mori_journal	mori journal	Original	
-moto_body	moto body	Original	
-moto_connect	moto connect	Original	
-movieheaven	movieheaven	Original	
-mt_filemanager	mt filemanager	Original	
-music	music	Original	
-mxplayer	mxplayer	Original	
-myandroidtools	myandroidtools	Original	
-myandroidtools_xposed	myandroidtools xposed	Original	
-myersplash	myersplash	Original	
-myscript_calculator	myscript calculator	Original	
-netease_cartoon_reader	netease cartoon reader	Original	
-netease_cloudclass	netease cloudclass	Original	
-netease_epay	netease epay	Original	
+mori_journal	mori journal	Original	com.shouzhang.com
+moto_body	moto body	Original	com.motorola.omni
+moto_connect	moto connect	Original	com.motorola.targetnotif
+movieheaven	movieheaven	Original	com.dianping.movieheaven
+mt_filemanager	mt filemanager	Original	bin.mt bin.mt.plus
+music	music	Original	com.android.music com.cyanogenmod.eleven
+mxplayer	mxplayer	Original	com.mxtech.videoplayer.ad com.mxtech.videoplayer.pro
+myandroidtools	myandroidtools	Original	cn.wq.myandroidtools cn.wq.myandroidtoolspro
+myandroidtools_xposed	myandroidtools xposed	Original	cn.wq.myandroidtoolsxposed
+myersplash	myersplash	Original	com.juniperphoton.myersplash
+myscript_calculator	myscript calculator	Original	com.visionobjects.calculator
+netease_cartoon_reader	netease cartoon reader	Original	com.netease.cartoonreader
+netease_cloudclass	netease cloudclass	Original	com.netease.edu.study
+netease_epay	netease epay	Original	com.netease.epay
 netease_epay_alt	netease epay alt	Original	
-netease_finance	netease finance	Original	
+netease_finance	netease finance	Original	com.netease.finance
 netease_finance_alt	netease finance alt	Original	
-netease_gacha	netease gacha	Original	
-netease_game_forums	netease game forums	Original	
-netease_huochepiao	netease huochepiao	Original	
-netease_kaola	netease kaola	Original	
-netease_lofter	netease lofter	Original	
-netease_mail_box	netease mail box	Original	
-netease_mkey	netease mkey	Original	
+netease_gacha	netease gacha	Original	com.netease.gacha
+netease_game_forums	netease game forums	Original	com.netease.gameforums
+netease_huochepiao	netease huochepiao	Original	com.netease.railwayticket
+netease_kaola	netease kaola	Original	com.kaola
+netease_lofter	netease lofter	Original	com.lofter.android
+netease_mail_box	netease mail box	Original	com.netease.mobimail com.netease.mobimail.oneplus
+netease_mkey	netease mkey	Original	com.netease.mkey
 netease_music	netease music	Original	
 netease_music_alt	netease music alt	Original	
-netease_news	netease news	Original	
-netease_open_class	netease open class	Original	
-netease_pris	netease pris	Original	
-netease_super_calculator	netease super calculator	Original	
-netease_yanxuan	netease yanxuan	Original	
-netease_yixin	netease yixin	Original	
-netease_youdao_dict	netease youdao dict	Original	
-netease_youdao_hanyu_yuwen	netease youdao hanyu yuwen	Original	
-netease_youdao_huihui	netease youdao huihui	Original	
-netease_youdao_note	netease youdao note	Original	
-netease_youdao_translator	netease youdao translator	Original	
-netease_youqian	netease youqian	Original	
-netease_youxiangdashi	netease youxiangdashi	Original	
-netfits_vpn	netfits vpn	Original	
+netease_news	netease news	Original	com.netease.newsreader.activity
+netease_open_class	netease open class	Original	com.netease.vopen
+netease_pris	netease pris	Original	com.netease.pris
+netease_super_calculator	netease super calculator	Original	com.youdao.calculator
+netease_yanxuan	netease yanxuan	Original	com.netease.yanxuan
+netease_yixin	netease yixin	Original	im.yixin
+netease_youdao_dict	netease youdao dict	Original	com.youdao.dict
+netease_youdao_hanyu_yuwen	netease youdao hanyu yuwen	Original	com.youdao.hanyu
+netease_youdao_huihui	netease youdao huihui	Original	com.youdao.huihui.deals
+netease_youdao_note	netease youdao note	Original	com.youdao.note
+netease_youdao_translator	netease youdao translator	Original	com.youdao.translator
+netease_youqian	netease youqian	Original	com.netease.moneykeeper
+netease_youxiangdashi	netease youxiangdashi	Original	com.netease.mail
+netfits_vpn	netfits vpn	Original	cc.netpas.android_firewall
 netflix	netflix	Original	
-network_speed_indicator	network speed indicator	Original	
-newsfold	newsfold	Original	
-nfc_emulator	nfc emulator	Original	
+network_speed_indicator	network speed indicator	Original	tw.fatminmin.xposed.networkspeedindicator
+newsfold	newsfold	Original	it.mvilla.android.quote
+nfc_emulator	nfc emulator	Original	com.geektoy.nfcemulator
 nfc_emulator_alt	nfc emulator alt	Original	
-nga_player_community	nga player community	Original	
-nhk_easy_news_japan	nhk easy news japan	Original	
-nice	nice	Original	
-nico_stytool_nilimengmeng	nico stytool nilimengmeng	Original	
-night_screen	night screen	Original	
-nike_running	nike running	Original	
+nga_player_community	nga player community	Original	gov.pianzong.androidnga
+nhk_easy_news_japan	nhk easy news japan	Original	io.github.nekotachi.easynews
+nice	nice	Original	com.nice.main
+nico_stytool_nilimengmeng	nico stytool nilimengmeng	Original	nico.styTool
+night_screen	night screen	Original	info.papdt.blackblub
+nike_running	nike running	Original	com.nike.plusgpschina
 nissan	nissan	Original	
-noisli	noisli	Original	
-noisyfox	noisyfox	Original	
-notify_clean	notify clean	Original	
+noisli	noisli	Original	com.noisli.noisli
+noisyfox	noisyfox	Original	org.foxteam.noisyfox.noexclamation
+notify_clean	notify clean	Original	de.defim.apk.notifyclean
 nova_launcher	nova launcher	Original	
-nova_launcher_prime	nova launcher prime	Original	
-nova_launcher_settings	nova launcher settings	Original	
-nova_launcher_tesla_unread	nova launcher tesla unread	Original	
-nutstore	nutstore	Original	
-octodroid	octodroid	Original	
-office_suite	office suite	Original	
-ofo_bicycler	ofo bicycler	Original	
-okey_dokey	okey dokey	Original	
-olympus_image_share	olympus image share	Original	
-one	one	Original	
-one_wood_letter	one wood letter	Original	
-one_wood_translator	one wood translator	Original	
+nova_launcher_prime	nova launcher prime	Original	com.teslacoilsw.launcher.prime
+nova_launcher_settings	nova launcher settings	Original	com.teslacoilsw.launcher
+nova_launcher_tesla_unread	nova launcher tesla unread	Original	com.teslacoilsw.notifier
+nutstore	nutstore	Original	nutstore.android
+octodroid	octodroid	Original	com.gh4a
+office_suite	office suite	Original	com.mobisystems.editor.office_registered
+ofo_bicycler	ofo bicycler	Original	so.ofo.labofo
+okey_dokey	okey dokey	Original	com.zealer.thefunone
+olympus_image_share	olympus image share	Original	jp.olympusimaging.oishare
+one	one	Original	one.hh.oneclient
+one_wood_letter	one wood letter	Original	com.One.WoodenLetter
+one_wood_translator	one wood translator	Original	com.One.WoodTranslation
 oneplus_browser	oneplus browser	Original	
-oneplus_calculator	oneplus calculator	Original	
+oneplus_calculator	oneplus calculator	Original	com.oneplus.calculator
 oneplus_calculator_alt	oneplus calculator alt	Original	
-oneplus_calendar	oneplus calendar	Original	
-oneplus_calendar_1	oneplus calendar 1	Original	
-oneplus_calendar_10	oneplus calendar 10	Original	
-oneplus_calendar_11	oneplus calendar 11	Original	
-oneplus_calendar_12	oneplus calendar 12	Original	
-oneplus_calendar_13	oneplus calendar 13	Original	
-oneplus_calendar_14	oneplus calendar 14	Original	
-oneplus_calendar_15	oneplus calendar 15	Original	
-oneplus_calendar_16	oneplus calendar 16	Original	
-oneplus_calendar_17	oneplus calendar 17	Original	
-oneplus_calendar_18	oneplus calendar 18	Original	
-oneplus_calendar_19	oneplus calendar 19	Original	
-oneplus_calendar_2	oneplus calendar 2	Original	
-oneplus_calendar_20	oneplus calendar 20	Original	
-oneplus_calendar_21	oneplus calendar 21	Original	
-oneplus_calendar_22	oneplus calendar 22	Original	
-oneplus_calendar_23	oneplus calendar 23	Original	
-oneplus_calendar_24	oneplus calendar 24	Original	
-oneplus_calendar_25	oneplus calendar 25	Original	
-oneplus_calendar_26	oneplus calendar 26	Original	
-oneplus_calendar_27	oneplus calendar 27	Original	
-oneplus_calendar_28	oneplus calendar 28	Original	
-oneplus_calendar_29	oneplus calendar 29	Original	
-oneplus_calendar_3	oneplus calendar 3	Original	
-oneplus_calendar_30	oneplus calendar 30	Original	
-oneplus_calendar_31	oneplus calendar 31	Original	
-oneplus_calendar_4	oneplus calendar 4	Original	
-oneplus_calendar_5	oneplus calendar 5	Original	
-oneplus_calendar_6	oneplus calendar 6	Original	
-oneplus_calendar_7	oneplus calendar 7	Original	
-oneplus_calendar_8	oneplus calendar 8	Original	
-oneplus_calendar_9	oneplus calendar 9	Original	
-oneplus_camera_oxygen	oneplus camera oxygen	Original	
-oneplus_card	oneplus card	Original	
-oneplus_community	oneplus community	Original	
-oneplus_deskclock	oneplus deskclock	Original	
-oneplus_dialer	oneplus dialer	Original	
-oneplus_feedback	oneplus feedback	Original	
-oneplus_filemanager	oneplus filemanager	Original	
-oneplus_gallery	oneplus gallery	Original	
-oneplus_market	oneplus market	Original	
-oneplus_note	oneplus note	Original	
+oneplus_calendar	oneplus calendar	Original	com.oneplus.calendar
+oneplus_calendar_1	oneplus calendar 1	Original	com.oneplus.calendar
+oneplus_calendar_10	oneplus calendar 10	Original	com.oneplus.calendar
+oneplus_calendar_11	oneplus calendar 11	Original	com.oneplus.calendar
+oneplus_calendar_12	oneplus calendar 12	Original	com.oneplus.calendar
+oneplus_calendar_13	oneplus calendar 13	Original	com.oneplus.calendar
+oneplus_calendar_14	oneplus calendar 14	Original	com.oneplus.calendar
+oneplus_calendar_15	oneplus calendar 15	Original	com.oneplus.calendar
+oneplus_calendar_16	oneplus calendar 16	Original	com.oneplus.calendar
+oneplus_calendar_17	oneplus calendar 17	Original	com.oneplus.calendar
+oneplus_calendar_18	oneplus calendar 18	Original	com.oneplus.calendar
+oneplus_calendar_19	oneplus calendar 19	Original	com.oneplus.calendar
+oneplus_calendar_2	oneplus calendar 2	Original	com.oneplus.calendar
+oneplus_calendar_20	oneplus calendar 20	Original	com.oneplus.calendar
+oneplus_calendar_21	oneplus calendar 21	Original	com.oneplus.calendar
+oneplus_calendar_22	oneplus calendar 22	Original	com.oneplus.calendar
+oneplus_calendar_23	oneplus calendar 23	Original	com.oneplus.calendar
+oneplus_calendar_24	oneplus calendar 24	Original	com.oneplus.calendar
+oneplus_calendar_25	oneplus calendar 25	Original	com.oneplus.calendar
+oneplus_calendar_26	oneplus calendar 26	Original	com.oneplus.calendar
+oneplus_calendar_27	oneplus calendar 27	Original	com.oneplus.calendar
+oneplus_calendar_28	oneplus calendar 28	Original	com.oneplus.calendar
+oneplus_calendar_29	oneplus calendar 29	Original	com.oneplus.calendar
+oneplus_calendar_3	oneplus calendar 3	Original	com.oneplus.calendar
+oneplus_calendar_30	oneplus calendar 30	Original	com.oneplus.calendar
+oneplus_calendar_31	oneplus calendar 31	Original	com.oneplus.calendar
+oneplus_calendar_4	oneplus calendar 4	Original	com.oneplus.calendar
+oneplus_calendar_5	oneplus calendar 5	Original	com.oneplus.calendar
+oneplus_calendar_6	oneplus calendar 6	Original	com.oneplus.calendar
+oneplus_calendar_7	oneplus calendar 7	Original	com.oneplus.calendar
+oneplus_calendar_8	oneplus calendar 8	Original	com.oneplus.calendar
+oneplus_calendar_9	oneplus calendar 9	Original	com.oneplus.calendar
+oneplus_camera_oxygen	oneplus camera oxygen	Original	com.oneplus.camera
+oneplus_card	oneplus card	Original	com.oneplus.card
+oneplus_community	oneplus community	Original	com.oneplus.bbs net.oneplus.forums
+oneplus_deskclock	oneplus deskclock	Original	com.oneplus.deskclock net.oneplus.deskclock
+oneplus_dialer	oneplus dialer	Original	com.android.contacts com.android.dialer
+oneplus_feedback	oneplus feedback	Original	com.oneplus.opbugreport
+oneplus_filemanager	oneplus filemanager	Original	com.oneplus.filemanager
+oneplus_gallery	oneplus gallery	Original	com.oneplus.gallery
+oneplus_market	oneplus market	Original	com.oneplus.market
+oneplus_note	oneplus note	Original	com.oneplus.note
 oneplus_settings	oneplus settings	Original	
 oneplus_sms	oneplus sms	Original	
-oneplus_soundrecorder	oneplus soundrecorder	Original	
-oneplus_weather	oneplus weather	Original	
+oneplus_soundrecorder	oneplus soundrecorder	Original	com.oneplus.soundrecorder
+oneplus_weather	oneplus weather	Original	net.oneplus.weather
 oneplus_weather_alt_cloudy	oneplus weather alt cloudy	Original	
 oneplus_weather_alt_cloudy_dark	oneplus weather alt cloudy dark	Original	
 oneplus_weather_alt_sunny	oneplus weather alt sunny	Original	
-ookla_speedtest	ookla speedtest	Original	
-open_gapps	open gapps	Original	
-open_vpn	open vpn	Original	
-package_tracker	package tracker	Original	
-packet_capture	packet capture	Original	
-palabre	palabre	Original	
-panda_tv	panda tv	Original	
-path	path	Original	
+ookla_speedtest	ookla speedtest	Original	org.zwanoo.android.speedtest
+open_gapps	open gapps	Original	org.opengapps.app
+open_vpn	open vpn	Original	net.openvpn.openvpn
+package_tracker	package tracker	Original	info.papdt.express.helper
+packet_capture	packet capture	Original	app.greyshirts.sslcapture
+palabre	palabre	Original	com.levelup.palabre
+panda_tv	panda tv	Original	com.panda.videoliveplatform
+path	path	Original	com.path
 paypal	paypal	Original	
-pebble	pebble	Original	
-pengpai_news	pengpai news	Original	
-pengyouyingxiang	pengyouyingxiang	Original	
-perfect_color_bar	perfect color bar	Original	
-perfmon	perfmon	Original	
-period_tracker	period tracker	Original	
-periscope	periscope	Original	
-phhhoto	phhhoto	Original	
-phonograph	phonograph	Original	
-photo_editor	photo editor	Original	
-photomath	photomath	Original	
-pianke	pianke	Original	
-piaofanzi	piaofanzi	Original	
-picooc	picooc	Original	
-picsart_animator	picsart animator	Original	
-picsart_color	picsart color	Original	
+pebble	pebble	Original	com.getpebble.android.basalt
+pengpai_news	pengpai news	Original	com.wondertek.paper
+pengyouyingxiang	pengyouyingxiang	Original	com.yueren.pyyx
+perfect_color_bar	perfect color bar	Original	com.flarejune.perfectcolorbar com.flarejune.perfectcolorbar.kk
+perfmon	perfmon	Original	eu.chainfire.perfmon
+period_tracker	period tracker	Original	com.northpark.periodtracker
+periscope	periscope	Original	tv.periscope.android
+phhhoto	phhhoto	Original	com.phhhoto.android
+phonograph	phonograph	Original	com.kabouzeid.gramophone
+photo_editor	photo editor	Original	com.iudesk.android.photo.editor
+photomath	photomath	Original	com.microblink.photomath
+pianke	pianke	Original	com.pianke.client
+piaofanzi	piaofanzi	Original	com.coolsoft.movie
+picooc	picooc	Original	com.picooc
+picsart_animator	picsart animator	Original	com.picsart.animate
+picsart_color	picsart color	Original	com.picsart.draw
 picsart_photo_studio	picsart photo studio	Original	
-picture_mix	picture mix	Original	
-pingan_ccms	pingan ccms	Original	
-pinglide	pinglide	Original	
+picture_mix	picture mix	Original	cn.poco.pMix
+pingan_ccms	pingan ccms	Original	com.pingan.paces.ccms
+pinglide	pinglide	Original	com.instamag.activity
 pinterest	pinterest	Original	
-pixiv	pixiv	Original	
-pizzahut	pizzahut	Original	
-plus_messenger	plus messenger	Original	
+pixiv	pixiv	Original	com.reiya.pixive
+pizzahut	pizzahut	Original	com.ph com.yum.pizzahut
+plus_messenger	plus messenger	Original	org.telegram.plus
 plus_messenger_alt	plus messenger alt	Original	
 pocket	pocket	Original	
 pocket_casts	pocket casts	Original	
-poem	poem	Original	
-pokemon_go	pokemon go	Original	
+poem	poem	Original	com.kk.poem
+pokemon_go	pokemon go	Original	com.nianticlabs.pokemongo
 pokemon_go_alt	pokemon go alt	Original	
-polaris_office	polaris office	Original	
-polarr	polarr	Original	
-pomotodo	pomotodo	Original	
-pornhub	pornhub	Original	
-power_clean	power clean	Original	
-poweramp	poweramp	Original	
-powerful_monitor	powerful monitor	Original	
-powertoggle	powertoggle	Original	
-pp_assistant	pp assistant	Original	
-ppiicc	ppiicc	Original	
-ppsspp	ppsspp	Original	
-pptv	pptv	Original	
-press	press	Original	
+polaris_office	polaris office	Original	com.infraware.docmaster com.infraware.polarisoffice5
+polarr	polarr	Original	photo.editor.polarr
+pomotodo	pomotodo	Original	com.pomotodo
+pornhub	pornhub	Original	com.app.pornhub
+power_clean	power clean	Original	com.lionmobi.powerclean
+poweramp	poweramp	Original	com.maxmpz.audioplayer
+powerful_monitor	powerful monitor	Original	com.glgjing.marvel
+powertoggle	powertoggle	Original	com.painless.pc
+pp_assistant	pp assistant	Original	com.pp.assistant
+ppiicc	ppiicc	Original	bos.consoar.imagestitch
+ppsspp	ppsspp	Original	org.ppsspp.ppsspp org.ppsspp.ppsspp3kqq org.ppsspp.ppsspp9lq01ljc org.ppsspp.ppsspps
+pptv	pptv	Original	com.pplive.androidphone com.pplive.androidphone.nubia
+press	press	Original	com.twentyfivesquares.press
 prisma	prisma	Original	
-psiphon	psiphon	Original	
-pure_weather	pure weather	Original	
-qdaily	qdaily	Original	
-qidian_reader	qidian reader	Original	
-qingting_fm	qingting fm	Original	
-qiyu_browser	qiyu browser	Original	
-quanminkge	quanminkge	Original	
-quanneng_toolbox	quanneng toolbox	Original	
+psiphon	psiphon	Original	com.psiphon3
+pure_weather	pure weather	Original	hanjie.app.pureweather
+qdaily	qdaily	Original	com.qdaily.huawei com.qdaily.ui
+qidian_reader	qidian reader	Original	com.qidian.QDReader com.qidian.QDReader.g
+qingting_fm	qingting fm	Original	fm.qingting.qtradio
+qiyu_browser	qiyu browser	Original	com.ruanmei.qiyubrowser
+quanminkge	quanminkge	Original	com.tencent.karaoke
+quanneng_toolbox	quanneng toolbox	Original	imoblife.toolbox.full
 quark_browser	quark browser	Original	
-qufenqi	qufenqi	Original	
-quickpic	quickpic	Original	
-quik	quik	Original	
+qufenqi	qufenqi	Original	com.qufenqi.android.app
+quickpic	quickpic	Original	com.alensw.PicFolder com.alensw.quickpic
+quik	quik	Original	com.stupeflix.replay
 quizlet	quizlet	Original	
-qunar	qunar	Original	
-qunidaye_browser	qunidaye browser	Original	
+qunar	qunar	Original	com.Qunar
+qunidaye_browser	qunidaye browser	Original	com.xloger.exlink.app
 quora	quora	Original	
-readlaw	readlaw	Original	
-recently	recently	Original	
-renren	renren	Original	
-renrenmeiju	renrenmeiju	Original	
-retrica	retrica	Original	
-rikkagram	rikkagram	Original	
-ringtone_maker	ringtone maker	Original	
-rippple	rippple	Original	
-root_explorer	root explorer	Original	
-ruler	ruler	Original	
-runtastic	runtastic	Original	
-same	same	Original	
-samsung_artcanvas	samsung artcanvas	Original	
-samsung_calendar	samsung calendar	Original	
-samsung_calendar_1	samsung calendar 1	Original	
-samsung_calendar_10	samsung calendar 10	Original	
-samsung_calendar_11	samsung calendar 11	Original	
-samsung_calendar_12	samsung calendar 12	Original	
-samsung_calendar_13	samsung calendar 13	Original	
-samsung_calendar_14	samsung calendar 14	Original	
-samsung_calendar_15	samsung calendar 15	Original	
-samsung_calendar_16	samsung calendar 16	Original	
-samsung_calendar_17	samsung calendar 17	Original	
-samsung_calendar_18	samsung calendar 18	Original	
-samsung_calendar_19	samsung calendar 19	Original	
-samsung_calendar_2	samsung calendar 2	Original	
-samsung_calendar_20	samsung calendar 20	Original	
-samsung_calendar_21	samsung calendar 21	Original	
-samsung_calendar_22	samsung calendar 22	Original	
-samsung_calendar_23	samsung calendar 23	Original	
-samsung_calendar_24	samsung calendar 24	Original	
-samsung_calendar_25	samsung calendar 25	Original	
-samsung_calendar_26	samsung calendar 26	Original	
-samsung_calendar_27	samsung calendar 27	Original	
-samsung_calendar_28	samsung calendar 28	Original	
-samsung_calendar_29	samsung calendar 29	Original	
-samsung_calendar_3	samsung calendar 3	Original	
-samsung_calendar_30	samsung calendar 30	Original	
-samsung_calendar_31	samsung calendar 31	Original	
-samsung_calendar_4	samsung calendar 4	Original	
-samsung_calendar_5	samsung calendar 5	Original	
-samsung_calendar_6	samsung calendar 6	Original	
-samsung_calendar_7	samsung calendar 7	Original	
-samsung_calendar_8	samsung calendar 8	Original	
-samsung_calendar_9	samsung calendar 9	Original	
-samsung_cloud	samsung cloud	Original	
-samsung_contacts	samsung contacts	Original	
-samsung_dialer	samsung dialer	Original	
-samsung_email	samsung email	Original	
-samsung_galaxy_apps	samsung galaxy apps	Original	
-samsung_galaxy_members	samsung galaxy members	Original	
+readlaw	readlaw	Original	com.tiantonglaw.readlaw
+recently	recently	Original	eu.chainfire.recently
+renren	renren	Original	com.renren.mobile.android
+renrenmeiju	renrenmeiju	Original	com.yyets.pro com.yyets.zimuzu com.zhongduomei.rrmj.society
+retrica	retrica	Original	com.venticake.retrica
+rikkagram	rikkagram	Original	rikka.rikkagram
+ringtone_maker	ringtone maker	Original	com.herman.ringtone
+rippple	rippple	Original	mathieumaree.rippple
+root_explorer	root explorer	Original	com.speedsoftware.explorer com.speedsoftware.rootexplorer
+ruler	ruler	Original	net.kosev.rulering
+runtastic	runtastic	Original	com.runtastic.android com.runtastic.android.pro2
+same	same	Original	com.ohsame.android
+samsung_artcanvas	samsung artcanvas	Original	com.samsung.smartcalli
+samsung_calendar	samsung calendar	Original	com.samsung.android.calendar
+samsung_calendar_1	samsung calendar 1	Original	com.samsung.android.calendar
+samsung_calendar_10	samsung calendar 10	Original	com.samsung.android.calendar
+samsung_calendar_11	samsung calendar 11	Original	com.samsung.android.calendar
+samsung_calendar_12	samsung calendar 12	Original	com.samsung.android.calendar
+samsung_calendar_13	samsung calendar 13	Original	com.samsung.android.calendar
+samsung_calendar_14	samsung calendar 14	Original	com.samsung.android.calendar
+samsung_calendar_15	samsung calendar 15	Original	com.samsung.android.calendar
+samsung_calendar_16	samsung calendar 16	Original	com.samsung.android.calendar
+samsung_calendar_17	samsung calendar 17	Original	com.samsung.android.calendar
+samsung_calendar_18	samsung calendar 18	Original	com.samsung.android.calendar
+samsung_calendar_19	samsung calendar 19	Original	com.samsung.android.calendar
+samsung_calendar_2	samsung calendar 2	Original	com.samsung.android.calendar
+samsung_calendar_20	samsung calendar 20	Original	com.samsung.android.calendar
+samsung_calendar_21	samsung calendar 21	Original	com.samsung.android.calendar
+samsung_calendar_22	samsung calendar 22	Original	com.samsung.android.calendar
+samsung_calendar_23	samsung calendar 23	Original	com.samsung.android.calendar
+samsung_calendar_24	samsung calendar 24	Original	com.samsung.android.calendar
+samsung_calendar_25	samsung calendar 25	Original	com.samsung.android.calendar
+samsung_calendar_26	samsung calendar 26	Original	com.samsung.android.calendar
+samsung_calendar_27	samsung calendar 27	Original	com.samsung.android.calendar
+samsung_calendar_28	samsung calendar 28	Original	com.samsung.android.calendar
+samsung_calendar_29	samsung calendar 29	Original	com.samsung.android.calendar
+samsung_calendar_3	samsung calendar 3	Original	com.samsung.android.calendar
+samsung_calendar_30	samsung calendar 30	Original	com.samsung.android.calendar
+samsung_calendar_31	samsung calendar 31	Original	com.samsung.android.calendar
+samsung_calendar_4	samsung calendar 4	Original	com.samsung.android.calendar
+samsung_calendar_5	samsung calendar 5	Original	com.samsung.android.calendar
+samsung_calendar_6	samsung calendar 6	Original	com.samsung.android.calendar
+samsung_calendar_7	samsung calendar 7	Original	com.samsung.android.calendar
+samsung_calendar_8	samsung calendar 8	Original	com.samsung.android.calendar
+samsung_calendar_9	samsung calendar 9	Original	com.samsung.android.calendar
+samsung_cloud	samsung cloud	Original	com.samsung.multidevicecloud
+samsung_contacts	samsung contacts	Original	com.samsung.android.contacts
+samsung_dialer	samsung dialer	Original	com.android.contacts com.samsung.android.contacts
+samsung_email	samsung email	Original	com.samsung.android.email.provider
+samsung_galaxy_apps	samsung galaxy apps	Original	com.sec.android.app.samsungapps
+samsung_galaxy_members	samsung galaxy members	Original	com.samsung.android.voc
 samsung_galaxy_members_alt	samsung galaxy members alt	Original	
-samsung_game_tunner	samsung game tunner	Original	
-samsung_gear_galaxy_wear	samsung gear galaxy wear	Original	
-samsung_messages	samsung messages	Original	
-samsung_milk_music	samsung milk music	Original	
+samsung_game_tunner	samsung game tunner	Original	com.samsung.android.gametuner.thin
+samsung_gear_galaxy_wear	samsung gear galaxy wear	Original	com.samsung.android.app.watchmanager
+samsung_messages	samsung messages	Original	com.samsung.android.messaging
+samsung_milk_music	samsung milk music	Original	com.samsung.android.app.music.chn
 samsung_milk_music_alt	samsung milk music alt	Original	
-samsung_music	samsung music	Original	
-samsung_notes	samsung notes	Original	
-samsung_pay	samsung pay	Original	
-samsung_reader	samsung reader	Original	
-samsung_s_health	samsung s health	Original	
-samsung_s_voice_app	samsung s voice app	Original	
+samsung_music	samsung music	Original	com.sec.android.app.music
+samsung_notes	samsung notes	Original	com.samsung.android.app.notes
+samsung_pay	samsung pay	Original	com.samsung.android.spay
+samsung_reader	samsung reader	Original	com.mci.smagazine
+samsung_s_health	samsung s health	Original	com.sec.android.app.shealth
+samsung_s_voice_app	samsung s voice app	Original	com.samsung.voiceserviceplatform
 samsung_settings	samsung settings	Original	
-samsung_smart_manager	samsung smart manager	Original	
-samsung_sreminder	samsung sreminder	Original	
-samsung_themes_store	samsung themes store	Original	
-samsung_video	samsung video	Original	
-samsung_voice_recorder	samsung voice recorder	Original	
-samsung_write_on_pdf	samsung write on pdf	Original	
-sanguliupo	sanguliupo	Original	
-scanbot	scanbot	Original	
-scientific_calculator	scientific calculator	Original	
-screen_mask	screen mask	Original	
-screener	screener	Original	
-sdclear	sdclear	Original	
-search_by_image	search by image	Original	
-search_lite	search lite	Original	
-secoo	secoo	Original	
-seed	seed	Original	
-settings	settings	Original	
+samsung_smart_manager	samsung smart manager	Original	com.samsung.android.sm com.samsung.android.sm_cn
+samsung_sreminder	samsung sreminder	Original	com.samsung.android.app.sreminder
+samsung_themes_store	samsung themes store	Original	com.samsung.android.themestore
+samsung_video	samsung video	Original	com.samsung.android.onlinevideo
+samsung_voice_recorder	samsung voice recorder	Original	com.sec.android.app.voicenote
+samsung_write_on_pdf	samsung write on pdf	Original	com.samsung.android.spdfnote
+sanguliupo	sanguliupo	Original	com.blogspot.relativescalc
+scanbot	scanbot	Original	net.doo.snap
+scientific_calculator	scientific calculator	Original	com.realmax.calcpro
+screen_mask	screen mask	Original	cn.mixiaoxiao.myappscreenmask
+screener	screener	Original	de.toastcode.screener
+sdclear	sdclear	Original	com.ktls.fileinfo
+search_by_image	search by image	Original	rikka.searchbyimage rikka.searchbyimage2
+search_lite	search lite	Original	com.orekie.search
+secoo	secoo	Original	com.secoo
+seed	seed	Original	com.seed.app
+settings	settings	Original	com.android.settings
 settings_alt_pixel_blue	settings alt pixel blue	Original	
-settings_editor	settings editor	Original	
-seven	seven	Original	
-sfly	sfly	Original	
-shadowsocks	shadowsocks	Original	
-shadowsocksr	shadowsocksr	Original	
-shanbay	shanbay	Original	
-shanbay_listen	shanbay listen	Original	
-shanbay_news	shanbay news	Original	
-shanbay_reader	shanbay reader	Original	
-shanbay_speak	shanbay speak	Original	
-share_weibo	share weibo	Original	
-shayu_videoplay	shayu videoplay	Original	
-shihuo	shihuo	Original	
-shoujileyuan	shoujileyuan	Original	
-shouxin_keyboard	shouxin keyboard	Original	
-shuqi	shuqi	Original	
+settings_editor	settings editor	Original	com.wilco375.settingseditor
+seven	seven	Original	se.perigee.android.seven
+sfly	sfly	Original	com.cdnren.sfly
+shadowsocks	shadowsocks	Original	com.github.shadowsocks
+shadowsocksr	shadowsocksr	Original	com.proxy.shadowsocksr in.zhaoj.shadowsocksr in.zhaoj.shadowsockss net.htcp.shadowsocksr
+shanbay	shanbay	Original	com.shanbay.words
+shanbay_listen	shanbay listen	Original	com.shanbay.listen
+shanbay_news	shanbay news	Original	com.shanbay.news
+shanbay_reader	shanbay reader	Original	com.shanbay.reader
+shanbay_speak	shanbay speak	Original	com.shanbay.speak
+share_weibo	share weibo	Original	com.hengye.share
+shayu_videoplay	shayu videoplay	Original	com.kevin.videoplay
+shihuo	shihuo	Original	com.hupu.shihuo
+shoujileyuan	shoujileyuan	Original	cn.com.shouji.market
+shouxin_keyboard	shouxin keyboard	Original	com.xinshuru.inputmethod
+shuqi	shuqi	Original	com.shuqi.controller
 shuqi_alt	shuqi alt	Original	
-sim_toolkit	sim toolkit	Original	
-simple_mind	simple mind	Original	
-sina_tianqitong	sina tianqitong	Original	
-siyue_musicassistant	siyue musicassistant	Original	
-skype	skype	Original	
-sleep_as_android	sleep as android	Original	
+sim_toolkit	sim toolkit	Original	com.android.stk com.android.utk
+simple_mind	simple mind	Original	com.modelmakertools.simplemindfree com.modelmakertools.simplemindpro
+sina_tianqitong	sina tianqitong	Original	sina.mobile.tianqitong sina.mobile.tianqitongletv sina.mobile.tianqitongyunos
+siyue_musicassistant	siyue musicassistant	Original	obdv.cf.tool.musicassistant
+skype	skype	Original	com.skype.raider
+sleep_as_android	sleep as android	Original	com.urbandroid.sleep
 smart_launcher	smart launcher	Original	
-smart_launcher_pro	smart launcher pro	Original	
-smartisan_calendar	smartisan calendar	Original	
-smartisan_calendar_1	smartisan calendar 1	Original	
-smartisan_calendar_10	smartisan calendar 10	Original	
-smartisan_calendar_11	smartisan calendar 11	Original	
-smartisan_calendar_12	smartisan calendar 12	Original	
-smartisan_calendar_13	smartisan calendar 13	Original	
-smartisan_calendar_14	smartisan calendar 14	Original	
-smartisan_calendar_15	smartisan calendar 15	Original	
-smartisan_calendar_16	smartisan calendar 16	Original	
-smartisan_calendar_17	smartisan calendar 17	Original	
-smartisan_calendar_18	smartisan calendar 18	Original	
-smartisan_calendar_19	smartisan calendar 19	Original	
-smartisan_calendar_2	smartisan calendar 2	Original	
-smartisan_calendar_20	smartisan calendar 20	Original	
-smartisan_calendar_21	smartisan calendar 21	Original	
-smartisan_calendar_22	smartisan calendar 22	Original	
-smartisan_calendar_23	smartisan calendar 23	Original	
-smartisan_calendar_24	smartisan calendar 24	Original	
-smartisan_calendar_25	smartisan calendar 25	Original	
-smartisan_calendar_26	smartisan calendar 26	Original	
-smartisan_calendar_27	smartisan calendar 27	Original	
-smartisan_calendar_28	smartisan calendar 28	Original	
-smartisan_calendar_29	smartisan calendar 29	Original	
-smartisan_calendar_3	smartisan calendar 3	Original	
-smartisan_calendar_30	smartisan calendar 30	Original	
-smartisan_calendar_31	smartisan calendar 31	Original	
-smartisan_calendar_4	smartisan calendar 4	Original	
-smartisan_calendar_5	smartisan calendar 5	Original	
-smartisan_calendar_6	smartisan calendar 6	Original	
-smartisan_calendar_7	smartisan calendar 7	Original	
-smartisan_calendar_8	smartisan calendar 8	Original	
-smartisan_calendar_9	smartisan calendar 9	Original	
-smartisan_clcok	smartisan clcok	Original	
-smartisan_launcher	smartisan launcher	Original	
-smartisan_note	smartisan note	Original	
-smartisan_reader	smartisan reader	Original	
-smooth	smooth	Original	
+smart_launcher_pro	smart launcher pro	Original	ginlemon.flowerpro
+smartisan_calendar	smartisan calendar	Original	com.smartisan.calendar
+smartisan_calendar_1	smartisan calendar 1	Original	com.smartisan.calendar
+smartisan_calendar_10	smartisan calendar 10	Original	com.smartisan.calendar
+smartisan_calendar_11	smartisan calendar 11	Original	com.smartisan.calendar
+smartisan_calendar_12	smartisan calendar 12	Original	com.smartisan.calendar
+smartisan_calendar_13	smartisan calendar 13	Original	com.smartisan.calendar
+smartisan_calendar_14	smartisan calendar 14	Original	com.smartisan.calendar
+smartisan_calendar_15	smartisan calendar 15	Original	com.smartisan.calendar
+smartisan_calendar_16	smartisan calendar 16	Original	com.smartisan.calendar
+smartisan_calendar_17	smartisan calendar 17	Original	com.smartisan.calendar
+smartisan_calendar_18	smartisan calendar 18	Original	com.smartisan.calendar
+smartisan_calendar_19	smartisan calendar 19	Original	com.smartisan.calendar
+smartisan_calendar_2	smartisan calendar 2	Original	com.smartisan.calendar
+smartisan_calendar_20	smartisan calendar 20	Original	com.smartisan.calendar
+smartisan_calendar_21	smartisan calendar 21	Original	com.smartisan.calendar
+smartisan_calendar_22	smartisan calendar 22	Original	com.smartisan.calendar
+smartisan_calendar_23	smartisan calendar 23	Original	com.smartisan.calendar
+smartisan_calendar_24	smartisan calendar 24	Original	com.smartisan.calendar
+smartisan_calendar_25	smartisan calendar 25	Original	com.smartisan.calendar
+smartisan_calendar_26	smartisan calendar 26	Original	com.smartisan.calendar
+smartisan_calendar_27	smartisan calendar 27	Original	com.smartisan.calendar
+smartisan_calendar_28	smartisan calendar 28	Original	com.smartisan.calendar
+smartisan_calendar_29	smartisan calendar 29	Original	com.smartisan.calendar
+smartisan_calendar_3	smartisan calendar 3	Original	com.smartisan.calendar
+smartisan_calendar_30	smartisan calendar 30	Original	com.smartisan.calendar
+smartisan_calendar_31	smartisan calendar 31	Original	com.smartisan.calendar
+smartisan_calendar_4	smartisan calendar 4	Original	com.smartisan.calendar
+smartisan_calendar_5	smartisan calendar 5	Original	com.smartisan.calendar
+smartisan_calendar_6	smartisan calendar 6	Original	com.smartisan.calendar
+smartisan_calendar_7	smartisan calendar 7	Original	com.smartisan.calendar
+smartisan_calendar_8	smartisan calendar 8	Original	com.smartisan.calendar
+smartisan_calendar_9	smartisan calendar 9	Original	com.smartisan.calendar
+smartisan_clcok	smartisan clcok	Original	com.smartisan.clock
+smartisan_launcher	smartisan launcher	Original	com.smartisanos.home
+smartisan_note	smartisan note	Original	com.smartisan.notes
+smartisan_reader	smartisan reader	Original	com.smartisan.reader
+smooth	smooth	Original	com.mzba.happy.laugh
 smooth_alt	smooth alt	Original	
 smzdm	smzdm	Original	
-snap_vpn	snap vpn	Original	
+snap_vpn	snap vpn	Original	free.vpn.unblock.proxy.vpnpro
 snapchat	snapchat	Original	
-snaptube	snaptube	Original	
-sogou_chat	sogou chat	Original	
-sohu_tv	sohu tv	Original	
-soild_explorer	soild explorer	Original	
-solid_launcher	solid launcher	Original	
-songguo_guokr	songguo guokr	Original	
-sonkwoapp_game	sonkwoapp game	Original	
-sony_album	sony album	Original	
-sony_alpha_clock	sony alpha clock	Original	
-sony_ar_effect	sony ar effect	Original	
-sony_ar_fun	sony ar fun	Original	
-sony_audio_recorder	sony audio recorder	Original	
-sony_background_defocus	sony background defocus	Original	
-sony_calendar	sony calendar	Original	
-sony_camera	sony camera	Original	
-sony_contacts	sony contacts	Original	
-sony_dialer	sony dialer	Original	
-sony_fm_radio	sony fm radio	Original	
-sony_lifelog	sony lifelog	Original	
-sony_live_on_youtube	sony live on youtube	Original	
-sony_mail	sony mail	Original	
-sony_messaging	sony messaging	Original	
-sony_motionshot	sony motionshot	Original	
-sony_movie_maker	sony movie maker	Original	
-sony_music	sony music	Original	
-sony_news_suite	sony news suite	Original	
-sony_play_memories_mobile	sony play memories mobile	Original	
-sony_play_memories_online	sony play memories online	Original	
+snaptube	snaptube	Original	com.snaptube.premium
+sogou_chat	sogou chat	Original	com.sogouchat
+sohu_tv	sohu tv	Original	com.sohu.sohuvideo
+soild_explorer	soild explorer	Original	pl.solidexplorer pl.solidexplorer2
+solid_launcher	solid launcher	Original	com.majeur.launcher
+songguo_guokr	songguo guokr	Original	com.github.drunlin.guokr
+sonkwoapp_game	sonkwoapp game	Original	com.sonkwoapp
+sony_album	sony album	Original	com.sonyericsson.album
+sony_alpha_clock	sony alpha clock	Original	com.sony.aclock
+sony_ar_effect	sony ar effect	Original	com.sonymobile.androidapp.cameraaddon.areffect
+sony_ar_fun	sony ar fun	Original	com.sonymobile.androidapp.cameraaddon.arfun
+sony_audio_recorder	sony audio recorder	Original	com.sonymobile.androidapp.audiorecorder
+sony_background_defocus	sony background defocus	Original	com.sonymobile.backgrounddefocus
+sony_calendar	sony calendar	Original	com.sonymobile.calendar
+sony_camera	sony camera	Original	com.sonyericsson.android.camera
+sony_contacts	sony contacts	Original	com.sonyericsson.android.socialphonebook com.sonymobile.android.contacts
+sony_dialer	sony dialer	Original	com.sonyericsson.android.socialphonebook
+sony_fm_radio	sony fm radio	Original	com.sonyericsson.fmradio
+sony_lifelog	sony lifelog	Original	com.sonymobile.lifelog
+sony_live_on_youtube	sony live on youtube	Original	com.sonymobile.camera.addon.livefromsonyxperia
+sony_mail	sony mail	Original	com.sonymobile.email
+sony_messaging	sony messaging	Original	com.sonyericsson.conversations
+sony_motionshot	sony motionshot	Original	com.sony.motionshot
+sony_movie_maker	sony movie maker	Original	com.sonymobile.moviecreator.rmm
+sony_music	sony music	Original	com.sonyericsson.music
+sony_news_suite	sony news suite	Original	com.sony.nfx.app.sfrc
+sony_play_memories_mobile	sony play memories mobile	Original	com.sony.playmemories.mobile
+sony_play_memories_online	sony play memories online	Original	jp.co.sony.tablet.PersonalSpace
 sony_play_memories_online_alt	sony play memories online alt	Original	
-sony_playstation_network	sony playstation network	Original	
+sony_playstation_network	sony playstation network	Original	com.scee.psxandroid com.sony.snei.psnportal
 sony_settings	sony settings	Original	
-sony_sketch	sony sketch	Original	
-sony_sleep_partner	sony sleep partner	Original	
-sony_smart_band_talk	sony smart band talk	Original	
-sony_smart_connect	sony smart connect	Original	
-sony_smart_key	sony smart key	Original	
-sony_sticker_creator	sony sticker creator	Original	
-sony_store_china	sony store china	Original	
-sony_support	sony support	Original	
-sony_trackid	sony trackid	Original	
-sony_video_tv_slideview	sony video tv slideview	Original	
-sony_walkmate	sony walkmate	Original	
-sony_weather	sony weather	Original	
-sony_whats_new	sony whats new	Original	
-sony_xhs_lounge	sony xhs lounge	Original	
-sony_xperia_clock	sony xperia clock	Original	
+sony_sketch	sony sketch	Original	com.sonymobile.sketch
+sony_sleep_partner	sony sleep partner	Original	com.sonymobile.sleeppartner.xperialabs
+sony_smart_band_talk	sony smart band talk	Original	com.sonymobile.hostapp.swr30
+sony_smart_connect	sony smart connect	Original	com.sonyericsson.extras.liveware
+sony_smart_key	sony smart key	Original	com.sonymobile.extras.liveware.extension.smartkey
+sony_sticker_creator	sony sticker creator	Original	com.sonymobile.androidapp.cameraaddon.stickercreator
+sony_store_china	sony store china	Original	com.sony.store.china
+sony_support	sony support	Original	com.sonymobile.support
+sony_trackid	sony trackid	Original	com.sonyericsson.trackid
+sony_video_tv_slideview	sony video tv slideview	Original	com.sony.tvsideview.phone
+sony_walkmate	sony walkmate	Original	com.sonymobile.androidapp.walkmate
+sony_weather	sony weather	Original	com.sonymobile.xperiaweather
+sony_whats_new	sony whats new	Original	com.sonymobile.entrance
+sony_xhs_lounge	sony xhs lounge	Original	com.sonyericsson.xhs
+sony_xperia_clock	sony xperia clock	Original	com.sonyericsson.organizer
 sorcery_icons	sorcery icons	Original	
 sorcery_icons_christmas	sorcery icons christmas	Original	
-sorcery_icons_spring	sorcery icons spring	Original	
+sorcery_icons_spring	sorcery icons spring	Original	com.sorcerer.sorcery.iconpack
 sorcery_icons_winter_day	sorcery icons winter day	Original	
-sougou_keyboard	sougou keyboard	Original	
-sougou_wallpaper	sougou wallpaper	Original	
+sougou_keyboard	sougou keyboard	Original	com.sohu.inputmethod.sogou
+sougou_wallpaper	sougou wallpaper	Original	com.sogou.wallpaper
 sound_cloud	sound cloud	Original	
-sound_recorder	sound recorder	Original	
-soutushenqi	soutushenqi	Original	
-spd_bank	spd bank	Original	
-spdbccc	spdbccc	Original	
-spoon	spoon	Original	
+sound_recorder	sound recorder	Original	com.android.soundrecorder
+soutushenqi	soutushenqi	Original	com.example.administrator.searchpicturetool
+spd_bank	spd bank	Original	cn.com.spdb.mobilebank.per
+spdbccc	spdbccc	Original	com.spdbccc.app
+spoon	spoon	Original	com.mirroon.spoon
 spotify	spotify	Original	
 spotify_alt	spotify alt	Original	
-sspai	sspai	Original	
-sspai_daikejietu	sspai daikejietu	Original	
+sspai	sspai	Original	com.sspai.client
+sspai_daikejietu	sspai daikejietu	Original	com.sspai.dkjt
 stack_exchange	stack exchange	Original	
-star_chart	star chart	Original	
-star_chart_education	star chart education	Original	
-star_walk_2	star walk 2	Original	
+star_chart	star chart	Original	com.escapistgames.starchart
+star_chart_education	star chart education	Original	com.escapistgames.starchartgoogleeducation
+star_walk_2	star walk 2	Original	com.vitotechnology.StarWalk2
 starbucks	starbucks	Original	
 steam	steam	Original	
-substratum	substratum	Original	
-suibiji	suibiji	Original	
-suishouji	suishouji	Original	
-suning	suning	Original	
-suning_read	suning read	Original	
-sunrise	sunrise	Original	
-sunrise_1	sunrise 1	Original	
-sunrise_10	sunrise 10	Original	
-sunrise_11	sunrise 11	Original	
-sunrise_12	sunrise 12	Original	
-sunrise_13	sunrise 13	Original	
-sunrise_14	sunrise 14	Original	
-sunrise_15	sunrise 15	Original	
-sunrise_16	sunrise 16	Original	
-sunrise_17	sunrise 17	Original	
-sunrise_18	sunrise 18	Original	
-sunrise_19	sunrise 19	Original	
-sunrise_2	sunrise 2	Original	
-sunrise_20	sunrise 20	Original	
-sunrise_21	sunrise 21	Original	
-sunrise_22	sunrise 22	Original	
-sunrise_23	sunrise 23	Original	
-sunrise_24	sunrise 24	Original	
-sunrise_25	sunrise 25	Original	
-sunrise_26	sunrise 26	Original	
-sunrise_27	sunrise 27	Original	
-sunrise_28	sunrise 28	Original	
-sunrise_29	sunrise 29	Original	
-sunrise_3	sunrise 3	Original	
-sunrise_30	sunrise 30	Original	
-sunrise_31	sunrise 31	Original	
-sunrise_4	sunrise 4	Original	
-sunrise_5	sunrise 5	Original	
-sunrise_6	sunrise 6	Original	
-sunrise_7	sunrise 7	Original	
-sunrise_8	sunrise 8	Original	
-sunrise_9	sunrise 9	Original	
-supergram	supergram	Original	
-supersu_emblem	supersu emblem	Original	
-supersu_material	supersu material	Original	
-swiftkey_keyboard	swiftkey keyboard	Original	
-t66y	t66y	Original	
-tantan	tantan	Original	
-taptap	taptap	Original	
-tasker	tasker	Original	
-taskman	taskman	Original	
+substratum	substratum	Original	projekt.substratum
+suibiji	suibiji	Original	org.dayup.gnotes
+suishouji	suishouji	Original	com.mymoney
+suning	suning	Original	com.suning.mobile.ebuy
+suning_read	suning read	Original	com.suning.mobile.subook
+sunrise	sunrise	Original	am.sunrise.android.calendar
+sunrise_1	sunrise 1	Original	am.sunrise.android.calendar
+sunrise_10	sunrise 10	Original	am.sunrise.android.calendar
+sunrise_11	sunrise 11	Original	am.sunrise.android.calendar
+sunrise_12	sunrise 12	Original	am.sunrise.android.calendar
+sunrise_13	sunrise 13	Original	am.sunrise.android.calendar
+sunrise_14	sunrise 14	Original	am.sunrise.android.calendar
+sunrise_15	sunrise 15	Original	am.sunrise.android.calendar
+sunrise_16	sunrise 16	Original	am.sunrise.android.calendar
+sunrise_17	sunrise 17	Original	am.sunrise.android.calendar
+sunrise_18	sunrise 18	Original	am.sunrise.android.calendar
+sunrise_19	sunrise 19	Original	am.sunrise.android.calendar
+sunrise_2	sunrise 2	Original	am.sunrise.android.calendar
+sunrise_20	sunrise 20	Original	am.sunrise.android.calendar
+sunrise_21	sunrise 21	Original	am.sunrise.android.calendar
+sunrise_22	sunrise 22	Original	am.sunrise.android.calendar
+sunrise_23	sunrise 23	Original	am.sunrise.android.calendar
+sunrise_24	sunrise 24	Original	am.sunrise.android.calendar
+sunrise_25	sunrise 25	Original	am.sunrise.android.calendar
+sunrise_26	sunrise 26	Original	am.sunrise.android.calendar
+sunrise_27	sunrise 27	Original	am.sunrise.android.calendar
+sunrise_28	sunrise 28	Original	am.sunrise.android.calendar
+sunrise_29	sunrise 29	Original	am.sunrise.android.calendar
+sunrise_3	sunrise 3	Original	am.sunrise.android.calendar
+sunrise_30	sunrise 30	Original	am.sunrise.android.calendar
+sunrise_31	sunrise 31	Original	am.sunrise.android.calendar
+sunrise_4	sunrise 4	Original	am.sunrise.android.calendar
+sunrise_5	sunrise 5	Original	am.sunrise.android.calendar
+sunrise_6	sunrise 6	Original	am.sunrise.android.calendar
+sunrise_7	sunrise 7	Original	am.sunrise.android.calendar
+sunrise_8	sunrise 8	Original	am.sunrise.android.calendar
+sunrise_9	sunrise 9	Original	am.sunrise.android.calendar
+supergram	supergram	Original	com.baranak.turbosupergram
+supersu_emblem	supersu emblem	Original	eu.chainfire.supersu
+supersu_material	supersu material	Original	eu.chainfire.supersu
+swiftkey_keyboard	swiftkey keyboard	Original	com.touchtype.swiftkey com.touchtype.swiftkey.beta
+t66y	t66y	Original	com.cl.newt66y
+tantan	tantan	Original	com.p1.mobile.putong
+taptap	taptap	Original	com.taptap
+tasker	tasker	Original	net.dinglisch.android.taskerm
+taskman	taskman	Original	org.wen.taskman
 team_viewer_remote_control	team viewer remote control	Original	
-teamviewer_host_for_samsung	teamviewer host for samsung	Original	
+teamviewer_host_for_samsung	teamviewer host for samsung	Original	com.teamviewer.host.samsung
 ted	ted	Original	
 telegram	telegram	Original	
-tencent_anime_comic	tencent anime comic	Original	
-tencent_app_market	tencent app market	Original	
-tencent_cf_sns	tencent cf sns	Original	
-tencent_file_manager	tencent file manager	Original	
-tencent_lightalk	tencent lightalk	Original	
-tencent_map	tencent map	Original	
-tencent_news	tencent news	Original	
-tencent_ps_play	tencent ps play	Original	
-tencent_qie_fm	tencent qie fm	Original	
-tencent_qpaint	tencent qpaint	Original	
+tencent_anime_comic	tencent anime comic	Original	com.qq.ac.android
+tencent_app_market	tencent app market	Original	com.tencent.android.qqdownloader
+tencent_cf_sns	tencent cf sns	Original	com.tencent.qt.sns
+tencent_file_manager	tencent file manager	Original	com.tencent.FileManager
+tencent_lightalk	tencent lightalk	Original	com.tencent.lightalk
+tencent_map	tencent map	Original	com.tencent.map com.tencent.qrom.map
+tencent_news	tencent news	Original	com.tencent.news
+tencent_ps_play	tencent ps play	Original	com.tencent.isux.psplay
+tencent_qie_fm	tencent qie fm	Original	com.tencent.radio
+tencent_qpaint	tencent qpaint	Original	com.tencent.qpaint
 tencent_qq	tencent qq	Original	
-tencent_qq_browser	tencent qq browser	Original	
-tencent_qq_hd	tencent qq hd	Original	
-tencent_qq_international	tencent qq international	Original	
-tencent_qq_japan	tencent qq japan	Original	
-tencent_qq_keyboard	tencent qq keyboard	Original	
-tencent_qq_lite	tencent qq lite	Original	
-tencent_qq_mail	tencent qq mail	Original	
-tencent_qq_music	tencent qq music	Original	
+tencent_qq_browser	tencent qq browser	Original	com.tencent.mtt com.tencent.mtt.intl
+tencent_qq_hd	tencent qq hd	Original	com.tencent.minihd.qq
+tencent_qq_international	tencent qq international	Original	com.tencent.mobileqqi
+tencent_qq_japan	tencent qq japan	Original	com.tencent.qq.kddi
+tencent_qq_keyboard	tencent qq keyboard	Original	com.tencent.qqpinyin
+tencent_qq_lite	tencent qq lite	Original	com.tencent.qqlite
+tencent_qq_mail	tencent qq mail	Original	com.tencent.androidqqmail
+tencent_qq_music	tencent qq music	Original	com.tencent.qqmusicpad
 tencent_qq_music_alt	tencent qq music alt	Original	
-tencent_qq_music_local_player	tencent qq music local player	Original	
-tencent_qq_player	tencent qq player	Original	
-tencent_qq_reader	tencent qq reader	Original	
-tencent_qq_secure	tencent qq secure	Original	
-tencent_qq_sport	tencent qq sport	Original	
-tencent_qq_tim	tencent qq tim	Original	
-tencent_qqpimsecure	tencent qqpimsecure	Original	
-tencent_qzone	tencent qzone	Original	
-tencent_tgp	tencent tgp	Original	
-tencent_tgp_wzry	tencent tgp wzry	Original	
-tencent_ttpic	tencent ttpic	Original	
+tencent_qq_music_local_player	tencent qq music local player	Original	com.tencent.qqmusiclocalplayer
+tencent_qq_player	tencent qq player	Original	com.tencent.research.drop
+tencent_qq_reader	tencent qq reader	Original	com.qq.reader com.qqreader.lenovo
+tencent_qq_secure	tencent qq secure	Original	com.tencent.token com.tencent.tokes
+tencent_qq_sport	tencent qq sport	Original	com.tencent.qqsports
+tencent_qq_tim	tencent qq tim	Original	com.tencent.tim
+tencent_qqpimsecure	tencent qqpimsecure	Original	com.tencent.qqpimsecure
+tencent_qzone	tencent qzone	Original	com.qzone
+tencent_tgp	tencent tgp	Original	com.tencent.tgp
+tencent_tgp_wzry	tencent tgp wzry	Original	com.tencent.tgp.wzry
+tencent_ttpic	tencent ttpic	Original	com.tencent.ttpic
 tencent_video	tencent video	Original	
-tencent_webank	tencent webank	Original	
+tencent_webank	tencent webank	Original	com.webank.wemoney
 tencent_wechat	tencent wechat	Original	
 tencent_wechat_alt	tencent wechat alt	Original	
-tencent_weiyun	tencent weiyun	Original	
+tencent_weiyun	tencent weiyun	Original	com.qq.qcloud
 tencent_weread	tencent weread	Original	
-tencent_wesync	tencent wesync	Original	
-terminal	terminal	Original	
-terminal_emulator	terminal emulator	Original	
+tencent_wesync	tencent wesync	Original	com.tencent.qqpim
+terminal	terminal	Original	com.android.terminal
+terminal_emulator	terminal emulator	Original	jackpal.androidterm
 tesla_motors	tesla motors	Original	
-theinitium	theinitium	Original	
-tianshidongman	tianshidongman	Original	
-tianyashequ	tianyashequ	Original	
+theinitium	theinitium	Original	com.theinitium.news
+tianshidongman	tianshidongman	Original	net.tsdm.tut
+tianyashequ	tianyashequ	Original	cn.tianya.light
 ticktick	ticktick	Original	
-ticwear	ticwear	Original	
-tieba_yijiandingshiqiandao	tieba yijiandingshiqiandao	Original	
-tieba_zhushou	tieba zhushou	Original	
-timi	timi	Original	
-titanium_backup	titanium backup	Original	
-tmri_jiaoguan_12123	tmri jiaoguan 12123	Original	
+ticwear	ticwear	Original	com.mobvoi.companion
+tieba_yijiandingshiqiandao	tieba yijiandingshiqiandao	Original	com.aiyouzhe.tieba
+tieba_zhushou	tieba zhushou	Original	com.baidu.tiebaz com.mofamulu.tieba
+timi	timi	Original	com.talicai.timiclient
+titanium_backup	titanium backup	Original	com.keramidas.TitaniumBackup
+tmri_jiaoguan_12123	tmri jiaoguan 12123	Original	com.tmri.app.main
 todoist	todoist	Original	
-tongcheng	tongcheng	Original	
-tonghuashun	tonghuashun	Original	
-touchpal_keyboard	touchpal keyboard	Original	
-toughwo	toughwo	Original	
-tp_link	tp link	Original	
+tongcheng	tongcheng	Original	com.tongcheng.android
+tonghuashun	tonghuashun	Original	com.hexin.plat.android
+touchpal_keyboard	touchpal keyboard	Original	com.cootek.smartinputv5
+toughwo	toughwo	Original	com.toughwo
+tp_link	tp link	Original	com.tplink.cloudrouter
 trello	trello	Original	
-trip_suitcase	trip suitcase	Original	
-ttbook	ttbook	Original	
-ttpod	ttpod	Original	
-tuchong	tuchong	Original	
-tudou	tudou	Original	
-tuiku	tuiku	Original	
-tujiedianying	tujiedianying	Original	
+trip_suitcase	trip suitcase	Original	com.focustech.suitcase
+ttbook	ttbook	Original	com.martian.ttbook
+ttpod	ttpod	Original	com.sds.android.ttpod
+tuchong	tuchong	Original	com.ss.android.tuchong
+tudou	tudou	Original	com.tudou.android
+tuiku	tuiku	Original	com.tuicool.activity
+tujiedianying	tujiedianying	Original	com.wzm.moviepic
 tumblr	tumblr	Original	
-turbo_vpn	turbo vpn	Original	
-tv_plus	tv plus	Original	
-twilight	twilight	Original	
+turbo_vpn	turbo vpn	Original	free.vpn.unblock.proxy.turbovpn
+tv_plus	tv plus	Original	com.dianshijia.tvlive com.elinkway.tvlive2
+twilight	twilight	Original	com.urbandroid.lux
 twitch	twitch	Original	
-twitter	twitter	Original	
-twrp_official	twrp official	Original	
-txvpn	txvpn	Original	
-uber	uber	Original	
-uber_partner	uber partner	Original	
-ubisoft_club	ubisoft club	Original	
-uc_browser	uc browser	Original	
-uc_news	uc news	Original	
-udacity	udacity	Original	
+twitter	twitter	Original	com.htc.htctwitter
+twrp_official	twrp official	Original	me.twrp.twrpapp
+txvpn	txvpn	Original	xsky.txvpn
+uber	uber	Original	com.didi.echo
+uber_partner	uber partner	Original	com.ubercab.driver
+ubisoft_club	ubisoft club	Original	com.ubisoft.uplay
+uc_browser	uc browser	Original	com.UCMobile.internet.org com.UCMobile.intl com.android.browser
+uc_news	uc news	Original	com.uc.infoflow
+udacity	udacity	Original	com.udacity.android com.udacity.android.inter
 unicom	unicom	Original	
-unicon	unicon	Original	
+unicon	unicon	Original	sg.ruqqq.Unicon
 unionpay_wallet	unionpay wallet	Original	
 uniqlo	uniqlo	Original	
 uniqlo_calendar	uniqlo calendar	Original	
 uniqlo_recipe	uniqlo recipe	Original	
-uniqlo_wakeup	uniqlo wakeup	Original	
+uniqlo_wakeup	uniqlo wakeup	Original	com.uniqlo.wakeup
 uniqlock	uniqlock	Original	
 uniqlooks	uniqlooks	Original	
-universal_copy	universal copy	Original	
-uusafe	uusafe	Original	
-v2ex	v2ex	Original	
-versus	versus	Original	
-via_browser	via browser	Original	
-vine	vine	Original	
+universal_copy	universal copy	Original	com.camel.corp.universalcopy
+uusafe	uusafe	Original	com.uusafe.appmaster
+v2ex	v2ex	Original	com.czbix.v2ex com.yaoyumeng.v2ex
+versus	versus	Original	com.versus
+via_browser	via browser	Original	mark.via mark.via.gp
+vine	vine	Original	co.vine.android
 vine_alt	vine alt	Original	
-viper_fx	viper fx	Original	
-vipshop	vipshop	Original	
-vlc	vlc	Original	
-vocabulary	vocabulary	Original	
+viper_fx	viper fx	Original	com.audlabs.viperfx
+vipshop	vipshop	Original	com.achievo.vipshop
+vlc	vlc	Original	org.videolan.vlc
+vocabulary	vocabulary	Original	com.vocabulary.app
 vsco	vsco	Original	
-vst	vst	Original	
-vue	vue	Original	
-wacai	wacai	Original	
-wandoujia	wandoujia	Original	
-wandoujia_eyepetizer	wandoujia eyepetizer	Original	
-wandoujia_qingzhuomian	wandoujia qingzhuomian	Original	
-wandoujia_tongzhiqingli	wandoujia tongzhiqingli	Original	
-wandoujia_wechat_helper	wandoujia wechat helper	Original	
-wandoujia_yilan	wandoujia yilan	Original	
-wandoujia_youxiribao	wandoujia youxiribao	Original	
-wannengyingshi	wannengyingshi	Original	
-weather_m8	weather m8	Original	
-weather_timeline	weather timeline	Original	
-wechat_trace	wechat trace	Original	
-wechatui	wechatui	Original	
-weche	weche	Original	
-weibo	weibo	Original	
-weico	weico	Original	
-weishop	weishop	Original	
-welike	welike	Original	
-weloop	weloop	Original	
-welove	welove	Original	
+vst	vst	Original	com.vst.itv52.v1 net.myvst.v2
+vue	vue	Original	video.vue.android
+wacai	wacai	Original	com.wacai365
+wandoujia	wandoujia	Original	com.wandoujia.phoenix2
+wandoujia_eyepetizer	wandoujia eyepetizer	Original	com.wandoujia.eyepetizer
+wandoujia_qingzhuomian	wandoujia qingzhuomian	Original	com.wandoujia.launcher_lite
+wandoujia_tongzhiqingli	wandoujia tongzhiqingli	Original	com.wandoujia.notification
+wandoujia_wechat_helper	wandoujia wechat helper	Original	com.wandoujia.ymir
+wandoujia_yilan	wandoujia yilan	Original	com.wandoujia
+wandoujia_youxiribao	wandoujia youxiribao	Original	com.wandoujia.sonic
+wannengyingshi	wannengyingshi	Original	com.omnivideo.video
+weather_m8	weather m8	Original	pro.burgerz.miweather8
+weather_timeline	weather timeline	Original	com.samruston.weather
+wechat_trace	wechat trace	Original	com.pleasure.trace_wechat
+wechatui	wechatui	Original	ce.hesh.wechatUI
+weche	weche	Original	cn.buding.martin
+weibo	weibo	Original	com.sina.weibolite com.weico.international
+weico	weico	Original	com.eico.weico
+weishop	weishop	Original	com.koudai.weishop
+welike	welike	Original	com.sxy.ui
+weloop	weloop	Original	com.yf.smart.weloopx.dist
+welove	welove	Original	com.welove520.welove
 whatsapp_messenger	whatsapp messenger	Original	
-wifi_key	wifi key	Original	
-wifi_luyouguanjia	wifi luyouguanjia	Original	
-wififenxiangxia	wififenxiangxia	Original	
-wiki_for_minecraft	wiki for minecraft	Original	
+wifi_key	wifi key	Original	com.halo.wifikey.wifilocating com.lfqy.wifilocating
+wifi_luyouguanjia	wifi luyouguanjia	Original	com.bhu.wifioverlook
+wififenxiangxia	wififenxiangxia	Original	com.wifishare.csl
+wiki_for_minecraft	wiki for minecraft	Original	com.gamepedia.minecraftwiki
 wikipedia	wikipedia	Original	
-wikipedia_beta	wikipedia beta	Original	
-wiz_note	wiz note	Original	
-wolfram_alpha	wolfram alpha	Original	
+wikipedia_beta	wikipedia beta	Original	org.wikipedia.beta
+wiz_note	wiz note	Original	cn.wiz.note
+wolfram_alpha	wolfram alpha	Original	com.wolfram.android.alpha
 wordpress	wordpress	Original	
-wps	wps	Original	
-wps_note	wps note	Original	
-wuba	wuba	Original	
-wuba_zhuanzhuan	wuba zhuanzhuan	Original	
-wunderlist	wunderlist	Original	
-xcurrency	xcurrency	Original	
-xda_labs	xda labs	Original	
-xda_labs_forum	xda labs forum	Original	
-xfplay	xfplay	Original	
-xiachufang	xiachufang	Original	
-xiami	xiami	Original	
+wps	wps	Original	cn.wps.moffice cn.wps.moffice_eng cn.wps.moffice_i18n cn.wps.moffice_yota jp.kingsoft.officekdrive
+wps_note	wps note	Original	cn.wps.note
+wuba	wuba	Original	com.wuba
+wuba_zhuanzhuan	wuba zhuanzhuan	Original	com.wuba.zhuanzhuan
+wunderlist	wunderlist	Original	com.wunderkinder.wunderlistandroid com.wunderkinder.wunderlistandroidedu
+xcurrency	xcurrency	Original	com.tratao.xcurrency
+xda_labs	xda labs	Original	com.xda.labs
+xda_labs_forum	xda labs forum	Original	com.xda.labs
+xfplay	xfplay	Original	com.xfplay.play
+xiachufang	xiachufang	Original	com.xiachufang
+xiami	xiami	Original	fm.xiami.main
 xiami_alt	xiami alt	Original	
-xiaoenai	xiaoenai	Original	
+xiaoenai	xiaoenai	Original	com.xiaoenai.app
 xiaohongshu	xiaohongshu	Original	
-xiaoji_emulator	xiaoji emulator	Original	
-xiaokaxiu	xiaokaxiu	Original	
-xiaomi_account	xiaomi account	Original	
+xiaoji_emulator	xiaoji emulator	Original	com.xiaoji.emulator
+xiaokaxiu	xiaokaxiu	Original	com.yixia.xiaokaxiu
+xiaomi_account	xiaomi account	Original	com.xiaomi.account
 xiaomi_account_alt	xiaomi account alt	Original	
-xiaomi_app_market	xiaomi app market	Original	
+xiaomi_app_market	xiaomi app market	Original	com.miui.supermarket com.xiaomi.market
 xiaomi_app_market_alt	xiaomi app market alt	Original	
 xiaomi_audio_recorder	xiaomi audio recorder	Original	
 xiaomi_audio_recorder_alt	xiaomi audio recorder alt	Original	
-xiaomi_backup	xiaomi backup	Original	
-xiaomi_barcode_scanner	xiaomi barcode scanner	Original	
+xiaomi_backup	xiaomi backup	Original	com.miui.backup
+xiaomi_barcode_scanner	xiaomi barcode scanner	Original	com.miui.barcodescanner com.xiaomi.scanner
 xiaomi_barcode_scanner_alt	xiaomi barcode scanner alt	Original	
 xiaomi_barcode_scanner_alt_2	xiaomi barcode scanner alt 2	Original	
 xiaomi_browser	xiaomi browser	Original	
-xiaomi_calendar	xiaomi calendar	Original	
-xiaomi_calendar_1	xiaomi calendar 1	Original	
-xiaomi_calendar_10	xiaomi calendar 10	Original	
-xiaomi_calendar_11	xiaomi calendar 11	Original	
-xiaomi_calendar_12	xiaomi calendar 12	Original	
-xiaomi_calendar_13	xiaomi calendar 13	Original	
-xiaomi_calendar_14	xiaomi calendar 14	Original	
-xiaomi_calendar_15	xiaomi calendar 15	Original	
-xiaomi_calendar_16	xiaomi calendar 16	Original	
-xiaomi_calendar_17	xiaomi calendar 17	Original	
-xiaomi_calendar_18	xiaomi calendar 18	Original	
-xiaomi_calendar_19	xiaomi calendar 19	Original	
-xiaomi_calendar_2	xiaomi calendar 2	Original	
-xiaomi_calendar_20	xiaomi calendar 20	Original	
-xiaomi_calendar_21	xiaomi calendar 21	Original	
-xiaomi_calendar_22	xiaomi calendar 22	Original	
-xiaomi_calendar_23	xiaomi calendar 23	Original	
-xiaomi_calendar_24	xiaomi calendar 24	Original	
-xiaomi_calendar_25	xiaomi calendar 25	Original	
-xiaomi_calendar_26	xiaomi calendar 26	Original	
-xiaomi_calendar_27	xiaomi calendar 27	Original	
-xiaomi_calendar_28	xiaomi calendar 28	Original	
-xiaomi_calendar_29	xiaomi calendar 29	Original	
-xiaomi_calendar_3	xiaomi calendar 3	Original	
-xiaomi_calendar_30	xiaomi calendar 30	Original	
-xiaomi_calendar_31	xiaomi calendar 31	Original	
-xiaomi_calendar_4	xiaomi calendar 4	Original	
-xiaomi_calendar_5	xiaomi calendar 5	Original	
-xiaomi_calendar_6	xiaomi calendar 6	Original	
-xiaomi_calendar_7	xiaomi calendar 7	Original	
-xiaomi_calendar_8	xiaomi calendar 8	Original	
-xiaomi_calendar_9	xiaomi calendar 9	Original	
+xiaomi_calendar	xiaomi calendar	Original	com.android.calendar
+xiaomi_calendar_1	xiaomi calendar 1	Original	com.xiaomi.calendar
+xiaomi_calendar_10	xiaomi calendar 10	Original	com.xiaomi.calendar
+xiaomi_calendar_11	xiaomi calendar 11	Original	com.xiaomi.calendar
+xiaomi_calendar_12	xiaomi calendar 12	Original	com.xiaomi.calendar
+xiaomi_calendar_13	xiaomi calendar 13	Original	com.xiaomi.calendar
+xiaomi_calendar_14	xiaomi calendar 14	Original	com.xiaomi.calendar
+xiaomi_calendar_15	xiaomi calendar 15	Original	com.xiaomi.calendar
+xiaomi_calendar_16	xiaomi calendar 16	Original	com.xiaomi.calendar
+xiaomi_calendar_17	xiaomi calendar 17	Original	com.xiaomi.calendar
+xiaomi_calendar_18	xiaomi calendar 18	Original	com.xiaomi.calendar
+xiaomi_calendar_19	xiaomi calendar 19	Original	com.xiaomi.calendar
+xiaomi_calendar_2	xiaomi calendar 2	Original	com.xiaomi.calendar
+xiaomi_calendar_20	xiaomi calendar 20	Original	com.xiaomi.calendar
+xiaomi_calendar_21	xiaomi calendar 21	Original	com.xiaomi.calendar
+xiaomi_calendar_22	xiaomi calendar 22	Original	com.xiaomi.calendar
+xiaomi_calendar_23	xiaomi calendar 23	Original	com.xiaomi.calendar
+xiaomi_calendar_24	xiaomi calendar 24	Original	com.xiaomi.calendar
+xiaomi_calendar_25	xiaomi calendar 25	Original	com.xiaomi.calendar
+xiaomi_calendar_26	xiaomi calendar 26	Original	com.xiaomi.calendar
+xiaomi_calendar_27	xiaomi calendar 27	Original	com.xiaomi.calendar
+xiaomi_calendar_28	xiaomi calendar 28	Original	com.xiaomi.calendar
+xiaomi_calendar_29	xiaomi calendar 29	Original	com.xiaomi.calendar
+xiaomi_calendar_3	xiaomi calendar 3	Original	com.xiaomi.calendar
+xiaomi_calendar_30	xiaomi calendar 30	Original	com.xiaomi.calendar
+xiaomi_calendar_31	xiaomi calendar 31	Original	com.xiaomi.calendar
+xiaomi_calendar_4	xiaomi calendar 4	Original	com.xiaomi.calendar
+xiaomi_calendar_5	xiaomi calendar 5	Original	com.xiaomi.calendar
+xiaomi_calendar_6	xiaomi calendar 6	Original	com.xiaomi.calendar
+xiaomi_calendar_7	xiaomi calendar 7	Original	com.xiaomi.calendar
+xiaomi_calendar_8	xiaomi calendar 8	Original	com.xiaomi.calendar
+xiaomi_calendar_9	xiaomi calendar 9	Original	com.xiaomi.calendar
 xiaomi_camera	xiaomi camera	Original	
 xiaomi_clock	xiaomi clock	Original	
-xiaomi_community	xiaomi community	Original	
-xiaomi_compass	xiaomi compass	Original	
+xiaomi_community	xiaomi community	Original	com.miui.enbbs com.miui.miuibbs com.xiaomi.bbs
+xiaomi_compass	xiaomi compass	Original	com.miui.compass
 xiaomi_compass_alt	xiaomi compass alt	Original	
 xiaomi_contacts	xiaomi contacts	Original	
-xiaomi_dialer	xiaomi dialer	Original	
+xiaomi_dialer	xiaomi dialer	Original	com.android.contacts.activities.TwelveKeyDialer com.android.providers.contacts.CallLogProvider
 xiaomi_dialer_alt	xiaomi dialer alt	Original	
-xiaomi_download	xiaomi download	Original	
-xiaomi_file_explorer	xiaomi file explorer	Original	
+xiaomi_download	xiaomi download	Original	com.android.providers.downloads com.android.providers.downloads.ui
+xiaomi_file_explorer	xiaomi file explorer	Original	com.android.fileexplorer
 xiaomi_file_explorer_alt	xiaomi file explorer alt	Original	
-xiaomi_finance	xiaomi finance	Original	
-xiaomi_fit	xiaomi fit	Original	
-xiaomi_fm	xiaomi fm	Original	
-xiaomi_gallery	xiaomi gallery	Original	
+xiaomi_finance	xiaomi finance	Original	com.xiaomi.jr
+xiaomi_fit	xiaomi fit	Original	com.coderstory.miui_toolkit com.xiaomi.hm.health
+xiaomi_fm	xiaomi fm	Original	com.miui.fm
+xiaomi_gallery	xiaomi gallery	Original	com.miui.gallery
 xiaomi_gallery_alt	xiaomi gallery alt	Original	
 xiaomi_game_alt	xiaomi game alt	Original	
-xiaomi_gamecenter	xiaomi gamecenter	Original	
-xiaomi_live	xiaomi live	Original	
+xiaomi_gamecenter	xiaomi gamecenter	Original	com.xiaomi.gamecenter
+xiaomi_live	xiaomi live	Original	com.wali.live
 xiaomi_mail	xiaomi mail	Original	
 xiaomi_map	xiaomi map	Original	
-xiaomi_mi_talk	xiaomi mi talk	Original	
+xiaomi_mi_talk	xiaomi mi talk	Original	com.xiaomi.channel
 xiaomi_miui	xiaomi miui	Original	
 xiaomi_miui_calculator	xiaomi miui calculator	Original	
-xiaomi_mobile	xiaomi mobile	Original	
+xiaomi_mobile	xiaomi mobile	Original	com.xiaomi.mimobile
 xiaomi_music	xiaomi music	Original	
 xiaomi_music_alt	xiaomi music alt	Original	
 xiaomi_notepaper	xiaomi notepaper	Original	
-xiaomi_o2o	xiaomi o2o	Original	
-xiaomi_roaming	xiaomi roaming	Original	
-xiaomi_security_center	xiaomi security center	Original	
-xiaomi_settings	xiaomi settings	Original	
-xiaomi_shop	xiaomi shop	Original	
+xiaomi_o2o	xiaomi o2o	Original	com.xiaomi.o2o
+xiaomi_roaming	xiaomi roaming	Original	com.miui.virtualsim
+xiaomi_security_center	xiaomi security center	Original	com.android.settings com.miui.securitycenter
+xiaomi_settings	xiaomi settings	Original	com.android.settings
+xiaomi_shop	xiaomi shop	Original	com.xiaomi.shop
 xiaomi_smarthome	xiaomi smarthome	Original	
 xiaomi_smarthome_alt	xiaomi smarthome alt	Original	
 xiaomi_sms_message	xiaomi sms message	Original	
 xiaomi_sms_message_alt	xiaomi sms message alt	Original	
-xiaomi_support	xiaomi support	Original	
-xiaomi_theme	xiaomi theme	Original	
-xiaomi_updater	xiaomi updater	Original	
+xiaomi_support	xiaomi support	Original	com.mi.misupport
+xiaomi_theme	xiaomi theme	Original	com.android.thememanager
+xiaomi_updater	xiaomi updater	Original	com.android.updater
 xiaomi_updater_alt	xiaomi updater alt	Original	
-xiaomi_usb	xiaomi usb	Original	
-xiaomi_user_feedback	xiaomi user feedback	Original	
-xiaomi_video	xiaomi video	Original	
-xiaomi_video_call	xiaomi video call	Original	
-xiaomi_voice_assistant	xiaomi voice assistant	Original	
-xiaomi_wallet	xiaomi wallet	Original	
-xiaomi_weather	xiaomi weather	Original	
+xiaomi_usb	xiaomi usb	Original	com.android.system.usb_notifications_button
+xiaomi_user_feedback	xiaomi user feedback	Original	com.miui.bugreport
+xiaomi_video	xiaomi video	Original	com.miui.video
+xiaomi_video_call	xiaomi video call	Original	com.mi.vtalk
+xiaomi_voice_assistant	xiaomi voice assistant	Original	com.miui.voiceassist
+xiaomi_wallet	xiaomi wallet	Original	com.mipay.wallet
+xiaomi_weather	xiaomi weather	Original	com.miui.weather2
 xiaomi_weather_alt	xiaomi weather alt	Original	
-xiaomi_yidian_news	xiaomi yidian news	Original	
-xiaowo_weather	xiaowo weather	Original	
-ximalayating	ximalayating	Original	
-xingse	xingse	Original	
-xingzhe	xingzhe	Original	
-xinpinget	xinpinget	Original	
-xinternalsd	xinternalsd	Original	
-xmvideoplayer	xmvideoplayer	Original	
-xposed	xposed	Original	
-xqs_background	xqs background	Original	
+xiaomi_yidian_news	xiaomi yidian news	Original	com.yidian.xiaomi
+xiaowo_weather	xiaowo weather	Original	com.iwoll.weather
+ximalayating	ximalayating	Original	com.ximalaya.ting.android
+xingse	xingse	Original	cn.danatech.xingseapp
+xingzhe	xingzhe	Original	im.xingzhe
+xinpinget	xinpinget	Original	com.xinpinget.xbox
+xinternalsd	xinternalsd	Original	com.pyler.xinternalsd
+xmvideoplayer	xmvideoplayer	Original	cn.xm.xmvideoplayer
+xposed	xposed	Original	de.robv.android.xposed.installer
+xqs_background	xqs background	Original	com.meloncookie.xqsbackground
 xqs_background_alt	xqs background alt	Original	
-xuebajun	xuebajun	Original	
-xueqiu	xueqiu	Original	
-xunfei_keyboard	xunfei keyboard	Original	
+xuebajun	xuebajun	Original	com.wenba.bangbang
+xueqiu	xueqiu	Original	com.xueqiu.android
+xunfei_keyboard	xunfei keyboard	Original	com.iflytek.inputmethod com.iflytek.inputmethod.google com.iflytek.inputmethod.oem
 xunlei	xunlei	Original	
-xunlei_kuainiao	xunlei kuainiao	Original	
-xykey	xykey	Original	
-xyz_hanks_note	xyz hanks note	Original	
-yangqi	yangqi	Original	
-yaokongjingling	yaokongjingling	Original	
-yi_live	yi live	Original	
-yidaoyongche	yidaoyongche	Original	
-yidianzixun	yidianzixun	Original	
-yidong_gps	yidong gps	Original	
-yihaodian	yihaodian	Original	
-yilan_matrix	yilan matrix	Original	
-yingtu	yingtu	Original	
-yinyuetai	yinyuetai	Original	
-yixi	yixi	Original	
-yiyan	yiyan	Original	
-yoho_buy	yoho buy	Original	
+xunlei_kuainiao	xunlei kuainiao	Original	com.xunlei.vip.swjsq
+xykey	xykey	Original	com.naxy.xykey
+xyz_hanks_note	xyz hanks note	Original	xyz.hanks.note
+yangqi	yangqi	Original	com.yongtai.o2bra
+yaokongjingling	yaokongjingling	Original	com.tiqiaa.icontrol com.tiqiaa.remote
+yi_live	yi live	Original	tv.xiaoka.live
+yidaoyongche	yidaoyongche	Original	com.yongche.android
+yidianzixun	yidianzixun	Original	com.hipu.yidian
+yidong_gps	yidong gps	Original	com.edooon.gps
+yihaodian	yihaodian	Original	com.thestore.main
+yilan_matrix	yilan matrix	Original	com.hl.matrix
+yingtu	yingtu	Original	com.ingtube.yingtu
+yinyuetai	yinyuetai	Original	com.yinyuetai.ui
+yixi	yixi	Original	com.taguxdesign.yixi
+yiyan	yiyan	Original	com.hitokoto
+yoho_buy	yoho buy	Original	com.yoho
 youku	youku	Original	
-youyaoqimanhua	youyaoqimanhua	Original	
-yuantiku_gaokao	yuantiku gaokao	Original	
-yuantiku_gongkao	yuantiku gongkao	Original	
-yuantiku_kaoyan	yuantiku kaoyan	Original	
-yuantiku_sikao	yuantiku sikao	Original	
-yuantiku_souti	yuantiku souti	Original	
-yuedong_sport	yuedong sport	Original	
-yuelaiyuehao	yuelaiyuehao	Original	
-yunduo_nighttools	yunduo nighttools	Original	
-yy	yy	Original	
-yyets_movie	yyets movie	Original	
-zaker	zaker	Original	
-zank	zank	Original	
-zarchiver	zarchiver	Original	
-zcamera	zcamera	Original	
-zealer	zealer	Original	
-zedge	zedge	Original	
-zero	zero	Original	
-zhangshangshenghuo	zhangshangshenghuo	Original	
-zhangyu_keyboard	zhangyu keyboard	Original	
-zhanqi_tv	zhanqi tv	Original	
-zhengdian_naozhong	zhengdian naozhong	Original	
-zhengdian_rili	zhengdian rili	Original	
-zhiboba	zhiboba	Original	
+youyaoqimanhua	youyaoqimanhua	Original	com.u17.comic.phone
+yuantiku_gaokao	yuantiku gaokao	Original	com.fenbi.android.gaozhong
+yuantiku_gongkao	yuantiku gongkao	Original	com.fenbi.android.servant
+yuantiku_kaoyan	yuantiku kaoyan	Original	com.fenbi.android.kyzz
+yuantiku_sikao	yuantiku sikao	Original	com.fenbi.android.sikao
+yuantiku_souti	yuantiku souti	Original	com.fenbi.android.solar
+yuedong_sport	yuedong sport	Original	com.yuedong.sport
+yuelaiyuehao	yuelaiyuehao	Original	com.huofar.ylyh
+yunduo_nighttools	yunduo nighttools	Original	com.yunduo.nighttools
+yy	yy	Original	com.duowan.mobile
+yyets_movie	yyets movie	Original	com.yyets.zimuzu
+zaker	zaker	Original	com.myzaker.ZAKER_Phone
+zank	zank	Original	com.feizan.android.snowball
+zarchiver	zarchiver	Original	ru.zdevs.zarchiver ru.zdevs.zarchiver.pro
+zcamera	zcamera	Original	com.jb.zcamera
+zealer	zealer	Original	com.zealer.app
+zedge	zedge	Original	net.zedge.android
+zero	zero	Original	com.fenzotech.zeroandroid
+zhangshangshenghuo	zhangshangshenghuo	Original	com.cmbchina.ccd.pluto.cmbActivity
+zhangyu_keyboard	zhangyu keyboard	Original	com.komoxo.octopusime
+zhanqi_tv	zhanqi tv	Original	com.gameabc.zhanqiAndroid
+zhengdian_naozhong	zhengdian naozhong	Original	com.zdworks.android.zdclock
+zhengdian_rili	zhengdian rili	Original	com.zdworks.android.zdcalendar
+zhiboba	zhiboba	Original	android.zhibo8
 zhihu	zhihu	Original	
-zhihu_ribao	zhihu ribao	Original	
-zhilianzhaopin	zhilianzhaopin	Original	
-zhimibeidanci	zhimibeidanci	Original	
-zhiqu_weather	zhiqu weather	Original	
-zhixing	zhixing	Original	
-zhixinghuochepiao	zhixinghuochepiao	Original	
-zhiyeyishiwantiku	zhiyeyishiwantiku	Original	
-zhiyoo	zhiyoo	Original	
-zhongguoyouzheng	zhongguoyouzheng	Original	
-zhonghuawannianli	zhonghuawannianli	Original	
-zhuanxin	zhuanxin	Original	
-zhuishushenqi	zhuishushenqi	Original	
-zhuishushenqi_beta	zhuishushenqi beta	Original	
-zine	zine	Original	
-zitiguanjia	zitiguanjia	Original	
-zol	zol	Original	
-zuimei_tianqi	zuimei tianqi	Original	
-zuimeishiguang	zuimeishiguang	Original	
-zuimeiyingyong	zuimeiyingyong	Original	
-zuimeizipai	zuimeizipai	Original	
-zuiworld	zuiworld	Original	
-zuiyou	zuiyou	Original	
-zuizuimanhua_comic_lover	zuizuimanhua comic lover	Original	
-zuzhiyunxing	zuzhiyunxing	Original	
-zzenglish	zzenglish	Original	
+zhihu_ribao	zhihu ribao	Original	com.zhihu.daily.android
+zhilianzhaopin	zhilianzhaopin	Original	com.zhaopin.social
+zhimibeidanci	zhimibeidanci	Original	cn.edu.zjicm.wordsnet_d
+zhiqu_weather	zhiqu weather	Original	com.metek.zqWeather
+zhixing	zhixing	Original	com.guokr.zhixing
+zhixinghuochepiao	zhixinghuochepiao	Original	com.yipiao
+zhiyeyishiwantiku	zhiyeyishiwantiku	Original	com.exam8.yishi
+zhiyoo	zhiyoo	Original	com.zhiyoo
+zhongguoyouzheng	zhongguoyouzheng	Original	com.rytong.bankps
+zhonghuawannianli	zhonghuawannianli	Original	cn.etouch.ecalendar cn.etouch.ecalendar2
+zhuanxin	zhuanxin	Original	com.yy.pomodoro
+zhuishushenqi	zhuishushenqi	Original	com.ushaqi.zhuishushenqi
+zhuishushenqi_beta	zhuishushenqi beta	Original	com.ushaqi.zhuishushenqitest
+zine	zine	Original	com.auramarker.zine
+zitiguanjia	zitiguanjia	Original	com.xinmei365.font
+zol	zol	Original	com.zol.android
+zuimei_tianqi	zuimei tianqi	Original	com.icoolme.android.weather
+zuimeishiguang	zuimeishiguang	Original	com.zuiapps.suite.days com.zuimeia.suite.nicecountdown
+zuimeiyingyong	zuimeiyingyong	Original	com.brixd.niceapp
+zuimeizipai	zuimeizipai	Original	us.pinguo.selfie
+zuiworld	zuiworld	Original	com.zuiapps.zuiworld
+zuiyou	zuiyou	Original	cn.xiaochuankeji.tieba
+zuizuimanhua_comic_lover	zuizuimanhua comic lover	Original	com.mandongkeji.comiclover
+zuzhiyunxing	zuzhiyunxing	Original	me.piebridge.forcestopgb
+zzenglish	zzenglish	Original	com.zzenglish.client

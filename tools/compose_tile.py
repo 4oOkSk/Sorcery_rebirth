@@ -11,6 +11,8 @@ from PIL import Image, ImageChops, ImageDraw, ImageFilter
 
 
 def compose(material, background=None):
+    if material.width != material.height:
+        raise ValueError(f'Paper face input must be square, received {material.width}×{material.height}')
     material = material.convert('RGBA').resize((304, 304), Image.Resampling.LANCZOS)
     if background is not None:
         paper = Image.new('RGBA', material.size, tuple(background) + (255,))
@@ -25,6 +27,8 @@ def compose(material, background=None):
     # A minimum paper radius trims only sharp source corners. Larger native
     # corners and disconnected paper layers retain their existing silhouette.
     alpha = ImageChops.multiply(alpha, limit.resize((304, 304), Image.Resampling.LANCZOS))
+    if alpha.getbbox() is None:
+        raise ValueError('Paper face is fully transparent after alpha thresholding')
     material.putalpha(alpha)
     result = Image.new('RGBA', (384, 384))
     for offset, blur, strength in ((5, 5, .20), (2, 1.5, .19)):

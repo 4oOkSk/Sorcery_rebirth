@@ -8,9 +8,9 @@ A continuation of [SorceryIconPack](https://github.com/sorcererxw/SorceryIconPac
 
 ## What's included
 
-- **Rebirth icons** covering publicly distributed Chinese, Japanese and global Android apps, paired with the **original Sorcery collection** (exact counts, regions and component totals are generated in [catalog/stats.json](catalog/stats.json)). Original artwork is identified in the gallery and dashboard.
+- **Rebirth icons** covering publicly distributed Chinese, Japanese and global Android apps, paired with the **original Sorcery collection**. In [catalog/stats.json](catalog/stats.json), `component_mappings` counts `<item>` entries and `calendar_mappings` counts dynamic `<calendar>` entries separately. `packages` counts Rebirth catalog packages. The full appfilter covers additional original packages.
 - A searchable, offline Android dashboard and launcher icon picker. Android 8.0 or newer; no network or root permissions.
-- A standalone [HTML gallery](docs/gallery.html), transparent PNG artwork, component mappings and a packaging script.
+- A searchable [GitHub Pages gallery](https://4ooksk.github.io/Sorcery_rebirth/docs/gallery.html), transparent PNG artwork, component mappings and a packaging script. The source archive includes `docs/gallery.html` for offline browsing.
 
 Each new illustration draws its concept and silhouette from the application's function and recognizable brand, using Sorcery's thin paper layers, edge highlights and directional shadows. Designs are reviewed together for repeated constructions and at 48 px on light and dark backgrounds. Public app-store listings and upstream artwork supply identity references; original Sorcery artwork supplies the style. Individual sources and artwork hashes are recorded in [catalog/icons.json](catalog/icons.json) and [third-party notices](THIRD_PARTY_NOTICES.md).
 
@@ -26,29 +26,30 @@ Mappings are sourced from public application metadata and include multiple launc
 
 ## Build
 
-Requirements: Python 3 with Pillow, JDK 17 or newer, `rsvg-convert` from librsvg, Android SDK Platform 35, and Build Tools 37.0.0. On Debian, install the image tools with `apt install librsvg2-bin python3-pil`. Builds use the official SDK tools directly and do not require Gradle or download dependencies.
+Requirements include Python 3 with Pillow, JDK 17 or newer, `rsvg-convert` from librsvg, Android SDK Platform 35, and Build Tools 37.0.0. On Debian, install the image tools with `apt install librsvg2-bin python3-pil`. Builds use the official SDK tools directly and can run offline.
 
 ```sh
-python3 tools/generate.py
-python3 tools/validate.py
-python3 tools/build.py --sdk "$ANDROID_HOME" --jobs 4
+export ANDROID_SDK_ROOT=/path/to/android-sdk
+python3 -B tools/generate.py --check
+python3 -B tools/validate.py
+python3 -B tools/build.py --jobs 4
 ```
 
-The APK and checksum are written to `dist/`. The default build uses a locally generated development key in ignored `.local/`. For a release, provide your keystore and set `SORCERY_STORE_PASSWORD` in the environment:
+The build reads the SDK from `ANDROID_HOME`, then `ANDROID_SDK_ROOT`, or an explicit `--sdk /path/to/android-sdk` override. It checks that the generated files are current before packaging. The default build uses a locally generated development key in `.local/` and writes `dist/Sorcery_rebirth-{version}-debug.apk`. A release build writes `dist/Sorcery_rebirth-{version}.apk` and reads `SORCERY_STORE_PASSWORD` from the environment. Both record the verified APK checksum in `dist/SHA256SUMS`.
 
 ```sh
-python3 tools/build.py --sdk "$ANDROID_HOME" --keystore /path/to/release.p12 --alias sorcery
+python3 -B tools/build.py --keystore /path/to/release.p12 --alias sorcery
 ```
 
 ## Contribute artwork
 
-Edit the transparent PNG in `artwork/icons/` and its entry in `catalog/icons.json`, then regenerate metadata with `python3 tools/generate.py`. Each entry needs a label, packages, actual launcher components, region, artwork format and source/license information. Update `generation.source_sha256` to match the edited PNG. Keep logos readable at 48 px. Symbol SVGs in `artwork/glyphs/` are retained artwork references. Follow the sizing, style and generation prompt in [Artwork direction](docs/art-direction.md).
+Edit the transparent PNG in `artwork/icons/` and its entry in `catalog/icons.json`, then regenerate metadata with `python3 -B tools/generate.py`. Each entry needs a label, packages, actual launcher components, region, artwork format and source/license information. Update `generation.source_sha256` to match the edited PNG. Keep logos readable at 48 px. Symbol SVGs in `artwork/glyphs/` are retained artwork references. Follow the sizing, style and generation prompt in [Artwork direction](docs/art-direction.md).
 
-Use `docs/gallery.html` to review the full collection. Open it from a downloaded source archive or serve the repository with `python3 -m http.server`. Run `tools/validate.py` before building; it checks image format, transparency, source hashes, duplicate components and missing drawable references.
+Open `docs/gallery.html` from an extracted source archive to review the collection offline, or serve the repository with `python3 -B -m http.server`. Run `python3 -B tools/preview.py` to regenerate `docs/preview.png`, the contact sheet shown above. `python3 -B tools/validate.py` checks artwork integrity, launcher mappings and generated metadata.
 
 ## License
 
-Original Sorcery material and new project code are distributed under **GPL-2.0**. Simple Icons references retain CC0; the F-Droid adaptation retains CC-BY-SA-3.0. Public application marks remain subject to their owners' rights, as recorded in the catalog. See [LICENSE](LICENSE) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). Original Sorcery artwork is credited to sorcererxw and contributors; maintenance and art direction are by 4oOkSk.
+New project code is licensed under **GPL-2.0-only**. Original Sorcery material follows its upstream **GPL-2.0** terms, with the upstream license text preserved. Simple Icons references retain CC0, the F-Droid adaptation retains CC-BY-SA-3.0, and public application marks remain subject to their owners' rights. Original Sorcery artwork is credited to sorcererxw and contributors. Maintenance and art direction are by 4oOkSk. See [LICENSE](LICENSE) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
 ## 中文
 

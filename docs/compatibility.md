@@ -1,6 +1,6 @@
 # Launcher compatibility
 
-The application exposes standard ADW/Nova/Apex icon pack discovery, resource XML and assets copies of appfilter/drawable metadata, and the ADW icon-picker activity. The pack applies dedicated art to mapped launcher components. Launchers control their own cache, fallback rendering and theme selection.
+The application exposes standard ADW/Nova/Apex icon pack discovery, resource XML and assets copies of appfilter/drawable metadata, and ADW/Nova/Lawnchair icon-picker intents. The pack applies dedicated art to mapped launcher components. Dynamic calendar icons require a launcher that supports `<calendar>` entries. Launchers control their own cache, fallback rendering and theme selection.
 
 The dashboard provides offline browsing and search. Its **Apply** button explains where to select the pack; it does not change the current launcher or Global Icon Pack configuration automatically.
 
@@ -8,7 +8,7 @@ The dashboard provides offline browsing and search. Its **Apply** button explain
 
 Global Icon Pack uses the first mapping for a package as its default icon. The pack gives Google Search the default for `com.google.android.googlequicksearchbox` and maps Gemini, Lens, Weather and Assistant by their exact activities. Dynamic calendars are listed first so Google Calendar also uses its daily icon for package-level lookups.
 
-Select Sorcery_rebirth as the icon pack. For fallback icons, the pack provides a shadowed paper background (`iconback`), an inverse alpha mask (`iconmask`), a subtle paper sheen overlay (`iconupon`) and scale `0.70`. Launchers that support `<calendar>` entries also receive dynamic daily icons for mapped calendars such as Google Calendar (`com.google.android.calendar`). Square dedicated artwork has a paper face of approximately 79% of the canvas width. Global Icon Pack can override pack-supplied fallback options. The sizing of other silhouettes is covered in [Artwork direction](art-direction.md#source-and-launcher-sizes).
+Select Sorcery_rebirth as the icon pack. For fallback icons, the pack provides a shadowed paper background (`iconback`), an inverse alpha mask (`iconmask`), a subtle paper sheen overlay (`iconupon`) and scale `0.70`. Xiaomi Calendar uses the 31 original Xiaomi day icons for `com.xiaomi.calendar/com.android.calendar.homepage.AllInOneActivity`. The AOSP activity under `com.android.calendar` retains the Google Calendar artwork. Square dedicated artwork has a paper face of approximately 79% of the canvas width. Global Icon Pack can override pack-supplied fallback options. The sizing of other silhouettes is covered in [Artwork direction](art-direction.md#source-and-launcher-sizes).
 
 When using its custom shape override, the following 100 × 100 path aligns the fallback outline with the paper face of dedicated Sorcery icons:
 

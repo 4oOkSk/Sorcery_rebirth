@@ -4,6 +4,9 @@ import argparse
 from pathlib import Path
 from PIL import Image, ImageChops, ImageFilter
 
+GRID = 384
+CELL = GRID // 3
+
 
 def _box_distance(a, b):
     dx = max(0, a[0] - b[2], b[0] - a[2])
@@ -11,10 +14,8 @@ def _box_distance(a, b):
     return (dx * dx + dy * dy) ** .5
 
 
-def extract(sheet, index, size=384):
-    row, column = divmod(index, 3)
-    sheet = sheet.convert('RGBA')
-    grid = 384
+def find_components(sheet):
+    grid = GRID
     mask = sheet.getchannel('A').resize((grid, grid), Image.Resampling.BILINEAR).point(lambda x: 255 if x >= 80 else 0)
     pixels = bytearray(mask.tobytes())
     components = []
@@ -62,11 +63,33 @@ def extract(sheet, index, size=384):
             })
     mains = {}
     for comp in components:
-        key = (min(2, max(0, int(comp['cy'] / 128))), min(2, max(0, int(comp['cx'] / 128))))
+        key = (int(comp['cy'] // CELL), int(comp['cx'] // CELL))
         if key not in mains or comp['len'] > mains[key]['len']:
             mains[key] = comp
+    return components, mains
+
+
+def extract_cell(sheet, index, size, components, mains):
+    if not 0 <= index < 9 or size < 1:
+        raise ValueError('Expected a cell index from 0 to 8 and a positive output size')
+    row, column = divmod(index, 3)
+    grid = GRID
+    for owner, comp in mains.items():
+        left, top, right, bottom = comp['box']
+        # Allow two analysis pixels for interpolation at a cell edge.
+        if owner == (row, column):
+            if (left < column * CELL - 2 or right > (column + 1) * CELL + 2
+                    or top < row * CELL - 2 or bottom > (row + 1) * CELL + 2):
+                raise ValueError(f'Cell {index + 1}: main connected artwork crosses a grid boundary')
+        elif (left < (column + 1) * CELL - 2 and right > column * CELL + 2
+              and top < (row + 1) * CELL - 2 and bottom > row * CELL + 2):
+            if any(column * CELL + 2 <= pos % grid < (column + 1) * CELL - 2
+                   and row * CELL + 2 <= pos // grid < (row + 1) * CELL - 2 for pos in comp['pixels']):
+                raise ValueError(f'Cell {index + 1}: main connected artwork overlaps from neighboring cell '
+                                 f'{3 * owner[0] + owner[1] + 1}')
     main = mains.get((row, column))
-    assert main, 'Empty cell'
+    if main is None:
+        raise ValueError(f'Cell {index + 1}: empty cell')
     selected = [main]
     for comp in components:
         if comp is main or comp['len'] < max(6, main['len'] * .006):
@@ -92,9 +115,11 @@ def extract(sheet, index, size=384):
     image.putalpha(ImageChops.multiply(image.getchannel('A'), sub_mask))
     solid = image.getchannel('A').point(lambda x: 255 if x >= 230 else 0)
     bounds = solid.getbbox()
-    assert bounds, 'No opaque artwork'
+    if bounds is None:
+        raise ValueError(f'Cell {index + 1}: no artwork with alpha ≥ 230')
     width, height = bounds[2] - bounds[0], bounds[3] - bounds[1]
-    assert min(width, height) > sheet.width / 3 * .2, 'Artwork too small'
+    if width <= sheet.width / 3 * .2 or height <= sheet.height / 3 * .2:
+        raise ValueError(f'Cell {index + 1}: artwork is too small ({width}×{height} solid pixels)')
     filled = sum(solid.histogram()[1:]) / (width * height)
     solid_area = sum(solid.histogram()[1:])
     target_side = (152.0 if filled > .88 else 155.0) * size / 192
@@ -104,21 +129,36 @@ def extract(sheet, index, size=384):
     padded = (max(0, bounds[0] - padding), max(0, bounds[1] - padding),
               min(image.width, bounds[2] + padding), min(image.height, bounds[3] + padding))
     image = image.crop(padded)
-    image = image.resize((round(image.width * scale), round(image.height * scale)), Image.Resampling.LANCZOS)
+    image = image.resize((max(1, round(image.width * scale)), max(1, round(image.height * scale))),
+                         Image.Resampling.LANCZOS)
     output = Image.new('RGBA', (size, size))
     output.alpha_composite(image, ((size - image.width) // 2, (size - image.height) // 2))
     return output
 
 
-if __name__ == '__main__':
+def extract(sheet, index, size=384):
+    sheet = sheet.convert('RGBA')
+    return extract_cell(sheet, index, size, *find_components(sheet))
+
+
+def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('sheet', type=Path)
     parser.add_argument('output', type=Path)
     parser.add_argument('ids', nargs='+', help='Resource names in row-major order (up to nine)')
     args = parser.parse_args()
-    assert 1 <= len(args.ids) <= 9
+    if not 1 <= len(args.ids) <= 9:
+        parser.error('Provide between one and nine resource names')
+    if any(not name.replace('_', '').isalnum() for name in args.ids) or len(set(args.ids)) != len(args.ids):
+        parser.error('Resource names must be unique and contain only letters, digits and underscores')
+    with Image.open(args.sheet) as source:
+        sheet = source.convert('RGBA')
+    components, mains = find_components(sheet)
+    outputs = [extract_cell(sheet, index, 384, components, mains) for index in range(len(args.ids))]
     args.output.mkdir(parents=True, exist_ok=True)
-    sheet = Image.open(args.sheet)
-    for index, name in enumerate(args.ids):
-        assert name.replace('_', '').isalnum()
-        extract(sheet, index).save(args.output / (name+'.png'))
+    for name, image in zip(args.ids, outputs):
+        image.save(args.output / f'{name}.png')
+
+
+if __name__ == '__main__':
+    main()

@@ -2588,7 +2588,7 @@
     "format": "png",
     "generation": {
       "model": "codex/gpt-6.2-sol",
-      "tool": "gpt_imagegen",
+      "tool": "image_generation",
       "method": "Individual Sorcery paper-craft illustration; optically normalized, shadow-matched and reviewed at 48 px on light/dark",
       "source_sha256": "ee348094b9f4414db0c5e8f5a294872b8f820553f7e18b1e627284e5389ebbee",
       "source_size": [
@@ -12203,7 +12203,7 @@
   },
   {
     "id": "rebirth_go",
-    "label": "Яндекс Go ~~ Yandex Go",
+    "label": "Яндекс Go · Yandex Go",
     "region": "Global",
     "packages": [
       "ru.yandex.taxi"
@@ -12229,7 +12229,7 @@
     "format": "png",
     "generation": {
       "model": "codex/gpt-6.2-sol",
-      "tool": "gpt_imagegen",
+      "tool": "image_generation",
       "method": "Individual Sorcery paper-craft illustration; optically normalized, shadow-matched and reviewed at 48 px on light/dark",
       "source_sha256": "6237a8f3707656210f682aa7399046119c170f68bc080b68609591d69616c57a",
       "source_size": [
@@ -17285,7 +17285,7 @@
   },
   {
     "id": "rebirth_kfc",
-    "label": "肯德基 ~~ KFC",
+    "label": "肯德基 · KFC",
     "region": "JP",
     "packages": [
       "com.aamra.kfc.bd.kfc_bd",
@@ -17653,7 +17653,7 @@
   },
   {
     "id": "rebirth_kinopoisk",
-    "label": "Кинопоиск ~~ Kinopoisk",
+    "label": "Кинопоиск · Kinopoisk",
     "region": "Global",
     "packages": [
       "ru.kinopoisk"
@@ -18939,7 +18939,7 @@
   },
   {
     "id": "rebirth_maildotru",
-    "label": "Облако Mail.Ru ~~ Cloud Mail.Ru",
+    "label": "Облако Mail.Ru · Cloud Mail.Ru",
     "region": "Global",
     "packages": [
       "ru.mail.cloud"
@@ -19577,7 +19577,7 @@
   },
   {
     "id": "rebirth_meituan",
-    "label": "美团 ~~ Meituan",
+    "label": "美团 · Meituan",
     "region": "CN",
     "packages": [
       "com.sankuai.meituan"
@@ -20391,7 +20391,7 @@
   },
   {
     "id": "rebirth_moscowmetro",
-    "label": "Метро Москвы ~~ Moscow Metro",
+    "label": "Метро Москвы · Moscow Metro",
     "region": "Global",
     "packages": [
       "ru.involta.metro",
@@ -20794,7 +20794,7 @@
   },
   {
     "id": "rebirth_naver",
-    "label": "네이버 ~~ NAVER",
+    "label": "네이버 · NAVER",
     "region": "Global",
     "packages": [
       "com.nhn.android.search"
@@ -21279,7 +21279,7 @@
   },
   {
     "id": "rebirth_niconico",
-    "label": "ニコニコ ~~ Niconico",
+    "label": "ニコニコ · Niconico",
     "region": "JP",
     "packages": [
       "jp.co.dwango.nicocas"
@@ -21455,7 +21455,7 @@
   },
   {
     "id": "rebirth_note",
-    "label": "ノート ~~ note",
+    "label": "ノート · note",
     "region": "Global",
     "packages": [
       "mu.note"
@@ -23240,7 +23240,7 @@
   },
   {
     "id": "rebirth_pixiv",
-    "label": "pixiv ~~ ピクシブ",
+    "label": "pixiv · ピクシブ",
     "region": "JP",
     "packages": [
       "jp.pxv.android"
@@ -24126,7 +24126,7 @@
   },
   {
     "id": "rebirth_rakuten",
-    "label": "楽天 ~~ Rakuten",
+    "label": "楽天 · Rakuten",
     "region": "JP",
     "packages": [
       "com.ebates",
@@ -24958,7 +24958,7 @@
   },
   {
     "id": "rebirth_samsclub",
-    "label": "山姆会员商店 ~~ Sam's Club",
+    "label": "山姆会员商店 · Sam's Club",
     "region": "CN",
     "packages": [
       "air.SamsClubMexico",
@@ -25234,7 +25234,7 @@
   },
   {
     "id": "rebirth_shopee",
-    "label": "蝦皮購物 ~~ Shopee",
+    "label": "蝦皮購物 · Shopee",
     "region": "Global",
     "packages": [
       "com.shopee.ar",
@@ -26209,7 +26209,7 @@
   },
   {
     "id": "rebirth_starbucks",
-    "label": "스타벅스 ~~ Starbucks",
+    "label": "스타벅스 · Starbucks",
     "region": "Global",
     "packages": [
       "com.starbucks.ae",
@@ -27032,7 +27032,7 @@
   },
   {
     "id": "rebirth_taobao",
-    "label": "淘宝 ~~ Taobao",
+    "label": "淘宝 · Taobao",
     "region": "CN",
     "packages": [
       "com.taobao.taobao"
@@ -27678,7 +27678,7 @@
   },
   {
     "id": "rebirth_ticktick",
-    "label": "滴答清单 ~~ TickTick",
+    "label": "滴答清单 · TickTick",
     "region": "CN",
     "packages": [
       "cn.ticktick.task",
@@ -29550,7 +29550,7 @@
   },
   {
     "id": "rebirth_vk",
-    "label": "ВКонтакте ~~ VK",
+    "label": "ВКонтакте · VK",
     "region": "Global",
     "packages": [
       "com.vkontakte.android"
@@ -30153,7 +30153,7 @@
   },
   {
     "id": "rebirth_weread",
-    "label": "微信读书 ~~ WeRead",
+    "label": "微信读书 · WeRead",
     "region": "CN",
     "packages": [
       "com.tencent.weread"
@@ -30942,7 +30942,7 @@
   },
   {
     "id": "rebirth_xiaohongshu",
-    "label": "小红书 ~~ Xiaohongshu",
+    "label": "小红书 · Xiaohongshu",
     "region": "CN",
     "packages": [
       "com.xingin.xhs"

@@ -4,7 +4,8 @@
   "rebirth_icons": 800,
   "original_icons": 1683,
   "total_icons": 2483,
-  "component_mappings": 4881,
+  "component_mappings": 4884,
+  "calendar_mappings": 14,
   "packages": 1260,
   "regions": {
     "CN": 73,

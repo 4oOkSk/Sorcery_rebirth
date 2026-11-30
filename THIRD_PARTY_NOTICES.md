@@ -1,13 +1,13 @@
 # Artwork and source notices
 
-Sorcery_rebirth is a modified icon pack maintained by **4oOkSk**. New raster artwork combines GPT illustrations with adaptations of public application marks. Catalog tooling, the Android dashboard and packaging are modified or newly written in 2026. It is an independent continuation of Sorcery, with attribution to its original authors. GPL-2.0 covers the program and original Sorcery material; individual third-party artwork retains its own rights and licenses.
+Sorcery_rebirth is a modified icon pack maintained by **4oOkSk**. Its raster artwork combines GPT illustrations, adaptations of public application marks and optical adjustments to original Sorcery icons. The catalog tools, Android dashboard and packaging code written for Sorcery_rebirth are licensed under GNU GPL version 2 only (`GPL-2.0-only`, historically `GPL-2.0`). Original Sorcery material follows the upstream terms below. Individual third-party artwork retains its own rights and licenses.
 
 ## SorceryIconPack
 
 - Project: <https://github.com/sorcererxw/SorceryIconPack>
 - Author: sorcererxw and contributors.
-- License: GNU General Public License, version 2; the original license text is retained in [LICENSE](LICENSE).
-- Files: `artwork/original/*.png` and `catalog/original-appfilter.xml`.
+- Upstream license: GNU General Public License version 2 (`GPL-2.0`). [LICENSE](LICENSE) preserves the upstream text, including its sample notice with the wording “or (at your option) any later version.” The original Sorcery material is redistributed under its upstream terms.
+- Files: `artwork/original/*.png`, `catalog/original-appfilter.xml`, and 125 optically aligned Rebirth icons identified by the `SorceryIconPack` reference in `catalog/icons.json`. Each adaptation records its original PNG path and retains the upstream license.
 - Artwork is extracted from the upstream repository's published APK. Uppercase PNG extensions are normalized to lowercase; image bytes are preserved. The upstream `contracts` drawable typo is corrected to `contacts` in generated launcher metadata.
 - The original app's Java code, advertising/billing integrations, fonts and native components are not included. The dashboard is implemented with Android platform APIs.
 
@@ -23,12 +23,14 @@ Sorcery_rebirth is a modified icon pack maintained by **4oOkSk**. New raster art
 
 ## Public application artwork
 
-Application identity references come from public Google Play, Tencent App Store and Apple App Store listings, or the application's public upstream repository. Each adapted icon records its source URL under `reference` in `catalog/icons.json`. Original marks remain the property of their respective owners; publishing this collection does not relicense those marks. Changes are paper styling, optical sizing, transparency, edge treatment and shadows, with the app's recognizable geometry preserved.
+Application identity references come from public store listings such as Google Play, Tencent App Store and Apple App Store, upstream open-source repositories, official brand sites, brand press releases and Wikimedia. Where official launcher artwork was unavailable, a functional reference informed the illustration. The `reference` field in `catalog/icons.json` records the source URL and any known terms for each icon. Adaptations use paper styling, optical sizing, transparency, edge treatment and shadows while preserving recognizable application geometry.
 
-The F-Droid robot is based on the [F-Droid artwork](https://f-droid.org/assets/fdroid-logo.svg), by the F-Droid project, under [Creative Commons Attribution-ShareAlike 3.0](https://creativecommons.org/licenses/by-sa/3.0/). Its adapted PNG retains that license. The catalog identifies this exception. Telegram and Xiaomi Notes adaptations use the original Sorcery artwork under GPL-2.0.
+Fourteen Rebirth entries use the catalog notice `Third-party application artwork; see source`. Their individual references identify the applicable artwork and carry a general notice that rights belong to the respective owner. A public reference and the project code license grant no additional rights to those fourteen entries or to other third-party marks.
+
+The adapted F-Droid PNG retains the F-Droid project's Creative Commons Attribution-ShareAlike 3.0 license. See the [F-Droid artwork](https://f-droid.org/assets/fdroid-logo.svg) and the [CC BY-SA 3.0 terms](https://creativecommons.org/licenses/by-sa/3.0/).
 
 ## Application identifiers
 
-Additional Android package and activity identifiers are extracted as factual interoperability data from [Lawnicons appfilter metadata](https://github.com/LawnchairLauncher/lawnicons/blob/develop/app/assets/appfilter.xml). Lawnicons is maintained by the Lawnchair team and contributors, under Apache-2.0. Its artwork and application implementation are not imported. The source metadata digest is recorded in `catalog/sources.json`.
+Lawnicons supplies factual Android package and activity identifiers for interoperability. The Lawnchair team and contributors maintain Lawnicons under Apache-2.0. The catalog records the digest and commit of the [Lawnicons appfilter snapshot](https://github.com/LawnchairLauncher/lawnicons/blob/45b07fdbc6b5b06e2994cbfa226fcd7d659aeb51/app/assets/appfilter.xml).
 
 Brand names and marks identify supported applications and remain the property of their respective owners. This project is independently maintained and does not imply endorsement by those owners.
