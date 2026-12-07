@@ -6,9 +6,9 @@ The dashboard provides offline browsing and search. Its **Apply** button explain
 
 ## Global Icon Pack
 
-Global Icon Pack uses the first mapping for a package as its default icon. The pack gives Google Search the default for `com.google.android.googlequicksearchbox` and maps Gemini, Lens, Weather and Assistant by their exact activities. Dynamic calendars are listed first so Google Calendar also uses its daily icon for package-level lookups.
+Global Icon Pack uses the first mapping for a package as its default icon, so multi-activity packages place their package-default entry first and dynamic `<calendar>` entries precede static ones (exact per-app activity mappings live in [`catalog/icons.json`](../catalog/icons.json), including the Xiaomi vs AOSP calendar split).
 
-Select Sorcery_rebirth as the icon pack. For fallback icons, the pack provides a shadowed paper background (`iconback`), an inverse alpha mask (`iconmask`), a subtle paper sheen overlay (`iconupon`) and scale `0.70`. Xiaomi Calendar uses the 31 original Xiaomi day icons for `com.xiaomi.calendar/com.android.calendar.homepage.AllInOneActivity`. The AOSP activity under `com.android.calendar` retains the Google Calendar artwork. Square dedicated artwork has a paper face of approximately 79% of the canvas width. Global Icon Pack can override pack-supplied fallback options. The sizing of other silhouettes is covered in [Artwork direction](art-direction.md#source-and-launcher-sizes).
+Select Sorcery_rebirth as the icon pack. For fallback icons, the pack provides a shadowed paper background (`iconback`), an inverse alpha mask (`iconmask`), a subtle paper sheen overlay (`iconupon`) and scale `0.70`. Square dedicated artwork has a paper face of approximately 79% of the canvas width. Global Icon Pack can override pack-supplied fallback options. The sizing of other silhouettes is covered in [Artwork direction](art-direction.md#source-and-launcher-sizes).
 
 When using its custom shape override, the following 100 × 100 path aligns the fallback outline with the paper face of dedicated Sorcery icons:
 

@@ -26,7 +26,7 @@ Mappings are sourced from public application metadata and include multiple launc
 
 ## Build
 
-Requirements include Python 3 with Pillow, JDK 17 or newer, `rsvg-convert` from librsvg, Android SDK Platform 35, and Build Tools 37.0.0. On Debian, install the image tools with `apt install librsvg2-bin python3-pil`. Builds use the official SDK tools directly and can run offline.
+Requirements: Python 3 with Pillow, JDK 17+, `rsvg-convert` (`apt install librsvg2-bin python3-pil` on Debian), and Android SDK/Build Tools matching [`version.json`](version.json). Builds use the official SDK tools directly and run offline.
 
 ```sh
 export ANDROID_SDK_ROOT=/path/to/android-sdk
@@ -35,7 +35,7 @@ python3 -B tools/validate.py
 python3 -B tools/build.py --jobs 4
 ```
 
-The build reads the SDK from `ANDROID_HOME`, then `ANDROID_SDK_ROOT`, or an explicit `--sdk /path/to/android-sdk` override. It checks that the generated files are current before packaging. The default build uses a locally generated development key in `.local/` and writes `dist/Sorcery_rebirth-{version}-debug.apk`. A release build writes `dist/Sorcery_rebirth-{version}.apk` and reads `SORCERY_STORE_PASSWORD` from the environment. Both record the verified APK checksum in `dist/SHA256SUMS`.
+SDK discovery, debug/release outputs, and CLI flags are defined in [`tools/build.py`](tools/build.py). The script checks generated metadata before packaging, signs release APKs with `SORCERY_STORE_PASSWORD` from the environment, and writes verified APK checksums to `dist/SHA256SUMS`:
 
 ```sh
 python3 -B tools/build.py --keystore /path/to/release.p12 --alias sorcery
