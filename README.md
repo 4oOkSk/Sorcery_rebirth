@@ -26,7 +26,7 @@ Mappings are sourced from public application metadata and include multiple launc
 
 ## Build
 
-Requirements: Python 3 with Pillow, JDK 17+, `rsvg-convert` (`apt install librsvg2-bin python3-pil` on Debian), and Android SDK/Build Tools matching [`version.json`](version.json). Builds use the official SDK tools directly and run offline.
+Requirements: Python 3 with Pillow, JDK 17+, and `rsvg-convert` (`apt install librsvg2-bin python3-pil` on Debian). Install the Android SDK platform specified by `target_sdk` in [`version.json`](version.json) and the Build Tools version specified by `BUILD_TOOLS` in [`tools/build.py`](tools/build.py). Builds use the official SDK tools directly and run offline.
 
 ```sh
 export ANDROID_SDK_ROOT=/path/to/android-sdk

@@ -6,7 +6,7 @@ The dashboard provides offline browsing and search. Its **Apply** button explain
 
 ## Global Icon Pack
 
-Global Icon Pack uses the first mapping for a package as its default icon, so multi-activity packages place their package-default entry first and dynamic `<calendar>` entries precede static ones (exact per-app activity mappings live in [`catalog/icons.json`](../catalog/icons.json), including the Xiaomi vs AOSP calendar split).
+Global Icon Pack uses the first mapping for a package as its default icon. Multi-activity packages put the default entry first, and dynamic `<calendar>` entries precede static ones. For the Xiaomi and AOSP calendar mappings, check the generated [appfilter.xml](../app/res/xml/appfilter.xml). [The generator](../tools/generate.py) combines entries from [the original appfilter](../catalog/original-appfilter.xml) with its calendar aliases. Additional app mappings live in [the icon catalog](../catalog/icons.json).
 
 Select Sorcery_rebirth as the icon pack. For fallback icons, the pack provides a shadowed paper background (`iconback`), an inverse alpha mask (`iconmask`), a subtle paper sheen overlay (`iconupon`) and scale `0.70`. Square dedicated artwork has a paper face of approximately 79% of the canvas width. Global Icon Pack can override pack-supplied fallback options. The sizing of other silhouettes is covered in [Artwork direction](art-direction.md#source-and-launcher-sizes).
 
@@ -20,7 +20,7 @@ The fallback face spans 79.1666% of the canvas, with an 11.5 px corner radius at
 
 Select the pack again or use the launcher's own icon refresh operation if cached images remain after changing themes. Keep existing desktop layouts and unrelated theme settings when refreshing icons.
 
-When Global Icon Pack uses its icon database, it keeps existing mappings when an edited pack is updated. Restoring the affected package in Global Icon Pack reloads its mappings from the installed pack and replaces custom mappings for that package.
+If Global Icon Pack's database still shows an old icon after you update an edited pack, restore just the affected app in Global Icon Pack. This reloads its mappings from the installed pack and replaces any custom mappings for that app.
 
 ## Report a missing mapping
 
