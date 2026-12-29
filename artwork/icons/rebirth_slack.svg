@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Slack</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <clipPath id="contour"><rect x="40" y="40" width="304" height="304" rx="23"/></clipPath>
+    <linearGradient id="paper" x2=".28" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#fcfbf8"/><stop offset="1" stop-color="#efede8"/></linearGradient>
+  </defs>
+  <rect x="40" y="40" width="304" height="304" rx="23" transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity=".23"/>
+  <rect x="40" y="40" width="304" height="304" rx="23" transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity=".19"/>
+  <g clip-path="url(#contour)">
+    <path d="M40 40H344V344H40Z" fill="url(#paper)"/>
+    <path d="M41 330V41H338" stroke="#fff" stroke-width="4" stroke-opacity=".65" fill="none"/>
+    <path d="M93 171L166 244L143 273L215 345H346V181L244 79L204 133L178 80L163 110L186 142Z" fill="#53324c" opacity=".07"/>
+    <g transform="rotate(0 192 192)">
+      <path d="M104 140H163A23 23 0 0 1 163 186H104A23 23 0 0 1 104 140M186 127H163A23 23 0 1 1 186 104Z" transform="translate(0 4)" fill="#1794bd"/>
+      <path d="M104 140H163A23 23 0 0 1 163 186H104A23 23 0 0 1 104 140M186 127H163A23 23 0 1 1 186 104Z" fill="#28c2eb"/>
+      <path d="M163 140L125 186H104A23 23 0 0 1 104 140Z" fill="#fff" opacity=".11"/>
+    </g>
+    <g transform="rotate(90 192 192)">
+      <path d="M104 140H163A23 23 0 0 1 163 186H104A23 23 0 0 1 104 140M186 127H163A23 23 0 1 1 186 104Z" transform="translate(4 0)" fill="#15845c"/>
+      <path d="M104 140H163A23 23 0 0 1 163 186H104A23 23 0 0 1 104 140M186 127H163A23 23 0 1 1 186 104Z" fill="#25b47e"/>
+      <path d="M163 140L125 186H104A23 23 0 0 1 104 140Z" fill="#fff" opacity=".11"/>
+    </g>
+    <g transform="rotate(180 192 192)">
+      <path d="M104 140H163A23 23 0 0 1 163 186H104A23 23 0 0 1 104 140M186 127H163A23 23 0 1 1 186 104Z" transform="translate(0 -4)" fill="#d88b18"/>
+      <path d="M104 140H163A23 23 0 0 1 163 186H104A23 23 0 0 1 104 140M186 127H163A23 23 0 1 1 186 104Z" fill="#f8b82e"/>
+      <path d="M163 140L125 186H104A23 23 0 0 1 104 140Z" fill="#fff" opacity=".11"/>
+    </g>
+    <g transform="rotate(270 192 192)">
+      <path d="M104 140H163A23 23 0 0 1 163 186H104A23 23 0 0 1 104 140M186 127H163A23 23 0 1 1 186 104Z" transform="translate(-4 0)" fill="#a91248"/>
+      <path d="M104 140H163A23 23 0 0 1 163 186H104A23 23 0 0 1 104 140M186 127H163A23 23 0 1 1 186 104Z" fill="#e01e5a"/>
+      <path d="M163 140L125 186H104A23 23 0 0 1 104 140Z" fill="#fff" opacity=".11"/>
+    </g>
+  </g>
+</svg>

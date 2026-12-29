@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Notion</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <clipPath id="contour"><path d="M60 65L252 48Q266 47 274 53L335 98Q345 104 345 120V299Q345 315 329 317L124 336Q111 337 101 327L47 273Q39 265 39 251V85Q39 67 60 65Z"/></clipPath>
+    <linearGradient id="paper" x2=".28" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#fcfbf8"/><stop offset="1" stop-color="#efede8"/></linearGradient>
+  </defs>
+  <path d="M60 65L252 48Q266 47 274 53L335 98Q345 104 345 120V299Q345 315 329 317L124 336Q111 337 101 327L47 273Q39 265 39 251V85Q39 67 60 65Z" transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity=".23"/>
+  <path d="M60 65L252 48Q266 47 274 53L335 98Q345 104 345 120V299Q345 315 329 317L124 336Q111 337 101 327L47 273Q39 265 39 251V85Q39 67 60 65Z" transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity=".19"/>
+  <g clip-path="url(#contour)">
+    <path d="M39 44H346V338H39Z" fill="#181818"/>
+    <path d="M76 81L255 65L305 102L127 117Z" fill="#fffdf5"/>
+    <path d="M76 81L127 117L305 102L128 108Z" fill="#dfdace"/>
+    <path d="M56 101L104 137V303L56 253Z" fill="#424247"/>
+    <path d="M125 137L326 119V298L125 317Z" fill="url(#paper)"/>
+    <path d="M152 169L206 164L263 241V169L248 168V155L301 150V163L288 168V275L266 281L190 190V267L208 268V281L151 287V273L166 268V183L152 182Z" fill="#151515"/>
+    <path d="M190 190L206 211L190 239Z" fill="#d4d2cc"/>
+  </g>
+</svg>

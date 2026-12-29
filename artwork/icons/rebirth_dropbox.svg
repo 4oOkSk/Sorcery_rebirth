@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Dropbox</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <clipPath id="contour"><path d="M30 111L111 60L192 111L111 162ZM192 111L273 60L354 111L273 162ZM30 213L111 162L192 213L111 264ZM192 213L273 162L354 213L273 264ZM111 278L192 227L273 278L192 329Z"/></clipPath>
+    <linearGradient id="lapis" x2=".28" y2="1"><stop offset="0" stop-color="#398eff"/><stop offset="0.5" stop-color="#005cff"/><stop offset="1" stop-color="#003ac8"/></linearGradient>
+  </defs>
+  <path d="M30 111L111 60L192 111L111 162ZM192 111L273 60L354 111L273 162ZM30 213L111 162L192 213L111 264ZM192 213L273 162L354 213L273 264ZM111 278L192 227L273 278L192 329Z" transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity=".23"/>
+  <path d="M30 111L111 60L192 111L111 162ZM192 111L273 60L354 111L273 162ZM30 213L111 162L192 213L111 264ZM192 213L273 162L354 213L273 264ZM111 278L192 227L273 278L192 329Z" transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity=".19"/>
+  <g clip-path="url(#contour)">
+    <path d="M30 60H354V329H30Z" fill="url(#lapis)"/>
+    <path d="M30 111H192L111 162ZM192 111H354L273 162Z" fill="#1462f4"/>
+    <path d="M30 213L111 162L192 213ZM192 213L273 162L354 213Z" fill="#448dff"/>
+    <path d="M192 227L273 278L192 329Z" fill="#0647d3"/>
+    <path d="M32 112L111 62L192 113L273 62L352 112" stroke="#8dc8ff" stroke-width="4" fill="none"/>
+  </g>
+</svg>

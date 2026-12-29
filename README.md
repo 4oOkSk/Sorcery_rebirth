@@ -8,13 +8,13 @@ A continuation of [SorceryIconPack](https://github.com/sorcererxw/SorceryIconPac
 
 ## What's included
 
-- **Rebirth icons** covering publicly distributed Chinese, Japanese and global Android apps, paired with the **original Sorcery collection**. In [catalog/stats.json](catalog/stats.json), `component_mappings` counts `<item>` entries and `calendar_mappings` counts dynamic `<calendar>` entries separately. `packages` counts Rebirth catalog packages. The full appfilter covers additional original packages.
-- A searchable, offline Android dashboard and launcher icon picker. Android 8.0 or newer; no network or root permissions.
-- A searchable [GitHub Pages gallery](https://4ooksk.github.io/Sorcery_rebirth/docs/gallery.html), transparent PNG artwork, component mappings and a packaging script. The source archive includes `docs/gallery.html` for offline browsing.
+- **676 Rebirth + 1,683 original Sorcery icons**. The [124 direct mappings](catalog/original-mappings.json) add modern packages, labels and activities to existing originals. In [stats](catalog/stats.json), `packages` counts packages in both modern catalogs; `appfilter_packages` includes legacy and calendar mappings. `component_mappings` counts static items, including action keys; `calendar_mappings` counts dynamic entries separately.
+- A searchable, offline Android dashboard and launcher icon picker. Android 8.0 or newer, no permissions. Use **All** to search across collections; the picker starts there. Tap a dashboard icon for the resource name and packages.
+- A [GitHub Pages gallery](https://4ooksk.github.io/Sorcery_rebirth/docs/gallery.html) with 144 px lossless WebP thumbnails. Open a card to see the full source. An extracted source archive also works offline.
 
 Each new illustration draws its concept and silhouette from the application's function and recognizable brand, using Sorcery's thin paper layers, edge highlights and directional shadows. Designs are reviewed together for repeated constructions and at 48 px on light and dark backgrounds. Public app-store listings and upstream artwork supply identity references; original Sorcery artwork supplies the style. Individual sources and artwork hashes are recorded in [catalog/icons.json](catalog/icons.json) and [third-party notices](THIRD_PARTY_NOTICES.md).
 
-New source artwork is stored as transparent **384 × 384 PNGs**, normalized to Sorcery's optical sizes. The APK packages **192 × 192 PNGs** for launcher compatibility. The inherited collection retains its original PNG bytes. Building uses the checked-in artwork and does not call an image-generation service.
+Batch 1 replaces **18 of 675** GPT illustrations with custom layered SVG artwork. The remaining 657 illustrations and the optically adjusted Snapchat are 384 px transparent PNGs. The APK packages all Rebirth designs as **192 × 192 PNGs** for launcher compatibility. The inherited collection retains its original PNG bytes. Building uses checked-in artwork and runs offline.
 
 ## Apply
 
@@ -26,7 +26,7 @@ Mappings are sourced from public application metadata and include multiple launc
 
 ## Build
 
-Requirements: Python 3 with Pillow, JDK 17+, and `rsvg-convert` (`apt install librsvg2-bin python3-pil` on Debian). Install the Android SDK platform specified by `target_sdk` in [`version.json`](version.json) and the Build Tools version specified by `BUILD_TOOLS` in [`tools/build.py`](tools/build.py). Builds use the official SDK tools directly and run offline.
+Requirements: Python 3.11+, Pillow with WebP, Liberation Sans, `rsvg-convert` and JDK 17 (`--release 8 -Xlint:all -Werror`). Renderer versions for byte reproducibility are pinned in [sources.json](catalog/sources.json). Debian 13 packages include `librsvg2-bin python3-pil fonts-liberation`. Install the SDK platform (`target_sdk`) and `build_tools` specified by [version.json](version.json). Use `--build-tools` to test another toolchain.
 
 ```sh
 export ANDROID_SDK_ROOT=/path/to/android-sdk
@@ -35,15 +35,18 @@ python3 -B tools/validate.py
 python3 -B tools/build.py --jobs 4
 ```
 
-SDK discovery, debug/release outputs, and CLI flags are defined in [`tools/build.py`](tools/build.py). The script checks generated metadata before packaging, signs release APKs with `SORCERY_STORE_PASSWORD` from the environment, and writes verified APK checksums to `dist/SHA256SUMS`:
+The default [build](tools/build.py) creates a locally signed development APK. `--cache-dir` enables a trusted local render cache. For releases, export a reviewed commit to a clean workspace and verify the snapshot against an independently collected Git manifest. Keep signing inputs outside that workspace. Disable the cache, build and inspect the aligned unsigned package first:
 
 ```sh
-python3 -B tools/build.py --keystore /path/to/release.p12 --alias sorcery
+python3 -OB tools/build.py --unsigned --jobs 3
+python3 -OB tools/verify_release.py --sdk "$ANDROID_SDK_ROOT" --apk dist/*-unsigned.apk --unsigned --prev-version-code 15
 ```
+
+In a separate trusted environment, verify the unsigned digest and use the official `apksigner` with v2/v3 enabled and v1/v4 disabled. Remove temporary signing inputs immediately, including on failure. Recheck the signed APK with `--certificate-sha256` in place of `--unsigned` on both the builder and delivery host. Supply the actual preceding version code. Stop on mismatches and retain the last verified release.
 
 ## Contribute artwork
 
-Edit the transparent PNG in `artwork/icons/` and its entry in `catalog/icons.json`, then regenerate metadata with `python3 -B tools/generate.py`. Each entry needs a label, packages, actual launcher components, region, artwork format and source/license information. Update `generation.source_sha256` to match the edited PNG. Keep logos readable at 48 px. Symbol SVGs in `artwork/glyphs/` are retained artwork references. Follow the sizing, style and generation prompt in [Artwork direction](docs/art-direction.md).
+Keep exactly one `.svg` or `.png` per Rebirth ID in `artwork/icons/`. Update `format`, `source_sha256`, `authoring`, attribution and the sorted package and component lists in `catalog/icons.json`. Keep referenced glyphs in `artwork/glyphs/`. Review [Artwork direction](docs/art-direction.md) and regenerate metadata and thumbnails with `python3 -B tools/generate.py`.
 
 Open `docs/gallery.html` from an extracted source archive to review the collection offline, or serve the repository with `python3 -B -m http.server`. Run `python3 -B tools/preview.py` to regenerate `docs/preview.png`, the contact sheet shown above. `python3 -B tools/validate.py` checks artwork integrity, launcher mappings and generated metadata.
 
@@ -53,12 +56,12 @@ New project code is licensed under **GPL-2.0-only**. Original Sorcery material f
 
 ## 中文
 
-Sorcery_rebirth 延续原 Sorcery 的鲜明配色、纸片层次和阴影，为公开发行的 Android 应用持续补充 Rebirth 图标，并与原版 Sorcery 图标一并收录。设计保留应用原有标志、字形和配色关系，以公开商店和上游素材核对辨识度。新图标以 384 像素透明 PNG 公开，APK 使用 192 像素版本；原版图标保持原始 PNG。图标清单、来源、预览与构建脚本全部公开。
+Sorcery_rebirth 收录 676 张 Rebirth 与 1,683 张原版图标。首批已将 675 张 GPT 插画中的 18 张重绘成剪纸 SVG，其余 657 张和单独调整过大小的 Snapchat 保留 384 像素 PNG。APK 使用 192 像素 Rebirth 图标，原版 PNG 保持原始字节。124 组现代应用映射直接复用原版，选择“全部”即可跨集搜索支付宝、微信和包名。
 
 安装 Release 中的 APK，在桌面或 Global Icon Pack 中选择 **Sorcery_rebirth**。独立包名支持与原包共存。包内有离线搜索和图标选择界面，支持 Android 8.0 及以上。具体数量见 `catalog/stats.json`，来源按图标登记。
 
 ## 日本語
 
-Sorcery_rebirth は Sorcery の鮮やかな配色、紙の質感と影を受け継ぐアイコンパックです。公開配布されている Android アプリ向けに、元のロゴ・文字・配色を尊重した Rebirth アイコンを従来の Sorcery アイコンと併せて収録しています。新作は透明な 384 px PNG、APK 内では 192 px PNG です（収録数は `catalog/stats.json` を参照）。
+Sorcery_rebirth は Rebirth 676 点と原版 1,683 点を収録しています。GPT イラスト 675 点のうち、最初の 18 点を切り絵風の SVG に描き直しました。残りの 657 点とサイズ調整済みの Snapchat は 384 px PNG です。APK 内の Rebirth は 192 px PNG で、原版の画像データはそのままです。124 件の対応には原版を直接使用し、「すべて」で両方のコレクションを検索できます。
 
-Release の APK をインストールし、ランチャーまたは Global Icon Pack で **Sorcery_rebirth** を選択してください。Android 8.0 以降に対応し、元の Sorcery と共存できます。PNG 原画、対応アプリ一覧、出典、ギャラリー、ビルドツールを公開しています。
+Release の APK をインストールし、ランチャーまたは Global Icon Pack で **Sorcery_rebirth** を選択してください。Android 8.0 以降に対応し、元の Sorcery と共存できます。SVG・PNG 原画、対応アプリ一覧、出典、ギャラリー、ビルドツールを公開しています。

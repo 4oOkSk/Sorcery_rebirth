@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Proton Mail</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <clipPath id="contour"><path d="M32 130L133 215Q152 231 172 214L284 117V322H65Q32 322 32 289ZM32 112V73Q32 60 43 68L170 175Q178 182 189 182L161 205Q152 211 141 203ZM298 106L341 69Q352 60 352 73V289Q352 322 319 322H298Z"/></clipPath>
+    <linearGradient id="violet" x2=".85" y2=".8"><stop offset="0" stop-color="#ac87ff"/><stop offset="0.5" stop-color="#7657fe"/><stop offset="1" stop-color="#5936de"/></linearGradient>
+    <linearGradient id="lining" x2=".85" y2=".4"><stop offset="0" stop-color="#8aeaf0"/><stop offset="0.5" stop-color="#a7c3ff"/><stop offset="1" stop-color="#9871fe"/></linearGradient>
+  </defs>
+  <path d="M32 130L133 215Q152 231 172 214L284 117V322H65Q32 322 32 289ZM32 112V73Q32 60 43 68L170 175Q178 182 189 182L161 205Q152 211 141 203ZM298 106L341 69Q352 60 352 73V289Q352 322 319 322H298Z" transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity=".23"/>
+  <path d="M32 130L133 215Q152 231 172 214L284 117V322H65Q32 322 32 289ZM32 112V73Q32 60 43 68L170 175Q178 182 189 182L161 205Q152 211 141 203ZM298 106L341 69Q352 60 352 73V289Q352 322 319 322H298Z" transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity=".19"/>
+  <g clip-path="url(#contour)">
+    <path d="M31 61H353V323H31Z" fill="url(#violet)"/>
+    <path d="M32 112V60L200 180L153 214Z" fill="url(#lining)"/>
+    <path d="M32 130L130 212L253 323H32Z" fill="#5533dc"/>
+    <path d="M32 130L138 214L32 294Z" fill="#6547f8"/>
+    <path d="M298 106L353 60V323L298 220Z" fill="#9b7eff"/>
+    <path d="M298 106V322H324Z" fill="#7049f3"/>
+  </g>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Strava</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <clipPath id="contour"><path d="M77 217L171 32L265 217H209L171 142L133 217ZM168 217H209L237 272L265 217H306L237 353Z"/></clipPath>
+    <linearGradient id="summit" x2=".28" y2="1"><stop offset="0" stop-color="#ff782e"/><stop offset="0.5" stop-color="#fc4c02"/><stop offset="1" stop-color="#eb3104"/></linearGradient>
+  </defs>
+  <path d="M77 217L171 32L265 217H209L171 142L133 217ZM168 217H209L237 272L265 217H306L237 353Z" transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity=".23"/>
+  <path d="M77 217L171 32L265 217H209L171 142L133 217ZM168 217H209L237 272L265 217H306L237 353Z" transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity=".19"/>
+  <g clip-path="url(#contour)">
+    <path d="M44 32H333V354H44Z" fill="url(#summit)"/>
+    <path d="M171 32V142L133 217H77Z" fill="#ff611a"/>
+    <path d="M171 32L265 217H209L171 142Z" fill="#ef4100"/>
+    <path d="M168 217H306L237 353Z" fill="#ff9859"/>
+    <path d="M168 217H209L237 272V353Z" fill="#ff742b"/>
+  </g>
+</svg>

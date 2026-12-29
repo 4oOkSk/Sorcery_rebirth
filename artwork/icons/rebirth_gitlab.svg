@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>GitLab</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <clipPath id="contour"><path d="M36 163L81 50Q92 31 103 53L132 142H252L281 53Q293 31 303 50L348 163Q370 222 320 258L200 347Q192 354 184 347L64 258Q14 222 36 163Z"/></clipPath>
+    <linearGradient id="fur" x2=".28" y2="1"><stop offset="0" stop-color="#ff7136"/><stop offset="1" stop-color="#e43d15"/></linearGradient>
+  </defs>
+  <path d="M36 163L81 50Q92 31 103 53L132 142H252L281 53Q293 31 303 50L348 163Q370 222 320 258L200 347Q192 354 184 347L64 258Q14 222 36 163Z" transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity=".23"/>
+  <path d="M36 163L81 50Q92 31 103 53L132 142H252L281 53Q293 31 303 50L348 163Q370 222 320 258L200 347Q192 354 184 347L64 258Q14 222 36 163Z" transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity=".19"/>
+  <g clip-path="url(#contour)">
+    <path d="M25 39H359V355H25Z" fill="url(#fur)"/>
+    <path d="M36 163L132 142L91 40ZM348 163L252 142L293 40Z" fill="#ee4323"/>
+    <path d="M22 170L132 142L192 355Z" fill="#ff8d38"/>
+    <path d="M362 170L252 142L192 355Z" fill="#fa7128"/>
+    <path d="M22 170L192 355L24 274ZM362 170L192 355L360 274Z" fill="#ffb24a"/>
+    <path d="M132 142H252L192 355Z" fill="#df3215"/>
+    <path d="M131 142H192V353Z" fill="#f04b1a"/>
+  </g>
+</svg>

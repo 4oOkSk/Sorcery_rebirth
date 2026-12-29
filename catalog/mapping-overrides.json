@@ -1,0 +1,61 @@
+{
+  "package_defaults": {
+    "cn.nubia.contacts": "contacts",
+    "com.android.browser": "browser",
+    "com.android.calendar": "flyme_calendar",
+    "com.android.camera": "camera",
+    "com.android.contacts": "contacts",
+    "com.android.dialer": "dialer",
+    "com.android.gallery3d": "gallery",
+    "com.android.providers.downloads": "download",
+    "com.android.providers.downloads.ui": "download",
+    "com.android.settings": "settings",
+    "com.android.soundrecorder": "sound_recorder",
+    "com.asus.contacts": "contacts",
+    "com.google.android.googlequicksearchbox": "google",
+    "com.lenovo.ideafriend": "contacts",
+    "com.motorola.blur": "clock",
+    "com.samsung.android.contacts": "samsung_contacts",
+    "com.sonyericsson.android.socialphonebook": "sony_dialer",
+    "com.xda.labs": "xda_labs",
+    "com.yulong.android.contacts": "contacts",
+    "com.yyets.zimuzu": "yyets_movie",
+    "com.zui.contacts": "contacts",
+    "eu.chainfire.supersu": "supersu_material"
+  },
+  "component_fixes": {
+    "ComponentInfo{com.Latour.Maestria/com.unity3d.player.UnityPlayerNativeActivity}com.Latour.Maestria/com.unity3d.player.UnityPlayerNativeActivit}": "ComponentInfo{com.Latour.Maestria/com.unity3d.player.UnityPlayerNativeActivity}"
+  },
+  "drawable_fixes": {
+    "com.android.contacts/com.oneplus.contacts.activities.OPDialtactsActivity": "oneplus_dialer"
+  },
+  "renames": {
+    "contracts": "contacts"
+  },
+  "resource_aliases": {
+    "wechat": "tencent_wechat"
+  },
+  "static_aliases": {
+    "cn.wps.moffice_eng/cn.wps.moffice.documentmanager.ab.proxy.main": "wps",
+    "com.android.contacts/com.android.contacts.mainlist.PeopleActivity": "contacts",
+    "com.android.providers.downloads.ui/com.android.providers.downloads.ui.TrampolineActivity": "download",
+    "com.android.vending/com.android.vending.PlayLauncherActivity": "google_play_store",
+    "com.android.vending/com.google.android.finsky.activities.PlayLauncherActivity": "google_play_store",
+    "com.google.android.documentsui/com.android.documentsui.LauncherActivity": "download",
+    "com.google.android.documentsui/com.android.documentsui.files.FilesActivity": "download",
+    "com.google.android.music/com.google.android.music.tombstone.LauncherActivity": "google_play_music",
+    "com.tencent.androidqqmail/com.tencent.qqmail.launcher.desktop.LauncherActivity": "tencent_qq_mail",
+    "jp.dominos.android.orderapp/com.arizona.MainActivity": "domino_pizza",
+    "org.zwanoo.android.speedtest/com.ookla.mobile4.screens.main.MainActivity": "ookla_speedtest"
+  },
+  "calendar_aliases": {
+    "com.xiaomi.calendar/com.android.calendar.homepage.AllInOneActivity": {
+      "prefix": "xiaomi_calendar_",
+      "static": "xiaomi_calendar"
+    },
+    "com.samsung.android.calendar/com.samsung.android.app.calendar.activity.MainActivity": {
+      "prefix": "samsung_calendar_",
+      "static": "samsung_calendar"
+    }
+  }
+}

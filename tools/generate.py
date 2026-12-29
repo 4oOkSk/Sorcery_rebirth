@@ -4,49 +4,12 @@ import argparse
 import json
 import xml.etree.ElementTree as ET
 from collections import defaultdict
-from pathlib import Path
+from concurrent.futures import ThreadPoolExecutor
 
-from appfilter import COMPONENT_PREFIX, PACKAGE_DEFAULTS, catalog_mappings, normalize_component
+from appfilter import ALIASES, COMPONENT_PREFIX, PACKAGE_DEFAULTS, RULES, catalog_mappings, normalize_component
+from artwork import FALLBACKS, ROOT, check_renderers, icon_path, require, thumbnail
 
-ROOT = Path(__file__).resolve().parents[1]
 GALLERY_PLACEHOLDER = '/*CATALOG*/[]'
-RESERVED_DRAWABLES = frozenset({
-    'rebirth_app_icon', 'rebirth_fallback_back', 'rebirth_fallback_mask', 'rebirth_fallback_upon',
-})
-
-# Compatibility fixes for the preserved Sorcery source XML.
-ORIGINAL_COMPONENT_FIXES = {
-    'ComponentInfo{com.Latour.Maestria/com.unity3d.player.UnityPlayerNativeActivity}'
-    'com.Latour.Maestria/com.unity3d.player.UnityPlayerNativeActivit}':
-        'ComponentInfo{com.Latour.Maestria/com.unity3d.player.UnityPlayerNativeActivity}',
-}
-ORIGINAL_DRAWABLE_FIXES = {
-    'com.android.contacts/com.oneplus.contacts.activities.OPDialtactsActivity': 'oneplus_dialer',
-}
-ORIGINAL_PACKAGE_DEFAULTS = {
-    'com.android.contacts': 'contacts',
-    'com.android.gallery3d': 'gallery',
-    'com.android.providers.downloads': 'download',
-    'com.android.soundrecorder': 'sound_recorder',
-    'com.xda.labs': 'xda_labs',
-}
-ORIGINAL_ALIASES = {
-    'cn.wps.moffice_eng/cn.wps.moffice.documentmanager.ab.proxy.main': 'wps',
-    'com.android.contacts/com.android.contacts.mainlist.PeopleActivity': 'contacts',
-    'com.android.providers.downloads.ui/com.android.providers.downloads.ui.TrampolineActivity': 'download',
-    'com.android.vending/com.android.vending.PlayLauncherActivity': 'google_play_store',
-    'com.android.vending/com.google.android.finsky.activities.PlayLauncherActivity': 'google_play_store',
-    'com.google.android.documentsui/com.android.documentsui.LauncherActivity': 'download',
-    'com.google.android.documentsui/com.android.documentsui.files.FilesActivity': 'download',
-    'com.google.android.music/com.google.android.music.tombstone.LauncherActivity': 'google_play_music',
-    'com.tencent.androidqqmail/com.tencent.qqmail.launcher.desktop.LauncherActivity': 'tencent_qq_mail',
-    'jp.dominos.android.orderapp/com.arizona.MainActivity': 'domino_pizza',
-    'org.zwanoo.android.speedtest/com.ookla.mobile4.screens.main.MainActivity': 'ookla_speedtest',
-}
-ORIGINAL_CALENDAR_ALIASES = {
-    'com.xiaomi.calendar/com.android.calendar.homepage.AllInOneActivity': 'xiaomi_calendar_',
-    'com.samsung.android.calendar/com.samsung.android.app.calendar.activity.MainActivity': 'samsung_calendar_',
-}
 
 
 def add_mapping(root, tag, component, attribute, drawable):
@@ -56,24 +19,20 @@ def add_mapping(root, tag, component, attribute, drawable):
 
 
 def original_component(raw):
-    return normalize_component(ORIGINAL_COMPONENT_FIXES.get(raw, raw), from_xml=True, allow_action=True)
+    return normalize_component(RULES['component_fixes'].get(raw, raw), from_xml=True, allow_action=True)
 
 
 def appfilter(original, original_names, overrides, package_icons):
     root = ET.Element('resources')
-    for tag, attributes in [
-        ('iconback', {'img1': 'rebirth_fallback_back'}),
-        ('iconmask', {'img1': 'rebirth_fallback_mask'}),
-        ('iconupon', {'img1': 'rebirth_fallback_upon'}),
-        ('scale', {'factor': '0.70'}),
-    ]:
-        ET.SubElement(root, tag, attributes)
+    for tag, name in FALLBACKS.items():
+        ET.SubElement(root, tag, img1=name)
+    ET.SubElement(root, 'scale', factor='0.70')
 
     # Global Icon Pack protects calendar entries and uses the first entry for
     # each package as its default. Keep the first prefix for identical OEM keys.
     calendars = [(normalize_component(item.attrib['component'], from_xml=True), item.attrib['prefix'])
                  for item in original.findall('calendar')]
-    calendars.extend(ORIGINAL_CALENDAR_ALIASES.items())
+    calendars.extend((key, rule['prefix']) for key, rule in RULES['calendar_aliases'].items())
     seen = set()
     for component, prefix in calendars:
         if not prefix or not all(f'{prefix}{day}' in original_names for day in range(1, 32)):
@@ -82,37 +41,38 @@ def appfilter(original, original_names, overrides, package_icons):
             add_mapping(root, 'calendar', component, 'prefix', prefix)
             seen.add(component)
 
-    def rebirth_order(component):
-        package = component.split('/')[0]
-        return package, overrides[component] != PACKAGE_DEFAULTS.get(package), component
-
-    for component in sorted(overrides, key=rebirth_order):
-        add_mapping(root, 'item', component, 'drawable', overrides[component])
-
     legacy = {}
     for item in original.findall('item'):
         component = original_component(item.attrib['component'])
         drawable = item.attrib['drawable']
-        if drawable == 'contracts':
-            drawable = 'contacts'
-        legacy.setdefault(component, ORIGINAL_DRAWABLE_FIXES.get(component, drawable))
-    legacy.update(ORIGINAL_ALIASES)
-
-    def legacy_order(component):
-        package = component.split('/')[0]
-        return legacy[component] != ORIGINAL_PACKAGE_DEFAULTS.get(package)
-
-    for component in sorted(legacy, key=legacy_order):
+        drawable = RULES['renames'].get(drawable, drawable)
+        legacy.setdefault(component, RULES['drawable_fixes'].get(component, drawable))
+    legacy.update(RULES['static_aliases'])
+    legacy.update({key: rule['static'] for key, rule in RULES['calendar_aliases'].items()})
+    resolved = overrides.copy()
+    for component, drawable in legacy.items():
         if component in overrides:
             continue
-        drawable = legacy[component]
         if drawable not in original_names:
             raise ValueError(f'Missing original drawable for {component}: {drawable!r}')
         package = component.split('/')[0]
         owners = package_icons.get(package, ())
         if len(owners) == 1:
             drawable = next(iter(owners))
-        add_mapping(root, 'item', component, 'drawable', drawable)
+        resolved[component] = drawable
+    choices = defaultdict(set)
+    for key, name in resolved.items():
+        choices[key.split('/')[0]].add(name)
+    ambiguous = {pkg: names for pkg, names in choices.items() if len(names) > 1}
+    require(ambiguous.keys() == PACKAGE_DEFAULTS.keys() and all(PACKAGE_DEFAULTS[pkg] in names
+            for pkg, names in ambiguous.items()), 'Update explicit defaults for ambiguous packages')
+
+    def order(key):
+        package = key.split('/')[0]
+        return package, resolved[key] != PACKAGE_DEFAULTS.get(package), key
+
+    for component in sorted(resolved, key=order):
+        add_mapping(root, 'item', component, 'drawable', resolved[component])
     return root
 
 
@@ -131,6 +91,7 @@ def original_packages(appfilter_root, original_names):
                 packages[f'{prefix}{day}'].add(package)
         else:
             drawable = element.attrib['drawable']
+            drawable = ALIASES.get(drawable, drawable)
             if drawable in original_names:
                 packages[drawable].add(package)
     return {name: sorted(packages[name]) for name in sorted(original_names)}
@@ -142,15 +103,16 @@ def xml_bytes(root):
 
 
 def generate_outputs(project=ROOT):
+    check_renderers(project)
     catalog = json.loads((project / 'catalog/icons.json').read_text(encoding='utf-8'))
+    direct = json.loads((project / 'catalog/original-mappings.json').read_bytes())
+    mapped = {item['id']: item for item in direct}
     template = (project / 'docs/gallery.template.html').read_text(encoding='utf-8')
     if template.count(GALLERY_PLACEHOLDER) != 1:
         raise ValueError(f'docs/gallery.template.html must contain exactly one {GALLERY_PLACEHOLDER} placeholder')
-    if any(item.get('format') != 'png' for item in catalog):
-        raise ValueError('All Rebirth catalog artwork must use PNG')
     originals = {x.stem for x in (project / 'artwork/original').glob('*.png')}
     original_xml = ET.parse(project / 'catalog/original-appfilter.xml').getroot()
-    overrides, package_icons = catalog_mappings(catalog)
+    overrides, package_icons = catalog_mappings(catalog + direct)
     root = appfilter(original_xml, originals, overrides, package_icons)
     filter_data = xml_bytes(root)
 
@@ -162,35 +124,55 @@ def generate_outputs(project=ROOT):
             ET.SubElement(drawable_root, 'item', {'drawable': name})
     drawable_data = xml_bytes(drawable_root)
 
+    aliases = ET.Element('resources')
+    for alias, target in ALIASES.items():
+        ET.SubElement(aliases, 'item', type='drawable', name=alias).text = '@drawable/' + target
     gallery = [dict(label=item['label'], region=item['region'], collection=item['collection'],
-                    id=item['id'], packages=item['packages'], source=f"../artwork/icons/{item['id']}.png")
+                    id=item['id'], packages=item['packages'], format=item['format'])
                for item in catalog]
-    gallery.extend(dict(label=name.replace('_', ' '), region='Original', collection='original',
-                        id=name, packages=packages, source=f'../artwork/original/{name}.png')
-                   for name, packages in original_packages(root, originals).items())
-    data = json.dumps(gallery, ensure_ascii=False).replace('</', '<\\/')
-    rows = [(item['id'], item['label'].replace('\t', ' '), item['region'], ' '.join(item['packages']))
+    for name, packages in original_packages(root, originals).items():
+        info = mapped.get(name, {})
+        gallery.append(dict(label=info.get('label', name.replace('_', ' ')), region=info.get('region', 'Original'),
+                            collection='original', id=name, packages=sorted(set(packages) | set(info.get('packages', [])))))
+    data = json.dumps(gallery, ensure_ascii=False, separators=(',', ':')).translate(
+        {ord(ch): f'\\u{ord(ch):04x}' for ch in '<>&'})
+    rows = [(item['id'], item['label'], item['region'], ' '.join(item['packages']), item['collection'])
             for item in gallery]
     catalog_data = '\n'.join('\t'.join(row) for row in rows) + '\n'
 
-    stats = dict(svg_icons=0, png_icons=len(catalog), rebirth_icons=len(catalog), original_icons=len(originals),
+    svg = sum(i['format'] == 'svg' for i in catalog)
+    total = json.loads((project / 'catalog/sources.json').read_bytes())['authoring']['migration_total']
+    completed = sum(i['authoring']['kind'] == 'svg-redraw' for i in catalog)
+    packages = {e.get('component').split('{')[1].split('/')[0] for e in root if e.get('component', '').startswith(COMPONENT_PREFIX)}
+    stats = dict(svg_icons=svg, png_icons=len(catalog) - svg, rebirth_icons=len(catalog), original_icons=len(originals),
+                 original_mappings=len(direct), svg_migration=dict(total=total, completed=completed, remaining=total-completed),
                  total_icons=len(gallery), component_mappings=len(root.findall('item')),
                  calendar_mappings=len(root.findall('calendar')), packages=len(package_icons),
+                 appfilter_packages=len(packages), catalog_components=len(overrides),
                  regions={region: sum(item['region'] == region for item in catalog) for region in ['CN', 'JP', 'Global']})
-    return {
+    outputs = {
         'app/res/xml/appfilter.xml': filter_data,
         'app/res/xml/drawable.xml': drawable_data,
-        'app/assets/appfilter.xml': filter_data,
-        'app/assets/drawable.xml': drawable_data,
+        'app/res/values/aliases.xml': xml_bytes(aliases),
         'app/assets/catalog.tsv': catalog_data.encode('utf-8'),
         'docs/gallery.html': template.replace(GALLERY_PLACEHOLDER, data).encode('utf-8'),
         'catalog/stats.json': (json.dumps(stats, indent=2) + '\n').encode('utf-8'),
     }
+    paths = [icon_path(project, item) for item in catalog]
+    paths.extend(project / f'artwork/original/{name}.png' for name in sorted(originals))
+    with ThreadPoolExecutor(max_workers=3) as pool:
+        for path, blob in zip(paths, pool.map(thumbnail, paths)):
+            outputs[f'docs/thumbs/{path.stem}.webp'] = blob
+    return outputs
 
 
 def stale_outputs(project, outputs):
-    return [name for name, data in outputs.items()
-            if not (project / name).is_file() or (project / name).read_bytes() != data]
+    actual = {str(path.relative_to(project)) for path in (project / 'docs/thumbs').glob('*')}
+    extra = actual - outputs.keys()
+    require(not extra, f'Unregistered thumbnails: {sorted(extra)}')
+    for name in outputs:
+        require(not (project / name).is_symlink(), f'Symlinked output: {name}')
+    return [name for name, data in outputs.items() if not (project / name).is_file() or (project / name).read_bytes() != data]
 
 
 def main():

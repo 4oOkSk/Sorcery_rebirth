@@ -3,6 +3,7 @@
 import argparse
 from pathlib import Path
 from PIL import Image, ImageChops, ImageFilter
+from artwork import RESOURCE
 
 GRID = 384
 CELL = GRID // 3
@@ -111,7 +112,9 @@ def extract_cell(sheet, index, size, components, mains):
     sx1 = min(sheet.width, int((bx1 + 6) * sheet.width / grid))
     sy1 = min(sheet.height, int((by1 + 6) * sheet.height / grid))
     image = sheet.crop((sx0, sy0, sx1, sy1))
-    sub_mask = clean_mask.resize(sheet.size, Image.Resampling.BILINEAR).crop((sx0, sy0, sx1, sy1))
+    area = (sx0 * grid / sheet.width, sy0 * grid / sheet.height,
+            sx1 * grid / sheet.width, sy1 * grid / sheet.height)
+    sub_mask = clean_mask.resize(image.size, Image.Resampling.BILINEAR, box=area)
     image.putalpha(ImageChops.multiply(image.getchannel('A'), sub_mask))
     solid = image.getchannel('A').point(lambda x: 255 if x >= 230 else 0)
     bounds = solid.getbbox()
@@ -120,8 +123,8 @@ def extract_cell(sheet, index, size, components, mains):
     width, height = bounds[2] - bounds[0], bounds[3] - bounds[1]
     if width <= sheet.width / 3 * .2 or height <= sheet.height / 3 * .2:
         raise ValueError(f'Cell {index + 1}: artwork is too small ({width}×{height} solid pixels)')
-    filled = sum(solid.histogram()[1:]) / (width * height)
     solid_area = sum(solid.histogram()[1:])
+    filled = solid_area / (width * height)
     target_side = (152.0 if filled > .88 else 155.0) * size / 192
     max_span = (152 if filled > .94 and .95 <= width / height <= 1.05 else 166) * size / 192
     scale = min(max_span / max(width, height), target_side / (solid_area ** .5))
@@ -136,11 +139,6 @@ def extract_cell(sheet, index, size, components, mains):
     return output
 
 
-def extract(sheet, index, size=384):
-    sheet = sheet.convert('RGBA')
-    return extract_cell(sheet, index, size, *find_components(sheet))
-
-
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('sheet', type=Path)
@@ -149,8 +147,8 @@ def main():
     args = parser.parse_args()
     if not 1 <= len(args.ids) <= 9:
         parser.error('Provide between one and nine resource names')
-    if any(not name.replace('_', '').isalnum() for name in args.ids) or len(set(args.ids)) != len(args.ids):
-        parser.error('Resource names must be unique and contain only letters, digits and underscores')
+    if any(not RESOURCE.fullmatch(name) for name in args.ids) or len(set(args.ids)) != len(args.ids):
+        parser.error('Use unique lowercase Android resource names starting with a letter')
     with Image.open(args.sheet) as source:
         sheet = source.convert('RGBA')
     components, mains = find_components(sheet)

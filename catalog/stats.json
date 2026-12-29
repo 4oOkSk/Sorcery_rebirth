@@ -1,15 +1,23 @@
 {
-  "svg_icons": 0,
-  "png_icons": 800,
-  "rebirth_icons": 800,
+  "svg_icons": 18,
+  "png_icons": 658,
+  "rebirth_icons": 676,
   "original_icons": 1683,
-  "total_icons": 2483,
-  "component_mappings": 4884,
+  "original_mappings": 124,
+  "svg_migration": {
+    "total": 675,
+    "completed": 18,
+    "remaining": 657
+  },
+  "total_icons": 2359,
+  "component_mappings": 4886,
   "calendar_mappings": 14,
   "packages": 1260,
+  "appfilter_packages": 2596,
+  "catalog_components": 2905,
   "regions": {
-    "CN": 73,
-    "JP": 74,
-    "Global": 653
+    "CN": 27,
+    "JP": 70,
+    "Global": 579
   }
 }

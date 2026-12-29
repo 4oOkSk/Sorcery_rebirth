@@ -14,12 +14,7 @@ import tempfile
 import zipfile
 from pathlib import Path
 
-from PIL import Image
-
-from generate import RESERVED_DRAWABLES
-
-ROOT = Path(__file__).resolve().parents[1]
-BUILD_TOOLS = '37.0.0'
+from artwork import ASSETS, ROOT, RESERVED_DRAWABLES, digest, helpers, icon_path, packaged_png, renderer_versions, require
 APK_NAME = r'Sorcery_rebirth-[a-zA-Z0-9][a-zA-Z0-9._+-]*\.apk'
 
 
@@ -30,13 +25,11 @@ def run(command, **kwargs):
 def resources_to_stage():
     sources = []
     for directory in sorted((ROOT / 'app/res').iterdir()):
-        if not directory.is_dir() or directory.name.startswith('.'):
-            continue
+        require(directory.is_dir() and not directory.is_symlink() and directory.name in
+                ('xml', 'values', 'values-zh-rCN', 'values-ja'), f'Unexpected resource directory: {directory}')
         for source in sorted(directory.iterdir()):
-            if not source.is_file() or source.name.startswith('.'):
-                continue
-            if directory.name == 'xml' and source.suffix != '.xml':
-                continue
+            require(source.is_file() and not source.is_symlink() and re.fullmatch('[a-z_]+[.]xml', source.name),
+                    f'Unexpected resource: {source}')
             sources.append((source, Path(directory.name) / source.name))
     return sources
 
@@ -60,30 +53,35 @@ def validate_drawable_names(artwork, resources):
         staged.add(key)
 
 
-def render(source, target):
-    if source.suffix == '.png':
-        with Image.open(source) as image:
-            image.convert('RGBA').resize((192, 192), Image.Resampling.LANCZOS).save(target)
-    else:
-        run(['rsvg-convert', '--width', '192', '--height', '192', '--output', target, source], stdout=subprocess.DEVNULL)
+def render(source, target, cache):
+    if cache is None:
+        target.write_bytes(packaged_png(source))
+        return
+    key = json.dumps([digest(source), source.suffix, renderer_versions(), digest(ROOT / 'tools/artwork.py')], sort_keys=True)
+    cached = cache / (hashlib.sha256(key.encode()).hexdigest() + '.png')
+    if not cached.is_file() or cached.is_symlink():
+        with tempfile.TemporaryDirectory(dir=cache) as stage:
+            tmp = Path(stage) / cached.name
+            tmp.write_bytes(packaged_png(source))
+            tmp.replace(cached)
+    shutil.copyfile(cached, target)
 
 
-def build_apk(build, sdk, version, jobs):
-    tools = sdk / 'build-tools' / BUILD_TOOLS
+def build_apk(build, sdk, version, jobs, cache):
+    tools = sdk / 'build-tools' / version['build_tools']
     android = sdk / f'platforms/android-{version["target_sdk"]}/android.jar'
     originals = sorted((ROOT / 'artwork/original').glob('*.png'))
     catalog = json.loads((ROOT / 'catalog/icons.json').read_text(encoding='utf-8'))
-    rebirth = [ROOT / 'artwork/icons' / f"{item['id']}.png" for item in catalog]
-    helpers = [ROOT / 'artwork/rebirth_app_icon.svg',
-               *sorted((ROOT / 'artwork/fallback').glob('*.svg'))]
-    if {source.stem for source in helpers} != RESERVED_DRAWABLES:
+    rebirth = [icon_path(ROOT, item) for item in catalog]
+    support = helpers(ROOT)
+    if {source.stem for source in support} != RESERVED_DRAWABLES:
         raise ValueError('SVG helpers must provide the app icon and three fallback drawables')
     resources = resources_to_stage()
-    validate_drawable_names([*originals, *rebirth, *helpers], resources)
+    validate_drawable_names([*originals, *rebirth, *support], resources)
 
     drawable_dir = build / 'res/drawable-nodpi'
     drawable_dir.mkdir(parents=True)
-    for directory in ('classes', 'dex'):
+    for directory in ('classes', 'dex', 'generated'):
         (build / directory).mkdir()
     for source in originals:
         shutil.copyfile(source, drawable_dir / source.name)
@@ -91,22 +89,27 @@ def build_apk(build, sdk, version, jobs):
         target = build / 'res' / relative
         target.parent.mkdir(parents=True, exist_ok=True)
         shutil.copyfile(source, target)
-    shutil.copytree(ROOT / 'app/assets', build / 'assets')
-    for filename in ('LICENSE', 'THIRD_PARTY_NOTICES.md'):
-        shutil.copyfile(ROOT / filename, build / 'assets' / filename)
-    shutil.copytree(ROOT / 'licenses', build / 'assets/licenses')
+    for filename, relative in ASSETS.items():
+        source = ROOT / relative
+        require(source.is_file() and source.resolve() == source and not source.name.startswith('.'),
+                f'Unsafe asset: {source}')
+        target = build / 'assets' / filename
+        target.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(source, target)
 
     with concurrent.futures.ThreadPoolExecutor(max_workers=jobs) as executor:
-        sources = [*rebirth, *helpers]
-        list(executor.map(render, sources, (drawable_dir / f'{source.stem}.png' for source in sources)))
+        sources = [*rebirth, *support]
+        list(executor.map(lambda src: render(src, drawable_dir / f'{src.stem}.png', cache), sources))
 
     run([tools / 'aapt2', 'compile', '--no-crunch', '--dir', build / 'res', '-o', build / 'compiled.zip'])
     run([tools / 'aapt2', 'link', '-o', build / 'resources.apk', '-I', android,
-         '--manifest', ROOT / 'app/AndroidManifest.xml', '-A', build / 'assets',
+         '--manifest', ROOT / 'app/AndroidManifest.xml', '-A', build / 'assets', '--java', build / 'generated',
          '--min-sdk-version', version['min_sdk'], '--target-sdk-version', version['target_sdk'],
          '--version-code', version['code'], '--version-name', version['name'], build / 'compiled.zip'])
     java = sorted((ROOT / 'app/src').rglob('*.java'))
-    run(['javac', '-encoding', 'UTF-8', '--release', '8', '-classpath', android, '-d', build / 'classes', *java])
+    java.extend(sorted((build / 'generated').rglob('R.java')))
+    run(['javac', '-encoding', 'UTF-8', '--release', '8', '-Xlint:all', '-Werror', '-classpath', android,
+         '-d', build / 'classes', *java])
     run([tools / 'd8', '--lib', android, '--min-api', version['min_sdk'], '--output', build / 'dex',
          *sorted((build / 'classes').rglob('*.class'))])
     unsigned = build / 'unsigned.apk'
@@ -140,7 +143,7 @@ def development_key(alias, env):
 
 
 def publish_verified_apk(signed, output_dir):
-    digest = hashlib.sha256(signed.read_bytes()).hexdigest()
+    sha256 = digest(signed)
     output = output_dir / signed.name
     checksums = output_dir / 'SHA256SUMS'
     # Keep concurrent release and development builds from losing each other's entries.
@@ -155,7 +158,7 @@ def publish_verified_apk(signed, output_dir):
                 match = re.fullmatch(rf'([0-9a-f]{{64}})  ({APK_NAME})', line)
                 if match and (output_dir / match[2]).is_file():
                     entries[match[2]] = match[1]
-        entries[output.name] = digest
+        entries[output.name] = sha256
         manifest = signed.with_name(checksums.name)
         manifest.write_text(''.join(f'{entries[name]}  {name}\n' for name in sorted(entries)), encoding='utf-8')
         previous = signed.with_name('previous.apk')
@@ -170,14 +173,18 @@ def publish_verified_apk(signed, output_dir):
             else:
                 output.unlink()
             raise
-    print(output.name, output.stat().st_size, digest)
+    print(output.name, output.stat().st_size, sha256)
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--sdk', default=os.environ.get('ANDROID_HOME') or os.environ.get('ANDROID_SDK_ROOT'))
     parser.add_argument('--jobs', type=int, default=4)
-    parser.add_argument('--keystore', type=Path, help='Release keystore. Reads SORCERY_STORE_PASSWORD from the environment.')
+    parser.add_argument('--build-tools', help='Override version.json build_tools')
+    parser.add_argument('--cache-dir', type=Path, help='Optional trusted local rendering cache')
+    signing = parser.add_mutually_exclusive_group()
+    signing.add_argument('--unsigned', action='store_true', help='Only produce a zipaligned unsigned APK')
+    signing.add_argument('--keystore', type=Path, help='Keystore for local signing; use --unsigned for isolated builds')
     parser.add_argument('--alias', default='sorcery')
     parser.add_argument('--output-dir', type=Path, default=ROOT / 'dist')
     args = parser.parse_args()
@@ -186,9 +193,13 @@ def main():
     sdk = Path(args.sdk).expanduser().resolve()
     output_dir = args.output_dir.expanduser().resolve()
     version = json.loads((ROOT / 'version.json').read_text(encoding='utf-8'))
+    if args.build_tools:
+        version['build_tools'] = args.build_tools
+    if args.cache_dir:
+        args.cache_dir.mkdir(parents=True, exist_ok=True)
     keystore = args.keystore
     release = keystore is not None
-    env = os.environ.copy()
+    env = {} if args.unsigned else os.environ.copy()
     os.environ.pop('SORCERY_STORE_PASSWORD', None)
     if release:
         keystore = keystore.expanduser().resolve()
@@ -196,33 +207,41 @@ def main():
             parser.error(f'Release keystore does not exist: {keystore}')
         if not env.get('SORCERY_STORE_PASSWORD'):
             parser.error('Set SORCERY_STORE_PASSWORD for the release keystore')
-    else:
+    elif not args.unsigned:
         env['SORCERY_STORE_PASSWORD'] = 'android'
 
-    tools = sdk / 'build-tools' / BUILD_TOOLS
+    tools = sdk / 'build-tools' / version['build_tools']
     android = sdk / f'platforms/android-{version["target_sdk"]}/android.jar'
-    for executable in ('javac', 'keytool', 'rsvg-convert'):
+    for executable in ['javac', 'rsvg-convert'] + ([] if args.unsigned else ['keytool']):
         if not shutil.which(executable):
             parser.error(f'Required executable: {executable}')
-    for path in [android, *(tools / name for name in ('aapt2', 'd8', 'apksigner', 'zipalign'))]:
+    required = ['aapt2', 'd8', 'zipalign'] + ([] if args.unsigned else ['apksigner'])
+    for path in [android, *(tools / name for name in required)]:
         if not path.is_file():
             parser.error(f'Required SDK file: {path}')
 
-    run([sys.executable, '-B', 'tools/generate.py', '--check'])
     run([sys.executable, '-B', 'tools/validate.py'])
-    suffix = '' if release else '-debug'
+    suffix = '-unsigned' if args.unsigned else '' if release else '-debug'
     filename = f'Sorcery_rebirth-{version["name"]}{suffix}.apk'
     if not re.fullmatch(APK_NAME, filename):
         parser.error(f'Invalid version name: {version["name"]!r}')
     with tempfile.TemporaryDirectory(prefix='sorcery-build-') as workspace:
-        aligned = build_apk(Path(workspace), sdk, version, max(1, args.jobs))
+        aligned = build_apk(Path(workspace), sdk, version, max(1, args.jobs), args.cache_dir)
+        output_dir.mkdir(parents=True, exist_ok=True)
+        if args.unsigned:
+            with tempfile.TemporaryDirectory(dir=output_dir) as stage:
+                candidate = Path(stage) / filename
+                shutil.copyfile(aligned, candidate)
+                run([tools / 'zipalign', '-c', '-p', '4', candidate])
+                publish_verified_apk(candidate, output_dir)
+            return
         if not release:
             keystore = development_key(args.alias, env)
-        output_dir.mkdir(parents=True, exist_ok=True)
         with tempfile.TemporaryDirectory(dir=output_dir, prefix='.sorcery-sign-') as stage:
             signed = Path(stage) / filename
             run([tools / 'apksigner', 'sign', '--ks', keystore, '--ks-key-alias', args.alias,
-                 '--ks-pass', 'env:SORCERY_STORE_PASSWORD', '--v4-signing-enabled', 'false',
+                 '--ks-pass', 'env:SORCERY_STORE_PASSWORD', '--v1-signing-enabled', 'false',
+                 '--v4-signing-enabled', 'false',
                  '--out', signed, aligned], env=env)
             run([tools / 'apksigner', 'verify', '--verbose', '--print-certs', signed])
             publish_verified_apk(signed, output_dir)

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Bandcamp</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <clipPath id="contour"><circle cx="192" cy="192" r="161"/></clipPath>
+    <linearGradient id="sea" x2=".28" y2="1"><stop offset="0" stop-color="#42b4bf"/><stop offset="0.5" stop-color="#228ea4"/><stop offset="1" stop-color="#137089"/></linearGradient>
+    <linearGradient id="paper" x2=".28" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#fcfbf8"/><stop offset="1" stop-color="#efede8"/></linearGradient>
+  </defs>
+  <circle cx="192" cy="192" r="161" transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity=".23"/>
+  <circle cx="192" cy="192" r="161" transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity=".19"/>
+  <g clip-path="url(#contour)">
+    <circle cx="192" cy="192" r="161" fill="url(#sea)"/>
+    <path d="M77 260L170 354A161 161 0 0 0 353 170L307 124Z" fill="#075368" opacity=".47"/>
+    <path d="M77 265L152 129H307L232 265Z" fill="#094c67" filter="url(#contact)"/>
+    <path d="M77 260L152 124H307L232 260Z" fill="url(#paper)"/>
+    <path d="M77 260L152 124H183Z" fill="#fff"/>
+    <path d="M201 260L307 124L232 260Z" fill="#d7e7eb"/>
+  </g>
+</svg>

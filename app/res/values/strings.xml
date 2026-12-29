@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Sorcery_rebirth</string>
+    <string name="pick">Choose an icon</string>
+    <string name="subtitle">Vivid colors. Paper layers. Familiar marks.</string>
+    <string-array name="filters"><item>All</item><item>Rebirth</item><item>CN</item><item>JP</item><item>Original</item></string-array>
+    <string name="search">Search by name or package</string>
+    <string name="loading">Loading icons…</string>
+    <string name="load_error">Unable to load icons.</string>
+    <string name="count">%1$d icons · %2$s</string>
+    <string name="apply">Apply</string>
+    <string name="apply_title">Apply icon pack</string>
+    <string name="apply_guide">Select Sorcery_rebirth in your launcher’s icon pack settings or in Global Icon Pack.</string>
+    <string name="about">About</string>
+    <string name="notices">Copyright 2026 4oOkSk\nOriginal Sorcery © sorcererxw and contributors. Code and original artwork: GPL-2.0, without warranty.\n\nRebirth includes layered SVG designs, GPT illustrations and an optical adjustment of Snapchat. References include Simple Icons (CC0), public stores and upstream projects. Marks belong to their owners. F-Droid retains CC-BY-SA-3.0. See the source catalog for individual licenses.</string>
+    <string name="source">Source &amp; licenses</string>
+    <string name="browser_error">A browser is required to open the source link.</string>
+    <string name="icon_error">Unable to load icon: %1$s</string>
+    <string name="details">Resource: %1$s\nPackages: %2$s</string>
+    <string name="unmapped">None</string>
+</resources>

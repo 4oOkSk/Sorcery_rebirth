@@ -49,11 +49,11 @@ button { cursor: pointer }
   </nav>
   <noscript><p>Enable JavaScript to browse and search the icon gallery.</p></noscript>
   <div class="filters" id="filters" hidden>
-    <input id="search" type="search" placeholder="Search · 搜索 · 検索" aria-label="Search icons">
+    <input id="search" type="search" maxlength="128" placeholder="Search · 搜索 · 検索" aria-label="Search icons">
     <select id="collection" aria-label="Collection">
+      <option value="all">Everything</option>
       <option value="rebirth">Rebirth</option>
       <option value="original">Original Sorcery</option>
-      <option value="all">Everything</option>
     </select>
     <select id="region" aria-label="Region" aria-describedby="count">
       <option value="all">All regions</option>
@@ -85,13 +85,15 @@ let shown = 0;
 function makeCard(icon) {
   const card = document.createElement('a');
   card.className = 'icon';
-  card.href = icon.source;
+  const folder = icon.collection === 'original' ? 'original' : 'icons';
+  card.href = `../artwork/${folder}/${icon.id}.${icon.format || 'png'}`;
   card.title = icon.packages.join('\n') || icon.label;
   const img = document.createElement('img');
   img.alt = '';
   img.loading = 'lazy';
   img.decoding = 'async';
-  img.src = icon.source;
+  img.width = img.height = 96;
+  img.src = `thumbs/${icon.id}.webp`;
   const label = document.createElement('span');
   label.textContent = icon.label;
   const meta = document.createElement('small');
@@ -108,16 +110,19 @@ function showNextBatch(moveFocus = false) {
   shown += cards.length;
   if (moveFocus && cards.length) cards[0].focus();
   more.hidden = shown >= filtered.length;
-  const scope = region.disabled ? ' · Region filter unavailable for Original Sorcery' : '';
-  count.textContent = `Showing ${shown} of ${filtered.length} icons${scope}`;
+  count.textContent = `Showing ${shown} of ${filtered.length} icons`;
 }
 
 function update() {
   const q = search.value.trim().toLowerCase();
   const selected = collection.value;
-  region.disabled = selected === 'original';
-  if (region.disabled) region.value = 'all';
   const selectedRegion = region.value;
+  clearTimeout(timer);
+  if (location.protocol !== 'file:') {
+    const url = new URL(location.href);
+    url.search = new URLSearchParams({q: search.value.trim(), collection: selected, region: selectedRegion});
+    history.replaceState(null, '', url);
+  }
   filtered = index.filter(({icon, searchText}) => {
     const group = icon.collection === 'original' ? 'original' : 'rebirth';
     return (selected === 'all' || selected === group)
@@ -136,21 +141,23 @@ function update() {
 }
 
 function restoreQuery() {
-  search.value = new URLSearchParams(location.search).get('q') ?? '';
-  if (search.value) collection.value = 'all';
+  const params = new URLSearchParams(location.search);
+  search.value = (params.get('q') || '').replace(/[\u0000-\u001f\u007f]/g, '').slice(0, search.maxLength);
+  for (const select of [collection, region]) {
+    const value = params.get(select.id);
+    select.value = [...select.options].some(option => option.value === value) ? value : 'all';
+  }
   update();
 }
 
-search.addEventListener('input', () => {
-  if (location.protocol !== 'file:') {
-    const url = new URL(location.href);
-    const q = search.value.trim();
-    if (q) url.searchParams.set('q', q);
-    else url.searchParams.delete('q');
-    history.replaceState(null, '', url);
-  }
-  update();
-});
+let timer, composing = false;
+function schedule() {
+  clearTimeout(timer);
+  if (!composing) timer = setTimeout(update, 120);
+}
+search.addEventListener('compositionstart', () => { composing = true; clearTimeout(timer); });
+search.addEventListener('compositionend', () => { composing = false; schedule(); });
+search.addEventListener('input', schedule);
 collection.addEventListener('change', update);
 region.addEventListener('change', update);
 more.addEventListener('click', () => showNextBatch(true));

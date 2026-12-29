@@ -4,9 +4,15 @@ New icons follow original Sorcery's vivid Material colors, clear white details, 
 
 Verify each brand reference against the application's package and publisher in its official store listing or upstream project. Unrelated applications with the same display name need separate artwork and component mappings. Preserve distinctive dot arrangements, negative spaces and lettering when adding paper layers; review the result at 48 px on both light and dark backgrounds.
 
-Design each illustration from the application's actual purpose and recognizable brand. Supply the generator with the package, a factual description of the app, its verified original icon and a varied board made from original Sorcery artwork. Let that context determine the concept and silhouette. An outer shape or paper fold needs a reason in the depicted object or action. Review new designs together: unrelated apps need individual constructions, and related apps need their distinguishing behavior and identity to remain visible. Authoring method, public references and the source PNG hash are recorded per icon in `catalog/icons.json`.
+Design each illustration from the application's actual purpose and recognizable brand. Work from its package, verified mark and a varied board of original Sorcery artwork. An outer shape or fold needs a reason in the depicted object or action. Review new designs together: unrelated apps need individual constructions, and related apps need their distinguishing behavior and identity to remain visible.
 
-## Style prompt
+## SVG migration
+
+The migration covers all 675 GPT illustrations; [stats](../catalog/stats.json) records progress. Batch 1 includes 18 redraws, 13 with early edge deformation. For each batch, choose subjects individually, draw clean contours and preserve intentional negative space. Avoid automatic tracing or stock containers. Keep the previous method, model and digest under `authoring.previous`. `authoring.kind` identifies `svg-redraw`, `gpt` and `optical` sources. Keep one file per ID, set `format` and recompute the top-level `source_sha256` over that file.
+
+Use a `0 0 384 384` viewBox, path-based lettering, restrained 45° cast shadows and a subtle upper-left highlight. Match the silhouette with separate contact and ambient Gaussian blurs. SVGs are self-contained; the [validator](../tools/artwork.py) accepts a bounded set of shapes, gradients, clips and filters with local references. Review sheets at 384, 192 and 48 px on both light and dark backgrounds, checking silhouettes, corners, shadow falloff and legibility. Retain transparent clearance on all sides.
+
+## Style reference
 
 按照参考图中原版 Sorcery 图标包的设计语言、配色、质感、立体感、阴影和视觉大小，重新设计并绘制 Android 应用图标。
 
@@ -32,4 +38,4 @@ Square tiles use one paper outline; recover the original transparent face when a
 
 Review corners and adjoining straight edges together at source, 192 px and launcher sizes, on light and dark backgrounds. Check both RGB shading and alpha: unchanged transparency alone does not establish that a shadow survived an edit. Confirm that lettering and internal shadows remain intact, that only one outer contour is visible, and that shadows fit inside the canvas. Update the catalog source hash and record the composition method after an edit.
 
-The build downsamples new source PNGs to 192 px. Original Sorcery PNGs are copied without changing their bytes. Image generation is an artwork authoring step; it is not a build dependency.
+The renderer rasterizes SVGs at 384 px with librsvg, then downsamples Rebirth artwork with Lanczos to optimized 192 px PNGs. Original Sorcery PNGs are copied without changing their bytes. The 144 px lossless WebP derivatives are exclusive to the gallery. Run `tools/preview.py`, `tools/generate.py` and `tools/validate.py` with Python after changing artwork.

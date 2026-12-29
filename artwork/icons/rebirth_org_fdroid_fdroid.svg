@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>F-Droid</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <clipPath id="contour"><path d="M85 91L57 51Q50 37 64 31Q74 27 82 39L113 84H271L302 39Q310 27 320 31Q334 37 327 51L299 91Q325 98 325 126V151Q325 179 297 179H87Q59 179 59 151V126Q59 98 85 91ZM75 191H309Q333 191 333 216V326Q333 351 309 351H75Q51 351 51 326V216Q51 191 75 191Z"/></clipPath>
+    <linearGradient id="bot" x2=".28" y2="1"><stop offset="0" stop-color="#d6f157"/><stop offset="1" stop-color="#96c72c"/></linearGradient>
+    <linearGradient id="chassis" x2=".28" y2="1"><stop offset="0" stop-color="#60c6fb"/><stop offset="0.5" stop-color="#2099e6"/><stop offset="1" stop-color="#1879c9"/></linearGradient>
+  </defs>
+  <path d="M85 91L57 51Q50 37 64 31Q74 27 82 39L113 84H271L302 39Q310 27 320 31Q334 37 327 51L299 91Q325 98 325 126V151Q325 179 297 179H87Q59 179 59 151V126Q59 98 85 91ZM75 191H309Q333 191 333 216V326Q333 351 309 351H75Q51 351 51 326V216Q51 191 75 191Z" transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity=".23"/>
+  <path d="M85 91L57 51Q50 37 64 31Q74 27 82 39L113 84H271L302 39Q310 27 320 31Q334 37 327 51L299 91Q325 98 325 126V151Q325 179 297 179H87Q59 179 59 151V126Q59 98 85 91ZM75 191H309Q333 191 333 216V326Q333 351 309 351H75Q51 351 51 326V216Q51 191 75 191Z" transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity=".19"/>
+  <g clip-path="url(#contour)">
+    <path d="M48 27H336V181H48Z" fill="url(#bot)"/>
+    <path d="M85 91L61 55L116 84ZM299 91L322 57L268 84Z" fill="#8cbd32"/>
+    <path d="M59 131V86H325V131L288 93H96Z" fill="#d5ef55"/>
+    <path d="M110 146L146 182H211L141 112ZM243 146L279 182H335L274 112Z" fill="#7ca82d" opacity=".62"/>
+    <circle cx="126" cy="130" r="23" fill="#fff"/><circle cx="258" cy="130" r="23" fill="#fff"/>
+    <path d="M50 190H334V352H50Z" fill="url(#chassis)"/>
+    <path d="M50 193H334" stroke="#90ddff" stroke-width="5"/>
+    <path d="M150 313L190 353H309L235 226Z" fill="#0758ab" opacity=".31"/>
+    <circle cx="192" cy="271" r="60" stroke="#085ba9" stroke-width="14" fill="none"/>
+    <path d="M158 265A35 35 0 1 1 158 278H177A18 18 0 1 0 177 265Z" fill="#085ba9"/>
+  </g>
+</svg>

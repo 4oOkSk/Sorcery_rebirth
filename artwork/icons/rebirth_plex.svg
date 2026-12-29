@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Plex</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <clipPath id="contour"><rect x="40" y="40" width="304" height="304" rx="23"/></clipPath>
+    <linearGradient id="film" x2=".28" y2="1"><stop offset="0" stop-color="#343c46"/><stop offset="1" stop-color="#191d23"/></linearGradient>
+    <linearGradient id="light" x2=".28" y2="1"><stop offset="0" stop-color="#ffdc54"/><stop offset="0.5" stop-color="#ffb20b"/><stop offset="1" stop-color="#ec8504"/></linearGradient>
+  </defs>
+  <rect x="40" y="40" width="304" height="304" rx="23" transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity=".23"/>
+  <rect x="40" y="40" width="304" height="304" rx="23" transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity=".19"/>
+  <g clip-path="url(#contour)">
+    <path d="M40 40H344V344H40Z" fill="url(#film)"/>
+    <path d="M41 320V41H330" fill="none" stroke="#fff" opacity=".19" stroke-width="5"/>
+    <path d="M196 85L348 237V348H177L119 299L191 192Z" fill="#0a1016" opacity=".66"/>
+    <path d="M119 85H196L270 192L196 299H119L192 192Z" fill="url(#light)"/>
+    <path d="M119 85L270 192H192Z" fill="#ffc12d"/>
+    <path d="M192 192H270L119 299Z" fill="#ed9200"/>
+    <path d="M119 85H196L201 92H124Z" fill="#ffeb8c"/>
+  </g>
+</svg>

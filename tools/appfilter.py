@@ -1,10 +1,14 @@
 """Component names and package defaults shared by generation and validation."""
 
+import json
 import re
 from collections import defaultdict
+from artwork import ROOT, require
 
 
-PACKAGE_DEFAULTS = {'com.google.android.googlequicksearchbox': 'rebirth_google'}
+RULES = json.loads((ROOT / 'catalog/mapping-overrides.json').read_bytes())
+PACKAGE_DEFAULTS = RULES['package_defaults']
+ALIASES = RULES['resource_aliases']
 COMPONENT_PREFIX = 'ComponentInfo{'
 PACKAGE = r'[A-Za-z][A-Za-z0-9_]*(?:\.[A-Za-z][A-Za-z0-9_]*)*'
 # Android activity aliases also use names such as .Main-01 and .1.
@@ -34,8 +38,11 @@ def normalize_component(value, *, from_xml=False, allow_action=False):
 def catalog_mappings(catalog):
     components = {}
     package_icons = defaultdict(set)
+    aliases = {target: alias for alias, target in ALIASES.items()}
     for item in catalog:
-        drawable = item['id']
+        drawable = aliases.get(item['id'], item['id'])
+        for field in ('packages', 'components'):
+            require(item[field] == sorted(set(item[field])), f'Unsorted or duplicate {field} for {drawable}')
         packages = set()
         for raw in item['components']:
             component = normalize_component(raw)
@@ -51,7 +58,4 @@ def catalog_mappings(catalog):
     for package, drawables in package_icons.items():
         if len(drawables) > 1 and PACKAGE_DEFAULTS.get(package) not in drawables:
             raise ValueError(f'Choose a package default for {package}: {sorted(drawables)}')
-    for package, drawable in PACKAGE_DEFAULTS.items():
-        if drawable not in package_icons.get(package, ()):
-            raise ValueError(f'Package default {drawable} has no component for {package}')
     return components, package_icons

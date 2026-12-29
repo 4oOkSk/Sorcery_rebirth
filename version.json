@@ -1,6 +1,7 @@
 {
-  "name": "1.5.2",
-  "code": 15,
+  "name": "1.6.0",
+  "code": 16,
   "min_sdk": 26,
-  "target_sdk": 35
+  "target_sdk": 35,
+  "build_tools": "37.0.0"
 }

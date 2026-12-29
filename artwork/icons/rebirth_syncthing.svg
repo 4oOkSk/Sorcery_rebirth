@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Syncthing</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <clipPath id="contour"><circle cx="192" cy="192" r="161"/></clipPath>
+    <linearGradient id="sync" x2=".28" y2="1"><stop offset="0" stop-color="#59c9f3"/><stop offset="0.5" stop-color="#279eda"/><stop offset="1" stop-color="#1777c0"/></linearGradient>
+  </defs>
+  <circle cx="192" cy="192" r="161" transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity=".23"/>
+  <circle cx="192" cy="192" r="161" transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity=".19"/>
+  <g clip-path="url(#contour)">
+    <circle cx="192" cy="192" r="161" fill="url(#sync)"/>
+    <path d="M92 263L175 353A161 161 0 0 0 353 169L288 104Z" fill="#1164af" opacity=".43"/>
+    <g stroke="#1269a9" stroke-width="17" fill="none" transform="translate(1 4)">
+      <circle cx="192" cy="192" r="117"/><path d="M76 207L218 192L289 127M218 192L268 282"/>
+    </g>
+    <g stroke="#fff" stroke-width="15" fill="none">
+      <circle cx="192" cy="192" r="117"/><path d="M76 207L218 192L289 127M218 192L268 282"/>
+    </g>
+    <path d="M76 207L139 200L100 212Z" fill="#b8def7"/>
+    <g fill="#fff"><circle cx="76" cy="207" r="23"/><circle cx="218" cy="192" r="27"/><circle cx="289" cy="127" r="23"/><circle cx="268" cy="282" r="23"/></g>
+  </g>
+</svg>

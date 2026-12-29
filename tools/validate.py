@@ -1,36 +1,64 @@
 #!/usr/bin/env python3
 """Check source artwork and actual launcher references before packaging."""
 
-import hashlib
 import json
 import re
+import unicodedata
 import xml.etree.ElementTree as ET
-from pathlib import Path
+from collections import defaultdict
 
 from PIL import Image
 
-from appfilter import PACKAGE_DEFAULTS, catalog_mappings, normalize_component
-from generate import RESERVED_DRAWABLES, generate_outputs, original_component, stale_outputs
+from appfilter import ALIASES, PACKAGE_DEFAULTS, catalog_mappings, normalize_component
+from artwork import (FALLBACKS, RESERVED_DRAWABLES, RESOURCE, ROOT, check_renderers, digest,
+                     helpers, icon_path, render, require, validate_svg)
+from generate import generate_outputs, original_component, stale_outputs
+from preview import render_preview
 
-ROOT = Path(__file__).resolve().parents[1]
 REGIONS = ('CN', 'JP', 'Global')
-FALLBACKS = {
-    'iconback': 'rebirth_fallback_back',
-    'iconmask': 'rebirth_fallback_mask',
-    'iconupon': 'rebirth_fallback_upon',
-}
 GOOGLE = 'com.google.android.googlequicksearchbox'
 GOOGLE_CALENDAR = 'com.google.android.calendar'
 ALIPAY = 'com.eg.android.AlipayGphone'
 
 
-def require(condition, message):
-    if not condition:
-        raise ValueError(message)
+def inventory(directory, expected):
+    actual = set(directory.iterdir())
+    require(actual == expected, f'Unexpected/missing files: {sorted(actual ^ expected)}')
+    require(not directory.is_symlink() and all(f.is_file() and not f.is_symlink() for f in actual),
+            f'Only regular files allowed in {directory}')
 
 
-def validate_artwork(catalog):
-    require(sum(item['collection'] == 'new' for item in catalog) >= 500, 'Catalog has fewer than 500 new icons')
+def check_label(label):
+    require(isinstance(label, str) and label.strip() and label == label.strip() and
+            all(unicodedata.category(c) not in ('Cc', 'Cf', 'Zl', 'Zp') for c in label), f'Invalid label: {label!r}')
+
+
+def validate_originals(direct, upstream):
+    baseline = ROOT / 'catalog/original-manifest.json'
+    require(digest(baseline) == upstream['manifest_sha256'], 'Original resource baseline changed')
+    manifest = json.loads(baseline.read_bytes())
+    directory = ROOT / 'artwork/original'
+    inventory(directory, {directory / name for name in manifest})
+    require(len(manifest) == upstream['originals'] == 1683, 'Original inventory changed')
+    names = set()
+    for name, expected in manifest.items():
+        path = directory / name
+        require(path.suffix == '.png' and RESOURCE.fullmatch(path.stem) and digest(path) == expected,
+                f'Unexpected original: {name}')
+        names.add(path.stem)
+    require(len(direct) == len({item['id'] for item in direct}) == upstream['direct_mappings'] == 124,
+            'Direct original mappings changed')
+    for item in direct:
+        check_label(item['label'])
+        require(item['id'] in names and item['region'] in REGIONS, f'Bad original mapping: {item["id"]}')
+    require(set(ALIASES.values()) <= names and len(set(ALIASES.values())) == len(ALIASES), 'Bad resource aliases')
+    return names
+
+
+def validate_artwork(catalog, metadata):
+    config = metadata['authoring']
+    require(config['source_size'] == 384 and config['packaged_size'] == 192, 'Unexpected rendering sizes')
+    glyphs, models, libraries, optical = set(), set(), set(), set()
     ids = set()
     labels = set()
     sources = set()
@@ -39,29 +67,64 @@ def validate_artwork(catalog):
         require(re.fullmatch(r'rebirth_[a-z0-9_]+', name), f'Invalid resource name: {name}')
         require(name not in ids, f'Duplicate artwork id: {name}')
         require(item['region'] in REGIONS, f'Invalid region for {name}')
+        check_label(item['label'])
         label = item['label'].casefold()
         require(label not in labels, f'Duplicate artwork label: {item["label"]}')
         labels.add(label)
         ids.add(name)
-        require(item.get('format') == 'png', f'Expected PNG catalog artwork for {name}')
-        source = ROOT / 'artwork/icons' / f'{name}.png'
+        source = icon_path(ROOT, item)
         sources.add(source)
-
-        generation = item['generation']
-        with Image.open(source) as image:
-            require(image.format == 'PNG' and image.mode == 'RGBA', f'Expected an RGBA PNG: {source.name}')
-            require(image.size == (384, 384) and image.size == tuple(generation['source_size']),
-                    f'Unexpected source size: {source.name}')
-            alpha = image.getchannel('A')
-            require(alpha.getextrema() == (0, 255), f'Expected transparent and opaque pixels: {source.name}')
-            left, top, right, bottom = alpha.getbbox()
-            require(left > 0 and top > 0 and right < image.width and bottom < image.height,
-                    f'Artwork touches the canvas edge: {source.name}')
-        digest = hashlib.sha256(source.read_bytes()).hexdigest()
-        require(digest == generation['source_sha256'], f'Artwork hash mismatch: {source.name}')
-
-    actual = {path for path in (ROOT / 'artwork/icons').iterdir() if path.suffix in {'.svg', '.png'}}
-    require(actual == sources, f'Uncataloged or missing artwork: {sorted(actual ^ sources)}')
+        require(item['collection'] == 'rebirth' and digest(source) == item['source_sha256'], f'Source mismatch: {name}')
+        ref, author = item['reference'], item['authoring']
+        require(ref['source'].startswith('https://') and ref['library'] and ref['license'] and item['license']
+                and author['method'], f'Incomplete attribution: {name}')
+        require(('glyph' in ref) == ref['library'].startswith('Simple Icons '), f'Invalid reference: {name}')
+        if 'glyph' in ref:
+            require(RESOURCE.fullmatch(ref['glyph']), name)
+            glyphs.add(ROOT / 'artwork/glyphs' / (ref['glyph'] + '.svg'))
+            libraries.add(ref['library'])
+        if 'artwork' in ref:
+            path = ROOT / ref['artwork']
+            require(path.parent == ROOT / 'artwork/original' and path.is_file(), f'Missing reference for {name}')
+        kind = author['kind']
+        require(kind in ('optical', 'gpt', 'svg-redraw') and (kind == 'svg-redraw') == (item['format'] == 'svg'), name)
+        if kind == 'optical':
+            optical.add(name)
+            require(ref['artwork'] == 'artwork/original/snapchat.png' and
+                    ref['source'] == metadata['sorcery']['repository'] and ref['license'] == metadata['sorcery']['license'], name)
+        else:
+            provenance = author['previous'] if kind == 'svg-redraw' else author
+            if kind == 'svg-redraw':
+                require(author['batch'] >= 1 and re.fullmatch('[a-f0-9]{64}', provenance['source_sha256']), name)
+            models.add(provenance['model'])
+            require(provenance['tool'] == config['tool'] and provenance['method'], f'Invalid provenance: {name}')
+        if item['format'] == 'png':
+            with Image.open(source) as image:
+                require(image.format == 'PNG' and image.mode == 'RGBA' and image.size == (384, 384), name)
+                alpha = image.getchannel('A')
+        else:
+            alpha = render(source, 384).getchannel('A')
+        require(alpha.getextrema() == (0, 255), f'Expected transparent and opaque pixels: {name}')
+        left, top, right, bottom = alpha.getbbox()
+        require(left > 0 and top > 0 and right < 384 and bottom < 384, f'Artwork touches edge: {name}')
+    require(len(ids - optical) == config['migration_total'] == 675 and sorted(optical) == config['optical']
+            and sorted(models) == config['models'] and sorted(libraries) == metadata['brand_libraries']
+            and len(glyphs) == config['glyphs'] and sorted({i['format'] for i in catalog}) == config['formats'],
+            'Catalog and sources.json disagree')
+    require({'rebirth_qbittorrent', 'rebirth_speedtest', 'rebirth_meta', 'rebirth_deutschetelekom'} <= ids,
+            'Preserve manually selectable historical resources')
+    require(next(i for i in catalog if i['id'] == 'rebirth_adaway')['reference']['source']
+            == 'https://github.com/AdAway/AdAway', 'AdAway source changed')
+    inventory(ROOT / 'artwork/icons', sources)
+    inventory(ROOT / 'artwork/glyphs', glyphs)
+    expected = glyphs | set(helpers(ROOT)) | {p for p in sources if p.suffix == '.svg'}
+    directories = (p for p in ROOT.iterdir() if p.is_dir() and p.name not in ('.git', '.local', 'dist', 'build'))
+    actual = {p for directory in directories for p in directory.rglob('*') if p.suffix.lower() == '.svg'}
+    actual.update(p for p in ROOT.iterdir() if p.suffix.lower() == '.svg')
+    require(actual == expected, f'SVG inventory mismatch: {actual ^ expected}')
+    for path in expected:
+        require(not path.is_symlink(), f'Symlinked SVG: {path}')
+        validate_svg(path.read_bytes(), {'icons': 384, 'glyphs': 24}.get(path.parent.name, 256), path)
     return ids
 
 
@@ -126,6 +189,7 @@ def validate_resolution(original, rebirth, package_icons, items, exact, defaults
         ('com.samsung.android.calendar/com.samsung.android.app.calendar.activity.MainActivity', 'samsung_calendar_'),
     ):
         entry = 'calendar', prefix
+        require(items.get(component) == prefix.rstrip('_'), f'Missing static calendar fallback: {component}')
         expected_calendars[component] = entry
         calendar_defaults.setdefault(component.split('/')[0], entry)
     for component, expected in expected_calendars.items():
@@ -152,13 +216,14 @@ def validate_resolution(original, rebirth, package_icons, items, exact, defaults
 
     # These checks also catch deletions from the catalog itself.
     required = {
-        'rebirth_alipay': (
+        'alipay': (
             f'{ALIPAY}/com.alipay.mobile.quinox.LauncherActivity',
             f'{ALIPAY}/com.alipay.mobile.quinox.LauncherActivity.alias',
         ),
         'rebirth_com_google_android_apps_bard': (
             'com.google.android.apps.bard/com.google.android.apps.bard.shellapp.BardEntryPointActivity',
             'com.google.android.apps.bard/com.google.android.apps.bard.shellapp.VisualInterpreterShortcutActivity',
+            f'{GOOGLE}/com.google.android.apps.search.assistant.surfaces.agentunderstander.magicactions.GeminiAppFunctionFallbackActivity',
             f'{GOOGLE}/com.google.android.apps.search.assistant.surfaces.voice.deeplinks.handlers.gateway.impl.GeminiGatewayActivity',
             f'{GOOGLE}/com.google.android.apps.search.assistant.surfaces.voice.deeplinks.handlers.gateway.impl.SharedConversationDeeplinkGateway',
             f'{GOOGLE}/com.google.android.apps.search.assistant.surfaces.voice.robin.launcher.NotebooksShortcutGatewayActivity',
@@ -166,6 +231,9 @@ def validate_resolution(original, rebirth, package_icons, items, exact, defaults
             f'{GOOGLE}/com.google.android.apps.search.assistant.surfaces.voice.robin.launcher.RobinEntryPointActivity',
             f'{GOOGLE}/com.google.android.apps.search.assistant.surfaces.voice.robin.main.MainActivity',
             f'{GOOGLE}/com.google.android.apps.search.assistant.surfaces.voice.robin.ui.floaty.activity.FloatyActivity',
+            f'{GOOGLE}/com.google.android.apps.search.assistant.surfaces.voice.robin.ui.settings.ace.AceAgentSettingsGatewayActivity',
+            f'{GOOGLE}/com.google.android.apps.search.assistant.surfaces.voice.robin.ui.settings.ace.AceSettingsGatewayActivity',
+            f'{GOOGLE}/com.google.android.libraries.accountlinking.activity.gsa.gemini.GeminiAccountLinkingActivity',
             f'{GOOGLE}/com.google.android.libraries.search.integrations.notifications.gemini.entrypoints.GeminiSystemTrayActivity',
         ),
         'rebirth_googlelens': (
@@ -176,7 +244,7 @@ def validate_resolution(original, rebirth, package_icons, items, exact, defaults
             f'{GOOGLE}/com.google.android.apps.search.lens.LensShareEntryPointActivity',
             f'{GOOGLE}/com.google.android.apps.search.lens.live.deeplink.LiveActivity',
         ),
-        'rebirth_com_google_android_apps_weather': (
+        'google_weather': (
             'com.google.android.apps.weather/com.google.android.apps.weather.home.HomeActivity',
             f'{GOOGLE}/com.google.android.apps.search.weather.WeatherActivity',
             f'{GOOGLE}/com.google.android.apps.search.weather.entrypoints.appicon.WeatherAppIconActivity',
@@ -185,7 +253,7 @@ def validate_resolution(original, rebirth, package_icons, items, exact, defaults
             f'{GOOGLE}/com.google.android.apps.gsa.staticplugins.opa.EnterOpaActivityFromLauncher',
             f'{GOOGLE}/com.google.android.apps.gsa.staticplugins.opa.OpaActivity',
         ),
-        'rebirth_com_baidu_netdisk': (
+        'baidu_pan': (
             'com.baidu.netdisk.samsung/com.baidu.netdisk.ui.DefaultMainActivity',
             'com.baidu.netdisk.samsung/com.baidu.netdisk.ui.Navigate',
             'com.baidu.netdisk.samsung/com.baidu.netdisk.ui.OPLauncherActivity',
@@ -226,8 +294,14 @@ def validate_resolution(original, rebirth, package_icons, items, exact, defaults
     for drawable, components in required.items():
         for component in components:
             require(exact.get(component) == ('item', drawable), f'{component} must resolve to {drawable}')
-    require(defaults.get(ALIPAY) == ('item', 'rebirth_alipay'), 'Alipay package default changed')
-    require(defaults.get(GOOGLE) == ('item', 'rebirth_google'), 'Google package default changed')
+    require(defaults.get(ALIPAY) == ('item', 'alipay'), 'Alipay package default changed')
+    require(defaults.get(GOOGLE) == ('item', 'google'), 'Google package default changed')
+    require(defaults.get('com.tencent.mm') == ('item', 'wechat') and ALIASES['wechat'] == 'tencent_wechat', 'WeChat changed')
+    require(items.get(f'{GOOGLE_CALENDAR}/com.android.calendar.AllInOneActivity') == 'google_calendar', 'Calendar fallback changed')
+    static = {}
+    for key, name in items.items():
+        static.setdefault(key.split('/')[0], name)
+    require(all(static.get(k) == v for k, v in PACKAGE_DEFAULTS.items()), 'Multi-icon package default changed')
     for package, drawable in (
         ('com.android.contacts', 'contacts'),
         ('com.android.gallery3d', 'gallery'),
@@ -265,11 +339,42 @@ def validate_drawable_categories(root, rebirth, original):
             'drawable.xml must list the complete Rebirth and Sorcery · Original categories in order')
 
 
+def validate_tsv(catalog, direct, original, root):
+    # Reconstruct expected rows independently from the resolved XML and authoring records.
+    packages = defaultdict(set)
+    for element in root:
+        component = element.get('component', '')
+        if not component.startswith('ComponentInfo{'):
+            continue
+        package = component[14:].split('/')[0]
+        if element.tag == 'calendar':
+            for day in range(1, 32):
+                packages[element.get('prefix') + str(day)].add(package)
+        else:
+            name = element.get('drawable')
+            packages[ALIASES.get(name, name)].add(package)
+    lines = (ROOT / 'app/assets/catalog.tsv').read_text(encoding='utf-8').splitlines()
+    records = {x['id']: x for x in catalog + direct}
+    names = [i['id'] for i in catalog] + sorted(original)
+    require(len(lines) == len(names), 'TSV row count mismatch')
+    for name, line in zip(names, lines):
+        item = records.get(name, {})
+        expected = set(item.get('packages', []))
+        if name in original:
+            expected |= packages[name]
+        require(line.split('\t') == [name, item.get('label', name.replace('_', ' ')), item.get('region', 'Original'),
+                                    ' '.join(sorted(expected)), 'original' if name in original else 'rebirth'],
+                f'TSV record differs: {name}')
+
+
 def main():
+    print('Renderers:', check_renderers())
     catalog = json.loads((ROOT / 'catalog/icons.json').read_text(encoding='utf-8'))
-    ids = validate_artwork(catalog)
-    rebirth, package_icons = catalog_mappings(catalog)
-    original = {path.stem for path in (ROOT / 'artwork/original').glob('*.png')}
+    direct = json.loads((ROOT / 'catalog/original-mappings.json').read_bytes())
+    sources = json.loads((ROOT / 'catalog/sources.json').read_bytes())
+    ids = validate_artwork(catalog, sources)
+    rebirth, package_icons = catalog_mappings(catalog + direct)
+    original = validate_originals(direct, sources['sorcery'])
     require(ids.isdisjoint(original), 'Original and Rebirth resource names collide')
     drawables = ids | original
     require(drawables.isdisjoint(RESERVED_DRAWABLES),
@@ -280,13 +385,19 @@ def main():
                 f'Invalid fallback artwork {name}')
 
     original_data = (ROOT / 'catalog/original-appfilter.xml').read_bytes()
-    sources = json.loads((ROOT / 'catalog/sources.json').read_text(encoding='utf-8'))
-    require(hashlib.sha256(original_data).hexdigest() == sources['sorcery']['appfilter_sha256'],
+    require(digest(ROOT / 'catalog/original-appfilter.xml') == sources['sorcery']['appfilter_sha256'],
             'Preserved original-appfilter.xml differs from the verified upstream snapshot')
     root = ET.parse(ROOT / 'app/res/xml/appfilter.xml').getroot()
-    items, exact, defaults = load_appfilter(root, drawables)
+    require(drawables.isdisjoint(ALIASES), 'Resource alias collides with artwork')
+    items, exact, defaults = load_appfilter(root, drawables | ALIASES.keys())
     validate_resolution(ET.fromstring(original_data), rebirth, package_icons, items, exact, defaults)
     validate_drawable_categories(ET.parse(ROOT / 'app/res/xml/drawable.xml').getroot(), ids, original)
+    inventory(ROOT / 'app/assets', {ROOT / 'app/assets/catalog.tsv'})
+    validate_tsv(catalog, direct, original, root)
+    with Image.open(ROOT / 'docs/preview.png') as preview:
+        expected = render_preview()
+        require(preview.format == 'PNG' and preview.size == expected.size and preview.tobytes() == expected.tobytes(),
+                'Stale docs/preview.png; regenerate with tools/preview.py')
     stale = stale_outputs(ROOT, generate_outputs(ROOT))
     require(not stale, f'Stale generated files: {", ".join(stale)}')
     print(f'Validated {len(catalog)} Rebirth icons, {len(rebirth)} catalog components, '

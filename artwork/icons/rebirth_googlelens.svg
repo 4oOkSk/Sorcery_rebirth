@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Google Lens</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <clipPath id="contour"><path d="M44 191V141A66 66 0 0 1 110 75H141L158 42H226L243 75H274A66 66 0 0 1 340 141V209H305V141A31 31 0 0 0 274 110H110A31 31 0 0 0 79 141V191ZM44 241H79V274A31 31 0 0 0 110 305H192V340H110A66 66 0 0 1 44 274ZM142 208A50 50 0 1 1 242 208A50 50 0 1 1 142 208ZM259 292A34 34 0 1 1 327 292A34 34 0 1 1 259 292Z"/></clipPath>
+    <linearGradient id="focus" x2=".28" y2="1"><stop offset="0" stop-color="#59acff"/><stop offset="0.5" stop-color="#3282f7"/><stop offset="1" stop-color="#245dd9"/></linearGradient>
+  </defs>
+  <path d="M44 191V141A66 66 0 0 1 110 75H141L158 42H226L243 75H274A66 66 0 0 1 340 141V209H305V141A31 31 0 0 0 274 110H110A31 31 0 0 0 79 141V191ZM44 241H79V274A31 31 0 0 0 110 305H192V340H110A66 66 0 0 1 44 274ZM142 208A50 50 0 1 1 242 208A50 50 0 1 1 142 208ZM259 292A34 34 0 1 1 327 292A34 34 0 1 1 259 292Z" transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity=".23"/>
+  <path d="M44 191V141A66 66 0 0 1 110 75H141L158 42H226L243 75H274A66 66 0 0 1 340 141V209H305V141A31 31 0 0 0 274 110H110A31 31 0 0 0 79 141V191ZM44 241H79V274A31 31 0 0 0 110 305H192V340H110A66 66 0 0 1 44 274ZM142 208A50 50 0 1 1 242 208A50 50 0 1 1 142 208ZM259 292A34 34 0 1 1 327 292A34 34 0 1 1 259 292Z" transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity=".19"/>
+  <g clip-path="url(#contour)">
+    <path d="M42 42H342V342H42Z" fill="url(#focus)"/>
+    <path d="M141 42H341V142H141Z" fill="#f34436"/>
+    <path d="M141 75L176 110H141Z" fill="#cb2528"/>
+    <path d="M305 142H340V211H305Z" fill="#ffc31c"/>
+    <path d="M305 142L340 176V142Z" fill="#f5a915"/>
+    <path d="M44 240H112L192 302V341H44ZM256 254H332V330H256Z" fill="#31ae59"/>
+    <path d="M79 274L145 340H79Z" fill="#178b4b"/>
+    <path d="M142 208A50 50 0 0 1 229 174L155 242Z" fill="#fff" opacity=".1"/>
+    <path d="M46 190V141A64 64 0 0 1 110 77H142L159 44H225L242 77H274" fill="none" stroke="#fff" stroke-width="4" opacity=".23"/>
+  </g>
+</svg>

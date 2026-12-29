@@ -1,0 +1,2389 @@
+[
+  {
+    "id": "a10086",
+    "label": "中国移动",
+    "region": "CN",
+    "packages": [
+      "com.greenpoint.android.mc10086.activity"
+    ],
+    "components": [
+      "com.greenpoint.android.mc10086.activity/com.mc10086.cmcc.base.StartPageActivity"
+    ]
+  },
+  {
+    "id": "a12306",
+    "label": "铁路12306",
+    "region": "CN",
+    "packages": [
+      "com.MobileTicket"
+    ],
+    "components": [
+      "com.MobileTicket/com.MobileTicket.ui.activity.WelcomeGuideActivity",
+      "com.MobileTicket/com.alipay.mobile.quinox.LauncherActivity"
+    ]
+  },
+  {
+    "id": "a500px",
+    "label": "500px",
+    "region": "Global",
+    "packages": [
+      "com.fivehundredpx.viewer",
+      "com.fivehundredpx.viewer.main"
+    ],
+    "components": [
+      "com.fivehundredpx.viewer.main/com.fivehundredpx.viewer.main.RootActivity",
+      "com.fivehundredpx.viewer/com.fivehundredpx.viewer.RootActivity"
+    ]
+  },
+  {
+    "id": "abcchina_bank",
+    "label": "中国农业银行",
+    "region": "CN",
+    "packages": [
+      "com.android.bankabc"
+    ],
+    "components": [
+      "com.android.bankabc/com.alipay.mobile.quinox.LauncherActivity",
+      "com.android.bankabc/com.android.bankabc.LauncherActivity"
+    ]
+  },
+  {
+    "id": "accuweather",
+    "label": "AccuWeather",
+    "region": "Global",
+    "packages": [
+      "com.accuweather.android"
+    ],
+    "components": [
+      "com.accuweather.android/com.accuweather.android.AccuWeather",
+      "com.accuweather.android/com.accuweather.android.LauncherActivity",
+      "com.accuweather.android/com.accuweather.android.MainActivity",
+      "com.accuweather.android/com.accuweather.android.MainMenuActivity",
+      "com.accuweather.android/com.accuweather.android.activities.MainActivity",
+      "com.accuweather.android/com.accuweather.android.activities.SplashActivity",
+      "com.accuweather.android/com.accuweather.android.splashscreen.SplashActivity",
+      "com.accuweather.android/com.accuweather.android.splashscreen.ui.SplashActivity",
+      "com.accuweather.android/com.accuweather.app.SplashScreen",
+      "com.accuweather.android/com.accuweather.onboarding.SplashScreen"
+    ]
+  },
+  {
+    "id": "airbnb",
+    "label": "Airbnb",
+    "region": "Global",
+    "packages": [
+      "com.airbnb.android"
+    ],
+    "components": [
+      "com.airbnb.android/com.airbnb.android.activities.HomeActivityAlias",
+      "com.airbnb.android/com.airbnb.android.activities.MainActivity",
+      "com.airbnb.android/com.airbnb.android.activities.SplashActivity",
+      "com.airbnb.android/com.airbnb.android.feat.homescreen.HomeActivity",
+      "com.airbnb.android/com.airbnb.android.feat.legacy.activities.HomeActivity",
+      "com.airbnb.android/com.airbnb.android.feat.splashscreen.SplashScreenActivity",
+      "com.airbnb.android/com.airbnb.android.feat.splashscreen.chinalauncher.ChinaLauncherActivity",
+      "com.airbnb.android/com.airbnb.android.flavor.full.activities.HomeActivity"
+    ]
+  },
+  {
+    "id": "ali_cainiao_guoguo",
+    "label": "菜鸟",
+    "region": "CN",
+    "packages": [
+      "com.cainiao.wireless"
+    ],
+    "components": [
+      "com.cainiao.wireless/com.cainiao.wireless.homepage.view.activity.WelcomeActivity"
+    ]
+  },
+  {
+    "id": "ali_dingding",
+    "label": "钉钉 DingTalk",
+    "region": "CN",
+    "packages": [
+      "com.alibaba.android.rimet"
+    ],
+    "components": [
+      "com.alibaba.android.rimet/com.alibaba.android.rimet.biz.LaunchHomeActivity",
+      "com.alibaba.android.rimet/com.alibaba.android.rimet.biz.SplashActivity"
+    ]
+  },
+  {
+    "id": "ali_taobao",
+    "label": "淘宝 · Taobao",
+    "region": "CN",
+    "packages": [
+      "com.taobao.taobao"
+    ],
+    "components": [
+      "com.taobao.taobao/com.androlua.Welcome",
+      "com.taobao.taobao/com.taobao.tao.Welcome",
+      "com.taobao.taobao/com.taobao.tao.welcome.Welcome"
+    ]
+  },
+  {
+    "id": "ali_xianyu",
+    "label": "闲鱼",
+    "region": "CN",
+    "packages": [
+      "com.taobao.idlefish"
+    ],
+    "components": [
+      "com.taobao.idlefish/com.taobao.fleamarket.home.activity.InitActivity"
+    ]
+  },
+  {
+    "id": "alipay",
+    "label": "支付宝 · Alipay",
+    "region": "CN",
+    "packages": [
+      "com.eg.android.AlipayGphone"
+    ],
+    "components": [
+      "com.eg.android.AlipayGphone/com.alipay.android.client.WelcomeUse",
+      "com.eg.android.AlipayGphone/com.alipay.mobile.quinox.LauncherActivity",
+      "com.eg.android.AlipayGphone/com.alipay.mobile.quinox.LauncherActivity.alias",
+      "com.eg.android.AlipayGphone/com.alipay.mobile.quinox.SchemeLauncherActivity",
+      "com.eg.android.AlipayGphone/com.eg.android.AlipayGphone.AlipayLogin"
+    ]
+  },
+  {
+    "id": "amap",
+    "label": "高德地图",
+    "region": "CN",
+    "packages": [
+      "com.autonavi.minimap"
+    ],
+    "components": [
+      "com.autonavi.minimap/com.autonavi.map.activity.SplashActivity"
+    ]
+  },
+  {
+    "id": "apple_music",
+    "label": "Apple Music",
+    "region": "Global",
+    "packages": [
+      "com.apple.android.music"
+    ],
+    "components": [
+      "com.apple.android.music/com.apple.android.music.onboarding.activities.SplashActivity",
+      "com.apple.android.music/com.google.android.archive.ReactivateActivity"
+    ]
+  },
+  {
+    "id": "baidu_maps",
+    "label": "百度地图",
+    "region": "CN",
+    "packages": [
+      "com.baidu.BaiduMap"
+    ],
+    "components": [
+      "com.baidu.BaiduMap/com.baidu.baidumaps.WelcomeScreen",
+      "com.baidu.BaiduMap/com.baidu.baidumaps.WelcomeScreen.Alias0"
+    ]
+  },
+  {
+    "id": "baidu_pan",
+    "label": "百度网盘",
+    "region": "CN",
+    "packages": [
+      "com.baidu.netdisk",
+      "com.baidu.netdisk.samsung"
+    ],
+    "components": [
+      "com.baidu.netdisk.samsung/com.baidu.netdisk.ui.DefaultMainActivity",
+      "com.baidu.netdisk.samsung/com.baidu.netdisk.ui.Navigate",
+      "com.baidu.netdisk.samsung/com.baidu.netdisk.ui.OPLauncherActivity",
+      "com.baidu.netdisk.samsung/com.baidu.netdisk.ui.SvipLauncherActivity",
+      "com.baidu.netdisk/com.baidu.netdisk.ui.DefaultMainActivity",
+      "com.baidu.netdisk/com.baidu.netdisk.ui.Navigate",
+      "com.baidu.netdisk/com.baidu.netdisk.ui.SvipLauncherActivity"
+    ]
+  },
+  {
+    "id": "baidu_tieba",
+    "label": "百度贴吧",
+    "region": "CN",
+    "packages": [
+      "com.baidu.tieba"
+    ],
+    "components": [
+      "com.baidu.tieba/com.baidu.tieba.tblauncher.MainTabActivity"
+    ]
+  },
+  {
+    "id": "bank_of_china",
+    "label": "中国银行",
+    "region": "CN",
+    "packages": [
+      "com.chinamworld.bocmbci"
+    ],
+    "components": [
+      "com.chinamworld.bocmbci/com.boc.bocsoft.mobile.bocmobile.buss.system.splash.SplashActivity"
+    ]
+  },
+  {
+    "id": "behance",
+    "label": "Behance",
+    "region": "Global",
+    "packages": [
+      "com.behance.behance"
+    ],
+    "components": [
+      "com.behance.behance/com.behance.network.ui.activities.MainActivity"
+    ]
+  },
+  {
+    "id": "boss_zhipin",
+    "label": "BOSS直聘",
+    "region": "CN",
+    "packages": [
+      "com.hpbr.bosszhipin"
+    ],
+    "components": [
+      "com.hpbr.bosszhipin/com.hpbr.bosszhipin.module.launcher.WelcomeActivity"
+    ]
+  },
+  {
+    "id": "burgerking",
+    "label": "バーガーキング · Burger King",
+    "region": "JP",
+    "packages": [
+      "air.com.unit9.bkFrApp",
+      "ar.burgerking",
+      "at.burgerking.kingfinder.app",
+      "bo.burgerking",
+      "burgerking.com.br.appandroid",
+      "burgerking.id.android",
+      "com.ajvierci.burgerking",
+      "com.app.burgerking",
+      "com.bk.ch",
+      "com.bk.pt",
+      "com.burgerking.egypt",
+      "com.burgerking.kingfinder",
+      "com.burgerking.morocco",
+      "com.burgerking.turk",
+      "com.burgerking.uae",
+      "com.burgerkingcz",
+      "com.burgerkingpl",
+      "com.burgerkingqatar.android",
+      "com.bzbs.burgerking",
+      "com.crazycake.burgerkingchile",
+      "com.dom.burgerking",
+      "com.emn8.mobilem8.nativeapp.bk",
+      "com.emn8.mobilem8.nativeapp.bkca",
+      "com.emn8.mobilem8.nativeapp.bkuk",
+      "com.expremio.burgerking",
+      "com.frakton.burgerking",
+      "com.loyaltyplant.partner.burgerkingrussia",
+      "com.nosmk.burgerking",
+      "com.proacit.burgerkingcolombia",
+      "com.skylinedynamics.bk",
+      "com.smt.BurgerKing",
+      "com.smt.BurguerKing",
+      "com.spoonstream.bklebanon",
+      "com.tapston.burgerking",
+      "com.tapstonapp.bkkz",
+      "com.tillster.bk_kw_mobile",
+      "com.tillster.bk_philippines",
+      "com.whopper",
+      "de.burgerking.kingfinder",
+      "dk.burgerking.orderapp",
+      "es.burgerking.android",
+      "fi.restel.bk.android",
+      "ie.whopper.android",
+      "in.burgerking.android",
+      "it.burgerking.android",
+      "jp.co.burgerkingjapan",
+      "kr.co.burgerkinghybrid",
+      "led.android.burgerkingisrael",
+      "ng.burgerking",
+      "ni.burgerking",
+      "nl.burgerking.app",
+      "no.burgerking.ordersapp",
+      "nz.burgerking.kingfinder",
+      "ph.burgerking",
+      "pl.burgerking.android",
+      "ro.burgerking.kingfinder",
+      "ru.burgerking",
+      "se.burgerking.ordersapp",
+      "uy.com.burgerking",
+      "za.co.wigroup.burgerking"
+    ],
+    "components": [
+      "air.com.unit9.bkFrApp/air.com.unit9.bkFrApp.AppEntry",
+      "air.com.unit9.bkFrApp/air.com.unit9.bkFrApp.MainActivity",
+      "ar.burgerking/com.usemenu.MenuAndroidApplication.SplashActivity",
+      "ar.burgerking/rbi.android.app.Launcher",
+      "at.burgerking.kingfinder.app/rbi.android.app.Launcher",
+      "bo.burgerking/com.usemenu.MenuAndroidApplication.SplashActivity",
+      "burgerking.com.br.appandroid/burgerking.com.br.appandroid.MainAliasNormal",
+      "burgerking.com.br.appandroid/burgerking.com.br.appandroid.splash.SplashActivityAlias",
+      "burgerking.com.br.appandroid/burgerking.com.br.appandroid.splash.SplashActivity_",
+      "burgerking.com.br.appandroid/burgerking.com.br.appandroid.splash.presentation.SplashActivity",
+      "burgerking.com.br.appandroid/com.google.android.archive.ReactivateActivity",
+      "burgerking.com.br.appandroid/edeploy.com.br.delivery.splash.SplashActivity_",
+      "burgerking.id.android/burgerking.id.android.activities.SplashscreenActivity",
+      "com.ajvierci.burgerking/com.ajvierci.burgerking.MainActivity",
+      "com.app.burgerking/com.app.burgerking.ui.SplashActivity",
+      "com.bk.ch/rbi.android.app.Launcher",
+      "com.bk.ch/rbi.android.app.MainActivity",
+      "com.bk.pt/es.burgerking.android.presentation.walkthrough.WalkthroughIntroActivity",
+      "com.bk.pt/rbi.android.app.Launcher",
+      "com.burgerking.egypt/com.skylinedynamics.bk.splash.SplashActivity",
+      "com.burgerking.kingfinder/com.burgerking.kingfinder.MainActivity",
+      "com.burgerking.kingfinder/de.xroot.burgerking.activity.SplashScreenActivity",
+      "com.burgerking.morocco/com.skylinedynamics.bk.splash.SplashActivity",
+      "com.burgerking.turk/com.mercdev.eventicious.ui.MainActivity",
+      "com.burgerking.uae/com.skylinedynamics.bk.splash.SplashActivity",
+      "com.burgerkingcz/pl.looksoft.burgerking.ui.splash.SplashActivity",
+      "com.burgerkingcz/rbi.android.app.Launcher",
+      "com.burgerkingpl/pl.looksoft.burgerking.ui.splash.SplashActivity",
+      "com.burgerkingpl/rbi.android.app.Launcher",
+      "com.burgerkingqatar.android/com.burgerkingqatar.android.MainActivity",
+      "com.burgerkingqatar.android/limetray.com.tap.splash.activity.SplashActivity",
+      "com.bzbs.burgerking/com.bzbs.burgerking.ui.splash.SplashActivity",
+      "com.crazycake.burgerkingchile/com.usemenu.MenuAndroidApplication.SplashActivity",
+      "com.dom.burgerking/com.dom.burgerking.MainActivity",
+      "com.emn8.mobilem8.nativeapp.bk/com.emn8.mobilem8.nativeapp.bk.BKNativeMobileApp",
+      "com.emn8.mobilem8.nativeapp.bk/com.emn8.mobilem8.nativeapp.bk.MainActivity",
+      "com.emn8.mobilem8.nativeapp.bk/com.emn8.mobilem8.nativeapp.bk.activities.MenuNavigationActivity",
+      "com.emn8.mobilem8.nativeapp.bk/rbi.android.app.MainActivity",
+      "com.emn8.mobilem8.nativeapp.bkca/com.emn8.mobilem8.nativeapp.bkca.MainActivity",
+      "com.emn8.mobilem8.nativeapp.bkuk/rbi.android.app.Launcher",
+      "com.emn8.mobilem8.nativeapp.bkuk/rbi.android.app.MainActivity",
+      "com.expremio.burgerking/com.expremio.burgerking.BurgerKingMagyarorszGActivity",
+      "com.expremio.burgerking/com.expremio.mobileapp.MainActivity",
+      "com.frakton.burgerking/com.frakton.burgerking.activities.SplashScreenActivity",
+      "com.loyaltyplant.partner.burgerkingrussia/md5c15b5e312b7dce9fda6779ac9af30c1f.StartApplication",
+      "com.nosmk.burgerking/com.nosmk.burgerking.MainActivity",
+      "com.nosmk.burgerking/com.nosmk.burgerking.SplashActivity",
+      "com.nosmk.burgerking/com.usemenu.MenuAndroidApplication.SplashActivity",
+      "com.nosmk.burgerking/rbi.android.app.Launcher",
+      "com.proacit.burgerkingcolombia/com.proacit.burgerkingcolombia.activities.SplashActivity",
+      "com.proacit.burgerkingcolombia/com.usemenu.MenuAndroidApplication.SplashActivity",
+      "com.skylinedynamics.bk/com.skylinedynamics.bk.Splash",
+      "com.smt.BurgerKing/com.smt.BurgerKing.MainActivity",
+      "com.smt.BurguerKing/com.smt.BurguerKing.MainActivity",
+      "com.spoonstream.bklebanon/com.spoonstream.bklebanon.MainActivity",
+      "com.tapston.burgerking/com.tapston.burgerking.MainActivity",
+      "com.tapstonapp.bkkz/com.tapstonapp.bkkz.MainActivity",
+      "com.tillster.bk_kw_mobile/com.tillster.bk_kw_mobile.MainActivity",
+      "com.tillster.bk_philippines/com.tillster.bk_philippines.MainActivity",
+      "com.whopper/com.whopper.MainActivity",
+      "com.whopper/com.whopper.SplashActivity",
+      "de.burgerking.kingfinder/de.burgerking.kingfinder.ui.main.MainActivity",
+      "de.burgerking.kingfinder/de.xroot.burgerking.ui.activity.SplashScreenActivity",
+      "de.burgerking.kingfinder/rbi.android.app.Launcher",
+      "de.burgerking.kingfinder/rbi.android.app.MainActivity",
+      "dk.burgerking.orderapp/com.deazy.popeyes.MainActivity",
+      "es.burgerking.android/es.burgerking.android.presentation.walkthrough.WalkthroughIntroActivity",
+      "es.burgerking.android/rbi.android.app.Launcher",
+      "fi.restel.bk.android/fi.restel.foodandevents.MainActivity",
+      "ie.whopper.android/com.usemenu.MenuAndroidApplication.SplashActivity",
+      "in.burgerking.android/in.burgerking.android.MainActivity",
+      "it.burgerking.android/com.develon.burgerking.MainActivity",
+      "it.burgerking.android/it.burgerking.android.MainActivity",
+      "it.burgerking.android/it.burgerking.android.Splash",
+      "it.burgerking.android/it.burgerking.android.SplashActivity",
+      "jp.co.burgerkingjapan/com.mcnc.bizmob.base.MainActivity",
+      "jp.co.burgerkingjapan/com.mcnc.bizmob.base.SlideFragmentActivity",
+      "kr.co.burgerkinghybrid/com.mcnc.bizmob.base.SlideFragmentActivity",
+      "kr.co.burgerkinghybrid/kr.co.burgerkinghybrid.SplashActivity",
+      "led.android.burgerkingisrael/led.android.burgerkingisrael.MainActivity",
+      "ng.burgerking/com.usemenu.MenuAndroidApplication.SplashActivity",
+      "ni.burgerking/ni.burgerking.MainActivity",
+      "nl.burgerking.app/rbi.android.app.Launcher",
+      "no.burgerking.ordersapp/com.deazy.popeyes.MainActivity",
+      "nz.burgerking.kingfinder/rbi.android.app.Launcher",
+      "ph.burgerking/com.usemenu.MenuAndroidApplication.SplashActivity",
+      "pl.burgerking.android/it.burgerking.android.SplashActivity",
+      "ro.burgerking.kingfinder/rbi.android.app.Launcher",
+      "ru.burgerking/ru.burgerking.feature.main.impl.presentation.MainActivity",
+      "ru.burgerking/ru.burgerking.feature.splash.SplashScreenActivity",
+      "ru.burgerking/ru.burgerking.ui.activity.SplashScreenActivity",
+      "se.burgerking.ordersapp/se.burgerking.ordersapp.MainActivity",
+      "uy.com.burgerking/com.usemenu.MenuAndroidApplication.SplashActivity",
+      "za.co.wigroup.burgerking/rbi.android.app.Launcher",
+      "za.co.wigroup.burgerking/rbi.android.app.MainActivity"
+    ]
+  },
+  {
+    "id": "ccb_bank",
+    "label": "中国建设银行",
+    "region": "CN",
+    "packages": [
+      "com.chinamworld.main"
+    ],
+    "components": [
+      "com.chinamworld.main/com.ccb.start.MainActivity"
+    ]
+  },
+  {
+    "id": "ccleaner",
+    "label": "CCleaner",
+    "region": "Global",
+    "packages": [
+      "com.piriform.ccleaner"
+    ],
+    "components": [
+      "com.piriform.ccleaner/com.avast.android.cleaner.activity.StartActivity",
+      "com.piriform.ccleaner/com.piriform.ccleaner.ui.activity.MainActivity"
+    ]
+  },
+  {
+    "id": "cmbchina_bank",
+    "label": "招商银行",
+    "region": "CN",
+    "packages": [
+      "cmb.pb"
+    ],
+    "components": [
+      "cmb.pb/cmb.pb.app.mainframe.PBEntryActivity",
+      "cmb.pb/cmb.pb.app.mainframe.container.PBMainActivity",
+      "cmb.pb/cmb.pb.mainframe.PBEntryActivity",
+      "cmb.pb/cmb.pb.ui.PBInitActivity"
+    ]
+  },
+  {
+    "id": "cnn_news",
+    "label": "CNN",
+    "region": "Global",
+    "packages": [
+      "com.cnn.indonesia",
+      "com.cnn.mobile.android.phone"
+    ],
+    "components": [
+      "com.cnn.indonesia/com.cnn.indonesia.feature.activity.ActivitySplash",
+      "com.cnn.mobile.android.phone/com.cnn.mobile.android.phone.features.splash.SplashActivity"
+    ]
+  },
+  {
+    "id": "coolapk",
+    "label": "酷安",
+    "region": "CN",
+    "packages": [
+      "com.coolapk.market"
+    ],
+    "components": [
+      "com.coolapk.market/com.coolapk.market.SplashActivity",
+      "com.coolapk.market/com.coolapk.market.activity.MainActivity",
+      "com.coolapk.market/com.coolapk.market.view.main.MainActivity"
+    ]
+  },
+  {
+    "id": "coursera",
+    "label": "Coursera",
+    "region": "Global",
+    "packages": [
+      "org.coursera.android"
+    ],
+    "components": [
+      "org.coursera.android/org.coursera.android.MainActivity",
+      "org.coursera.android/org.coursera.android.splash.MainActivity"
+    ]
+  },
+  {
+    "id": "ct_client",
+    "label": "中国电信",
+    "region": "CN",
+    "packages": [
+      "com.ct.client"
+    ],
+    "components": [
+      "com.ct.client/com.ct.client.SplashActivity",
+      "com.ct.client/com.ct.client.activity.SplashActivity"
+    ]
+  },
+  {
+    "id": "ctrip",
+    "label": "携程旅行",
+    "region": "CN",
+    "packages": [
+      "ctrip.android.view"
+    ],
+    "components": [
+      "ctrip.android.view/ctrip.business.splash.CtripSplashActivity"
+    ]
+  },
+  {
+    "id": "deviantart",
+    "label": "DeviantArt",
+    "region": "Global",
+    "packages": [
+      "com.deviantart.android.damobile"
+    ],
+    "components": [
+      "com.deviantart.android.damobile/com.deviantart.android.damobile.activity.HomeActivity"
+    ]
+  },
+  {
+    "id": "didaqingdan",
+    "label": "滴答清单 · TickTick",
+    "region": "CN",
+    "packages": [
+      "cn.ticktick.task",
+      "com.ticktick.task"
+    ],
+    "components": [
+      "cn.ticktick.task/cn.ticktick.task.HomeAlia_1",
+      "cn.ticktick.task/cn.ticktick.task.HomeAlia_default",
+      "cn.ticktick.task/cn.ticktick.task.HomeAlia_springFestive",
+      "cn.ticktick.task/cn.ticktick.task.HomeAlia_tick",
+      "cn.ticktick.task/com.ticktick.task.activity.MeTaskActivity",
+      "com.ticktick.task/com.ticktick.task.HomeAlia_1",
+      "com.ticktick.task/com.ticktick.task.HomeAlia_12",
+      "com.ticktick.task/com.ticktick.task.HomeAlia_ai",
+      "com.ticktick.task/com.ticktick.task.HomeAlia_default",
+      "com.ticktick.task/com.ticktick.task.HomeAlia_tick",
+      "com.ticktick.task/com.ticktick.task.activity.MeTaskActivity",
+      "com.ticktick.task/com.ticktick.task.activity.TickTickStartActivity"
+    ]
+  },
+  {
+    "id": "didi",
+    "label": "滴滴出行",
+    "region": "CN",
+    "packages": [
+      "com.sdu.didi.psnger"
+    ],
+    "components": [
+      "com.sdu.didi.psnger/com.didi.sdk.app.DidiLoadDexActivity",
+      "com.sdu.didi.psnger/com.didi.sdk.app.launch.DidiLoadDexActivity",
+      "com.sdu.didi.psnger/com.didi.sdk.app.launch.splash.SplashActivity",
+      "com.sdu.didi.psnger/com.didi.sdk.splash.SplashActivity"
+    ]
+  },
+  {
+    "id": "discord",
+    "label": "Discord",
+    "region": "Global",
+    "packages": [
+      "com.discord",
+      "com.discord.morphe",
+      "com.discore"
+    ],
+    "components": [
+      "com.discord.morphe/com.discord.main.MainDefault",
+      "com.discord/com.discord.MainActivity",
+      "com.discord/com.discord.app.AppActivity",
+      "com.discord/com.discord.app.AppActivity$Main",
+      "com.discord/com.discord.app.AppActivityMain",
+      "com.discord/com.discord.main.MainActivity",
+      "com.discord/com.discord.main.MainAngry",
+      "com.discord/com.discord.main.MainBeanie",
+      "com.discord/com.discord.main.MainBlurpleTwilight",
+      "com.discord/com.discord.main.MainBlush",
+      "com.discord/com.discord.main.MainBrandDark",
+      "com.discord/com.discord.main.MainBrandInverted",
+      "com.discord/com.discord.main.MainCamo",
+      "com.discord/com.discord.main.MainCherryBlossom",
+      "com.discord/com.discord.main.MainCircuit",
+      "com.discord/com.discord.main.MainClydeStein",
+      "com.discord/com.discord.main.MainController",
+      "com.discord/com.discord.main.MainDefault",
+      "com.discord/com.discord.main.MainDrip",
+      "com.discord/com.discord.main.MainGalaxy",
+      "com.discord/com.discord.main.MainGaming",
+      "com.discord/com.discord.main.MainHoloWaves",
+      "com.discord/com.discord.main.MainInRainbows",
+      "com.discord/com.discord.main.MainManga",
+      "com.discord/com.discord.main.MainMatteDark",
+      "com.discord/com.discord.main.MainMatteLight",
+      "com.discord/com.discord.main.MainMidnightPrism",
+      "com.discord/com.discord.main.MainMushroom",
+      "com.discord/com.discord.main.MainPastel",
+      "com.discord/com.discord.main.MainPirate",
+      "com.discord/com.discord.main.MainSlimy",
+      "com.discord/com.discord.main.MainSunset",
+      "com.discord/com.discord.main.MainY2K",
+      "com.discord/com.discord.main.MainZombie",
+      "com.discord/com.discord.screens.ScreenAux",
+      "com.discord/com.discord.screens.ScreenAux$Main",
+      "com.discord/com.discord.screens.ScreenLoading",
+      "com.discord/com.discord.screens.ScreenMain",
+      "com.discord/com.discord.screens.loading.ScreenLoading",
+      "com.discord/com.google.android.archive.ReactivateActivity",
+      "com.discore/com.discord.main.MainDefault"
+    ]
+  },
+  {
+    "id": "duckduckgo",
+    "label": "DuckDuckGo",
+    "region": "Global",
+    "packages": [
+      "com.duckduckgo.mobile.android"
+    ],
+    "components": [
+      "com.duckduckgo.mobile.android/com.duckduckgo.app.launch.LaunchActivity",
+      "com.duckduckgo.mobile.android/com.duckduckgo.app.launch.Launcher",
+      "com.duckduckgo.mobile.android/com.duckduckgo.app.launch.LauncherBlack",
+      "com.duckduckgo.mobile.android/com.duckduckgo.app.launch.LauncherBlue",
+      "com.duckduckgo.mobile.android/com.duckduckgo.app.launch.LauncherGold",
+      "com.duckduckgo.mobile.android/com.duckduckgo.app.launch.LauncherGreen",
+      "com.duckduckgo.mobile.android/com.duckduckgo.app.launch.LauncherPurple",
+      "com.duckduckgo.mobile.android/com.duckduckgo.app.launch.LauncherSilhoutte",
+      "com.duckduckgo.mobile.android/com.duckduckgo.app.onboarding.ui.OnboardingActivity",
+      "com.duckduckgo.mobile.android/com.duckduckgo.mobile.android.activity.DuckDuckGo"
+    ]
+  },
+  {
+    "id": "ebay",
+    "label": "eBay",
+    "region": "Global",
+    "packages": [
+      "com.ebay.mobile"
+    ],
+    "components": [
+      "com.ebay.mobile/com.ebay.mobile.activities.MainActivity",
+      "com.ebay.mobile/com.ebay.mobile.activities.eBay",
+      "com.ebay.mobile/com.ebay.mobile.activities.eBay$",
+      "com.ebay.mobile/com.ebay.mobile.home.impl.main.MainActivity"
+    ]
+  },
+  {
+    "id": "edx",
+    "label": "edX",
+    "region": "Global",
+    "packages": [
+      "org.edx.mobile"
+    ],
+    "components": [
+      "org.edx.mobile/org.edx.mobile.view.MainDashboardActivity",
+      "org.edx.mobile/org.edx.mobile.view.SplashActivity",
+      "org.edx.mobile/org.openedx.app.AppActivity"
+    ]
+  },
+  {
+    "id": "eleme",
+    "label": "饿了么 Ele.me",
+    "region": "CN",
+    "packages": [
+      "me.ele"
+    ],
+    "components": [
+      "me.ele/me.ele.Launcher"
+    ]
+  },
+  {
+    "id": "evernote",
+    "label": "Evernote",
+    "region": "Global",
+    "packages": [
+      "com.evernote"
+    ],
+    "components": [
+      "com.evernote/com.evernote.SplashActivity"
+    ]
+  },
+  {
+    "id": "facebook",
+    "label": "Facebook",
+    "region": "Global",
+    "packages": [
+      "com.facebook.katana"
+    ],
+    "components": [
+      "com.facebook.katana/com.facebook.katana.LoginActivity",
+      "com.facebook.katana/com.facebook.katana.LoginActivity.blue_fb",
+      "com.facebook.katana/com.facebook.katana.LoginActivity.dreamy_ic",
+      "com.facebook.katana/com.facebook.katana.LoginActivity.fab_ic",
+      "com.facebook.katana/com.facebook.katana.LoginActivity.fierce_ic",
+      "com.facebook.katana/com.facebook.katana.LoginActivity.katana",
+      "com.facebook.katana/com.facebook.katana.LoginActivity.loved_ic",
+      "com.facebook.katana/com.facebook.katana.LoginActivity.quiet_cool",
+      "com.facebook.katana/com.facebook.katana.LoginActivity.vaporwave_ic",
+      "com.facebook.katana/com.facebook.katana.LoginActivity.worldcup_ic",
+      "com.facebook.katana/com.facebook.katana.activity.media.CameraLauncherActivity",
+      "com.facebook.katana/com.facebook.katana.orca.ThreadListLauncherActivity"
+    ]
+  },
+  {
+    "id": "facebook_messenger_lite",
+    "label": "Messenger",
+    "region": "Global",
+    "packages": [
+      "com.facebook.mlite",
+      "com.facebook.orca",
+      "com.facebook.orca.morphe"
+    ],
+    "components": [
+      "com.facebook.mlite/com.facebook.lite.MainActivity",
+      "com.facebook.mlite/com.facebook.mlite.coreui.view.MainActivity",
+      "com.facebook.mlite/com.facebook.mlite.share.view.ShareActivity",
+      "com.facebook.orca.morphe/com.facebook.orca.auth.StartScreenActivity",
+      "com.facebook.orca/com.facebook.orca.MainActivity",
+      "com.facebook.orca/com.facebook.orca.auth.StartScreenActivity"
+    ]
+  },
+  {
+    "id": "feedly",
+    "label": "Feedly",
+    "region": "Global",
+    "packages": [
+      "com.devhd.feedly"
+    ],
+    "components": [
+      "com.devhd.feedly/com.devhd.feedly.Main",
+      "com.devhd.feedly/com.devhd.feedly.MainActivity"
+    ]
+  },
+  {
+    "id": "firefox",
+    "label": "Firefox",
+    "region": "Global",
+    "packages": [
+      "org.mozilla.firefox"
+    ],
+    "components": [
+      "org.mozilla.firefox/com.google.android.archive.ReactivateActivity",
+      "org.mozilla.firefox/org.mozilla.firefox.AlternativeApp",
+      "org.mozilla.firefox/org.mozilla.firefox.App",
+      "org.mozilla.firefox/org.mozilla.firefox.AppCool",
+      "org.mozilla.firefox/org.mozilla.firefox.AppCuddling",
+      "org.mozilla.firefox/org.mozilla.firefox.AppFlaming",
+      "org.mozilla.firefox/org.mozilla.firefox.AppGradientBlueHour",
+      "org.mozilla.firefox/org.mozilla.firefox.AppGradientGoldenHour",
+      "org.mozilla.firefox/org.mozilla.firefox.AppGradientMidnight",
+      "org.mozilla.firefox/org.mozilla.firefox.AppGradientNorthernLights",
+      "org.mozilla.firefox/org.mozilla.firefox.AppGradientSunrise",
+      "org.mozilla.firefox/org.mozilla.firefox.AppGradientSunset",
+      "org.mozilla.firefox/org.mozilla.firefox.AppGradientTwilight",
+      "org.mozilla.firefox/org.mozilla.firefox.AppMinimal",
+      "org.mozilla.firefox/org.mozilla.firefox.AppPixelated",
+      "org.mozilla.firefox/org.mozilla.firefox.AppPride",
+      "org.mozilla.firefox/org.mozilla.firefox.AppRetro2004",
+      "org.mozilla.firefox/org.mozilla.firefox.AppSolidBlue",
+      "org.mozilla.firefox/org.mozilla.firefox.AppSolidDark",
+      "org.mozilla.firefox/org.mozilla.firefox.AppSolidGreen",
+      "org.mozilla.firefox/org.mozilla.firefox.AppSolidLight",
+      "org.mozilla.firefox/org.mozilla.firefox.AppSolidPurple",
+      "org.mozilla.firefox/org.mozilla.firefox.AppSolidPurpleDark",
+      "org.mozilla.firefox/org.mozilla.firefox.AppSolidRed"
+    ]
+  },
+  {
+    "id": "fitbit",
+    "label": "Fitbit",
+    "region": "Global",
+    "packages": [
+      "com.fitbit.FitbitMobile"
+    ],
+    "components": [
+      "com.fitbit.FitbitMobile/com.fitbit.FirstActivity",
+      "com.fitbit.FitbitMobile/com.fitbit.FitbitBrandedAlias",
+      "com.fitbit.FitbitMobile/com.fitbit.onboarding.landing.LandingActivity",
+      "com.fitbit.FitbitMobile/com.qihoo.util.StartActivity"
+    ]
+  },
+  {
+    "id": "flickr",
+    "label": "Flickr",
+    "region": "Global",
+    "packages": [
+      "com.flickr.android"
+    ],
+    "components": [
+      "com.flickr.android/com.flickr.android.MainActivity",
+      "com.flickr.android/com.yahoo.mobile.client.android.flickr.ui.misc.LoginActivity"
+    ]
+  },
+  {
+    "id": "flipboard",
+    "label": "Flipboard",
+    "region": "Global",
+    "packages": [
+      "flipboard.app"
+    ],
+    "components": [
+      "flipboard.app/flipboard.activities.LaunchActivity",
+      "flipboard.app/flipboard.activities.LaunchActivityAlias",
+      "flipboard.app/flipboard.activities.TOCActivity"
+    ]
+  },
+  {
+    "id": "game_minecraft",
+    "label": "Minecraft",
+    "region": "Global",
+    "packages": [
+      "com.hanver.wdsj",
+      "com.mojang.mine261301",
+      "com.mojang.minecraftpe",
+      "com.mojang.minecraftpe.hajsp",
+      "com.mojang.minecraftpe.patch",
+      "com.mojang.minecraftpe46ng",
+      "com.mojang.minecraftpe682",
+      "com.mojang.minecraftperclone",
+      "com.mojang.minecraftpx",
+      "com.mojang.minecraftqf",
+      "sdevtech.original"
+    ],
+    "components": [
+      "com.hanver.wdsj/com.mojang.minecraftpe.MainActivity",
+      "com.mojang.mine261301/com.mojang.minecraftpe.MainActivity",
+      "com.mojang.minecraftpe.hajsp/com.mojang.minecraftpe.MainActivity",
+      "com.mojang.minecraftpe.patch/com.mojang.minecraftpe.MainActivity",
+      "com.mojang.minecraftpe/com.aiwu.Splash",
+      "com.mojang.minecraftpe/com.byfen.archiver.MainActivity",
+      "com.mojang.minecraftpe/com.d.a",
+      "com.mojang.minecraftpe/com.feng.ym.ad.YMLoginActivity",
+      "com.mojang.minecraftpe/com.fiveplay.mod.RMS.Recovery",
+      "com.mojang.minecraftpe/com.game.god.FaActivity",
+      "com.mojang.minecraftpe/com.github.rcnkdi.adtemplate.chuanshanjia.CSJSplashAdShowActivity",
+      "com.mojang.minecraftpe/com.github.rcnkdi.adtemplate.youlianghui.YLHSplashAdShowActivity",
+      "com.mojang.minecraftpe/com.google.android.archive.ReactivateActivity",
+      "com.mojang.minecraftpe/com.kuaiyouxi.gamepad.sdk.shell.KyxShellActivity",
+      "com.mojang.minecraftpe/com.me.game.pmupdatesdk.MainActivity",
+      "com.mojang.minecraftpe/com.mojang.minecraftpe.MainActivity",
+      "com.mojang.minecraftpe/com.mojang.minecraftpe.Minecraft_Market",
+      "com.mojang.minecraftpe/com.normal_archive.app.sdk.WelcomeActivity",
+      "com.mojang.minecraftpe/com.qihoo.util.StartActivity",
+      "com.mojang.minecraftpe/com.qiqiersan.sdk.QqesShellActivity",
+      "com.mojang.minecraftpe/com.showmcad.BoxPushActivity",
+      "com.mojang.minecraftpe46ng/com.mojang.minecraftpe.MainActivity",
+      "com.mojang.minecraftpe682/com.mojang.minecraftpe.MainActivity",
+      "com.mojang.minecraftperclone/com.mojang.minecraftpe.MainActivity",
+      "com.mojang.minecraftpx/com.mojang.minecraftpe.MainActivity",
+      "com.mojang.minecraftqf/com.mojang.minecraftpe.MainActivity",
+      "sdevtech.original/com.mojang.minecraftpe.MainActivity"
+    ]
+  },
+  {
+    "id": "google",
+    "label": "Google",
+    "region": "Global",
+    "packages": [
+      "com.android.quicksearchbox",
+      "com.google.android.apps.searchlite",
+      "com.google.android.googlequicksearchbox"
+    ],
+    "components": [
+      "com.android.quicksearchbox/com.android.quicksearchbox.SearchActivity",
+      "com.google.android.apps.searchlite/com.google.android.googlequicksearchbox.SearchActivity",
+      "com.google.android.googlequicksearchbox/com.google.android.apps.gsa.velour.DynamicActivityTrampoline",
+      "com.google.android.googlequicksearchbox/com.google.android.apps.search.soundsearch.shortcut.AddShortcutActivity",
+      "com.google.android.googlequicksearchbox/com.google.android.apps.search.soundsearch.shortcut.AliasAddShortcutActivity",
+      "com.google.android.googlequicksearchbox/com.google.android.googlequicksearchbox.GoogleSearch",
+      "com.google.android.googlequicksearchbox/com.google.android.googlequicksearchbox.ImplicitGoogleSearchEntrypointInternal",
+      "com.google.android.googlequicksearchbox/com.google.android.googlequicksearchbox.InternalGoogleAppActivityEntrypoint",
+      "com.google.android.googlequicksearchbox/com.google.android.googlequicksearchbox.MainActivity",
+      "com.google.android.googlequicksearchbox/com.google.android.googlequicksearchbox.MainInfoGatewayInternal",
+      "com.google.android.googlequicksearchbox/com.google.android.googlequicksearchbox.SearchActivity",
+      "com.google.android.googlequicksearchbox/com.google.android.googlequicksearchbox.VoiceSearchActivity",
+      "com.google.android.googlequicksearchbox/com.google.android.googlequicksearchbox.VoiceSearchPreferences",
+      "com.google.android.googlequicksearchbox/com.google.android.handsfree.HandsFreeLauncherActivity",
+      "com.google.android.googlequicksearchbox/com.google.android.search.clientui.SearchServiceClientActivity",
+      "com.google.android.googlequicksearchbox/com.google.android.search.core.google.GoogleSearch"
+    ]
+  },
+  {
+    "id": "google_calendar",
+    "label": "Google Calendar · Google 日历",
+    "region": "Global",
+    "packages": [
+      "com.google.android.calendar"
+    ],
+    "components": [
+      "com.google.android.calendar/com.android.calendar.AllInOneActivity",
+      "com.google.android.calendar/com.google.android.archive.ReactivateActivity"
+    ]
+  },
+  {
+    "id": "google_chrome",
+    "label": "Google Chrome",
+    "region": "Global",
+    "packages": [
+      "com.android.chrome"
+    ],
+    "components": [
+      "com.android.chrome/com.android.chrome.Main",
+      "com.android.chrome/com.google.android.apps.chrome.Main"
+    ]
+  },
+  {
+    "id": "google_docs",
+    "label": "Google Docs",
+    "region": "Global",
+    "packages": [
+      "com.google.android.apps.docs.editors.docs"
+    ],
+    "components": [
+      "com.google.android.apps.docs.editors.docs/com.google.android.apps.docs.app.DocumentOpenerActivityProxy",
+      "com.google.android.apps.docs.editors.docs/com.google.android.apps.docs.app.NewMainProxyActivity",
+      "com.google.android.apps.docs.editors.docs/com.google.android.apps.docs.editors.kix.KixDocumentCreatorActivity",
+      "com.google.android.apps.docs.editors.docs/com.google.android.apps.docs.editors.kix.KixEditorActivity",
+      "com.google.android.apps.docs.editors.docs/com.google.android.archive.ReactivateActivity"
+    ]
+  },
+  {
+    "id": "google_drive",
+    "label": "Google Drive",
+    "region": "Global",
+    "packages": [
+      "com.google.android.apps.docs"
+    ],
+    "components": [
+      "com.google.android.apps.docs/com.google.android.apps.docs.app.HomeScreenActivity",
+      "com.google.android.apps.docs/com.google.android.apps.docs.app.MainProxyActivity",
+      "com.google.android.apps.docs/com.google.android.apps.docs.app.NewMainProxyActivity",
+      "com.google.android.apps.docs/com.google.android.archive.ReactivateActivity"
+    ]
+  },
+  {
+    "id": "google_earth",
+    "label": "Google Earth",
+    "region": "Global",
+    "packages": [
+      "com.google.earth"
+    ],
+    "components": [
+      "com.google.earth/com.google.android.apps.earth.EarthActivity",
+      "com.google.earth/com.google.android.apps.earth.flutter.EarthFlutterActivity",
+      "com.google.earth/com.google.earth.EarthActivity",
+      "com.google.earth/com.google.earth.MainActivity"
+    ]
+  },
+  {
+    "id": "google_fit",
+    "label": "Google Fit",
+    "region": "Global",
+    "packages": [
+      "com.google.android.apps.fitness"
+    ],
+    "components": [
+      "com.google.android.apps.fitness/com.google.android.apps.fitness.welcome.WelcomeActivity"
+    ]
+  },
+  {
+    "id": "google_gmail",
+    "label": "Gmail",
+    "region": "Global",
+    "packages": [
+      "com.google.android.gm"
+    ],
+    "components": [
+      "com.google.android.gm/com.google.android.gm.AutoSendActivity",
+      "com.google.android.gm/com.google.android.gm.ComposeActivityGmail",
+      "com.google.android.gm/com.google.android.gm.ConversationListActivityGmail",
+      "com.google.android.gm/com.google.android.gm.ConversationListActivityGoogleMail",
+      "com.google.android.gm/com.google.android.gm.GmailActivity",
+      "com.google.android.gm/com.google.android.gm.MailboxSelectionActivity",
+      "com.google.android.gm/com.google.android.gm.MailboxSelectionActivityGoogleMail",
+      "com.google.android.gm/com.google.android.gm.MailboxSelectionActivitygoogle_mail",
+      "com.google.android.gm/com.google.android.gm.Preference.GmailPreferenceActivity",
+      "com.google.android.gm/com.google.android.gm.ui.MailActivityGmail",
+      "com.google.android.gm/com.google.android.gm.ui.MailActivityGmailSafeMode"
+    ]
+  },
+  {
+    "id": "google_keep",
+    "label": "Google Keep",
+    "region": "Global",
+    "packages": [
+      "com.google.android.keep"
+    ],
+    "components": [
+      "com.google.android.keep/com.google.android.keep.activities.AnimatingListDetailsEditActivity",
+      "com.google.android.keep/com.google.android.keep.activities.Br",
+      "com.google.android.keep/com.google.android.keep.activities.BrowseActivity",
+      "com.google.android.keep/com.google.android.keep.activities.IntentResolverActivity",
+      "com.google.android.keep/com.google.android.keep.activities.IntentResolverWithMimeTypeActivity",
+      "com.google.android.keep/com.google.android.keep.activities.ListDetailsActivity",
+      "com.google.android.keep/com.google.android.keep.activities.NoteToSelfActivity",
+      "com.google.android.keep/com.google.android.keep.homescreenwidget.WidgetIntentResolverActivity"
+    ]
+  },
+  {
+    "id": "google_maps",
+    "label": "Google Maps",
+    "region": "Global",
+    "packages": [
+      "com.google.android.apps.maps"
+    ],
+    "components": [
+      "com.google.android.apps.maps/com.android.internal.app.ResolverActivity",
+      "com.google.android.apps.maps/com.google.android.maps.LatitudeActivity",
+      "com.google.android.apps.maps/com.google.android.maps.MapsActivity",
+      "com.google.android.apps.maps/com.google.android.maps.PlacesActivity",
+      "com.google.android.apps.maps/com.google.android.maps.TrafficHubActivity",
+      "com.google.android.apps.maps/com.google.android.maps.driveabout.app.DestinationActivity",
+      "com.google.android.apps.maps/com.google.android.maps.driveabout.app.NavigationActivity",
+      "com.google.android.apps.maps/com.google.android.maps.driveabout.app.SearchActivity",
+      "com.google.android.apps.maps/com.google.android.maps.driveabout.app.SettingsActivity"
+    ]
+  },
+  {
+    "id": "google_photos",
+    "label": "Google Photos",
+    "region": "Global",
+    "packages": [
+      "com.gbox.com.google.android.apps.photos",
+      "com.google.android.apps.photos"
+    ],
+    "components": [
+      "com.gbox.com.google.android.apps.photos/com.gbox.app.LaunchAppActivity",
+      "com.google.android.apps.photos/com.google.android.apps.photos.home.HomeActivity",
+      "com.google.android.apps.photos/com.google.android.archive.ReactivateActivity"
+    ]
+  },
+  {
+    "id": "google_sheets",
+    "label": "Google Sheets",
+    "region": "Global",
+    "packages": [
+      "com.google.android.apps.docs.editors.sheets"
+    ],
+    "components": [
+      "com.google.android.apps.docs.editors.sheets/com.google.android.apps.docs.app.DocumentOpenerActivityProxy",
+      "com.google.android.apps.docs.editors.sheets/com.google.android.apps.docs.app.NewMainProxyActivity",
+      "com.google.android.apps.docs.editors.sheets/com.google.android.apps.docs.editors.kix.KixDocumentCreatorActivity",
+      "com.google.android.apps.docs.editors.sheets/com.google.android.apps.docs.editors.kix.KixEditorActivity",
+      "com.google.android.apps.docs.editors.sheets/com.google.android.archive.ReactivateActivity"
+    ]
+  },
+  {
+    "id": "google_slides",
+    "label": "Google Slides",
+    "region": "Global",
+    "packages": [
+      "com.google.android.apps.docs.editors.slides"
+    ],
+    "components": [
+      "com.google.android.apps.docs.editors.slides/com.google.android.apps.docs.app.NewMainProxyActivity",
+      "com.google.android.apps.docs.editors.slides/com.google.android.apps.docs.editors.punch.PunchActivity",
+      "com.google.android.apps.docs.editors.slides/com.google.android.archive.ReactivateActivity"
+    ]
+  },
+  {
+    "id": "google_translate",
+    "label": "Google Translate",
+    "region": "Global",
+    "packages": [
+      "com.google.android.apps.translate"
+    ],
+    "components": [
+      "com.google.android.apps.translate/com.google.android.apps.translate.HomeActivity",
+      "com.google.android.apps.translate/com.google.android.apps.translate.TranslateActivity"
+    ]
+  },
+  {
+    "id": "google_weather",
+    "label": "Weather · Google 天气",
+    "region": "Global",
+    "packages": [
+      "com.google.android.apps.weather",
+      "com.google.android.googlequicksearchbox"
+    ],
+    "components": [
+      "com.google.android.apps.weather/com.google.android.apps.weather.home.HomeActivity",
+      "com.google.android.googlequicksearchbox/com.google.android.apps.search.weather.WeatherActivity",
+      "com.google.android.googlequicksearchbox/com.google.android.apps.search.weather.entrypoints.appicon.WeatherAppIconActivity"
+    ]
+  },
+  {
+    "id": "google_youtube",
+    "label": "YouTube",
+    "region": "Global",
+    "packages": [
+      "anddea.youtube",
+      "app.morphe.android.youtube",
+      "com.gbox.com.google.android.youtube",
+      "com.google.android.youtube",
+      "com.morphe.youtube",
+      "com.rve.android.youtube",
+      "com.rvx.android.youtube"
+    ],
+    "components": [
+      "anddea.youtube/com.google.android.youtube.app.honeycomb.Shell$HomeActivity",
+      "app.morphe.android.youtube/app.morphe.android.youtube.morphe_custom_5",
+      "app.morphe.android.youtube/app.morphe.android.youtube.morphe_original_1",
+      "app.morphe.android.youtube/app.morphe.android.youtube.morphe_original_5",
+      "app.morphe.android.youtube/app.morphe.android.youtube.morphe_play_1",
+      "app.morphe.android.youtube/app.morphe.android.youtube.morphe_play_black_1",
+      "app.morphe.android.youtube/com.google.android.youtube.app.honeycomb.Shell$HomeActivity",
+      "com.gbox.com.google.android.youtube/com.gbox.app.LaunchAppActivity",
+      "com.google.android.youtube/com.google.android.youtube.HomeActivity",
+      "com.google.android.youtube/com.google.android.youtube.HomePage",
+      "com.google.android.youtube/com.google.android.youtube.app.froyo.phone.HomeActivity",
+      "com.google.android.youtube/com.google.android.youtube.app.honeycomb.Shell",
+      "com.google.android.youtube/com.google.android.youtube.app.honeycomb.Shell$HomeActivity",
+      "com.google.android.youtube/com.google.android.youtube.app.tablet.HomeActivity",
+      "com.google.android.youtube/net.ogmods.youtube.OGDownloadManager1",
+      "com.morphe.youtube/com.morphe.youtube.morphe_original_1",
+      "com.rve.android.youtube/com.google.android.youtube.app.honeycomb.Shell$HomeActivity",
+      "com.rvx.android.youtube/com.google.android.youtube.app.honeycomb.Shell",
+      "com.rvx.android.youtube/com.google.android.youtube.app.honeycomb.Shell$HomeActivity",
+      "com.rvx.android.youtube/com.rvx.android.youtube.revanced_original_1"
+    ]
+  },
+  {
+    "id": "google_youtube_music",
+    "label": "YouTube Music",
+    "region": "Global",
+    "packages": [
+      "anddea.yrf.tube.music",
+      "app.morphe.android.apps.youtube.music",
+      "app.revanced.android.apps.youtube.music",
+      "com.android.youtube.music.premium",
+      "com.google.android.apps.youtube.music",
+      "com.morphe.youtube.music",
+      "ytm.morphe.noname.exe"
+    ],
+    "components": [
+      "anddea.yrf.tube.music/com.google.android.apps.youtube.music.activities.MusicActivity",
+      "app.morphe.android.apps.youtube.music/app.morphe.android.apps.youtube.music.morphe_black_1",
+      "app.morphe.android.apps.youtube.music/app.morphe.android.apps.youtube.music.morphe_black_4",
+      "app.morphe.android.apps.youtube.music/app.morphe.android.apps.youtube.music.morphe_custom_5",
+      "app.morphe.android.apps.youtube.music/app.morphe.android.apps.youtube.music.morphe_light_1",
+      "app.morphe.android.apps.youtube.music/app.morphe.android.apps.youtube.music.morphe_original_1",
+      "app.morphe.android.apps.youtube.music/app.morphe.android.apps.youtube.music.morphe_original_5",
+      "app.morphe.android.apps.youtube.music/app.morphe.android.apps.youtube.music.morphe_play_black_1",
+      "app.morphe.android.apps.youtube.music/com.google.android.apps.youtube.music.activities.MusicActivity",
+      "app.revanced.android.apps.youtube.music/app.revanced.android.apps.youtube.music.revanced_original_1",
+      "app.revanced.android.apps.youtube.music/app.revanced.android.apps.youtube.music.revanced_original_2",
+      "app.revanced.android.apps.youtube.music/app.revanced.android.apps.youtube.music.revanced_original_4",
+      "com.android.youtube.music.premium/com.android.youtube.music.premium.morphe_original_1",
+      "com.android.youtube.music.premium/com.google.android.apps.youtube.music.activities.MusicActivity",
+      "com.google.android.apps.youtube.music/com.google.android.apps.youtube.music.activities.MusicActivity",
+      "com.google.android.apps.youtube.music/com.google.android.archive.ReactivateActivity",
+      "com.morphe.youtube.music/com.morphe.youtube.music.morphe_original_1",
+      "ytm.morphe.noname.exe/ytm.morphe.noname.exe.morphe_original_1"
+    ]
+  },
+  {
+    "id": "huawei_appmarket",
+    "label": "华为应用市场 · Huawei AppGallery",
+    "region": "Global",
+    "packages": [
+      "com.huawei.appmarket"
+    ],
+    "components": [
+      "com.huawei.appmarket/com.huawei.appmarket.MainActivity"
+    ]
+  },
+  {
+    "id": "icbc_bank",
+    "label": "中国工商银行",
+    "region": "CN",
+    "packages": [
+      "com.icbc"
+    ],
+    "components": [
+      "com.icbc/com.icbc.activity.init.LoadingActivity",
+      "com.icbc/com.icbc.activity.init.NewLoadingActivity"
+    ]
+  },
+  {
+    "id": "ifttt",
+    "label": "IFTTT",
+    "region": "Global",
+    "packages": [
+      "com.ifttt.ifttt"
+    ],
+    "components": [
+      "com.ifttt.ifttt/com.google.android.archive.ReactivateActivity",
+      "com.ifttt.ifttt/com.ifttt.ifttt.HomeActivity",
+      "com.ifttt.ifttt/com.ifttt.ifttt.home.HomeActivity",
+      "com.ifttt.ifttt/com.ifttt.ifttt.home.ProHomeActivity",
+      "com.ifttt.ifttt/com.ifttt.ifttt.home.ProPlusHomeActivity"
+    ]
+  },
+  {
+    "id": "ikea",
+    "label": "IKEA",
+    "region": "Global",
+    "packages": [
+      "com.ikea.alfuttaim.store",
+      "com.ikea.egypt.store",
+      "com.ikea.ikano.store",
+      "com.ikea.inter.jo.com",
+      "com.ikea.inter.kw.com",
+      "com.ikea.inter.ma.com",
+      "com.ikea.ksa.kompis",
+      "com.ikea.oman.store",
+      "com.ikea.qatar.store",
+      "com.ingka.ikea.app",
+      "com.magiclick.ikea",
+      "ee.ikea.app.android",
+      "gr.mobile.ikea.cyprus",
+      "hk.ikea.android",
+      "id.co.ikea.android",
+      "is.ikea.app.android",
+      "lt.ikea.app.android",
+      "lv.ikea.app.android",
+      "tw.com.ikea.android"
+    ],
+    "components": [
+      "com.ikea.alfuttaim.store/com.ikea.kompis.SplashActivity",
+      "com.ikea.egypt.store/com.ikea.kompis.SplashActivity",
+      "com.ikea.ikano.store/com.ikea.kompis.SplashActivity",
+      "com.ikea.inter.jo.com/com.ikea.kompis.SplashActivity",
+      "com.ikea.inter.kw.com/com.ikea.kompis.SplashActivity",
+      "com.ikea.inter.ma.com/com.ikea.kompis.SplashActivity",
+      "com.ikea.ksa.kompis/com.ikea.kompis.StartupActivity",
+      "com.ikea.oman.store/com.ikea.kompis.SplashActivity",
+      "com.ikea.qatar.store/com.ikea.kompis.SplashActivity",
+      "com.ingka.ikea.app/com.google.android.archive.ReactivateActivity",
+      "com.ingka.ikea.app/com.ingka.ikea.app.SplashActivity",
+      "com.ingka.ikea.app/com.ingka.ikea.app.splash.FirstEntryActivity",
+      "com.ingka.ikea.app/com.ingka.ikea.app.splash.SplashActivity",
+      "com.magiclick.ikea/com.magiclick.ikea.MainActivity",
+      "com.magiclick.ikea/com.magiclick.ikea.activity.SplashActivity",
+      "ee.ikea.app.android/es.bitboxonline.baltics.MainActivity",
+      "gr.mobile.ikea.cyprus/gr.mobile.ikea.ui.activity.LaunchActivity",
+      "hk.ikea.android/com.bitbox.inspire.inspire_hk_flutter.MainActivity",
+      "hk.ikea.android/hk.com.ikea.flutter.hong_kong_native_flutter.MainActivity",
+      "id.co.ikea.android/id.co.ikea.flutter.android.MainActivity",
+      "is.ikea.app.android/es.bitboxonline.baltics.MainActivity",
+      "lt.ikea.app.android/es.bitboxonline.baltics.MainActivity",
+      "lv.ikea.app.android/es.bitboxonline.baltics.MainActivity",
+      "tw.com.ikea.android/tw.com.ikea.flutter.android.MainActivity"
+    ]
+  },
+  {
+    "id": "inoreader",
+    "label": "Inoreader",
+    "region": "Global",
+    "packages": [
+      "com.innologica.inoreader"
+    ],
+    "components": [
+      "com.innologica.inoreader/com.innologica.inoreader.activities.BootstrapActivity"
+    ]
+  },
+  {
+    "id": "instagram",
+    "label": "Instagram",
+    "region": "Global",
+    "packages": [
+      "com.aeroinsta.android",
+      "com.instagram.android"
+    ],
+    "components": [
+      "com.aeroinsta.android/com.instagram.android.activity.MainTabActivity",
+      "com.instagram.android/com.OM7753.gold.icon1",
+      "com.instagram.android/com.instagram.android.InternalLauncher",
+      "com.instagram.android/com.instagram.android.activity.MainTabActivity",
+      "com.instagram.android/com.instagram.android.activity.MainTabActivity1",
+      "com.instagram.android/com.instagram.android.activity.MainTabActivity13",
+      "com.instagram.android/com.instagram.android.activity.MainTabActivity15",
+      "com.instagram.android/com.instagram.android.activity.MainTabActivity2",
+      "com.instagram.android/com.instagram.android.iconone",
+      "com.instagram.android/com.instagram.mainactivity.LauncherActivity"
+    ]
+  },
+  {
+    "id": "iqiyi",
+    "label": "爱奇艺",
+    "region": "CN",
+    "packages": [
+      "com.qiyi.video"
+    ],
+    "components": [
+      "com.qiyi.video/com.qiyi.video.WelcomeActivity"
+    ]
+  },
+  {
+    "id": "jd",
+    "label": "京东 JD",
+    "region": "CN",
+    "packages": [
+      "com.jingdong.app.mall"
+    ],
+    "components": [
+      "com.jingdong.app.mall/com.jingdong.app.mall.MainFrameActivity",
+      "com.jingdong.app.mall/com.jingdong.app.mall.main.MainActivity"
+    ]
+  },
+  {
+    "id": "kugou",
+    "label": "酷狗音乐",
+    "region": "CN",
+    "packages": [
+      "com.kugou.android"
+    ],
+    "components": [
+      "com.kugou.android/com.kugou.android.app.splash.SplashActivity"
+    ]
+  },
+  {
+    "id": "line",
+    "label": "LINE · ライン",
+    "region": "JP",
+    "packages": [
+      "jp.naver.line.android"
+    ],
+    "components": [
+      "jp.naver.line.android/jp.naver.line.android.activity.SplashActivity",
+      "jp.naver.line.android/jp.naver.line.android.basic_1",
+      "jp.naver.line.android/jp.naver.line.android.design_cherry_blossom"
+    ]
+  },
+  {
+    "id": "linkedin",
+    "label": "LinkedIn",
+    "region": "Global",
+    "packages": [
+      "com.linkedin.android"
+    ],
+    "components": [
+      "com.linkedin.android/com.linkedin.android.authenticator.AATestDefaultActivityAlias",
+      "com.linkedin.android/com.linkedin.android.authenticator.BackToSchoolActivityAlias",
+      "com.linkedin.android/com.linkedin.android.authenticator.CarnivalFestivalActivityAlias",
+      "com.linkedin.android/com.linkedin.android.authenticator.EarthFestivalActivityAlias",
+      "com.linkedin.android/com.linkedin.android.authenticator.FallFestivalActivityAlias",
+      "com.linkedin.android/com.linkedin.android.authenticator.IntlWomensDayActivityAlias",
+      "com.linkedin.android/com.linkedin.android.authenticator.LaunchActivity",
+      "com.linkedin.android/com.linkedin.android.authenticator.LaunchActivityDefault",
+      "com.linkedin.android/com.linkedin.android.authenticator.NYEFestivalActivityAlias",
+      "com.linkedin.android/com.linkedin.android.authenticator.PreInstallLaunchActivity",
+      "com.linkedin.android/com.linkedin.android.authenticator.PremiumV1ActivityAlias",
+      "com.linkedin.android/com.linkedin.android.authenticator.SpringActivityAlias",
+      "com.linkedin.android/com.linkedin.android.authenticator.WinterFestivalActivityAlias",
+      "com.linkedin.android/com.linkedin.android.authenticator.YIRActivityAlias"
+    ]
+  },
+  {
+    "id": "mcdonald",
+    "label": "マクドナルド · McDonald's",
+    "region": "JP",
+    "packages": [
+      "com.mcdo.mcdonalds",
+      "com.mcdonalds.app",
+      "com.mcdonalds.app.uk",
+      "com.mcdonalds.gma.cn",
+      "com.mcdonalds.gma.hongkong",
+      "com.mcdonalds.mcdonaldsgt",
+      "com.mcdonalds.mobileapp",
+      "com.mcdonalds.superapp",
+      "de.mcdonalds.mcdonaldsinfoapp",
+      "il.co.inmanage.mcdonalds",
+      "jp.co.mcdonalds.android",
+      "pt.mcdonalds"
+    ],
+    "components": [
+      "com.mcdo.mcdonalds/com.gigigo.mcdonaldsbr.modules.splash.SplashActivity",
+      "com.mcdo.mcdonalds/com.gigigo.mcdonaldsbr.ui.activities.splash.SplashActivity",
+      "com.mcdo.mcdonalds/com.gigigo.mcdonaldsbr.ui.activities.splash.SplashActivityDefault",
+      "com.mcdonalds.app.uk/com.mcdonalds.mcdcoreapp.common.activity.SplashActivity",
+      "com.mcdonalds.app/com.mcdonalds.app.LauncherDefault",
+      "com.mcdonalds.app/com.mcdonalds.app.startup.SplashActivity",
+      "com.mcdonalds.app/com.mcdonalds.mcdcoreapp.common.activity.SplashActivity",
+      "com.mcdonalds.gma.cn/com.mcdonalds.gma.cn.activity.LaunchActivity",
+      "com.mcdonalds.gma.cn/com.mcdonalds.gma.cn.activity.LaunchActivity.cny",
+      "com.mcdonalds.gma.cn/com.mcdonalds.mcdcoreapp.common.activity.SplashActivity",
+      "com.mcdonalds.gma.hongkong/com.mcdonalds.app.startup.SplashActivity",
+      "com.mcdonalds.mcdonaldsgt/com.mcdelivery.MainActivity",
+      "com.mcdonalds.mobileapp/com.mcdonalds.mobileapp.SplashActivity",
+      "com.mcdonalds.mobileapp/com.mcdonalds.mobileapp.redesign.MainActivity",
+      "com.mcdonalds.mobileapp/mcdonalds.core.SplashActivity",
+      "com.mcdonalds.mobileapp/mcdonalds.core.SplashActivity-Green",
+      "com.mcdonalds.mobileapp/mcdonalds.core.SplashActivity-Red",
+      "com.mcdonalds.mobileapp/mcdonalds.core.SplashActivity-White",
+      "com.mcdonalds.mobileapp/mcdonalds.core.SplashActivity.Green",
+      "com.mcdonalds.mobileapp/mcdonalds.core.SplashActivity.Red",
+      "com.mcdonalds.mobileapp/mcdonalds.core.SplashActivity.White",
+      "com.mcdonalds.superapp/com.mcdonalds.mcdcoreapp.common.activity.SplashActivity",
+      "de.mcdonalds.mcdonaldsinfoapp/com.mcdonalds.mcdcoreapp.common.activity.SplashActivity",
+      "de.mcdonalds.mcdonaldsinfoapp/de.mcdonalds.app.view.main.StartActivity",
+      "de.mcdonalds.mcdonaldsinfoapp/de.mcdonalds.mcdonaldsinfoapp.activity.LoadingActivity",
+      "il.co.inmanage.mcdonalds/il.co.inmanage.mcdonalds.activities.StartupActivity",
+      "il.co.inmanage.mcdonalds/il.co.inmanage.mcdonalds.activities.UnifiedMcActivity",
+      "jp.co.mcdonalds.android/jp.co.mcdonalds.android.activity.STR_01_Activity",
+      "jp.co.mcdonalds.android/mcdonalds.basic.McdonaldsJapanHomeActivity",
+      "pt.mcdonalds/pt.mcdonalds.android.ui.intro.splash.SplashActivity"
+    ]
+  },
+  {
+    "id": "mega",
+    "label": "MEGA",
+    "region": "Global",
+    "packages": [
+      "mega.privacy.android.app",
+      "mega.privacy.android.apq"
+    ],
+    "components": [
+      "mega.privacy.android.app/com.google.android.archive.ReactivateActivity",
+      "mega.privacy.android.app/mega.privacy.android.app.LauncherActivity",
+      "mega.privacy.android.app/mega.privacy.android.app.appstate.MegaActivity",
+      "mega.privacy.android.app/mega.privacy.android.app.lollipop.ManagerActivity",
+      "mega.privacy.android.app/mega.privacy.android.app.lollipop.ManagerActivityLollipop",
+      "mega.privacy.android.app/mega.privacy.android.app.main.ManagerActivity",
+      "mega.privacy.android.app/mega.privacy.android.app.presentation.login.LoginActivity",
+      "mega.privacy.android.apq/mega.privacy.android.app.presentation.login.LoginActivity"
+    ]
+  },
+  {
+    "id": "microsoft_bing_search",
+    "label": "Microsoft Bing",
+    "region": "Global",
+    "packages": [
+      "com.microsoft.bing",
+      "com.microsoft.mobileexperiences.bing"
+    ],
+    "components": [
+      "com.microsoft.bing/com.google.android.archive.ReactivateActivity",
+      "com.microsoft.bing/com.microsoft.clients.bing",
+      "com.microsoft.bing/com.microsoft.clients.bing.activities.SplashActivity",
+      "com.microsoft.bing/com.microsoft.clients.bing.app.MainActivity",
+      "com.microsoft.bing/com.microsoft.clients.bing.main.SplashActivity",
+      "com.microsoft.bing/com.microsoft.sapphire.app.activities.SplashActivity",
+      "com.microsoft.bing/com.microsoft.sapphire.app.main.LauncherAlias",
+      "com.microsoft.bing/com.microsoft.sapphire.app.main.SapphireMainActivity",
+      "com.microsoft.bing/com.microsoft.sapphire.app.main.SplashActivity",
+      "com.microsoft.mobileexperiences.bing/com.microsoft.clients.bing.app.MainActivity"
+    ]
+  },
+  {
+    "id": "microsoft_office_outlook",
+    "label": "Microsoft Outlook",
+    "region": "Global",
+    "packages": [
+      "com.microsoft.office.outlook"
+    ],
+    "components": [
+      "com.microsoft.office.outlook/com.microsoft.office.outlook.MainActivity",
+      "com.microsoft.office.outlook/com.microsoft.office.outlook.MainActivityEdu",
+      "com.microsoft.office.outlook/com.microsoft.office.outlook.MainCalendarActivity",
+      "com.microsoft.office.outlook/com.microsoft.office.outlook.activities.HubActivity",
+      "com.microsoft.office.outlook/com.microsoft.office.outlook.ui.miit.MiitLauncherActivity"
+    ]
+  },
+  {
+    "id": "microsoft_xbox",
+    "label": "Xbox",
+    "region": "Global",
+    "packages": [
+      "com.microsoft.xboxone.smartglass"
+    ],
+    "components": [
+      "com.microsoft.xboxone.smartglass/com.microsoft.xbox.LauncherActivity",
+      "com.microsoft.xboxone.smartglass/com.microsoft.xbox.MainActivity",
+      "com.microsoft.xboxone.smartglass/com.microsoft.xbox.xle.app.MainActivity",
+      "com.microsoft.xboxone.smartglass/com.microsoft.xbox.xle.app.XLEActivity"
+    ]
+  },
+  {
+    "id": "netease_music",
+    "label": "网易云音乐",
+    "region": "CN",
+    "packages": [
+      "com.netease.cloudmusic"
+    ],
+    "components": [
+      "com.netease.cloudmusic/com.netease.cloudmusic.activity.IconChangeDefaultAlias",
+      "com.netease.cloudmusic/com.netease.cloudmusic.activity.LoadingActivity",
+      "com.netease.cloudmusic/com.netease.cloudmusic.activity.MainActivity",
+      "com.netease.cloudmusic/com.netease.cloudmusic.activity.ShortcutTrampolineActivity",
+      "com.netease.cloudmusic/com.startad.StartActivity"
+    ]
+  },
+  {
+    "id": "paypal",
+    "label": "PayPal",
+    "region": "Global",
+    "packages": [
+      "com.paypal.android.p2pmobile"
+    ],
+    "components": [
+      "com.paypal.android.p2pmobile/com.paypal.android.p2pmobile.activity.GridLauncherActivity",
+      "com.paypal.android.p2pmobile/com.paypal.android.p2pmobile.activity.HubActivity",
+      "com.paypal.android.p2pmobile/com.paypal.android.p2pmobile.activity.IntroActivity",
+      "com.paypal.android.p2pmobile/com.paypal.android.p2pmobile.p2p",
+      "com.paypal.android.p2pmobile/com.paypal.android.p2pmobile.startup.activities.StartupActivity",
+      "com.paypal.android.p2pmobile/com.paypal.oslo.app.MainActivity"
+    ]
+  },
+  {
+    "id": "picsart_photo_studio",
+    "label": "Picsart",
+    "region": "Global",
+    "packages": [
+      "com.picsart.studio",
+      "com.picsart.studio.light"
+    ],
+    "components": [
+      "com.picsart.studio.light/com.socialin.android.photo.picsinphoto.MainPagerActivity",
+      "com.picsart.studio/com.d.a",
+      "com.picsart.studio/com.google.android.archive.ReactivateActivity",
+      "com.picsart.studio/com.socialin.android.photo.picsinphoto.MainActivity",
+      "com.picsart.studio/com.socialin.android.photo.picsinphoto.MainPagerActivity",
+      "com.picsart.studio/com.socialin.android.photo.picsinphoto.StartActivity"
+    ]
+  },
+  {
+    "id": "pinterest",
+    "label": "Pinterest",
+    "region": "Global",
+    "packages": [
+      "com.pinterest"
+    ],
+    "components": [
+      "com.pinterest/com.google.android.archive.ReactivateActivity",
+      "com.pinterest/com.pinterest.LauncherActivity",
+      "com.pinterest/com.pinterest.activity.ExperimentPinterestActivity",
+      "com.pinterest/com.pinterest.activity.PinterestActivity",
+      "com.pinterest/com.pinterest.classic.activity.PinterestActivity"
+    ]
+  },
+  {
+    "id": "pixiv",
+    "label": "pixiv · ピクシブ",
+    "region": "JP",
+    "packages": [
+      "jp.pxv.android"
+    ],
+    "components": [
+      "jp.pxv.android/jp.pxv.android.RootActivity",
+      "jp.pxv.android/jp.pxv.android.activity.HomeActivity",
+      "jp.pxv.android/jp.pxv.android.activity.RoutingActivity"
+    ]
+  },
+  {
+    "id": "pocket",
+    "label": "Pocket",
+    "region": "Global",
+    "packages": [
+      "com.ideashower.readitlater.pro"
+    ],
+    "components": [
+      "com.ideashower.readitlater.pro/com.ideashower.readitlater.activity.AppCacheCheckActivity"
+    ]
+  },
+  {
+    "id": "pocket_casts",
+    "label": "Pocket Casts",
+    "region": "Global",
+    "packages": [
+      "au.com.shiftyjelly.pocketcasts"
+    ],
+    "components": [
+      "au.com.shiftyjelly.pocketcasts/au.com.shiftyjelly.pocketcasts.ui.MainActivity",
+      "au.com.shiftyjelly.pocketcasts/au.com.shiftyjelly.pocketcasts.ui.MainActivityDefault",
+      "au.com.shiftyjelly.pocketcasts/au.com.shiftyjelly.pocketcasts.ui.MainActivity_0",
+      "au.com.shiftyjelly.pocketcasts/au.com.shiftyjelly.pocketcasts.ui.MainActivity_1",
+      "au.com.shiftyjelly.pocketcasts/au.com.shiftyjelly.pocketcasts.ui.MainActivity_10",
+      "au.com.shiftyjelly.pocketcasts/au.com.shiftyjelly.pocketcasts.ui.MainActivity_11",
+      "au.com.shiftyjelly.pocketcasts/au.com.shiftyjelly.pocketcasts.ui.MainActivity_12",
+      "au.com.shiftyjelly.pocketcasts/au.com.shiftyjelly.pocketcasts.ui.MainActivity_13",
+      "au.com.shiftyjelly.pocketcasts/au.com.shiftyjelly.pocketcasts.ui.MainActivity_14",
+      "au.com.shiftyjelly.pocketcasts/au.com.shiftyjelly.pocketcasts.ui.MainActivity_18",
+      "au.com.shiftyjelly.pocketcasts/au.com.shiftyjelly.pocketcasts.ui.MainActivity_2",
+      "au.com.shiftyjelly.pocketcasts/au.com.shiftyjelly.pocketcasts.ui.MainActivity_3",
+      "au.com.shiftyjelly.pocketcasts/au.com.shiftyjelly.pocketcasts.ui.MainActivity_4",
+      "au.com.shiftyjelly.pocketcasts/au.com.shiftyjelly.pocketcasts.ui.MainActivity_5",
+      "au.com.shiftyjelly.pocketcasts/au.com.shiftyjelly.pocketcasts.ui.MainActivity_6",
+      "au.com.shiftyjelly.pocketcasts/au.com.shiftyjelly.pocketcasts.ui.MainActivity_7",
+      "au.com.shiftyjelly.pocketcasts/au.com.shiftyjelly.pocketcasts.ui.MainActivity_8",
+      "au.com.shiftyjelly.pocketcasts/au.com.shiftyjelly.pocketcasts.ui.MainActivity_9",
+      "au.com.shiftyjelly.pocketcasts/au.com.shiftyjelly.pocketcasts.ui.TabWidget"
+    ]
+  },
+  {
+    "id": "prisma",
+    "label": "Prisma",
+    "region": "Global",
+    "packages": [
+      "com.neuralprisma"
+    ],
+    "components": [
+      "com.neuralprisma/com.google.android.archive.ReactivateActivity",
+      "com.neuralprisma/com.prisma.starter.StarterActivity"
+    ]
+  },
+  {
+    "id": "quizlet",
+    "label": "Quizlet",
+    "region": "Global",
+    "packages": [
+      "com.quizlet.quizletandroid"
+    ],
+    "components": [
+      "com.quizlet.quizletandroid/com.quizlet.quizletandroid.activities.RootActivity",
+      "com.quizlet.quizletandroid/com.quizlet.quizletandroid.ui.RootActivity"
+    ]
+  },
+  {
+    "id": "quora",
+    "label": "Quora",
+    "region": "Global",
+    "packages": [
+      "com.quora.android"
+    ],
+    "components": [
+      "com.quora.android/com.quora.android.LaunchFromUrlActivity",
+      "com.quora.android/com.quora.android.LauncherActivity",
+      "com.quora.android/com.quora.android.StartupActivity",
+      "com.quora.android/com.quora.android.components.activities.LauncherActivity"
+    ]
+  },
+  {
+    "id": "smzdm",
+    "label": "什么值得买",
+    "region": "CN",
+    "packages": [
+      "com.smzdm.client.android"
+    ],
+    "components": [
+      "com.smzdm.client.android/com.smzdm.client.android.app.WelComeActivity"
+    ]
+  },
+  {
+    "id": "sound_cloud",
+    "label": "SoundCloud",
+    "region": "Global",
+    "packages": [
+      "com.soundcloud.android",
+      "com.soundcloud.android.revanced"
+    ],
+    "components": [
+      "com.soundcloud.android.revanced/com.soundcloud.android.launcher.LauncherActivity",
+      "com.soundcloud.android/com.google.android.archive.ReactivateActivity",
+      "com.soundcloud.android/com.soundcloud.android.activity.Dashboard",
+      "com.soundcloud.android/com.soundcloud.android.activity.Launch",
+      "com.soundcloud.android/com.soundcloud.android.activity.Main",
+      "com.soundcloud.android/com.soundcloud.android.launcher.LauncherActivity",
+      "com.soundcloud.android/com.soundcloud.android.launcher.LauncherActivityBlackIconAlias",
+      "com.soundcloud.android/com.soundcloud.android.launcher.LauncherActivityChromeIconAlias",
+      "com.soundcloud.android/com.soundcloud.android.launcher.LauncherActivityOgIconAlias",
+      "com.soundcloud.android/com.soundcloud.android.main.LauncherActivity",
+      "com.soundcloud.android/com.soundcloud.android.main.MainActivity"
+    ]
+  },
+  {
+    "id": "spotify",
+    "label": "Spotify",
+    "region": "Global",
+    "packages": [
+      "com.spotify.music",
+      "com.spotify.music.revanced",
+      "com.spotify.musix"
+    ],
+    "components": [
+      "com.spotify.music.revanced/com.spotify.music.MainActivity",
+      "com.spotify.music/com.google.android.archive.ReactivateActivity",
+      "com.spotify.music/com.music.spotui.MainActivity",
+      "com.spotify.music/com.pollock_roe.AppOpenAdActivity",
+      "com.spotify.music/com.spotify.login.loginflowimpl.LoginActivity",
+      "com.spotify.music/com.spotify.music.MainActivity",
+      "com.spotify.music/com.spotify.music.main.MainScreenActivity",
+      "com.spotify.musix/com.spotify.musix.MainActivity"
+    ]
+  },
+  {
+    "id": "stack_exchange",
+    "label": "Stack Exchange",
+    "region": "Global",
+    "packages": [
+      "com.stackexchange.marvin"
+    ],
+    "components": [
+      "com.stackexchange.marvin/com.stackexchange.marvin.ui.LaunchActivity"
+    ]
+  },
+  {
+    "id": "starbucks",
+    "label": "스타벅스 · Starbucks",
+    "region": "Global",
+    "packages": [
+      "com.starbucks.ae",
+      "com.starbucks.ar",
+      "com.starbucks.at",
+      "com.starbucks.au",
+      "com.starbucks.bh",
+      "com.starbucks.br",
+      "com.starbucks.cee",
+      "com.starbucks.ch",
+      "com.starbucks.cl",
+      "com.starbucks.cn",
+      "com.starbucks.co",
+      "com.starbucks.de",
+      "com.starbucks.fr",
+      "com.starbucks.hk",
+      "com.starbucks.id",
+      "com.starbucks.ie",
+      "com.starbucks.in",
+      "com.starbucks.jp",
+      "com.starbucks.kh",
+      "com.starbucks.kw",
+      "com.starbucks.kz",
+      "com.starbucks.mobilecard",
+      "com.starbucks.mx",
+      "com.starbucks.my",
+      "com.starbucks.nz",
+      "com.starbucks.pe",
+      "com.starbucks.peru",
+      "com.starbucks.ph",
+      "com.starbucks.pt",
+      "com.starbucks.ru",
+      "com.starbucks.sa",
+      "com.starbucks.se",
+      "com.starbucks.singapore",
+      "com.starbucks.thailand",
+      "com.starbucks.tr",
+      "com.starbucks.tw",
+      "com.starbucks.uk",
+      "com.starbucks.vn",
+      "com.starbucks.za"
+    ],
+    "components": [
+      "com.starbucks.ae/com.starbucks.emea.splash.SplashActivity",
+      "com.starbucks.ar/com.starbucks.emea.features.splash.SplashActivity",
+      "com.starbucks.at/com.starbucks.emea.splash.SplashActivity",
+      "com.starbucks.au/au.com.mobileden.starbucksau.activities.SplashActivity",
+      "com.starbucks.bh/com.starbucks.emea.app.splash.SplashActivity",
+      "com.starbucks.br/com.starbucks.br.MainActivity",
+      "com.starbucks.cee/com.starbucks.cee.view.MainActivity",
+      "com.starbucks.ch/com.starbucks.emea.app.splash.SplashActivity",
+      "com.starbucks.ch/com.starbucks.emea.splash.SplashActivity",
+      "com.starbucks.cl/com.starbucks.mx.splash.SBSplashActivity",
+      "com.starbucks.cn/com.starbucks.cn.home.revamp.launch.RevampLaunchActivity",
+      "com.starbucks.co/com.starbucks.co2.ui.intro.IntroActivity",
+      "com.starbucks.de/com.starbucks.emea.splash.SplashActivity",
+      "com.starbucks.fr/com.starbucks.emea.app.splash.SplashActivity",
+      "com.starbucks.fr/com.starbucks.emea.splash.SplashActivity",
+      "com.starbucks.hk/com.starbucks.MainActivity",
+      "com.starbucks.id/com.starbucks.id.MainActivity",
+      "com.starbucks.ie/com.starbucks.emea.splash.SplashActivity",
+      "com.starbucks.in/com.tsb.app.home.presentation.view.activity.HomeActivity",
+      "com.starbucks.jp/com.appunite.sbj.splash.SplashActivity",
+      "com.starbucks.kh/com.starbucks.kh.MainActivity",
+      "com.starbucks.kw/com.starbucks.emea.splash.SplashActivity",
+      "com.starbucks.kz/ru.ideast.starbucks.modules.welcome.ui.activities.LaunchActivity",
+      "com.starbucks.mobilecard/com.starbucks.mobilecard.main.activity.LandingPageActivity",
+      "com.starbucks.mx/com.starbucks.mx.splash.SBLauncherActivity",
+      "com.starbucks.my/com.starbucks.revamp.activity.SplashActivity",
+      "com.starbucks.nz/com.starbucks.nz.MainActivity",
+      "com.starbucks.pe/com.starbucks.emea.features.splash.SplashActivity",
+      "com.starbucks.peru/com.starbucks.peru.MainActivity",
+      "com.starbucks.ph/com.starbucks.revamp.activity.SplashActivity",
+      "com.starbucks.pt/com.starbucks.emea.splash.SplashActivity",
+      "com.starbucks.ru/ru.ideast.starbucks.modules.welcome.ui.activities.LaunchActivity",
+      "com.starbucks.sa/com.starbucks.emea.splash.SplashActivity",
+      "com.starbucks.se/com.coniq.app.activity.SplashActivity",
+      "com.starbucks.singapore/com.starbucks.sg.MainActivity",
+      "com.starbucks.singapore/com.starbucks.singapore.MainActivity",
+      "com.starbucks.thailand/com.sbth_mobile_app.MainActivity",
+      "com.starbucks.tr/com.starbucks.tr.ui.splash.ACSplash",
+      "com.starbucks.tw/com.starbucks.tw.activity.SplashActivity",
+      "com.starbucks.uk/com.starbucks.emea.app.splash.SplashActivity",
+      "com.starbucks.uk/com.starbucks.emea.splash.SplashActivity",
+      "com.starbucks.vn/com.starbucks.vn.MainActivity",
+      "com.starbucks.za/com.starbucks.emea.splash.SplashActivity"
+    ]
+  },
+  {
+    "id": "steam",
+    "label": "Steam",
+    "region": "Global",
+    "packages": [
+      "com.valvesoftware.android.steam.community"
+    ],
+    "components": [
+      "com.valvesoftware.android.steam.community/android.support.main.a",
+      "com.valvesoftware.android.steam.community/com.valvesoftware.android.steam.community.MainActivity",
+      "com.valvesoftware.android.steam.community/com.valvesoftware.android.steam.community.activity.CommunityActivity",
+      "com.valvesoftware.android.steam.community/com.valvesoftware.android.steam.community.activity.MainActivity",
+      "com.valvesoftware.android.steam.community/com.valvesoftware.android.steam.community.activity.SteamGuardActivity"
+    ]
+  },
+  {
+    "id": "team_viewer_remote_control",
+    "label": "TeamViewer",
+    "region": "Global",
+    "packages": [
+      "com.teamviewer.teamviewer.market.mobile"
+    ],
+    "components": [
+      "com.teamviewer.teamviewer.market.mobile/com.teamviewer.remotecontrollib.activity.MainActivity"
+    ]
+  },
+  {
+    "id": "ted",
+    "label": "TED",
+    "region": "Global",
+    "packages": [
+      "com.ted.android"
+    ],
+    "components": [
+      "com.ted.android/com.ted.android.MainActivity",
+      "com.ted.android/com.ted.android.view.activity.SplashScreenActivity",
+      "com.ted.android/com.ted.android.view.splash.SplashActivity"
+    ]
+  },
+  {
+    "id": "telegram",
+    "label": "Telegram",
+    "region": "Global",
+    "packages": [
+      "org.mytelegram.messenger",
+      "org.telegram.messenger",
+      "org.telegram.messenger.web",
+      "org.telegram.messenges"
+    ],
+    "components": [
+      "org.mytelegram.messenger/org.telegram.messenger.DefaultIcon",
+      "org.telegram.messenger.web/com.exteragram.messenger.MonetIcon",
+      "org.telegram.messenger.web/org.telegram.messenger.AquaIcon",
+      "org.telegram.messenger.web/org.telegram.messenger.CloudIcon",
+      "org.telegram.messenger.web/org.telegram.messenger.DarkIcon",
+      "org.telegram.messenger.web/org.telegram.messenger.DefaultIcon",
+      "org.telegram.messenger.web/org.telegram.messenger.MaterialIcon",
+      "org.telegram.messenger.web/org.telegram.messenger.MerioIcon",
+      "org.telegram.messenger.web/org.telegram.messenger.MusheenIcon",
+      "org.telegram.messenger.web/org.telegram.messenger.NeonIcon",
+      "org.telegram.messenger.web/org.telegram.messenger.NoxIcon",
+      "org.telegram.messenger.web/org.telegram.messenger.OldSchoolIcon",
+      "org.telegram.messenger.web/org.telegram.messenger.PremiumIcon",
+      "org.telegram.messenger.web/org.telegram.messenger.RainbowIcon",
+      "org.telegram.messenger.web/org.telegram.messenger.SpaceIcon",
+      "org.telegram.messenger.web/org.telegram.messenger.TurboIcon",
+      "org.telegram.messenger.web/org.telegram.messenger.VintageIcon",
+      "org.telegram.messenger.web/org.telegram.messenger.market.DefaultIcon",
+      "org.telegram.messenger.web/org.telegram.ui.LaunchActivity",
+      "org.telegram.messenger/com.exteragram.messenger.AyuGramSpotify",
+      "org.telegram.messenger/com.google.android.archive.ReactivateActivity",
+      "org.telegram.messenger/org.telegram.messenger.AquaIcon",
+      "org.telegram.messenger/org.telegram.messenger.CloudIcon",
+      "org.telegram.messenger/org.telegram.messenger.DarkIcon",
+      "org.telegram.messenger/org.telegram.messenger.DefaultIcon",
+      "org.telegram.messenger/org.telegram.messenger.MaterialIcon",
+      "org.telegram.messenger/org.telegram.messenger.MerioIcon",
+      "org.telegram.messenger/org.telegram.messenger.MusheenIcon",
+      "org.telegram.messenger/org.telegram.messenger.NeonIcon",
+      "org.telegram.messenger/org.telegram.messenger.NoxIcon",
+      "org.telegram.messenger/org.telegram.messenger.OldSchoolIcon",
+      "org.telegram.messenger/org.telegram.messenger.PremiumIcon",
+      "org.telegram.messenger/org.telegram.messenger.RainbowIcon",
+      "org.telegram.messenger/org.telegram.messenger.SpaceIcon",
+      "org.telegram.messenger/org.telegram.messenger.TurboIcon",
+      "org.telegram.messenger/org.telegram.messenger.VintageIcon",
+      "org.telegram.messenger/org.telegram.ui.LaunchActivity",
+      "org.telegram.messenger/org.telegram.ui.LaunchActivityRocketIcon",
+      "org.telegram.messenges/org.telegram.messenger.DefaultIcon",
+      "org.telegram.messenges/org.telegram.messenger.PremiumIcon",
+      "org.telegram.messenges/org.telegram.messenger.TurboIcon"
+    ]
+  },
+  {
+    "id": "tencent_qq",
+    "label": "腾讯 QQ",
+    "region": "CN",
+    "packages": [
+      "com.tencent.mobileqq"
+    ],
+    "components": [
+      "com.tencent.mobileqq/com.tencent.mobileqq.activity.SplashActivity"
+    ]
+  },
+  {
+    "id": "tencent_qq_music",
+    "label": "QQ音乐",
+    "region": "CN",
+    "packages": [
+      "com.tencent.qqmusic"
+    ],
+    "components": [
+      "com.tencent.qqmusic/com.qihoo.util.StartActivity",
+      "com.tencent.qqmusic/com.tencent.qqmusic.activity.AppStarterActivity"
+    ]
+  },
+  {
+    "id": "tencent_video",
+    "label": "腾讯视频",
+    "region": "CN",
+    "packages": [
+      "com.tencent.qqlive"
+    ],
+    "components": [
+      "com.tencent.qqlive/com.tencent.qqlive.activity.WelcomeActivity",
+      "com.tencent.qqlive/com.tencent.qqlive.ona.activity.SplashHomeActivity",
+      "com.tencent.qqlive/com.tencent.qqlive.ona.activity.StartActivity",
+      "com.tencent.qqlive/com.tencent.qqlive.ona.activity.WelcomeActivity"
+    ]
+  },
+  {
+    "id": "tencent_wechat",
+    "label": "微信 · WeChat",
+    "region": "CN",
+    "packages": [
+      "com.tencent.mm"
+    ],
+    "components": [
+      "com.tencent.mm/com.tencent.mm.WeChatActivity",
+      "com.tencent.mm/com.tencent.mm.ui.LauncherUI"
+    ]
+  },
+  {
+    "id": "tencent_weread",
+    "label": "微信读书 · WeRead",
+    "region": "CN",
+    "packages": [
+      "com.tencent.weread"
+    ],
+    "components": [
+      "com.tencent.weread/com.tencent.weread.LauncherActivity",
+      "com.tencent.weread/com.tencent.weread.presenter.LauncherActivity"
+    ]
+  },
+  {
+    "id": "tesla_motors",
+    "label": "Tesla",
+    "region": "Global",
+    "packages": [
+      "com.teslamotors.tesla"
+    ],
+    "components": [
+      "com.teslamotors.tesla/com.tesla.privacy.PrivacyPolicyActivity",
+      "com.teslamotors.tesla/com.teslamotors.TeslaApp.MainActivity",
+      "com.teslamotors.tesla/com.teslamotors.tesla.LoginActivity"
+    ]
+  },
+  {
+    "id": "todoist",
+    "label": "Todoist",
+    "region": "Global",
+    "packages": [
+      "com.todoist"
+    ],
+    "components": [
+      "com.todoist/com.todoist.activity.HomeActivity",
+      "com.todoist/com.todoist.alias.HomeActivityBlack",
+      "com.todoist/com.todoist.alias.HomeActivityBlueberry",
+      "com.todoist/com.todoist.alias.HomeActivityClover",
+      "com.todoist/com.todoist.alias.HomeActivityDark",
+      "com.todoist/com.todoist.alias.HomeActivityDefault",
+      "com.todoist/com.todoist.alias.HomeActivityKale",
+      "com.todoist/com.todoist.alias.HomeActivityLightAmethyst",
+      "com.todoist/com.todoist.alias.HomeActivityLightNoir",
+      "com.todoist/com.todoist.alias.HomeActivityLightSky",
+      "com.todoist/com.todoist.alias.HomeActivityLightTodoist",
+      "com.todoist/com.todoist.alias.HomeActivityMoonstone",
+      "com.todoist/com.todoist.alias.HomeActivityNoir",
+      "com.todoist/com.todoist.alias.HomeActivityTangerine",
+      "com.todoist/com.todoist.alias.HomeActivityTodoist"
+    ]
+  },
+  {
+    "id": "trello",
+    "label": "Trello",
+    "region": "Global",
+    "packages": [
+      "com.trello"
+    ],
+    "components": [
+      "com.trello/com.google.android.archive.ReactivateActivity",
+      "com.trello/com.trello.authentication.AuthLoginActivity",
+      "com.trello/com.trello.home.HomeActivity"
+    ]
+  },
+  {
+    "id": "twitch",
+    "label": "Twitch",
+    "region": "Global",
+    "packages": [
+      "tv.twitch.android.app"
+    ],
+    "components": [
+      "tv.twitch.android.app/com.google.android.archive.ReactivateActivity",
+      "tv.twitch.android.app/tv.twitch.android.app.core.LandingActivity",
+      "tv.twitch.android.app/tv.twitch.android.apps.LandingActivity",
+      "tv.twitch.android.app/tv.twitch.android.apps.SplashScreenActivity",
+      "tv.twitch.android.app/tv.twitch.android.apps.TVLandingActivity",
+      "tv.twitch.android.app/tv.twitch.starshot64.app.StarshotActivity"
+    ]
+  },
+  {
+    "id": "uc_browser",
+    "label": "UC浏览器",
+    "region": "CN",
+    "packages": [
+      "com.UCMobile"
+    ],
+    "components": [
+      "com.UCMobile/com.UCMobile.main.UCMobile"
+    ]
+  },
+  {
+    "id": "unicom",
+    "label": "中国联通",
+    "region": "CN",
+    "packages": [
+      "com.sinovatech.unicom.ui"
+    ],
+    "components": [
+      "com.sinovatech.unicom.ui/com.sinovatech.unicom.basic.ui.activity.WelcomeClient"
+    ]
+  },
+  {
+    "id": "unionpay_wallet",
+    "label": "云闪付",
+    "region": "CN",
+    "packages": [
+      "com.unionpay"
+    ],
+    "components": [
+      "com.unionpay/com.unionpay.activity.UPActivityMain"
+    ]
+  },
+  {
+    "id": "uniqlo",
+    "label": "UNIQLO · ユニクロ",
+    "region": "Global",
+    "packages": [
+      "com.uniqlo.au.catalogue",
+      "com.uniqlo.ca.catalogue",
+      "com.uniqlo.europe.catalogue",
+      "com.uniqlo.id.catalogue",
+      "com.uniqlo.in.catalogue",
+      "com.uniqlo.ja.catalogue",
+      "com.uniqlo.kr.catalogue",
+      "com.uniqlo.my.catalogue",
+      "com.uniqlo.ph.catalogue",
+      "com.uniqlo.sg.catalogue",
+      "com.uniqlo.tw.catalogue",
+      "com.uniqlo.usa.catalogue",
+      "com.uniqlo.vn.catalogue",
+      "com.yek.android.uniqlo"
+    ],
+    "components": [
+      "com.uniqlo.au.catalogue/com.uniqlo.ja.catalogue.view.mobile.home.DummyLauncherActivity",
+      "com.uniqlo.au.catalogue/com.uniqlo.ja.catalogue.view.mobile.startup.StartupActivity",
+      "com.uniqlo.ca.catalogue/com.uniqlo.ja.catalogue.view.mobile.startup.StartupActivity",
+      "com.uniqlo.europe.catalogue/com.uniqlo.ja.catalogue.view.mobile.home.DummyLauncherActivity",
+      "com.uniqlo.europe.catalogue/com.uniqlo.ja.catalogue.view.mobile.home.HomeActivity",
+      "com.uniqlo.id.catalogue/com.uniqlo.ja.catalogue.view.mobile.home.DummyLauncherActivity",
+      "com.uniqlo.id.catalogue/com.uniqlo.ja.catalogue.view.mobile.startup.StartupActivity",
+      "com.uniqlo.in.catalogue/com.uniqlo.ja.catalogue.view.mobile.home.DummyLauncherActivity",
+      "com.uniqlo.in.catalogue/com.uniqlo.ja.catalogue.view.mobile.startup.StartupActivity",
+      "com.uniqlo.ja.catalogue/com.uniqlo.ja.catalogue.view.mobile.home.DummyLauncherActivity",
+      "com.uniqlo.ja.catalogue/com.uniqlo.ja.catalogue.view.mobile.home.HomeActivity",
+      "com.uniqlo.kr.catalogue/com.uniqlo.ja.catalogue.view.mobile.home.DummyLauncherActivity",
+      "com.uniqlo.my.catalogue/com.uniqlo.ja.catalogue.view.mobile.home.DummyLauncherActivity",
+      "com.uniqlo.my.catalogue/com.uniqlo.ja.catalogue.view.mobile.home.HomeActivity",
+      "com.uniqlo.my.catalogue/com.uniqlo.ja.catalogue.view.mobile.startup.StartupActivity",
+      "com.uniqlo.ph.catalogue/com.uniqlo.ja.catalogue.view.mobile.startup.StartupActivity",
+      "com.uniqlo.sg.catalogue/com.uniqlo.ja.catalogue.view.mobile.startup.StartupActivity",
+      "com.uniqlo.tw.catalogue/com.uniqlo.ja.catalogue.presentation.LoadingActivity",
+      "com.uniqlo.tw.catalogue/com.uniqlo.ja.catalogue.presentation.MainActivity",
+      "com.uniqlo.usa.catalogue/com.uniqlo.ja.catalogue.view.mobile.home.DummyLauncherActivity",
+      "com.uniqlo.usa.catalogue/com.uniqlo.ja.catalogue.view.mobile.home.HomeActivity",
+      "com.uniqlo.vn.catalogue/com.uniqlo.ja.catalogue.view.mobile.home.DummyLauncherActivity",
+      "com.uniqlo.vn.catalogue/com.uniqlo.ja.catalogue.view.mobile.startup.StartupActivity",
+      "com.yek.android.uniqlo/com.yek.android.uniqlo.activity.WelcomeActivity"
+    ]
+  },
+  {
+    "id": "vsco",
+    "label": "VSCO",
+    "region": "Global",
+    "packages": [
+      "com.vsco.cam"
+    ],
+    "components": [
+      "com.vsco.cam/com.vsco.cam.SplashActivity",
+      "com.vsco.cam/com.vsco.cam.gallery.ImageGridActivity",
+      "com.vsco.cam/com.vsco.cam.navigation.LithiumActivity",
+      "com.vsco.cam/com.vsco.cam.navigation.NavigationBaseActivity"
+    ]
+  },
+  {
+    "id": "weibo",
+    "label": "微博",
+    "region": "CN",
+    "packages": [
+      "com.sina.weibo"
+    ],
+    "components": [
+      "com.sina.weibo/com.sina.weibo.SplashActivity"
+    ]
+  },
+  {
+    "id": "whatsapp_messenger",
+    "label": "WhatsApp",
+    "region": "Global",
+    "packages": [
+      "com.sathwbg.easymessager",
+      "com.somessenger.site",
+      "com.whatsapp"
+    ],
+    "components": [
+      "com.sathwbg.easymessager/com.sathwbg.easymessager.Icon0",
+      "com.somessenger.site/com.whatsapp.Main",
+      "com.whatsapp/com.whatsapp.0",
+      "com.whatsapp/com.whatsapp.1",
+      "com.whatsapp/com.whatsapp.10",
+      "com.whatsapp/com.whatsapp.11",
+      "com.whatsapp/com.whatsapp.12",
+      "com.whatsapp/com.whatsapp.13",
+      "com.whatsapp/com.whatsapp.14",
+      "com.whatsapp/com.whatsapp.15",
+      "com.whatsapp/com.whatsapp.16",
+      "com.whatsapp/com.whatsapp.17",
+      "com.whatsapp/com.whatsapp.18",
+      "com.whatsapp/com.whatsapp.19",
+      "com.whatsapp/com.whatsapp.2",
+      "com.whatsapp/com.whatsapp.21",
+      "com.whatsapp/com.whatsapp.22",
+      "com.whatsapp/com.whatsapp.23",
+      "com.whatsapp/com.whatsapp.24",
+      "com.whatsapp/com.whatsapp.25",
+      "com.whatsapp/com.whatsapp.26",
+      "com.whatsapp/com.whatsapp.27",
+      "com.whatsapp/com.whatsapp.28",
+      "com.whatsapp/com.whatsapp.29",
+      "com.whatsapp/com.whatsapp.3",
+      "com.whatsapp/com.whatsapp.30",
+      "com.whatsapp/com.whatsapp.31",
+      "com.whatsapp/com.whatsapp.32",
+      "com.whatsapp/com.whatsapp.33",
+      "com.whatsapp/com.whatsapp.34",
+      "com.whatsapp/com.whatsapp.36",
+      "com.whatsapp/com.whatsapp.37",
+      "com.whatsapp/com.whatsapp.38",
+      "com.whatsapp/com.whatsapp.39",
+      "com.whatsapp/com.whatsapp.4",
+      "com.whatsapp/com.whatsapp.42",
+      "com.whatsapp/com.whatsapp.43",
+      "com.whatsapp/com.whatsapp.44",
+      "com.whatsapp/com.whatsapp.45",
+      "com.whatsapp/com.whatsapp.46",
+      "com.whatsapp/com.whatsapp.47",
+      "com.whatsapp/com.whatsapp.48",
+      "com.whatsapp/com.whatsapp.49",
+      "com.whatsapp/com.whatsapp.5",
+      "com.whatsapp/com.whatsapp.50",
+      "com.whatsapp/com.whatsapp.51",
+      "com.whatsapp/com.whatsapp.52",
+      "com.whatsapp/com.whatsapp.53",
+      "com.whatsapp/com.whatsapp.54",
+      "com.whatsapp/com.whatsapp.55",
+      "com.whatsapp/com.whatsapp.57",
+      "com.whatsapp/com.whatsapp.58",
+      "com.whatsapp/com.whatsapp.59",
+      "com.whatsapp/com.whatsapp.6",
+      "com.whatsapp/com.whatsapp.60",
+      "com.whatsapp/com.whatsapp.61",
+      "com.whatsapp/com.whatsapp.62",
+      "com.whatsapp/com.whatsapp.63",
+      "com.whatsapp/com.whatsapp.64",
+      "com.whatsapp/com.whatsapp.65",
+      "com.whatsapp/com.whatsapp.66",
+      "com.whatsapp/com.whatsapp.67",
+      "com.whatsapp/com.whatsapp.68",
+      "com.whatsapp/com.whatsapp.69",
+      "com.whatsapp/com.whatsapp.7",
+      "com.whatsapp/com.whatsapp.70",
+      "com.whatsapp/com.whatsapp.71",
+      "com.whatsapp/com.whatsapp.72",
+      "com.whatsapp/com.whatsapp.73",
+      "com.whatsapp/com.whatsapp.74",
+      "com.whatsapp/com.whatsapp.75",
+      "com.whatsapp/com.whatsapp.76",
+      "com.whatsapp/com.whatsapp.77",
+      "com.whatsapp/com.whatsapp.8",
+      "com.whatsapp/com.whatsapp.9",
+      "com.whatsapp/com.whatsapp.AppIcon03",
+      "com.whatsapp/com.whatsapp.AppIcon04",
+      "com.whatsapp/com.whatsapp.AppIcon09",
+      "com.whatsapp/com.whatsapp.AppIcon10",
+      "com.whatsapp/com.whatsapp.AppIcon11",
+      "com.whatsapp/com.whatsapp.HomeActivity",
+      "com.whatsapp/com.whatsapp.Icon0",
+      "com.whatsapp/com.whatsapp.Icon43",
+      "com.whatsapp/com.whatsapp.Main",
+      "com.whatsapp/com.whatsapp.Main-01",
+      "com.whatsapp/com.whatsapp.Main-02",
+      "com.whatsapp/com.whatsapp.Main-03",
+      "com.whatsapp/com.whatsapp.Main-04",
+      "com.whatsapp/com.whatsapp.Main-05",
+      "com.whatsapp/com.whatsapp.Main-06",
+      "com.whatsapp/com.whatsapp.Main-07",
+      "com.whatsapp/com.whatsapp.Main-08",
+      "com.whatsapp/com.whatsapp.Main-09",
+      "com.whatsapp/com.whatsapp.Main-10",
+      "com.whatsapp/com.whatsapp.Main-11",
+      "com.whatsapp/com.whatsapp.Main-12",
+      "com.whatsapp/com.whatsapp.Main-13",
+      "com.whatsapp/com.whatsapp.Main-14",
+      "com.whatsapp/com.whatsapp.Main-15",
+      "com.whatsapp/com.whatsapp.Main-16",
+      "com.whatsapp/com.whatsapp.Main-17",
+      "com.whatsapp/com.whatsapp.Main-18",
+      "com.whatsapp/com.whatsapp.Main-Plus",
+      "com.whatsapp/com.whatsapp.Main-Reborn",
+      "com.whatsapp/com.whatsapp.Main0",
+      "com.whatsapp/com.whatsapp.Main1",
+      "com.whatsapp/com.whatsapp.Main10",
+      "com.whatsapp/com.whatsapp.Main11",
+      "com.whatsapp/com.whatsapp.Main12",
+      "com.whatsapp/com.whatsapp.Main13",
+      "com.whatsapp/com.whatsapp.Main14",
+      "com.whatsapp/com.whatsapp.Main15",
+      "com.whatsapp/com.whatsapp.Main16",
+      "com.whatsapp/com.whatsapp.Main17",
+      "com.whatsapp/com.whatsapp.Main2",
+      "com.whatsapp/com.whatsapp.Main21",
+      "com.whatsapp/com.whatsapp.Main24",
+      "com.whatsapp/com.whatsapp.Main26",
+      "com.whatsapp/com.whatsapp.Main3",
+      "com.whatsapp/com.whatsapp.Main30",
+      "com.whatsapp/com.whatsapp.Main31",
+      "com.whatsapp/com.whatsapp.Main37",
+      "com.whatsapp/com.whatsapp.Main38",
+      "com.whatsapp/com.whatsapp.Main4",
+      "com.whatsapp/com.whatsapp.Main5",
+      "com.whatsapp/com.whatsapp.Main6",
+      "com.whatsapp/com.whatsapp.Main7",
+      "com.whatsapp/com.whatsapp.Main8",
+      "com.whatsapp/com.whatsapp.Main9",
+      "com.whatsapp/com.whatsapp.iconfive",
+      "com.whatsapp/com.whatsapp.iconfour",
+      "com.whatsapp/com.whatsapp.iconone",
+      "com.whatsapp/com.whatsapp.iconthree",
+      "com.whatsapp/com.whatsapp.icontwo",
+      "com.whatsapp/com.whatsapp.mod.Mulbhut-05"
+    ]
+  },
+  {
+    "id": "wifi_key",
+    "label": "WiFi万能钥匙",
+    "region": "CN",
+    "packages": [
+      "com.snda.wifilocating"
+    ],
+    "components": [
+      "com.snda.wifilocating/com.wifitutu.ui.launcher.LauncherActivity"
+    ]
+  },
+  {
+    "id": "wikipedia",
+    "label": "Wikipedia",
+    "region": "Global",
+    "packages": [
+      "org.wikipedia"
+    ],
+    "components": [
+      "org.wikipedia/org.wikipedia.DefaultIcon",
+      "org.wikipedia/org.wikipedia.MainActivity",
+      "org.wikipedia/org.wikipedia.PageActivity",
+      "org.wikipedia/org.wikipedia.WikipediaActivity",
+      "org.wikipedia/org.wikipedia.main.MainActivity",
+      "org.wikipedia/org.wikipedia.onboarding.InitialOnboardingActivity",
+      "org.wikipedia/org.wikipedia.page.PageActivity"
+    ]
+  },
+  {
+    "id": "wordpress",
+    "label": "WordPress",
+    "region": "Global",
+    "packages": [
+      "org.wordpress.android"
+    ],
+    "components": [
+      "org.wordpress.android/org.wordpress.android.Dashboard",
+      "org.wordpress.android/org.wordpress.android.splashScreen",
+      "org.wordpress.android/org.wordpress.android.ui.WPLaunchActivity",
+      "org.wordpress.android/org.wordpress.android.ui.posts.PostsActivity"
+    ]
+  },
+  {
+    "id": "xiaohongshu",
+    "label": "小红书 · Xiaohongshu",
+    "region": "CN",
+    "packages": [
+      "com.xingin.xhs"
+    ],
+    "components": [
+      "com.xingin.xhs/com.xingin.xhs.index.v2.IndexActivityV2"
+    ]
+  },
+  {
+    "id": "xiaomi_miui_calculator",
+    "label": "小米计算器",
+    "region": "CN",
+    "packages": [
+      "com.miui.calculator"
+    ],
+    "components": [
+      "com.miui.calculator/com.miui.calculator.MainActivity",
+      "com.miui.calculator/com.miui.calculator.cal.CalculatorActivity",
+      "com.miui.calculator/com.miui.calculator.cal.NormalCalculatorActivity"
+    ]
+  },
+  {
+    "id": "xiaomi_music",
+    "label": "小米音乐",
+    "region": "CN",
+    "packages": [
+      "com.miui.player"
+    ],
+    "components": [
+      "com.miui.player/com.miui.player.component.MusicBrowserActivity",
+      "com.miui.player/com.miui.player.drawerActivityGroup.MainActivityGroup",
+      "com.miui.player/com.miui.player.home.LauncherActivity",
+      "com.miui.player/com.miui.player.pad.ui.MusicMainActivity",
+      "com.miui.player/com.miui.player.ui.MusicBrowserActivity"
+    ]
+  },
+  {
+    "id": "xiaomi_notepaper",
+    "label": "小米笔记",
+    "region": "CN",
+    "packages": [
+      "com.miui.notes"
+    ],
+    "components": [
+      "com.miui.notes/com.miui.notes.ui.NotesListActivity"
+    ]
+  },
+  {
+    "id": "xiaomi_smarthome",
+    "label": "米家",
+    "region": "CN",
+    "packages": [
+      "com.xiaomi.smarthome"
+    ],
+    "components": [
+      "com.xiaomi.smarthome/com.google.android.archive.ReactivateActivity",
+      "com.xiaomi.smarthome/com.xiaomi.smarthome.SmartHomeMainActivity",
+      "com.xiaomi.smarthome/com.xiaomi.smarthome.StartupActivity"
+    ]
+  },
+  {
+    "id": "xunlei",
+    "label": "迅雷",
+    "region": "CN",
+    "packages": [
+      "com.xunlei.downloadprovider"
+    ],
+    "components": [
+      "com.xunlei.downloadprovider/com.xunlei.downloadprovider.launch.LaunchActivity",
+      "com.xunlei.downloadprovider/com.xunlei.downloadprovider.launchDefault"
+    ]
+  },
+  {
+    "id": "youku",
+    "label": "优酷",
+    "region": "CN",
+    "packages": [
+      "com.youku.phone"
+    ],
+    "components": [
+      "com.youku.phone/com.youku.phone.ActivityWelcome"
+    ]
+  },
+  {
+    "id": "zhihu",
+    "label": "知乎 · Zhihu",
+    "region": "CN",
+    "packages": [
+      "com.github.zly2006.zhplus.lite",
+      "com.zhihu.android"
+    ],
+    "components": [
+      "com.github.zly2006.zhplus.lite/com.github.zly2006.zhihu.MainActivity",
+      "com.zhihu.android/com.zhihu.android.app.ui.activity.LauncherActivity"
+    ]
+  }
+]
