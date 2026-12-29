@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Asana</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <linearGradient id="coral" x2=".63" y2="1"><stop offset="0" stop-color="#ff817b"/><stop offset=".53" stop-color="#fb5969"/><stop offset="1" stop-color="#f33e58"/></linearGradient>
+    <linearGradient id="rose" x2=".73" y2="1"><stop offset="0" stop-color="#ff737a"/><stop offset=".55" stop-color="#fb505f"/><stop offset="1" stop-color="#f93051"/></linearGradient>
+    <linearGradient id="cut" x2="1" y2="0"><stop offset="0" stop-color="#ed4255"/><stop offset=".24" stop-color="#c51d3c"/><stop offset=".7" stop-color="#a91531"/><stop offset="1" stop-color="#d62a46"/></linearGradient>
+    <linearGradient id="bevel" x2=".35" y2="1"><stop offset="0" stop-color="#ffafa1"/><stop offset=".28" stop-color="#ff6973"/><stop offset=".74" stop-color="#e82849"/><stop offset="1" stop-color="#d82039"/></linearGradient>
+    <clipPath id="discs"><path d="M283.53 198.8155c-38.907 0 -70.47 31.536 -70.47 70.47s31.563 70.47 70.47 70.47 70.47 -31.59 70.47 -70.47 -31.536 -70.47 -70.47 -70.47zm-183.06 0c-38.88 0 -70.47 31.5495 -70.47 70.47s31.563 70.47 70.47 70.47 70.47 -31.563 70.47 -70.47 -31.536 -70.47 -70.47 -70.47zm162 -88.0875c0 38.9205 -31.5495 70.47 -70.47 70.47 -38.907 0 -70.47 -31.5495 -70.47 -70.47 0 -38.88 31.563 -70.47 70.47 -70.47 38.9205 0 70.47 31.59 70.47 70.47z"/></clipPath>
+  </defs>
+  <g transform="translate(0 -4)">
+    <g transform="translate(0 14)" filter="url(#ambient)" fill="#10161c" opacity=".23">
+      <circle cx="192" cy="110.728" r="74.5"/><circle cx="100.47" cy="269.2855" r="74.5"/><circle cx="283.53" cy="269.2855" r="74.5"/>
+    </g>
+    <g transform="translate(0 11)" filter="url(#contact)" fill="#10161c" opacity=".19">
+      <circle cx="192" cy="110.728" r="74.5"/><circle cx="100.47" cy="269.2855" r="74.5"/><circle cx="283.53" cy="269.2855" r="74.5"/>
+    </g>
+    <g transform="translate(0 9)" fill="url(#cut)">
+      <circle cx="192" cy="110.728" r="74.5"/><circle cx="100.47" cy="269.2855" r="74.5"/><circle cx="283.53" cy="269.2855" r="74.5"/>
+    </g>
+    <g fill="url(#bevel)">
+      <circle cx="192" cy="110.728" r="74.5"/><circle cx="100.47" cy="269.2855" r="74.5"/><circle cx="283.53" cy="269.2855" r="74.5"/>
+    </g>
+    <g clip-path="url(#discs)">
+      <circle cx="192" cy="110.728" r="71" fill="url(#coral)"/>
+      <circle cx="100.47" cy="269.2855" r="71" fill="url(#rose)"/>
+      <circle cx="283.53" cy="269.2855" r="71" fill="url(#rose)"/>
+    </g>
+  </g>
+</svg>

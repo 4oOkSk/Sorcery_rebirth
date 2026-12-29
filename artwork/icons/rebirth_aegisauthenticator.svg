@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Aegis Authenticator</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <linearGradient id="cover" x2=".32" y2="1"><stop offset="0" stop-color="#289cff"/><stop offset="0.5" stop-color="#0e80e0"/><stop offset="1" stop-color="#0873cb"/></linearGradient>
+    <linearGradient id="base" x2=".32" y2="1"><stop offset="0" stop-color="#0066c6"/><stop offset="1" stop-color="#084996"/></linearGradient>
+    <clipPath id="face"><rect x="40" y="40" width="294" height="294" rx="29"/></clipPath>
+    <linearGradient id="white" x2=".32" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#fdfdff"/><stop offset="1" stop-color="#eff5ff"/></linearGradient>
+  </defs>
+  <g transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity=".23">
+    <rect x="52" y="53" width="293" height="290" rx="30"/>
+    <rect x="40" y="40" width="294" height="294" rx="29"/>
+  </g>
+  <g transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity=".19">
+    <rect x="52" y="53" width="293" height="290" rx="30"/>
+    <rect x="40" y="40" width="294" height="294" rx="29"/>
+  </g>
+  <rect x="52" y="53" width="293" height="290" rx="30" fill="url(#base)"/>
+  <rect x="40" y="40" width="294" height="294" rx="29" fill="#092656" opacity=".38" transform="translate(2 4)" filter="url(#contact)"/>
+  <rect x="40" y="40" width="294" height="294" rx="29" fill="url(#cover)"/>
+  <g clip-path="url(#face)">
+    <path d="M80 278L151 349H348V226L204 84L194 115Z" fill="#003275" opacity=".44"/>
+    <rect x="40" y="40" width="294" height="294" rx="29" fill="none" stroke="#c3eeff" stroke-width="5" stroke-opacity=".35"/>
+    <path d="M78 262L182 87Q186 80 194 80Q202 80 206 87L309 262A14 14 0 1 1 285 276L205 141Q194 126 183 141L102 276A14 14 0 1 1 78 262ZM179 201A14 14 0 0 1 203 187L246 262A14 14 0 0 1 222 276ZM142 251A14 14 0 0 1 166 237L181 262A14 14 0 1 1 157 276Z" fill="#013777" opacity=".43" transform="translate(1 4)" filter="url(#contact)"/>
+    <path d="M78 262L182 87Q186 80 194 80Q202 80 206 87L309 262A14 14 0 1 1 285 276L205 141Q194 126 183 141L102 276A14 14 0 1 1 78 262ZM179 201A14 14 0 0 1 203 187L246 262A14 14 0 0 1 222 276ZM142 251A14 14 0 0 1 166 237L181 262A14 14 0 1 1 157 276Z" fill="url(#white)"/>
+  </g>
+</svg>

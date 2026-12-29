@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>AliExpress</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <linearGradient id="bag" x2=".32" y2="1"><stop offset="0" stop-color="#ff512e"/><stop offset="0.5" stop-color="#ff3116"/><stop offset="1" stop-color="#e62b14"/></linearGradient>
+    <linearGradient id="flap" x2=".32" y2="1"><stop offset="0" stop-color="#ff4432"/><stop offset="1" stop-color="#dc2616"/></linearGradient>
+    <linearGradient id="gold" x2="1" y2=".36"><stop offset="0" stop-color="#ffe24a"/><stop offset="0.5" stop-color="#ffc20a"/><stop offset="1" stop-color="#ffa806"/></linearGradient>
+    <linearGradient id="white" x2=".32" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#fdfdff"/><stop offset="1" stop-color="#eff5ff"/></linearGradient>
+    <clipPath id="outline"><rect x="46" y="42" width="292" height="289" rx="41"/></clipPath>
+    <clipPath id="tick"><path d="M84 185H136L167 231Q230 170 312 189Q226 208 159 287Z"/></clipPath>
+  </defs>
+  <rect x="46" y="42" width="292" height="289" rx="41" fill="#10161c" opacity=".23" transform="translate(0 5)" filter="url(#ambient)"/>
+  <rect x="46" y="42" width="292" height="289" rx="41" fill="#10161c" opacity=".19" transform="translate(0 2)" filter="url(#contact)"/>
+  <rect x="46" y="42" width="292" height="289" rx="41" fill="#c81e0e" transform="translate(0 6)"/>
+  <rect x="46" y="42" width="292" height="289" rx="41" fill="url(#bag)"/>
+  <g clip-path="url(#outline)">
+    <path d="M46 82Q46 42 86 42H298Q338 42 338 82L202 178Q192 185 182 178Z" fill="#9c1807" opacity=".44" transform="translate(1 4)" filter="url(#contact)"/>
+    <path d="M46 82Q46 42 86 42H298Q338 42 338 82L202 178Q192 185 182 178Z" fill="url(#flap)"/>
+    <rect x="46" y="42" width="292" height="289" rx="41" fill="none" stroke="#ffae79" stroke-width="6" stroke-opacity=".48"/>
+    <path d="M84 185L136 185L184 233L258 207L312 189L351 228L351 340H211L159 287Z" fill="#b81806" opacity=".2"/>
+    <path d="M93 178L97 144Q100 117 126 117H152C167 66 217 66 233 117H257Q284 117 287 144L291 178H277L273 145Q271 131 256 131H237L238 142A7 7 0 0 1 224 142L223 131H161L160 142A7 7 0 0 1 146 142L147 131H126Q113 131 111 145L107 178ZM165 117H219C206 81 178 81 165 117ZM92 209L104 225L95 306L81 299ZM277 209L291 202L302 299L288 306Z" fill="#a41604" opacity=".39" transform="translate(1 3)" filter="url(#contact)"/>
+    <path d="M93 178L97 144Q100 117 126 117H152C167 66 217 66 233 117H257Q284 117 287 144L291 178H277L273 145Q271 131 256 131H237L238 142A7 7 0 0 1 224 142L223 131H161L160 142A7 7 0 0 1 146 142L147 131H126Q113 131 111 145L107 178ZM165 117H219C206 81 178 81 165 117ZM92 209L104 225L95 306L81 299ZM277 209L291 202L302 299L288 306Z" fill="url(#white)"/>
+    <path d="M84 185H136L167 231Q230 170 312 189Q226 208 159 287Z" fill="#b52504" opacity=".47" transform="translate(1 5)" filter="url(#contact)"/>
+    <path d="M84 185H136L167 231Q230 170 312 189Q226 208 159 287Z" fill="url(#gold)"/>
+    <g clip-path="url(#tick)">
+      <path d="M167 231L159 287L138 258Z" fill="#e79700" opacity=".34"/>
+      <path d="M159 287L167 231Q230 170 312 189Z" fill="#fff379" opacity=".21"/>
+    </g>
+  </g>
+</svg>

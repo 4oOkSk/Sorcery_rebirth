@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Ada Health</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <clipPath id="tile"><rect x="40" y="40" width="304" height="304" rx="23"/></clipPath>
+    <linearGradient id="paper" x2=".32" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#f8fafc"/><stop offset="1" stop-color="#ecf1f6"/></linearGradient>
+    <linearGradient id="night" x2=".32" y2="1"><stop offset="0" stop-color="#28486b"/><stop offset="1" stop-color="#122f50"/></linearGradient>
+    <linearGradient id="sky" x2=".32" y2="1"><stop offset="0" stop-color="#43b4ff"/><stop offset="1" stop-color="#2489f6"/></linearGradient>
+    <linearGradient id="aqua" x2=".32" y2="1"><stop offset="0" stop-color="#0fdecf"/><stop offset="1" stop-color="#00beae"/></linearGradient>
+    <linearGradient id="salmon" x2=".32" y2="1"><stop offset="0" stop-color="#ff9d76"/><stop offset="1" stop-color="#ff704e"/></linearGradient>
+  </defs>
+  <rect x="40" y="40" width="304" height="304" rx="23" fill="#10161c" opacity=".23" transform="translate(0 5)" filter="url(#ambient)"/>
+  <rect x="40" y="40" width="304" height="304" rx="23" fill="#10161c" opacity=".19" transform="translate(0 2)" filter="url(#contact)"/>
+  <rect x="40" y="40" width="304" height="304" rx="23" fill="#c3cbd2" transform="translate(0 3)"/>
+  <rect x="40" y="40" width="304" height="304" rx="23" fill="url(#paper)"/>
+  <g clip-path="url(#tile)">
+    <rect x="40" y="40" width="304" height="304" rx="23" fill="none" stroke="#fff" stroke-width="6" stroke-opacity=".82"/>
+    <path d="M177 96L239 80L351 192V346H185L138 299L99 265L207 235Z" fill="#234967" opacity=".032"/>
+    <g transform="translate(1 3)" filter="url(#contact)" fill="#285069" opacity=".18">
+      <circle cx="150" cy="88" r="10.5"/>
+      <rect x="209" y="113" width="36" height="22" rx="11"/>
+      <circle cx="91" cy="158" r="11"/>
+      <rect x="114" y="147" width="50" height="22" rx="11"/>
+      <rect x="148" y="214" width="82" height="22" rx="11"/>
+      <path d="M111 247C119 247 120 253 128 253C136 253 137 247 146 247A11 11 0 1 1 146 269C137 269 136 263 128 263C120 263 119 269 111 269A11 11 0 1 1 111 247Z"/>
+      <circle cx="229" cy="292" r="11"/>
+      <rect x="174" y="77" width="69" height="22" rx="11"/>
+      <path d="M175 124A11 11 0 1 1 197 124C197 131 191 134 191 141C191 148 197 152 197 159A11 11 0 0 1 175 159C175 152 181 148 181 141C181 134 175 131 175 124Z"/>
+      <rect x="74" y="181" width="123" height="22" rx="11"/>
+      <rect x="244" y="181" width="64" height="22" rx="11"/>
+      <rect x="170" y="247" width="109" height="22" rx="11"/>
+      <rect x="138" y="281" width="67" height="22" rx="11"/>
+      <rect x="101" y="113" width="62" height="22" rx="11"/>
+      <rect x="209" y="147" width="92" height="22" rx="11"/>
+      <circle cx="126" cy="225" r="11"/>
+      <path d="M252 214C261 214 262 221 270 221C278 221 280 214 290 214A11 11 0 0 1 290 236C280 236 278 229 270 229C262 229 261 236 252 236A11 11 0 1 1 252 214Z"/>
+      <circle cx="269" cy="124" r="11"/>
+      <circle cx="220" cy="192" r="11"/>
+      <circle cx="91" cy="225" r="11"/>
+    </g>
+    <g fill="url(#night)">
+      <circle cx="150" cy="88" r="10.5"/>
+      <rect x="209" y="113" width="36" height="22" rx="11"/>
+      <circle cx="91" cy="158" r="11"/>
+      <rect x="114" y="147" width="50" height="22" rx="11"/>
+      <rect x="148" y="214" width="82" height="22" rx="11"/>
+      <path d="M111 247C119 247 120 253 128 253C136 253 137 247 146 247A11 11 0 1 1 146 269C137 269 136 263 128 263C120 263 119 269 111 269A11 11 0 1 1 111 247Z"/>
+      <circle cx="229" cy="292" r="11"/>
+    </g>
+    <g fill="url(#sky)">
+      <rect x="174" y="77" width="69" height="22" rx="11"/>
+      <path d="M175 124A11 11 0 1 1 197 124C197 131 191 134 191 141C191 148 197 152 197 159A11 11 0 0 1 175 159C175 152 181 148 181 141C181 134 175 131 175 124Z"/>
+      <rect x="74" y="181" width="123" height="22" rx="11"/>
+      <rect x="244" y="181" width="64" height="22" rx="11"/>
+      <rect x="170" y="247" width="109" height="22" rx="11"/>
+      <rect x="138" y="281" width="67" height="22" rx="11"/>
+    </g>
+    <g fill="url(#aqua)">
+      <rect x="101" y="113" width="62" height="22" rx="11"/>
+      <rect x="209" y="147" width="92" height="22" rx="11"/>
+      <circle cx="126" cy="225" r="11"/>
+      <path d="M252 214C261 214 262 221 270 221C278 221 280 214 290 214A11 11 0 0 1 290 236C280 236 278 229 270 229C262 229 261 236 252 236A11 11 0 1 1 252 214Z"/>
+    </g>
+    <g fill="url(#salmon)">
+      <circle cx="269" cy="124" r="11"/>
+      <circle cx="220" cy="192" r="11"/>
+      <circle cx="91" cy="225" r="11"/>
+    </g>
+  </g>
+</svg>

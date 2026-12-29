@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Т-Мобайл</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <clipPath id="sim"><path d="M86 40H245Q260 40 271 51L325 105Q336 116 336 131V291Q336 334 293 334H86Q43 334 43 291V83Q43 40 86 40Z"/></clipPath>
+    <clipPath id="shield"><path d="M86 91H293V189C293 222 277 242 249 260L189.5 297L130 260C102 242 86 222 86 189Z"/></clipPath>
+    <linearGradient id="chip" x2=".49" y2="1"><stop offset="0" stop-color="#d9d1ff"/><stop offset=".55" stop-color="#c9bcfa"/><stop offset="1" stop-color="#b4a3f2"/></linearGradient>
+    <linearGradient id="purple" x2=".31" y2="1"><stop offset="0" stop-color="#6c55d9"/><stop offset=".67" stop-color="#5745c3"/><stop offset="1" stop-color="#4935ae"/></linearGradient>
+    <linearGradient id="paper" x2=".2" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#f7f4ff"/></linearGradient>
+    <linearGradient id="cast" gradientUnits="userSpaceOnUse" x1="155" y1="145" x2="279" y2="310"><stop offset="0" stop-color="#261761" stop-opacity=".44"/><stop offset="1" stop-color="#261761" stop-opacity="0"/></linearGradient>
+    <linearGradient id="shine" x2=".76" y2=".75"><stop offset="0" stop-color="#fff" stop-opacity=".63"/><stop offset=".86" stop-color="#fff" stop-opacity=".04"/></linearGradient>
+  </defs>
+  <path d="M87 40H245Q260 40 271 51L330 110Q342 122 342 139V300Q342 344 299 344H92Q43 344 43 290V83Q43 40 87 40Z" fill="#10161c" opacity=".23" transform="translate(0 5)" filter="url(#ambient)"/>
+  <path d="M87 40H245Q260 40 271 51L330 110Q342 122 342 139V300Q342 344 299 344H92Q43 344 43 290V83Q43 40 87 40Z" fill="#10161c" opacity=".19" transform="translate(0 2)" filter="url(#contact)"/>
+  <path d="M92 50H251Q266 50 277 61L331 115Q342 126 342 141V301Q342 344 299 344H92Q49 344 49 301V93Q49 50 92 50Z" fill="#5844bd"/>
+  <g clip-path="url(#sim)">
+    <path d="M41 39H337V336H41Z" fill="url(#chip)"/>
+    <path d="M43 334L190 187L337 334Z" fill="#8673d9" opacity=".24"/>
+    <path d="M293 91L347 145V345H213L107 239Z" fill="url(#cast)" opacity=".62"/>
+    <path d="M86 40H245Q260 40 271 51L325 105Q336 116 336 131V291Q336 334 293 334H86Q43 334 43 291V83Q43 40 86 40Z" fill="none" stroke="url(#shine)" stroke-width="6"/>
+    <path d="M86 91H293V189C293 222 277 242 249 260L189.5 297L130 260C102 242 86 222 86 189Z" fill="#483592" opacity=".4" filter="url(#contact)" transform="translate(1 4)"/>
+    <g clip-path="url(#shield)">
+      <path d="M85 90H294V299H85Z" fill="url(#purple)"/>
+      <path d="M86 91H293V94H89V202H86Z" fill="#9885f8" opacity=".68"/>
+      <path d="M138 136L240 136L530 426L428 426ZM240 173Q239 171.78 237.91 170.69L527.91 460.69L530 463ZM163 232Q173 222 173 200L173 162L463 452L453 522ZM138 173L138 136L428 426L428 463Z" fill="url(#cast)"/>
+      <path d="M138 136H240V173Q231 162 215 162H205V200Q205 222 215 232H163Q173 222 173 200V162H163Q147 162 138 173Z" fill="#301d85" transform="translate(1 4)" filter="url(#contact)" opacity=".59"/>
+      <path d="M138 136H240V173Q231 162 215 162H205V200Q205 222 215 232H163Q173 222 173 200V162H163Q147 162 138 173Z" fill="url(#paper)"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Suno</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <clipPath id="contour"><path d="M50 62H258V68A128 128 0 0 1 258 316V322H50Q30 322 30 302V82Q30 62 50 62Z"/></clipPath>
+    <linearGradient id="vinyl" x2=".52" y2="1"><stop offset="0" stop-color="#52515a"/><stop offset="0.5" stop-color="#36353b"/><stop offset="1" stop-color="#222129"/></linearGradient>
+    <linearGradient id="rim" x2=".3" y2="1"><stop offset="0" stop-color="#adb1b9"/><stop offset="0.5" stop-color="#83858e"/><stop offset="1" stop-color="#676c77"/></linearGradient>
+    <linearGradient id="label" x2=".4" y2="1"><stop offset="0" stop-color="#fff5db"/><stop offset="1" stop-color="#e5cfa2"/></linearGradient>
+    <linearGradient id="sleeve" x2=".42" y2="1"><stop offset="0" stop-color="#ff8433"/><stop offset="0.5" stop-color="#ff5622"/><stop offset="1" stop-color="#ee3210"/></linearGradient>
+    <linearGradient id="sound" x2=".39" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#fffefa"/><stop offset="1" stop-color="#f1ede7"/></linearGradient>
+    <linearGradient id="shade" x2="1" y2="1"><stop offset="0" stop-color="#8e1507"/><stop offset="1" stop-color="#f34a12"/></linearGradient>
+    <clipPath id="cover"><path d="M50 62H258V169A23 23 0 0 0 258 215V322H50Q30 322 30 302V82Q30 62 50 62Z"/></clipPath>
+  </defs>
+  <path d="M50 62H258V68A128 128 0 0 1 258 316V322H50Q30 322 30 302V82Q30 62 50 62Z" transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity=".23"/>
+  <path d="M50 62H258V68A128 128 0 0 1 258 316V322H50Q30 322 30 302V82Q30 62 50 62Z" transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity=".19"/>
+  <circle cx="226" cy="192" r="128" fill="url(#rim)"/>
+  <circle cx="226" cy="192" r="123" fill="url(#vinyl)"/>
+  <path d="M226 192L343.3 155A123 123 0 0 1 347.5 211Z" fill="#fff" opacity=".09"/>
+  <g fill="none" stroke="#08090b" stroke-width="2" stroke-opacity=".63">
+    <circle cx="226" cy="192" r="115"/>
+    <circle cx="226" cy="192" r="101"/>
+    <circle cx="226" cy="192" r="87"/>
+    <circle cx="226" cy="192" r="73"/>
+    <circle cx="226" cy="192" r="60"/>
+  </g>
+  <circle cx="226" cy="192" r="52" fill="url(#label)"/>
+  <path d="M230 69L258 69L269 80V170Q246 173 246 192Q246 214 269 218V312L255 316H230Z" fill="#000" opacity=".3" filter="url(#contact)"/>
+  <g clip-path="url(#cover)">
+    <path d="M30 62H258V322H30Z" fill="url(#sleeve)"/>
+    <path d="M30 302V82Q30 62 50 62H258V66H50Q33 66 33 82Z" fill="#ffb76b"/>
+    <path d="M30 302Q30 318 50 318H258V322H50Q30 322 30 302Z" fill="#b52a10"/>
+    <path d="M258 169A23 23 0 0 0 258 215" fill="none" stroke="#ffa463" stroke-width="6"/>
+    <path d="M88.9 258.2L159.7 329H265V191.8L199.3 126.1L176 129L131 202L86 234Z" fill="url(#shade)" opacity=".49"/>
+    <path d="M173.25 114C200.173 114 222 148.9245 222 192h-58.5c0 43.0755 -21.827 78 -48.75 78C87.827 270 66 235.0755 66 192h58.5c0 -43.0755 21.827 -78 48.75 -78Z" transform="translate(1 5)" filter="url(#contact)" fill="#9c1a05" opacity=".47"/>
+    <path d="M173.25 114C200.173 114 222 148.9245 222 192h-58.5c0 43.0755 -21.827 78 -48.75 78C87.827 270 66 235.0755 66 192h58.5c0 -43.0755 21.827 -78 48.75 -78Z" fill="url(#sound)"/>
+    <path d="M124.5 192H163.5L162.7 206Z" fill="#ddd9d7"/>
+  </g>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Redbubble</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <linearGradient id="paper" x2=".28" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".49" stop-color="#fffefa"/><stop offset="1" stop-color="#eeece8"/></linearGradient>
+    <clipPath id="contour"><path d="M192 31A161 161 0 0 1 350.2 221.9L221.9 350.2A161 161 0 1 1 192 31Z"/></clipPath>
+    <linearGradient id="sticker" x2=".32" y2="1"><stop offset="0" stop-color="#ff3851"/><stop offset=".53" stop-color="#ee102b"/><stop offset="1" stop-color="#c70218"/></linearGradient>
+    <linearGradient id="peel" x1=".28" y1=".28" x2=".58" y2=".58"><stop offset="0" stop-color="#ff8492"/><stop offset=".45" stop-color="#ffc5cc"/><stop offset="1" stop-color="#fff0f0"/></linearGradient>
+  </defs>
+  <path d="M192 31A161 161 0 0 1 350.2 221.9L221.9 350.2A161 161 0 1 1 192 31Z" transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity=".23"/>
+  <path d="M192 31A161 161 0 0 1 350.2 221.9L221.9 350.2A161 161 0 1 1 192 31Z" transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity=".19"/>
+  <g clip-path="url(#contour)">
+    <path d="M31 31H353V353H31Z" fill="url(#sticker)"/>
+    <path d="M31 192A161 161 0 0 1 353 192A161 156 0 0 0 31 192Z" fill="#ff9a9e"/>
+    <path d="M105 275L190 360H350V177L271 102Z" fill="#94031b" opacity=".39"/>
+    <path d="M111 112H263V255H111Z" fill="url(#sticker)"/>
+    <path d="M232.17175 229.159H200.9815A3.12975 3.12975 0 0 1 197.8615 226.0195V147.7465A3.12 3.12 0 0 1 200.9815 144.6265H229.9C251.6035 144.6265 256.15675 157.399 256.15675 168.1045C256.15675 174.3055 254.509 179.2195 251.24275 182.83675C259.19875 186.1225 263.48875 193.52275 263.48875 204.22825C263.48875 219.838 251.779 229.159 232.17175 229.159M186.89275 229.159H122.11375A3.12 3.12 0 0 1 118.99375 226.0195V147.7465A3.12 3.12 0 0 1 122.11375 144.6265H152.368C171.27325 144.6265 182.554 154.79575 182.554 171.83875C182.554 183.178 176.85025 192.0895 167.66575 195.70675L189.21325 223.9525A3.1395 3.1395 0 0 1 186.87325 229.14925M187 70C122.38675 70 70 122.38675 70 187S122.38675 304 187 304C251.623 304 304 251.61325 304 187S251.6425 70 187.00975 70" fill-rule="evenodd" transform="translate(1 4)" filter="url(#contact)" fill="#720213" opacity=".64"/>
+    <path d="M232.17175 229.159H200.9815A3.12975 3.12975 0 0 1 197.8615 226.0195V147.7465A3.12 3.12 0 0 1 200.9815 144.6265H229.9C251.6035 144.6265 256.15675 157.399 256.15675 168.1045C256.15675 174.3055 254.509 179.2195 251.24275 182.83675C259.19875 186.1225 263.48875 193.52275 263.48875 204.22825C263.48875 219.838 251.779 229.159 232.17175 229.159M186.89275 229.159H122.11375A3.12 3.12 0 0 1 118.99375 226.0195V147.7465A3.12 3.12 0 0 1 122.11375 144.6265H152.368C171.27325 144.6265 182.554 154.79575 182.554 171.83875C182.554 183.178 176.85025 192.0895 167.66575 195.70675L189.21325 223.9525A3.1395 3.1395 0 0 1 186.87325 229.14925M187 70C122.38675 70 70 122.38675 70 187S122.38675 304 187 304C251.623 304 304 251.61325 304 187S251.6425 70 187.00975 70" fill="url(#paper)" fill-rule="evenodd"/>
+    <path d="M350 222Q230 222 217 350L360 356Z" fill="#81041c" opacity=".44" filter="url(#ambient)"/>
+    <path d="M350.2 221.9Q235 231 221.9 350.2L352 352Z" fill="url(#peel)"/>
+    <path d="M222 350L350 222" fill="none" stroke="#fff" stroke-width="4" stroke-opacity=".77"/>
+  </g>
+</svg>

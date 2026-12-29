@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Kaspersky</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <clipPath id="contour"><rect x="40" y="40" width="304" height="304" rx="23"/></clipPath>
+    <linearGradient id="mint" x2=".35" y2="1"><stop offset="0" stop-color="#00b09e"/><stop offset="0.5" stop-color="#00978b"/><stop offset="1" stop-color="#00877d"/></linearGradient>
+    <linearGradient id="forest" x2=".35" y2="1"><stop offset="0" stop-color="#007e74"/><stop offset="1" stop-color="#00655f"/></linearGradient>
+    <linearGradient id="paper" x2=".35" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#fffefa"/><stop offset="1" stop-color="#f1eff0"/></linearGradient>
+  </defs>
+  <rect x="40" y="40" width="304" height="304" rx="23" fill="#10161c" transform="translate(0 5)" filter="url(#ambient)" opacity="0.23"/>
+  <rect x="40" y="40" width="304" height="304" rx="23" fill="#10161c" transform="translate(0 2)" filter="url(#contact)" opacity="0.19"/>
+  <g clip-path="url(#contour)">
+    <rect x="40" y="40" width="304" height="304" rx="23" fill="url(#mint)"/>
+    <path d="M120.5 281V101H160.5L209.5 150L260 145.5L275.25 160.75L137.75 298.25Z" fill="#004c46" opacity="0.69"/>
+    <path d="M92 344L344 92V344Z" fill="url(#forest)"/>
+    <path d="M199 209.5L212.6 223.4L275.25 160.75L260 145.5ZM213.5 281L229.5 297H280L264 281Z" fill="#003b3c" opacity="0.4"/>
+    <path d="M120.5 101H160.5V201L213 145.5H260L199 209.5L264 281H213.5L160.5 224V281H120.5Z" fill="#003732" transform="translate(1 4)" filter="url(#contact)" opacity="0.36"/>
+    <path d="M120.5 101H160.5V201L213 145.5H260L199 209.5L264 281H213.5L160.5 224V281H120.5Z" fill="url(#paper)"/>
+    <rect x="40" y="40" width="304" height="304" rx="23" fill="none" stroke="#83ecd2" stroke-width="4" stroke-opacity="0.44"/>
+    <path d="M41 310V63Q41 41 63 41H319" fill="none" stroke="#a9f6e0" stroke-width="3" stroke-opacity="0.4"/>
+  </g>
+</svg>

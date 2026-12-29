@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Digg</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <clipPath id="face"><path d="M32 81Q32 30 83 30H301Q352 30 352 81V255Q352 308 300 308H119L52 351L71 307Q32 300 32 255Z"/></clipPath>
+    <linearGradient id="bubble" x2=".54" y2="1"><stop offset="0" stop-color="#086bf7"/><stop offset=".52" stop-color="#0050ce"/><stop offset="1" stop-color="#0036ac"/></linearGradient>
+    <linearGradient id="letters" x2=".28" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#edf3fd"/></linearGradient>
+  </defs>
+  <path d="M32 81Q32 30 83 30H301Q352 30 352 81V261Q352 314 300 314H120L55 353Q47 357 50 350L66 311Q32 301 32 261Z" transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity=".23"/>
+  <path d="M32 81Q32 30 83 30H301Q352 30 352 81V261Q352 314 300 314H120L55 353Q47 357 50 350L66 311Q32 301 32 261Z" transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity=".19"/>
+  <path d="M32 81Q32 30 83 30H301Q352 30 352 81V261Q352 314 300 314H120L55 353Q47 357 50 350L66 311Q32 301 32 261Z" fill="#002980"/>
+  <g clip-path="url(#face)">
+    <path fill="url(#bubble)" d="M32 30H352V354H32Z"/>
+    <path fill="#81caff" opacity=".65" d="M32 250V30H352V80Q348 34 301 34H83Q36 34 36 81Z"/>
+    <path fill="#001e6b" opacity=".34" d="M76.8 210.672L185 318.872H361V186.136L307.2 132.336H201.216L168.96 100.08H146V109.376L136.704 100.08H114V133H77Z"/>
+    <path d="M247.296 132.336V210.672H284.16V219.888H247.296V238.32H307.2V132.336H247.296ZM178.176 132.336V210.672H215.04V219.888H178.176V238.32H238.08V132.336H178.176ZM113.664 100.08V132.336H76.8V210.672H136.704V100.08H113.664ZM168.96 132.336H145.92V210.672H168.96V132.336ZM284.16 192.24H270.336V150.768H284.16V192.24ZM113.664 192.24H99.84V150.768H113.664V192.24ZM215.04 192.24H201.216V150.768H215.04V192.24ZM168.96 100.08H145.92V123.12H168.96V100.08Z" fill="#00134b" opacity=".73" transform="translate(1 4)" filter="url(#contact)"/>
+    <path d="M247.296 132.336V210.672H284.16V219.888H247.296V238.32H307.2V132.336H247.296ZM178.176 132.336V210.672H215.04V219.888H178.176V238.32H238.08V132.336H178.176ZM113.664 100.08V132.336H76.8V210.672H136.704V100.08H113.664ZM168.96 132.336H145.92V210.672H168.96V132.336ZM284.16 192.24H270.336V150.768H284.16V192.24ZM113.664 192.24H99.84V150.768H113.664V192.24ZM215.04 192.24H201.216V150.768H215.04V192.24ZM168.96 100.08H145.92V123.12H168.96V100.08Z" fill="url(#letters)"/>
+  </g>
+</svg>

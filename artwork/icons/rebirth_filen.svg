@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Filen</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <linearGradient id="folder" x2=".7" y2="1"><stop offset="0" stop-color="#4b4b52"/><stop offset=".52" stop-color="#404047"/><stop offset="1" stop-color="#38383f"/></linearGradient>
+    <linearGradient id="cloudEdge" x2=".42" y2="1"><stop offset="0" stop-color="#a6b3c3"/><stop offset="1" stop-color="#75879d"/></linearGradient>
+    <linearGradient id="white" x2=".4" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#fffefd"/><stop offset="1" stop-color="#eef0f5"/></linearGradient>
+    <linearGradient id="cloud" x2=".28" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#f6fafc"/><stop offset="1" stop-color="#d9dfe8"/></linearGradient>
+    <linearGradient id="ink" x2=".7" y2="1"><stop offset="0" stop-color="#222328"/><stop offset="0.5" stop-color="#09090b"/><stop offset="1" stop-color="#020206"/></linearGradient>
+    <clipPath id="outline"><path d="M32 99Q32 76 54 76H129Q140 76 149 87L153 92Q169 58 202 67C216 16 285 17 295 70C338 61 360 103 336 132Q352 137 352 160V328Q352 352 327 352H72Q51 352 48 331Q32 327 32 310Z"/></clipPath>
+    <clipPath id="front"><rect x="32" y="112" width="296" height="218" rx="21"/></clipPath>
+    <clipPath id="network"><circle cx="189" cy="220" r="90"/></clipPath>
+  </defs>
+  <path d="M32 99Q32 76 54 76H129Q140 76 149 87L153 92Q169 58 202 67C216 16 285 17 295 70C338 61 360 103 336 132Q352 137 352 160V328Q352 352 327 352H72Q51 352 48 331Q32 327 32 310Z" transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity=".23"/>
+  <path d="M32 99Q32 76 54 76H129Q140 76 149 87L153 92Q169 58 202 67C216 16 285 17 295 70C338 61 360 103 336 132Q352 137 352 160V328Q352 352 327 352H72Q51 352 48 331Q32 327 32 310Z" transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity=".19"/>
+  <g clip-path="url(#outline)">
+    <path d="M45 122H353V353H45Z" fill="url(#folder)"/>
+    <path d="M153 92Q169 58 202 67C216 16 285 17 295 70C338 61 360 103 336 132L321 149H135Z" fill="url(#cloud)" stroke="url(#cloudEdge)" stroke-width="10"/>
+    <path d="M193 114L205 73L246 114Z" fill="#bdc9db" opacity=".32"/>
+    <path d="M159 108H307Q332 108 332 134L321 145H159Z" fill="#5a6e89" filter="url(#contact)" opacity=".38"/>
+    <path d="M32 76H141L185 131H32Z" fill="url(#folder)"/>
+    <path d="M32 100Q32 76 54 76H129Q140 76 149 87L170 112L147 90Q138 80 129 80H54Q35 80 32 100Z" fill="#69686c"/>
+    <rect x="32" y="119" width="296" height="218" rx="21" fill="#0e0e13" filter="url(#contact)" opacity=".6"/>
+    <rect x="32" y="117" width="296" height="218" rx="21" fill="#ced2d7"/>
+    <rect x="32" y="112" width="296" height="218" rx="21" fill="url(#white)"/>
+    <g clip-path="url(#front)">
+      <path d="M123 285L173 335H334V230L254 154L212 230Z" fill="#374564" opacity=".09"/>
+    </g>
+  </g>
+  <circle cx="189" cy="223" r="91" fill="#566070" filter="url(#contact)" opacity=".28"/>
+  <circle cx="189" cy="220" r="90" fill="url(#white)"/>
+  <g clip-path="url(#network)" fill="url(#ink)">
+    <path d="M121 153H205V166H135V303H121ZM238 139H251V190Q251 197 244 197H166V218H153V190Q153 184 160 184H238ZM153 309V245Q153 238 160 238H189V251H166V309ZM210 229H223V311H210ZM238 304V226Q238 219 245 219H290V232H251V304Z"/>
+    <circle cx="206" cy="159.5" r="12"/><circle cx="159.5" cy="219" r="12"/>
+    <circle cx="189" cy="244.5" r="12"/><circle cx="216.5" cy="226" r="12"/>
+  </g>
+  <circle cx="189" cy="220" r="88" fill="none" stroke="url(#ink)" stroke-width="13"/>
+</svg>

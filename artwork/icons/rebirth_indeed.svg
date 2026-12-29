@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Indeed</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <linearGradient id="ultra" x2=".32" y2="1"><stop offset="0" stop-color="#1563e0"/><stop offset="0.5" stop-color="#0542b5"/><stop offset="1" stop-color="#022f96"/></linearGradient>
+    <linearGradient id="book" x2=".32" y2="1"><stop offset="0" stop-color="#1665e2"/><stop offset="0.5" stop-color="#074cd3"/><stop offset="1" stop-color="#0035ac"/></linearGradient>
+    <linearGradient id="stud" x2=".32" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#dbe3f2"/><stop offset="1" stop-color="#aebcd5"/></linearGradient>
+    <linearGradient id="ink" x2=".32" y2="1"><stop offset="0" stop-color="#074de3"/><stop offset="1" stop-color="#0638ac"/></linearGradient>
+    <linearGradient id="paper" x2=".32" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#fdfcf9"/><stop offset="1" stop-color="#efefef"/></linearGradient>
+    <clipPath id="contour"><path d="M53 61H169Q180 61 187 50Q194 39 207 39H309Q338 39 338 68V85Q354 87 354 107V305Q354 335 326 335H53Q30 335 30 312V86Q30 61 53 61Z"/></clipPath>
+    <clipPath id="sheet"><rect x="74" y="74" width="258" height="260" rx="14"/></clipPath>
+  </defs>
+  <g transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity=".23">
+    <path d="M53 61H169Q180 61 187 50Q194 39 207 39H309Q338 39 338 68V85Q354 87 354 107V305Q354 335 326 335H53Q30 335 30 312V86Q30 61 53 61Z"/>
+    <path d="M53 61H169Q180 61 187 50Q194 39 207 39H309Q338 39 338 68V85Q354 87 354 107V305Q354 335 326 335H53Q30 335 30 312V86Q30 61 53 61Z" transform="translate(0 4)"/>
+  </g>
+  <g transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity=".19">
+    <path d="M53 61H169Q180 61 187 50Q194 39 207 39H309Q338 39 338 68V85Q354 87 354 107V305Q354 335 326 335H53Q30 335 30 312V86Q30 61 53 61Z"/>
+    <path d="M53 61H169Q180 61 187 50Q194 39 207 39H309Q338 39 338 68V85Q354 87 354 107V305Q354 335 326 335H53Q30 335 30 312V86Q30 61 53 61Z" transform="translate(0 4)"/>
+  </g>
+  <path d="M53 61H169Q180 61 187 50Q194 39 207 39H309Q338 39 338 68V85Q354 87 354 107V305Q354 335 326 335H53Q30 335 30 312V86Q30 61 53 61Z" fill="#042479" transform="translate(0 4)"/>
+  <path d="M53 61H169Q180 61 187 50Q194 39 207 39H309Q338 39 338 68V85Q354 87 354 107V305Q354 335 326 335H53Q30 335 30 312V86Q30 61 53 61Z" fill="url(#ultra)"/>
+  <g clip-path="url(#contour)">
+    <path d="M30 312V86Q30 61 53 61H169Q180 61 187 50Q194 39 207 39H309Q338 39 338 68V85" fill="none" stroke="#79b3ff" stroke-width="6" opacity=".57"/>
+    <rect x="74" y="74" width="258" height="260" rx="14" fill="#071858" opacity=".62" transform="translate(4 1)" filter="url(#contact)"/>
+    <rect x="74" y="74" width="258" height="260" rx="14" fill="#c0c6d1" transform="translate(0 4)"/>
+    <rect x="74" y="74" width="258" height="260" rx="14" fill="url(#paper)"/>
+    <g clip-path="url(#sheet)">
+      <path d="M102 74L123 95V334H102Z" fill="#778ab0" opacity=".09"/>
+      <rect x="142" y="281" width="160" height="13" rx="6.5" fill="#83aef7"/>
+      <rect x="142" y="305" width="141" height="13" rx="6.5" fill="#83aef7"/>
+      <path d="M215.853 249.334V185.809C217.704 185.977 219.485 186.06 221.349 186.06C230.212 186.06 238.56 183.736 245.641 179.587V249.319C245.641 255.278 244.222 259.678 241.467 262.614C238.727 265.538 235.081 267 230.657 267C226.302 267 222.852 265.538 220.014 262.517C217.273 259.594 215.854 255.195 215.854 249.334ZM216.02 97.103C234.469 90.629 255.478 90.977 271.255 104.259C274.191 106.932 277.543 110.301 278.878 114.268C280.479 119.28 273.3 113.739 272.312 113.057C267.165 109.771 262.03 107.015 256.27 105.121C225.245 95.808 195.888 112.64 177.635 138.784C170.011 150.34 165.044 162.506 160.967 175.885C160.522 177.347 160.174 179.254 159.367 180.534C158.56 182.01 159.019 176.581 159.019 176.4C159.632 170.874 160.787 165.528 162.219 160.182C170.637 131.697 189.253 107.975 216.021 97.102ZM251.749 148.278C251.749 160.376 241.94 170.191 229.85 170.191C217.76 170.191 207.965 160.376 207.965 148.278C207.965 136.18 217.76 126.366 229.85 126.366C241.94 126.366 251.749 136.166 251.749 148.278Z" fill="#334575" opacity=".14" transform="translate(1 3)" filter="url(#contact)"/>
+      <path d="M215.853 249.334V185.809C217.704 185.977 219.485 186.06 221.349 186.06C230.212 186.06 238.56 183.736 245.641 179.587V249.319C245.641 255.278 244.222 259.678 241.467 262.614C238.727 265.538 235.081 267 230.657 267C226.302 267 222.852 265.538 220.014 262.517C217.273 259.594 215.854 255.195 215.854 249.334ZM216.02 97.103C234.469 90.629 255.478 90.977 271.255 104.259C274.191 106.932 277.543 110.301 278.878 114.268C280.479 119.28 273.3 113.739 272.312 113.057C267.165 109.771 262.03 107.015 256.27 105.121C225.245 95.808 195.888 112.64 177.635 138.784C170.011 150.34 165.044 162.506 160.967 175.885C160.522 177.347 160.174 179.254 159.367 180.534C158.56 182.01 159.019 176.581 159.019 176.4C159.632 170.874 160.787 165.528 162.219 160.182C170.637 131.697 189.253 107.975 216.021 97.102ZM251.749 148.278C251.749 160.376 241.94 170.191 229.85 170.191C217.76 170.191 207.965 160.376 207.965 148.278C207.965 136.18 217.76 126.366 229.85 126.366C241.94 126.366 251.749 136.166 251.749 148.278Z" fill="url(#ink)" stroke="#1244bb" stroke-width="2"/>
+    </g>
+    <path d="M29 61H94Q102 61 102 69V328Q102 335 94 335H29Z" fill="#182554" opacity=".47" transform="translate(3 1)" filter="url(#contact)"/>
+    <path d="M29 61H94Q102 61 102 69V328Q102 335 94 335H29Z" fill="#01318f"/>
+    <rect x="29" y="61" width="59" height="274" rx="9" fill="url(#book)"/>
+    <path d="M30 300V86Q30 61 53 61H79Q88 61 88 70V326" fill="none" stroke="#81c2ff" stroke-width="4" opacity=".51"/>
+    <path d="M53.22 137.78L86 170.56V139.44L68.78 122.22Z" fill="#042274" opacity=".31"/>
+    <circle cx="61" cy="130" r="11" fill="#001957" opacity=".68" transform="translate(0 4)" filter="url(#contact)"/>
+    <circle cx="61" cy="130" r="11" fill="#7483a0" transform="translate(0 2)"/>
+    <circle cx="61" cy="130" r="11" fill="url(#stud)"/>
+    <path d="M53.22 283.78L86 316.56V285.44L68.78 268.22Z" fill="#042274" opacity=".31"/>
+    <circle cx="61" cy="276" r="11" fill="#001957" opacity=".68" transform="translate(0 4)" filter="url(#contact)"/>
+    <circle cx="61" cy="276" r="11" fill="#7483a0" transform="translate(0 2)"/>
+    <circle cx="61" cy="276" r="11" fill="url(#stud)"/>
+  </g>
+</svg>

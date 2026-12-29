@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Iconify</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <linearGradient id="blue" x2=".32" y2="1"><stop offset="0" stop-color="#3987ff"/><stop offset="0.5" stop-color="#236aff"/><stop offset="1" stop-color="#1045d9"/></linearGradient>
+    <linearGradient id="paper" x2=".32" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#fdfcf9"/><stop offset="1" stop-color="#efefef"/></linearGradient>
+    <clipPath id="face"><rect x="40" y="40" width="304" height="299" rx="23"/></clipPath>
+  </defs>
+  <rect x="40" y="40" width="304" height="304" rx="23" fill="#10161c" opacity=".23" transform="translate(0 5)" filter="url(#ambient)"/>
+  <rect x="40" y="40" width="304" height="304" rx="23" fill="#10161c" opacity=".19" transform="translate(0 2)" filter="url(#contact)"/>
+  <rect x="40" y="40" width="304" height="304" rx="23" fill="#133bb1"/>
+  <rect x="40" y="40" width="304" height="299" rx="23" fill="url(#blue)"/>
+  <rect x="41.5" y="41.5" width="301" height="296" rx="21.5" fill="none" stroke="#fff" stroke-width="3" opacity=".27"/>
+  <g clip-path="url(#face)">
+    <path d="M138.26 260.74L226 348.48H354V250.499L220.178 116.677L194 122L131 225Z" fill="#0a2b9f" opacity=".28"/>
+    <path d="M182 100Q192 92 202 100C234 127 268 167 268 207A76 76 0 1 1 116 207C116 167 150 127 182 100ZM172 162A20 20 0 1 1 212 162A20 20 0 1 1 172 162ZM164 197Q164 187 173 192Q191 214 212 202Q220 198 220 207V225A28 28 0 1 1 164 225Z" fill="#0b237f" fill-rule="evenodd" opacity=".46" transform="translate(2 6)" filter="url(#ambient)"/>
+    <path d="M182 100Q192 92 202 100C234 127 268 167 268 207A76 76 0 1 1 116 207C116 167 150 127 182 100ZM172 162A20 20 0 1 1 212 162A20 20 0 1 1 172 162ZM164 197Q164 187 173 192Q191 214 212 202Q220 198 220 207V225A28 28 0 1 1 164 225Z" fill="#c6d7ff" fill-rule="evenodd" transform="translate(0 3)"/>
+    <path d="M182 100Q192 92 202 100C234 127 268 167 268 207A76 76 0 1 1 116 207C116 167 150 127 182 100ZM172 162A20 20 0 1 1 212 162A20 20 0 1 1 172 162ZM164 197Q164 187 173 192Q191 214 212 202Q220 198 220 207V225A28 28 0 1 1 164 225Z" fill="url(#paper)" fill-rule="evenodd"/>
+  </g>
+</svg>

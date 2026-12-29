@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Nike</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <linearGradient id="edge" x2=".55" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".84"/><stop offset=".52" stop-color="#eef5ff" stop-opacity=".39"/><stop offset="1" stop-color="#d9e7ff" stop-opacity=".28"/></linearGradient>
+    <linearGradient id="frost" x2=".27" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#fcfbf9"/><stop offset="1" stop-color="#f1f1f3"/></linearGradient>
+    <linearGradient id="lid" x2=".2" y2="1"><stop offset="0" stop-color="#50646c"/><stop offset="1" stop-color="#394a52"/></linearGradient>
+    <linearGradient id="box" x2=".35" y2="1"><stop offset="0" stop-color="#314449"/><stop offset="0.5" stop-color="#26363b"/><stop offset="1" stop-color="#19292e"/></linearGradient>
+    <linearGradient id="lime" x2=".35" y2="1"><stop offset="0" stop-color="#efff5a"/><stop offset="0.5" stop-color="#d6fc00"/><stop offset="1" stop-color="#c2e707"/></linearGradient>
+    <clipPath id="body"><rect x="40" y="42" width="304" height="300" rx="47"/></clipPath>
+    <clipPath id="side"><path d="M40 98H333V281Q333 306 308 306H65Q40 306 40 281Z"/></clipPath>
+  </defs>
+  <rect x="40" y="42" width="304" height="300" rx="47" transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity=".23"/>
+  <rect x="40" y="42" width="304" height="300" rx="47" transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity=".19"/>
+  <g clip-path="url(#body)">
+    <rect x="40" y="42" width="304" height="300" rx="47" fill="url(#lime)"/>
+    <path d="M333 104L344 89V293L328 277Z" fill="#8ebb01"/>
+    <path d="M40 98H333V281Q333 306 308 306H65Q40 306 40 281Z" transform="translate(2 5)" filter="url(#contact)" fill="#7a9c09" opacity=".53"/>
+    <g clip-path="url(#side)">
+      <path d="M40 98H333V281Q333 306 308 306H65Q40 306 40 281Z" fill="url(#box)"/>
+      <path d="M81.3 229.6L162.7 311H338V170L316 148L127 214Z" fill="#0d171b" opacity=".48"/>
+      <path d="M112 146C88 187 103 206 138 197L316 148L134 229C78 253 46 219 112 146Z" transform="translate(2 4)" filter="url(#contact)" fill="#020e16" opacity=".54"/>
+      <path d="M112 146C88 187 103 206 138 197L316 148L134 229C78 253 46 219 112 146Z" fill="url(#frost)"/>
+      <path d="M41 102V281Q41 305 65 305H308Q332 305 332 281V104" fill="none" stroke="#91a4a6" stroke-width="4" stroke-opacity=".48"/>
+    </g>
+    <path d="M40 104V89A47 47 0 0 1 87 42H297A47 47 0 0 1 344 89L333 104Z" transform="translate(0 5)" filter="url(#contact)" fill="#071419" opacity=".65"/>
+    <path d="M40 104V89A47 47 0 0 1 87 42H297A47 47 0 0 1 344 89L333 104Z" fill="url(#lid)"/>
+    <path d="M40 102H334L333 104H40Z" fill="#64777c"/>
+    <path d="M333 104L326 51Q344 66 344 89Z" fill="#182b35" opacity=".4"/>
+    <rect x="40" y="42" width="304" height="300" rx="47" fill="none" stroke="url(#edge)" stroke-width="7" opacity=".61"/>
+  </g>
+</svg>

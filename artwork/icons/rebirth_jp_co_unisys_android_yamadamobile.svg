@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>ヤマダデンキ</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <linearGradient id="paper" x2=".36" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#fffefa"/><stop offset="1" stop-color="#eceef2"/></linearGradient>
+    <linearGradient id="blue" x2=".36" y2="1"><stop offset="0" stop-color="#006bd4"/><stop offset="0.5" stop-color="#0053bd"/><stop offset="1" stop-color="#00419b"/></linearGradient>
+    <linearGradient id="coupon" x2=".36" y2="1"><stop offset="0" stop-color="#ffed33"/><stop offset="0.5" stop-color="#ffd600"/><stop offset="1" stop-color="#ffad00"/></linearGradient>
+    <linearGradient id="logo" x2=".36" y2="1"><stop offset="0" stop-color="#ff3030"/><stop offset="0.5" stop-color="#f7061c"/><stop offset="1" stop-color="#d70020"/></linearGradient>
+    <linearGradient id="handle" x2=".36" y2="1"><stop offset="0" stop-color="#b2e0ff"/><stop offset="0.5" stop-color="#68adf5"/><stop offset="1" stop-color="#458bcf"/></linearGradient>
+    <clipPath id="doorCut"><rect x="57" y="40" width="210" height="217" rx="20"/></clipPath>
+    <clipPath id="couponCut"><path d="M236 235L331 254Q342 257 339 268L336 281C316 279 312 306 329 311L324 331Q321 343 310 340L234 325Z"/></clipPath>
+    <clipPath id="boxCut"><rect x="43" y="25" width="238" height="333" rx="34"/></clipPath>
+  </defs>
+  <g transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity="0.23">
+    <path d="M236 235L331 254Q342 257 339 268L336 281C316 279 312 306 329 311L324 331Q321 343 310 340L234 325Z"/>
+    <rect x="43" y="25" width="238" height="333" rx="34"/>
+  </g>
+  <g transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity="0.19">
+    <path d="M236 235L331 254Q342 257 339 268L336 281C316 279 312 306 329 311L324 331Q321 343 310 340L234 325Z"/>
+    <rect x="43" y="25" width="238" height="333" rx="34"/>
+  </g>
+  <path d="M236 235L331 254Q342 257 339 268L336 281C316 279 312 306 329 311L324 331Q321 343 310 340L234 325Z" fill="url(#coupon)"/>
+  <g clip-path="url(#couponCut)">
+    <path d="M262 274L346 291L341 314L257 297Z" fill="url(#paper)"/>
+    <path d="M273 237L313 277L307 338L248 329Z" fill="#c47500" opacity="0.19"/>
+  </g>
+  <rect x="43" y="25" width="238" height="333" rx="34" fill="#0f2350" opacity="0.34" transform="translate(3 3)" filter="url(#contact)"/>
+  <rect x="43" y="25" width="238" height="333" rx="34" fill="url(#blue)"/>
+  <rect x="43" y="25" width="238" height="333" rx="34" fill="none" stroke="#369eff" stroke-width="2.6" stroke-opacity="0.59"/>
+  <g clip-path="url(#boxCut)">
+    <path d="M43 266H281V271H43Z" fill="#002c6c"/>
+    <path d="M43 271H281V273H43Z" fill="#449cff"/>
+    <path d="M102 320L152 370H192L122 300ZM150 320L200 370H240L170 300ZM197 322L245 370H293L221 298Z" fill="#003b83" opacity="0.29"/>
+  </g>
+  <rect x="57" y="40" width="210" height="217" rx="20" fill="url(#paper)"/>
+  <g clip-path="url(#doorCut)">
+    <path d="M89 215L135 261H280V159L244 123L228 135L224 108L164 176L104 124Z" fill="#998f99" opacity="0.089"/>
+    <path d="M111 111L167 54Q171 50 175 54L225 105Q229 110 225 114L172 168Q168 172 164 168L111 116Q108 114 111 111ZM89 129Q89 116 101 121L155 175Q161 181 161 188V216Q161 226 152 226H99Q89 226 89 216ZM174 188Q174 181 180 175L234 121Q246 116 246 129V216Q246 226 236 226H184Q174 226 174 216Z" fill="#990916" opacity="0.19" transform="translate(1 4)" filter="url(#contact)"/>
+    <path d="M111 111L167 54Q171 50 175 54L225 105Q229 110 225 114L172 168Q168 172 164 168L111 116Q108 114 111 111ZM89 129Q89 116 101 121L155 175Q161 181 161 188V216Q161 226 152 226H99Q89 226 89 216ZM174 188Q174 181 180 175L234 121Q246 116 246 129V216Q246 226 236 226H184Q174 226 174 216Z" fill="url(#logo)"/>
+    <path d="M91 209V129Q91 119 100 123L154 177M112 113L168 56Q171 52 175 56L223 105" fill="none" stroke="#ff726a" stroke-width="2" stroke-opacity="0.7"/>
+  </g>
+  <rect x="63" y="157" width="15" height="75" rx="7.5" fill="#153a51" opacity="0.4" transform="translate(1 4)" filter="url(#contact)"/>
+  <rect x="63" y="157" width="15" height="75" rx="7.5" fill="url(#handle)"/>
+  <path d="M65 226V164Q65 158 71 158" fill="none" stroke="#daf6ff" stroke-width="2" stroke-opacity="0.82"/>
+  <circle cx="112" cy="310" r="14" fill="#113177" opacity="0.44" transform="translate(1 3)" filter="url(#contact)"/>
+  <circle cx="112" cy="310" r="14" fill="url(#paper)"/>
+  <circle cx="160" cy="310" r="14" fill="#113177" opacity="0.44" transform="translate(1 3)" filter="url(#contact)"/>
+  <circle cx="160" cy="310" r="14" fill="url(#paper)"/>
+  <circle cx="209" cy="310" r="14" fill="#113177" opacity="0.44" transform="translate(1 3)" filter="url(#contact)"/>
+  <circle cx="209" cy="310" r="14" fill="url(#paper)"/>
+  <circle cx="209" cy="310" r="17" fill="url(#paper)"/>
+  <circle cx="209" cy="310" r="10" fill="url(#blue)"/>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>くらしのマーケット</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <clipPath id="contour"><path d="M36 188A156 156 0 0 1 348 188V197A156 156 0 0 1 36 197Z"/></clipPath>
+    <clipPath id="round"><circle cx="192" cy="188" r="156"/></clipPath>
+    <linearGradient id="foot" x2=".35" y2="1"><stop offset="0" stop-color="#cc4300"/><stop offset="1" stop-color="#b43900"/></linearGradient>
+    <linearGradient id="orange" x2=".35" y2="1"><stop offset="0" stop-color="#ff8126"/><stop offset="0.5" stop-color="#ff610d"/><stop offset="1" stop-color="#e64a00"/></linearGradient>
+    <linearGradient id="paper" x2=".35" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#fffefa"/><stop offset="1" stop-color="#f1eff0"/></linearGradient>
+  </defs>
+  <path d="M36 188A156 156 0 0 1 348 188V197A156 156 0 0 1 36 197Z" fill="#10161c" transform="translate(0 5)" filter="url(#ambient)" opacity="0.23"/>
+  <path d="M36 188A156 156 0 0 1 348 188V197A156 156 0 0 1 36 197Z" fill="#10161c" transform="translate(0 2)" filter="url(#contact)" opacity="0.19"/>
+  <g clip-path="url(#contour)">
+    <path d="M36 188A156 156 0 0 1 348 188V197A156 156 0 0 1 36 197Z" fill="url(#foot)"/>
+    <circle cx="192" cy="188" r="156" fill="url(#orange)"/>
+    <g clip-path="url(#round)">
+      <path d="M265 96L352 183V354H207L110 257C65 185 162 102 229 100L248 99Z" fill="#ab3302" opacity="0.18"/>
+      <path d="M285 149C291 171 282 178 264 180C245 183 221 181 202 179C184 177 175 187 175 202C175 224 192 235 244 221C265 215 278 220 283 238C288 255 279 266 264 272C189 301 96 283 90 222C83 157 161 96 239 90C262 88 271 94 276 113ZM270 155L260 118Q257 104 242 106C170 112 100 166 107 220C112 265 189 283 258 257C266 254 270 249 267 241C265 235 261 233 249 236C191 252 159 242 159 202C159 177 176 159 203 163C223 165 250 167 264 164Q273 163 270 155Z" fill="#973500" transform="translate(2 6)" filter="url(#ambient)" opacity="0.54"/>
+      <path d="M285 149C291 171 282 178 264 180C245 183 221 181 202 179C184 177 175 187 175 202C175 224 192 235 244 221C265 215 278 220 283 238C288 255 279 266 264 272C189 301 96 283 90 222C83 157 161 96 239 90C262 88 271 94 276 113ZM270 155L260 118Q257 104 242 106C170 112 100 166 107 220C112 265 189 283 258 257C266 254 270 249 267 241C265 235 261 233 249 236C191 252 159 242 159 202C159 177 176 159 203 163C223 165 250 167 264 164Q273 163 270 155Z" fill="#9d2800" transform="translate(1 4)" filter="url(#contact)" opacity="0.4"/>
+      <path d="M285 149C291 171 282 178 264 180C245 183 221 181 202 179C184 177 175 187 175 202C175 224 192 235 244 221C265 215 278 220 283 238C288 255 279 266 264 272C189 301 96 283 90 222C83 157 161 96 239 90C262 88 271 94 276 113ZM270 155L260 118Q257 104 242 106C170 112 100 166 107 220C112 265 189 283 258 257C266 254 270 249 267 241C265 235 261 233 249 236C191 252 159 242 159 202C159 177 176 159 203 163C223 165 250 167 264 164Q273 163 270 155Z" fill="url(#paper)" fill-rule="evenodd"/>
+      <circle cx="209" cy="141" r="10.7" fill="#9c3502" transform="translate(1 4)" filter="url(#contact)" opacity="0.45"/>
+      <circle cx="209" cy="141" r="10.7" fill="url(#paper)"/>
+      <circle cx="245" cy="141" r="10.7" fill="#9c3502" transform="translate(1 4)" filter="url(#contact)" opacity="0.45"/>
+      <circle cx="245" cy="141" r="10.7" fill="url(#paper)"/>
+      <path d="M36 188A156 156 0 0 1 348 188C346 110 277 39 192 39C107 39 38 110 36 188Z" fill="#ffc47a" opacity=".66"/>
+      <circle cx="192" cy="188" r="156" fill="none" stroke="#ffe2b2" stroke-width="3" stroke-opacity="0.34"/>
+    </g>
+  </g>
+</svg>

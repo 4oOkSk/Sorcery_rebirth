@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>TradingView</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <linearGradient id="paper" x2=".32" y2="1"><stop offset="0" stop-color="#303449"/><stop offset=".5" stop-color="#1b1e2f"/><stop offset="1" stop-color="#101223"/></linearGradient>
+    <linearGradient id="ink" x2=".22" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset=".5" stop-color="#fbfaf8"/><stop offset="1" stop-color="#f1f0ef"/></linearGradient>
+    <clipPath id="contour"><rect x="40" y="40" width="304" height="304" rx="23"/></clipPath>
+    <linearGradient id="chart" x2=".2" y2="1"><stop offset="0" stop-color="#49587b"/><stop offset="1" stop-color="#1a1e30"/></linearGradient>
+    <linearGradient id="shade" gradientUnits="userSpaceOnUse" x1="165" y1="155" x2="320" y2="310"><stop offset="0" stop-color="#070918" stop-opacity=".55"/><stop offset="1" stop-color="#070918" stop-opacity=".16"/></linearGradient>
+    <linearGradient id="edge" x2=".5" y2=".5"><stop offset="0" stop-color="#909dbb"/><stop offset=".52" stop-color="#6d7a9a"/><stop offset="1" stop-color="#505e7c"/></linearGradient>
+  </defs>
+  <rect x="40" y="40" width="304" height="304" rx="23" transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity=".23"/>
+  <rect x="40" y="40" width="304" height="304" rx="23" transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity=".19"/>
+  <g clip-path="url(#contour)">
+    <path d="M24 24H360V360H24Z" fill="url(#paper)"/>
+    <path d="M40 277L146 181L207 212L344 70V344H40Z" fill="url(#chart)" opacity=".52"/>
+    <path d="M39 277L146 181L207 212L344 70" fill="none" stroke="#94b0da" stroke-width="4" opacity=".24"/>
+    <path d="M66 180.4899L116.8851 231.375V256.8165L210.0686 350H350V161L318 129L252 161.68L225.046 134.726L192 152.625L168.375 129Z" fill="url(#shade)"/>
+    <rect x="42.75" y="42.75" width="298.5" height="298.5" rx="20.25" fill="none" stroke="url(#edge)" stroke-width="5.5"/>
+    <g transform="translate(1 4)" filter="url(#contact)" fill="#070817" opacity=".64">
+      <path d="M232.5867 152.92845c0 14.21805 -11.5269 25.74495 -25.746 25.74495 -14.217 0 -25.74495 -11.5269 -25.74495 -25.746 0 -14.217 11.5269 -25.7439 25.746 -25.7439 14.21805 0 25.74495 11.52585 25.74495 25.74495zM168.375 129H66v51.4899h50.8851v76.3266H168.375Zm90.2601 0H318l-53.6109 127.8165h-59.3649z"/>
+    </g>
+    <path fill="url(#ink)" d="M232.5867 152.92845c0 14.21805 -11.5269 25.74495 -25.746 25.74495 -14.217 0 -25.74495 -11.5269 -25.74495 -25.746 0 -14.217 11.5269 -25.7439 25.746 -25.7439 14.21805 0 25.74495 11.52585 25.74495 25.74495zM168.375 129H66v51.4899h50.8851v76.3266H168.375Zm90.2601 0H318l-53.6109 127.8165h-59.3649z"/>
+    <path d="M117 181H168V232ZM205 257L318 129L264 257Z" fill="#acb5cb" opacity=".23"/>
+  </g>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>MUBI</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <linearGradient id="navy" x2=".32" y2="1"><stop offset="0" stop-color="#102398"/><stop offset="0.5" stop-color="#05147d"/><stop offset="1" stop-color="#000d63"/></linearGradient>
+    <linearGradient id="rim" x2=".32" y2="1"><stop offset="0" stop-color="#7d95fa"/><stop offset="0.5" stop-color="#4762d2"/><stop offset="1" stop-color="#3c51b5"/></linearGradient>
+    <linearGradient id="cream" x2=".32" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#fffffd"/><stop offset="1" stop-color="#f2f1ef"/></linearGradient>
+    <clipPath id="field"><circle cx="192" cy="192" r="162"/></clipPath>
+  </defs>
+  <g transform="translate(0 5)" fill="#10161c" opacity=".23" filter="url(#ambient)"><circle cx="192" cy="192" r="162"/></g>
+  <g transform="translate(0 2)" fill="#10161c" opacity=".19" filter="url(#contact)"><circle cx="192" cy="192" r="162"/></g>
+  <g clip-path="url(#field)">
+    <circle cx="192" cy="192" r="162" fill="url(#navy)"/>
+    <path d="M115.322 145.678l190 190L340.678 300.322L150.678 110.322ZM178.322 145.678l190 190L403.678 300.322L213.678 110.322ZM115.322 209.678l190 190L340.678 364.322L150.678 174.322ZM178.322 209.678l190 190L403.678 364.322L213.678 174.322ZM241.322 209.678l190 190L466.678 364.322L276.678 174.322ZM115.322 273.678l190 190L340.678 428.322L150.678 238.322ZM178.322 273.678l190 190L403.678 428.322L213.678 238.322Z" fill="#00073e" opacity=".43"/>
+    <g transform="translate(1 3)" fill="#00043a" opacity=".55" filter="url(#contact)">
+      <circle cx="133" cy="128" r="25"/>
+      <circle cx="196" cy="128" r="25"/>
+      <circle cx="133" cy="192" r="25"/>
+      <circle cx="196" cy="192" r="25"/>
+      <circle cx="259" cy="192" r="25"/>
+      <circle cx="133" cy="256" r="25"/>
+      <circle cx="196" cy="256" r="25"/>
+    </g>
+    <circle cx="133" cy="128" r="25" fill="url(#cream)"/>
+    <circle cx="196" cy="128" r="25" fill="url(#cream)"/>
+    <circle cx="133" cy="192" r="25" fill="url(#cream)"/>
+    <circle cx="196" cy="192" r="25" fill="url(#cream)"/>
+    <circle cx="259" cy="192" r="25" fill="url(#cream)"/>
+    <circle cx="133" cy="256" r="25" fill="url(#cream)"/>
+    <circle cx="196" cy="256" r="25" fill="url(#cream)"/>
+    <circle cx="192" cy="192" r="162" fill="none" stroke="url(#rim)" stroke-width="7" stroke-opacity="1"/>
+  </g>
+</svg>

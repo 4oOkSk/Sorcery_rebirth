@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Termius</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <clipPath id="contour"><rect x="40" y="40" width="304" height="304" rx="23"/></clipPath>
+    <clipPath id="panel"><rect x="43" y="43" width="297" height="295" rx="20"/></clipPath>
+    <linearGradient id="shell" x2=".23" y2="1"><stop offset="0" stop-color="#253160"/><stop offset="0.5" stop-color="#141e47"/><stop offset="1" stop-color="#0c1232"/></linearGradient>
+    <linearGradient id="lip" x2=".6" y2="1"><stop offset="0" stop-color="#758eb7"/><stop offset="0.5" stop-color="#637db8"/><stop offset="1" stop-color="#70afff"/></linearGradient>
+    <linearGradient id="cloud" x2=".39" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#fcfdff"/><stop offset="1" stop-color="#e7effa"/></linearGradient>
+    <linearGradient id="cast" x2=".96" y2="1"><stop offset="0" stop-color="#010827"/><stop offset="1" stop-color="#090f2c"/></linearGradient>
+  </defs>
+  <rect x="40" y="40" width="304" height="304" rx="23" transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity=".23"/>
+  <rect x="40" y="40" width="304" height="304" rx="23" transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity=".19"/>
+  <g clip-path="url(#contour)">
+    <path d="M40 40H344V344H40Z" fill="url(#lip)"/>
+    <rect x="43" y="43" width="297" height="295" rx="20" fill="url(#shell)"/>
+    <path clip-path="url(#panel)" d="M86.55 244.03L189.52 347H350V192.42L271.47 113.89L239 108L205 118L170 95L125 116L110 154L84 183Z" fill="url(#cast)" opacity=".76"/>
+    <path d="M119 157C70 175 83 254 144 242C159 286 215 288 234 246C287 259 313 197 273 166C276 122 237 101 205 127C175 84 116 106 119 157Z" fill="url(#shell)"/>
+    <path d="M103 148C107 92 169 67 208 105C247 85 288 112 290 159C332 195 308 267 243 264C220 304 159 305 135 260C70 267 43 183 103 148ZM119 157C70 175 83 254 144 242C159 286 215 288 234 246C287 259 313 197 273 166C276 122 237 101 205 127C175 84 116 106 119 157Z" fill-rule="evenodd" transform="translate(1 5)" filter="url(#contact)" fill="#060c29" opacity=".65"/>
+    <path d="M103 148C107 92 169 67 208 105C247 85 288 112 290 159C332 195 308 267 243 264C220 304 159 305 135 260C70 267 43 183 103 148ZM119 157C70 175 83 254 144 242C159 286 215 288 234 246C287 259 313 197 273 166C276 122 237 101 205 127C175 84 116 106 119 157Z" fill="url(#cloud)" fill-rule="evenodd"/>
+    <path d="M159 164L185 174Q193 177 193 182Q193 187 185 190L159 200C151 203 147 192 154 188L171 182L154 176C147 172 151 161 159 164ZM196 202Q211 209 223 202C231 198 236 210 229 214Q210 223 191 214C184 210 188 198 196 202Z" transform="translate(1 4)" filter="url(#contact)" fill="#000826" opacity=".53"/>
+    <path d="M159 164L185 174Q193 177 193 182Q193 187 185 190L159 200C151 203 147 192 154 188L171 182L154 176C147 172 151 161 159 164ZM196 202Q211 209 223 202C231 198 236 210 229 214Q210 223 191 214C184 210 188 198 196 202Z" fill="url(#cloud)"/>
+  </g>
+</svg>

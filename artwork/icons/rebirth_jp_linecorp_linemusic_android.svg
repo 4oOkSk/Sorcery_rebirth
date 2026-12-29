@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>LINE MUSIC</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <clipPath id="contour"><path d="M58 55H248Q260 55 260 68V71.16954A123 123 0 0 1 260 312.83046V315Q260 329 248 329H58Q28 329 28 297V87Q28 55 58 55Z"/></clipPath>
+    <clipPath id="cover"><path d="M58 55H248Q260 55 260 68V146C260 159 218 159 218 192C218 225 260 225 260 238V315Q260 329 248 329H58Q28 329 28 297V87Q28 55 58 55Z"/></clipPath>
+    <linearGradient id="record" x2=".35" y2="1"><stop offset="0" stop-color="#444447"/><stop offset="0.5" stop-color="#2c2d30"/><stop offset="1" stop-color="#222326"/></linearGradient>
+    <linearGradient id="label" x2=".35" y2="1"><stop offset="0" stop-color="#91ff23"/><stop offset="1" stop-color="#55cf0a"/></linearGradient>
+    <linearGradient id="green" x2=".35" y2="1"><stop offset="0" stop-color="#16de59"/><stop offset="0.5" stop-color="#00c841"/><stop offset="1" stop-color="#00ad39"/></linearGradient>
+    <linearGradient id="paper" x2=".35" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#fffefa"/><stop offset="1" stop-color="#f1eff0"/></linearGradient>
+  </defs>
+  <path d="M58 55H248Q260 55 260 68V71.16954A123 123 0 0 1 260 312.83046V315Q260 329 248 329H58Q28 329 28 297V87Q28 55 58 55Z" fill="#10161c" transform="translate(0 5)" filter="url(#ambient)" opacity="0.23"/>
+  <path d="M58 55H248Q260 55 260 68V71.16954A123 123 0 0 1 260 312.83046V315Q260 329 248 329H58Q28 329 28 297V87Q28 55 58 55Z" fill="#10161c" transform="translate(0 2)" filter="url(#contact)" opacity="0.19"/>
+  <g clip-path="url(#contour)">
+    <circle cx="237" cy="192" r="123" fill="url(#record)"/>
+    <path d="M237 192L312 75L359 131ZM237 192L359 255L316 301Z" fill="#eceafa" opacity="0.066"/>
+    <g fill="none" stroke="#a6a7b2" stroke-width="1.4" stroke-opacity="0.16">
+      <circle cx="237" cy="192" r="60"/>
+      <circle cx="237" cy="192" r="67"/>
+      <circle cx="237" cy="192" r="74"/>
+      <circle cx="237" cy="192" r="79"/>
+      <circle cx="237" cy="192" r="88"/>
+      <circle cx="237" cy="192" r="98"/>
+      <circle cx="237" cy="192" r="105"/>
+      <circle cx="237" cy="192" r="111"/>
+      <circle cx="237" cy="192" r="116"/>
+    </g>
+    <circle cx="237" cy="192" r="121.5" fill="none" stroke="#d3d5e0" stroke-width="3" stroke-opacity="0.62"/>
+    <circle cx="237" cy="192" r="52" fill="url(#label)"/>
+    <circle cx="237" cy="192" r="6" fill="#222123"/>
+    <path d="M58 55H248Q260 55 260 68V146C260 159 218 159 218 192C218 225 260 225 260 238V315Q260 329 248 329H58Q28 329 28 297V87Q28 55 58 55Z" fill="#000e04" transform="translate(5 3)" filter="url(#ambient)" opacity="0.85"/>
+    <path d="M58 55H248Q260 55 260 68V146C260 159 218 159 218 192C218 225 260 225 260 238V315Q260 329 248 329H58Q28 329 28 297V87Q28 55 58 55Z" fill="url(#green)"/>
+    <g clip-path="url(#cover)">
+      <g transform="translate(-6 0)">
+        <path d="M206.5 106.5L268 168V332H128L71 275L88 248L115 233L115 156L134 156L108 130Z" fill="#005c29" opacity="0.19"/>
+        <path d="M113 121L198 104C211 101 214 119 201 121L116 138C104 140 102 123 113 121ZM106 213V162Q106 154 114 152L198 135Q209 133 209 144V226C209 265 147 272 147 230Q147 191 192 196V154L123 168V243C123 282 62 286 62 246Q62 207 106 213ZM106 230Q79 224 79 245C79 262 106 262 106 242ZM192 213Q164 207 164 228C164 247 192 246 192 225Z" fill="#004b25" transform="translate(2 6)" filter="url(#ambient)" opacity="0.48"/>
+        <path d="M113 121L198 104C211 101 214 119 201 121L116 138C104 140 102 123 113 121ZM106 213V162Q106 154 114 152L198 135Q209 133 209 144V226C209 265 147 272 147 230Q147 191 192 196V154L123 168V243C123 282 62 286 62 246Q62 207 106 213ZM106 230Q79 224 79 245C79 262 106 262 106 242ZM192 213Q164 207 164 228C164 247 192 246 192 225Z" fill="url(#paper)" fill-rule="evenodd"/>
+      </g>
+      <path d="M58 55H248Q260 55 260 68V146C260 159 218 159 218 192C218 225 260 225 260 238V315Q260 329 248 329H58Q28 329 28 297V87Q28 55 58 55Z" fill="none" stroke="#92ff97" stroke-width="6" stroke-opacity="0.49"/>
+      <path d="M26 310Q36 325 58 325H250Q258 325 260 318V330H27Z" fill="#007c2f"/>
+    </g>
+  </g>
+</svg>

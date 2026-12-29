@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>えきねっとﾁｹﾚｽ</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <clipPath id="contour"><path d="M79 42H305Q344 42 344 81V129A18 18 0 0 0 344 165V304Q344 342 305 342H79Q40 342 40 304V165A18 18 0 0 0 40 129V81Q40 42 79 42Z"/></clipPath>
+    <linearGradient id="board" x2=".32" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="0.5" stop-color="#f5f4f2"/><stop offset="1" stop-color="#e3dfdc"/></linearGradient>
+    <linearGradient id="green" x2=".32" y2="1"><stop offset="0" stop-color="#029553"/><stop offset="0.5" stop-color="#008744"/><stop offset="1" stop-color="#00642c"/></linearGradient>
+    <linearGradient id="train" x2=".32" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="0.5" stop-color="#fff"/><stop offset="1" stop-color="#f1f4ef"/></linearGradient>
+  </defs>
+  <path d="M79 42H305Q344 42 344 81V129A18 18 0 0 0 344 165V304Q344 342 305 342H79Q40 342 40 304V165A18 18 0 0 0 40 129V81Q40 42 79 42Z" fill="#10161c" opacity="0.23" transform="translate(0 5)" filter="url(#ambient)"/>
+  <path d="M79 42H305Q344 42 344 81V129A18 18 0 0 0 344 165V304Q344 342 305 342H79Q40 342 40 304V165A18 18 0 0 0 40 129V81Q40 42 79 42Z" fill="#10161c" opacity="0.19" transform="translate(0 2)" filter="url(#contact)"/>
+  <g clip-path="url(#contour)">
+    <path d="M79 42H305Q344 42 344 81V129A18 18 0 0 0 344 165V304Q344 342 305 342H79Q40 342 40 304V165A18 18 0 0 0 40 129V81Q40 42 79 42Z" fill="url(#green)"/>
+    <path d="M40 42H344V122H40Z" fill="#004a2a" opacity="0.24"/>
+    <path d="M40 42H344V118H40Z" fill="url(#board)"/>
+    <path d="M41 115V81Q41 44 79 44H305Q342 44 342 81" fill="none" stroke="#fff" stroke-width="4"/>
+    <path d="M66 254L164 352H352V216L317 181L222 187L65 244Z" fill="#003820" opacity="0.35"/>
+    <path d="M62 250Q55 234 83 224Q101 218 127 213L152 193Q173 178 202 178H310Q320 178 320 188V261H88Q69 261 62 250ZM131 217Q123 223 137 220L195 214Q202 214 205 210L215 197Q176 194 164 202ZM243 203h12q4 0 4 4v9q0 4 -4 4h-12q-4 0 -4 -4v-9q0 -4 4 -4ZM269 203h12q4 0 4 4v9q0 4 -4 4h-12q-4 0 -4 -4v-9q0 -4 4 -4ZM295 203h12q4 0 4 4v9q0 4 -4 4h-12q-4 0 -4 -4v-9q0 -4 4 -4Z" fill="#00271b" opacity="0.4" transform="translate(1 4)" filter="url(#contact)" fill-rule="evenodd"/>
+    <path d="M62 250Q55 234 83 224Q101 218 127 213L152 193Q173 178 202 178H310Q320 178 320 188V261H88Q69 261 62 250ZM131 217Q123 223 137 220L195 214Q202 214 205 210L215 197Q176 194 164 202ZM243 203h12q4 0 4 4v9q0 4 -4 4h-12q-4 0 -4 -4v-9q0 -4 4 -4ZM269 203h12q4 0 4 4v9q0 4 -4 4h-12q-4 0 -4 -4v-9q0 -4 4 -4ZM295 203h12q4 0 4 4v9q0 4 -4 4h-12q-4 0 -4 -4v-9q0 -4 4 -4Z" fill="url(#train)" fill-rule="evenodd"/>
+    <path d="M64 251Q70 258 93 258H320V261H88Q72 261 64 251Z" fill="#cfe3d7"/>
+  </g>
+</svg>

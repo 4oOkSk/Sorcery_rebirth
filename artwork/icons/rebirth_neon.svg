@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Neon</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <linearGradient id="edge" x2=".55" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".84"/><stop offset=".52" stop-color="#eef5ff" stop-opacity=".39"/><stop offset="1" stop-color="#d9e7ff" stop-opacity=".28"/></linearGradient>
+    <linearGradient id="frost" x2=".27" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#fcfbf9"/><stop offset="1" stop-color="#f1f1f3"/></linearGradient>
+    <linearGradient id="back" x2=".52" y2="1"><stop offset="0" stop-color="#26bbff"/><stop offset="0.5" stop-color="#0082ff"/><stop offset="1" stop-color="#0069ea"/></linearGradient>
+    <linearGradient id="sky" x2=".3" y2="1"><stop offset="0" stop-color="#20d6ff"/><stop offset="0.5" stop-color="#00c1f7"/><stop offset="1" stop-color="#00aae9"/></linearGradient>
+    <clipPath id="card"><rect x="39" y="41" width="291" height="288" rx="51"/></clipPath>
+  </defs>
+  <path d="M91 41H279Q306 41 321 65Q345 81 345 110V289A54 54 0 0 1 291 343H108Q81 343 64 319Q39 304 39 277V93Q39 41 91 41Z" transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity=".23"/>
+  <path d="M91 41H279Q306 41 321 65Q345 81 345 110V289A54 54 0 0 1 291 343H108Q81 343 64 319Q39 304 39 277V93Q39 41 91 41Z" transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity=".19"/>
+  <rect x="52" y="55" width="293" height="288" rx="54" fill="url(#back)"/>
+  <rect x="39" y="41" width="291" height="288" rx="51" transform="translate(2 4)" filter="url(#contact)" fill="#006eb8" opacity=".26"/>
+  <g clip-path="url(#card)">
+    <rect x="39" y="41" width="291" height="288" rx="51" fill="url(#sky)"/>
+    <path d="M68 192L104 228L103.2 275.4L164.8 337H340V173.9L267.6 101.5L233 113L208 141L165.4 98.4L139 113L102 170Z" fill="#006aa8" opacity=".25"/>
+    <path d="M68 192C86 137 122 95 149 95C178 95 174 122 169 147L159 205C186 141 221 95 249 95C276 95 278 119 272 146L259 203C254 227 265 229 284 185H304C284 236 251 281 223 281C198 281 189 261 196 227L204 186C206 174 202 174 196 184C164 240 145 281 119 281C96 281 93 260 99 227L109 171Q113 142 87 192Z" transform="translate(1 4)" filter="url(#contact)" fill="#006998" opacity=".38"/>
+    <path d="M68 192C86 137 122 95 149 95C178 95 174 122 169 147L159 205C186 141 221 95 249 95C276 95 278 119 272 146L259 203C254 227 265 229 284 185H304C284 236 251 281 223 281C198 281 189 261 196 227L204 186C206 174 202 174 196 184C164 240 145 281 119 281C96 281 93 260 99 227L109 171Q113 142 87 192Z" fill="#c1f2fa" transform="translate(0 2)"/>
+    <path d="M68 192C86 137 122 95 149 95C178 95 174 122 169 147L159 205C186 141 221 95 249 95C276 95 278 119 272 146L259 203C254 227 265 229 284 185H304C284 236 251 281 223 281C198 281 189 261 196 227L204 186C206 174 202 174 196 184C164 240 145 281 119 281C96 281 93 260 99 227L109 171Q113 142 87 192Z" fill="url(#frost)"/>
+    <path d="M159 205L153 242L175 169ZM202 178Q211 173 206 192L194 241L204 186Q206 176 202 178Z" fill="#a6e6fa" opacity=".64"/>
+    <rect x="39" y="41" width="291" height="288" rx="51" fill="none" stroke="url(#edge)" stroke-width="6" opacity=".65"/>
+  </g>
+</svg>

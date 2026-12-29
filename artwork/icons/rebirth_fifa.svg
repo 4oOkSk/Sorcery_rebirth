@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>FIFA+</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <clipPath id="contour"><path d="M192 29L324 78Q348 87 348 110V211Q348 248 316 273L215 345Q192 362 169 345L68 273Q36 248 36 211V110Q36 87 60 78Z"/></clipPath>
+    <linearGradient id="pitch" x2=".32" y2="1"><stop offset="0" stop-color="#0871f5"/><stop offset="0.5" stop-color="#0056d8"/><stop offset="1" stop-color="#003bb7"/></linearGradient>
+    <linearGradient id="ivory" x2=".38" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#fefdfb"/><stop offset="1" stop-color="#efede9"/></linearGradient>
+    <linearGradient id="shade" x2=".85" y2=".85"><stop offset="0" stop-color="#00217e"/><stop offset="1" stop-color="#00217e" stop-opacity=".26"/></linearGradient>
+    <linearGradient id="panel" x2=".32" y2="1"><stop offset="0" stop-color="#0059da"/><stop offset="1" stop-color="#0038a5"/></linearGradient>
+    <linearGradient id="glint" gradientUnits="userSpaceOnUse" x1="38" y1="65" x2="79.32" y2="194.85"><stop offset="0" stop-color="#8bbcff"/><stop offset=".57" stop-color="#8bbcff" stop-opacity=".89"/><stop offset="1" stop-color="#8bbcff" stop-opacity="0"/></linearGradient>
+  </defs>
+  <path d="M192 29L324 78Q348 87 348 110V211Q348 248 316 273L215 345Q192 362 169 345L68 273Q36 248 36 211V110Q36 87 60 78Z" fill="#10161c" opacity=".23" transform="translate(0 5)" filter="url(#ambient)"/>
+  <path d="M192 29L324 78Q348 87 348 110V211Q348 248 316 273L215 345Q192 362 169 345L68 273Q36 248 36 211V110Q36 87 60 78Z" fill="#10161c" opacity=".19" transform="translate(0 2)" filter="url(#contact)"/>
+  <g clip-path="url(#contour)">
+    <path d="M192 29L324 78Q348 87 348 110V211Q348 248 316 273L215 345Q192 362 169 345L68 273Q36 248 36 211V110Q36 87 60 78Z" fill="url(#pitch)"/>
+    <path d="M192 29L264 56L235 108H149L120 56Z" fill="url(#panel)"/>
+    <path d="M36 86L86 137L38 186ZM348 86L298 137L346 186Z" fill="#0042b7" opacity=".48"/>
+    <path d="M192 356L111 310L136 261H248L273 310Z" fill="url(#panel)"/>
+    <path d="M38 208V110Q38 89 61 80L192 31L324 80Q345 88 346 110" fill="none" stroke="url(#glint)" stroke-width="4" stroke-opacity=".47"/>
+    <path d="M54 225.85L201 372.85L353 262V217L299 163L272 189L241 158L220 178L200 158L165 190L133 158L118 170L106 158L54 184Z" fill="url(#shade)" opacity=".39"/>
+    <path d="M54 158.1504V225.8496H75.3796V201.3998H90.2404L96.011 186.6078H75.3796V172.865H100.4916L105.9698 158.1504ZM112.5144 158.1504L112.48 225.8496H133.6102V158.1504ZM148.2044 158.1504V225.8496H169.5668V201.3998H184.4104L190.2326 186.6078H169.5668V172.865H194.696L200.2 158.1504ZM214.0632 158.1504L189.7252 225.8496H210.1502L212.7818 216.7508H236.5952L239.3472 225.8496H260.4L236.0018 158.1504ZM224.6842 175.5482L233.1208 203.7304H216.5486ZM281 163H299V181H317V199H299V217H281V199H263V181H281Z" fill="#001e72" opacity=".55" transform="translate(1 4)" filter="url(#contact)"/>
+    <path d="M54 158.1504V225.8496H75.3796V201.3998H90.2404L96.011 186.6078H75.3796V172.865H100.4916L105.9698 158.1504ZM112.5144 158.1504L112.48 225.8496H133.6102V158.1504ZM148.2044 158.1504V225.8496H169.5668V201.3998H184.4104L190.2326 186.6078H169.5668V172.865H194.696L200.2 158.1504ZM214.0632 158.1504L189.7252 225.8496H210.1502L212.7818 216.7508H236.5952L239.3472 225.8496H260.4L236.0018 158.1504ZM224.6842 175.5482L233.1208 203.7304H216.5486Z" fill="url(#ivory)" fill-rule="evenodd"/>
+    <path d="M281 163H299V181H317V199H299V217H281V199H263V181H281Z" fill="#fff"/>
+  </g>
+</svg>

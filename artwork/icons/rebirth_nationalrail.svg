@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>National Rail</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <clipPath id="contour"><path d="M52 54H332Q353 54 353 75V166A26 26 0 0 0 353 218V309Q353 330 332 330H52Q31 330 31 309V218A26 26 0 0 0 31 166V75Q31 54 52 54Z"/></clipPath>
+    <linearGradient id="paper" x2=".34" y2="1"><stop offset="0" stop-color="#185589"/><stop offset="0.5" stop-color="#074279"/><stop offset="1" stop-color="#07396b"/></linearGradient>
+    <linearGradient id="ivory" x2=".34" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#fbfaf7"/><stop offset="1" stop-color="#eaeaf0"/></linearGradient>
+  </defs>
+  <path d="M52 54H332Q353 54 353 75V166A26 26 0 0 0 353 218V309Q353 330 332 330H52Q31 330 31 309V218A26 26 0 0 0 31 166V75Q31 54 52 54Z" fill="#10161c" opacity=".23" transform="translate(0 5)" filter="url(#ambient)"/>
+  <path d="M52 54H332Q353 54 353 75V166A26 26 0 0 0 353 218V309Q353 330 332 330H52Q31 330 31 309V218A26 26 0 0 0 31 166V75Q31 54 52 54Z" fill="#10161c" opacity=".19" transform="translate(0 2)" filter="url(#contact)"/>
+  <g clip-path="url(#contour)">
+    <path d="M0 0H384V384H0Z" fill="url(#paper)"/>
+    <path d="M33 166V75Q33 56 52 56H332Q351 56 351 75" fill="none" opacity=".16" stroke="#fff" stroke-width="3"/>
+    <path d="M111.39 272.61L178.78 340H364V202.78L272.61 111.39A113.8 113.8 0 0 1 111.39 272.61Z" fill="#001533" opacity=".23"/>
+    <path d="M60 69v11M60 89v11M60 109v11M60 129v11M60 244v11M60 264v11M60 284v11M60 304v11M324 69v11M324 89v11M324 109v11M324 129v11M324 244v11M324 264v11M324 284v11M324 304v11" fill="none" opacity=".69" stroke="#92b7d9" stroke-width="6"/>
+    <path d="M78 192C78 129.0435 129.034 78 192 78c62.9565 0 113.9905 51.0435 113.9905 114c0 62.966 -51.034 114 -113.9905 114c-62.966 0 -114 -51.034 -114 -114ZM136.8525 136.501l57.722 26.543H104.9325v17.898h90.2405l-43.852 21.337H104.9325v17.746h46.3885l54.891 26.5525h41.1635l-57.874 -26.5525h89.9555v-17.746h-89.8035l43.852 -21.337h45.9515V163.044h-46.246l-54.8815 -26.543H136.8525" fill="#000d28" opacity=".6" transform="translate(1 4)" filter="url(#contact)"/>
+    <path d="M78 192C78 129.0435 129.034 78 192 78c62.9565 0 113.9905 51.0435 113.9905 114c0 62.966 -51.034 114 -113.9905 114c-62.966 0 -114 -51.034 -114 -114ZM136.8525 136.501l57.722 26.543H104.9325v17.898h90.2405l-43.852 21.337H104.9325v17.746h46.3885l54.891 26.5525h41.1635l-57.874 -26.5525h89.9555v-17.746h-89.8035l43.852 -21.337h45.9515V163.044h-46.246l-54.8815 -26.543H136.8525" fill="url(#ivory)"/>
+    <path d="M52 54H332Q353 54 353 75V166A26 26 0 0 0 353 218V309Q353 330 332 330H52Q31 330 31 309V218A26 26 0 0 0 31 166V75Q31 54 52 54Z" fill="none" stroke="#b5d9f8" stroke-width="10" opacity=".41"/>
+  </g>
+</svg>

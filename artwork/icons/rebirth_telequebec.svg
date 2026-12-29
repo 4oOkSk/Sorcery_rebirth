@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Télé-Québec</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <clipPath id="contour"><rect x="40" y="40" width="304" height="304" rx="23"/></clipPath>
+    <linearGradient id="royal" x2=".36" y2="1"><stop offset="0" stop-color="#122cad"/><stop offset="0.5" stop-color="#041a94"/><stop offset="1" stop-color="#031377"/></linearGradient>
+    <linearGradient id="rim" x2=".24" y2="1"><stop offset="0" stop-color="#637ad2"/><stop offset="0.5" stop-color="#304cb8"/><stop offset="1" stop-color="#283fa0"/></linearGradient>
+    <linearGradient id="signal" x2=".32" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f2ff"/></linearGradient>
+    <linearGradient id="night" x2="1" y2="1"><stop offset="0" stop-color="#000442"/><stop offset="1" stop-color="#00106c"/></linearGradient>
+  </defs>
+  <rect x="40" y="40" width="304" height="304" rx="23" transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity=".23"/>
+  <rect x="40" y="40" width="304" height="304" rx="23" transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity=".19"/>
+  <g clip-path="url(#contour)">
+    <path d="M40 40H344V344H40Z" fill="url(#rim)"/>
+    <rect x="43" y="43" width="298" height="298" rx="20" fill="url(#royal)"/>
+    <path d="M43 139L139 43H234L43 234Z" fill="#6988ff" opacity=".055"/>
+    <path d="M78 213L214 349H350V183L312 145L151 133Z" fill="url(#night)" opacity=".48"/>
+    <rect x="42" y="42" width="300" height="300" rx="21" fill="none" stroke="url(#rim)" stroke-width="4"/>
+    <path d="M144 125Q224 121 312 145L230 275Q167 238 78 213ZM154 139L104 205Q166 220 221 252L285 154Q222 137 154 139Z" fill-rule="evenodd" transform="translate(1 4)" filter="url(#contact)" fill="#030849" opacity=".51"/>
+    <path d="M144 125Q224 121 312 145L230 275Q167 238 78 213ZM154 139L104 205Q166 220 221 252L285 154Q222 137 154 139Z" fill="url(#signal)" fill-rule="evenodd"/>
+    <path d="M65 152C100 169 242 208 323 200C296 231 93 193 65 152ZM61 167C106 195 233 229 319 220C295 249 101 218 61 167Z" transform="translate(1 3)" filter="url(#contact)" fill="#070c57" opacity=".4"/>
+    <path d="M65 152C100 169 242 208 323 200C296 231 93 193 65 152ZM61 167C106 195 233 229 319 220C295 249 101 218 61 167Z" fill="url(#signal)"/>
+    <path d="M183 163C190 147 208 141 216 151C225 164 211 186 195 186C182 186 178 175 183 163Z" transform="translate(1 4)" filter="url(#contact)" fill="#050c50" opacity=".4"/>
+    <path d="M183 163C190 147 208 141 216 151C225 164 211 186 195 186C182 186 178 175 183 163Z" fill="url(#signal)"/>
+  </g>
+</svg>

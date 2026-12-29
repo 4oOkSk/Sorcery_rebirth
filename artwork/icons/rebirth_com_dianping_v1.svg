@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>大众点评</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <clipPath id="contour"><circle cx="192" cy="192" r="161"/></clipPath>
+    <linearGradient id="orange" x2=".63" y2="1"><stop offset="0" stop-color="#ff741d"/><stop offset=".52" stop-color="#ff5000"/><stop offset="1" stop-color="#ed3900"/></linearGradient>
+    <linearGradient id="person" x2=".43" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#f7f4ee"/></linearGradient>
+    <linearGradient id="shadow" x2=".8" y2="1"><stop offset="0" stop-color="#aa2200" stop-opacity=".54"/><stop offset="1" stop-color="#ad2900" stop-opacity=".16"/></linearGradient>
+  </defs>
+  <circle cx="192" cy="192" r="161" transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity=".23"/>
+  <circle cx="192" cy="192" r="161" transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity=".19"/>
+  <g clip-path="url(#contour)">
+    <circle cx="192" cy="192" r="161" fill="url(#orange)"/>
+    <path d="M31 192A161 161 0 0 1 353 192C346 -16 38 -16 31 192Z" fill="#ffa85e" opacity=".6"/>
+    <path fill="url(#shadow)" d="M92 174L136 218L121 319L167 365H357V187L251 81L224 111L190 77L129 135L166 172Z"/>
+    <g fill="#b62500" transform="translate(2 4)" filter="url(#contact)" opacity=".53">
+      <circle cx="159" cy="108" r="41.5"/>
+      <path d="M72 144L106 131C141 206 235 153 217 93L251 80Q265 133 226 174Q297 180 319 250L285 264C254 164 115 217 156 308L121 322Q94 253 148 201Q94 195 72 144Z"/>
+    </g>
+    <circle cx="159" cy="108" r="41.5" fill="url(#person)"/>
+    <path d="M72 144L106 131C141 206 235 153 217 93L251 80Q265 133 226 174Q297 180 319 250L285 264C254 164 115 217 156 308L121 322Q94 253 148 201Q94 195 72 144Z" fill="url(#person)"/>
+  </g>
+</svg>

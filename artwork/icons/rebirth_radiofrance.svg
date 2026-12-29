@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Radio France</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <linearGradient id="paper" x2=".28" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".49" stop-color="#fffefa"/><stop offset="1" stop-color="#eeece8"/></linearGradient>
+    <clipPath id="contour"><circle cx="192" cy="192" r="161"/></clipPath>
+    <linearGradient id="radio" x2=".48" y2="1"><stop offset="0" stop-color="#5628ff"/><stop offset=".48" stop-color="#3406e4"/><stop offset="1" stop-color="#2000bc"/></linearGradient>
+    <linearGradient id="arc" x2=".21" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#e1e1ff"/></linearGradient>
+  </defs>
+  <circle cx="192" cy="192" r="161" transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity=".23"/>
+  <circle cx="192" cy="192" r="161" transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity=".19"/>
+  <g clip-path="url(#contour)">
+    <circle cx="192" cy="192" r="161" fill="url(#radio)"/>
+    <path d="M31 192A161 161 0 0 1 192 31V192Z" fill="#9888ff" opacity=".22"/>
+    <path d="M353 192A161 161 0 0 1 192 353V192Z" fill="#160381" opacity=".23"/>
+    <path d="M31 192A161 161 0 0 1 353 192A161 155 0 0 0 31 192Z" fill="#b6a6ff" opacity=".7"/>
+    <path d="M65 192A127 127 0 0 1 149 72M85 192A107 107 0 0 1 149 94" fill="none" stroke="#9d88ff" stroke-width="7" stroke-opacity=".45"/>
+    <path d="M178.2535 168.421L368 358.1675V217.8715L228.1285 78H178.2535Z" fill="#120165" opacity=".32"/>
+    <path d="M150.1525 191.5155L324.637 366H208.714L118.939 276.225L111 228L116 191.5155Z" fill="#120165" opacity=".32"/>
+    <path d="M192 306C136.368 306 91.2715 263.2215 91.2715 210.43A91.2 91.2 0 0 1 93.2475 191.5155H150.1525A41.8 41.8 0 0 0 145.6495 210.43C145.6495 234.7215 166.3975 254.415 192.0095 254.415C197.7095 254.415 203.172 253.427 208.2165 251.641V304.765Q200.284 306 192 306M290.3725 231.064H232.945A41.8 41.8 0 0 0 238.36 210.43C238.36 186.1385 217.612 166.445 192.0095 166.445C187.2215 166.445 182.6045 167.1385 178.2535 168.421V78H228.1285V121.187C265.9195 134.962 292.7475 169.7225 292.7475 210.43A91.2 91.2 0 0 1 290.382 231.064" transform="translate(1 4)" filter="url(#contact)" fill="#120166" opacity=".74"/>
+    <path d="M192 306C136.368 306 91.2715 263.2215 91.2715 210.43A91.2 91.2 0 0 1 93.2475 191.5155H150.1525A41.8 41.8 0 0 0 145.6495 210.43C145.6495 234.7215 166.3975 254.415 192.0095 254.415C197.7095 254.415 203.172 253.427 208.2165 251.641V304.765Q200.284 306 192 306M290.3725 231.064H232.945A41.8 41.8 0 0 0 238.36 210.43C238.36 186.1385 217.612 166.445 192.0095 166.445C187.2215 166.445 182.6045 167.1385 178.2535 168.421V78H228.1285V121.187C265.9195 134.962 292.7475 169.7225 292.7475 210.43A91.2 91.2 0 0 1 290.382 231.064" fill="url(#paper)"/>
+    <path d="M192 306C136.368 306 91.2715 263.2215 91.2715 210.43A91.2 91.2 0 0 1 93.2475 191.5155H150.1525A41.8 41.8 0 0 0 145.6495 210.43C145.6495 234.7215 166.3975 254.415 192.0095 254.415C197.7095 254.415 203.172 253.427 208.2165 251.641V304.765Q200.284 306 192 306" fill="url(#arc)"/>
+  </g>
+</svg>

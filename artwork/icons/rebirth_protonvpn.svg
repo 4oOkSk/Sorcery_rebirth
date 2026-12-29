@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Proton VPN</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <clipPath id="tile"><rect x="40" y="40" width="304" height="304" rx="23"/></clipPath>
+    <clipPath id="ribbon"><path d="M104 86L282 105C304 107 313 129 300 147L204 282C194 297 175 297 166 280L79 128C67 107 81 84 104 86Z"/></clipPath>
+    <linearGradient id="dusk" x2=".45" y2="1"><stop offset="0" stop-color="#432779"/><stop offset="1" stop-color="#291352"/></linearGradient>
+    <linearGradient id="silk" x2=".6" y2="1"><stop offset="0" stop-color="#bdaaff"/><stop offset="1" stop-color="#9471ff"/></linearGradient>
+    <linearGradient id="indigo" x2=".4" y2="1"><stop offset="0" stop-color="#805dff"/><stop offset="1" stop-color="#633aff"/></linearGradient>
+    <linearGradient id="mint" x2=".83" y2=".7"><stop offset="0" stop-color="#c4fff9"/><stop offset=".55" stop-color="#83ffea"/><stop offset="1" stop-color="#47e7ca"/></linearGradient>
+  </defs>
+  <rect x="40" y="40" width="304" height="304" rx="23" transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity=".23"/>
+  <rect x="40" y="40" width="304" height="304" rx="23" transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity=".19"/>
+  <g clip-path="url(#tile)">
+    <path d="M40 40H344V344H40Z" fill="url(#dusk)"/>
+    <path d="M170 286L243 359H366V179L299 112L179 160Z" fill="#170631" opacity=".43"/>
+    <rect x="40" y="40" width="304" height="304" rx="23" fill="none" stroke="#bfabff" stroke-opacity=".34" stroke-width="7"/>
+    <path d="M43 305V63Q43 43 63 43H319" fill="none" stroke="#f0e9ff" stroke-opacity=".23" stroke-width="2"/>
+    <path d="M104 86L282 105C304 107 313 129 300 147L204 282C194 297 175 297 166 280L79 128C67 107 81 84 104 86Z" transform="translate(1 4)" fill="#13062f" opacity=".49" filter="url(#contact)"/>
+    <g clip-path="url(#ribbon)">
+      <path d="M70 81H311V300H70Z" fill="url(#silk)"/>
+      <path d="M69 120L237 138Q257 140 247 160L169 277H83Z" fill="url(#indigo)"/>
+      <path d="M75 121L236 138Q254 139 249 155Q248 142 234 141L75 123Z" fill="#5134ce" opacity=".39"/>
+      <path d="M157 263Q165 276 174 263L239 172L291 144Q306 136 305 122L326 145L193 323Z" fill="url(#mint)"/>
+      <path d="M239 172L291 144Q306 136 305 122Q308 136 294 146Z" fill="#edfffd" opacity=".69"/>
+      <path d="M105 86L283 105L291 109L101 89Q84 88 76 108Q79 82 105 86Z" fill="#ede5ff" opacity=".54"/>
+    </g>
+  </g>
+</svg>

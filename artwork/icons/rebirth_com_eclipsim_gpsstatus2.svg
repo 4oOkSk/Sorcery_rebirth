@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>GPS Status</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <clipPath id="receiver"><path d="M47 210V94L101 40H292L346 94V285L291 339H113Z"/></clipPath>
+    <linearGradient id="case" x2=".6" y2="1"><stop offset="0" stop-color="#414e55"/><stop offset="1" stop-color="#1c2830"/></linearGradient>
+    <linearGradient id="wave" x2=".35" y2="1"><stop offset="0" stop-color="#627985"/><stop offset="1" stop-color="#354450"/></linearGradient>
+    <linearGradient id="field" x2=".66" y2="1"><stop offset="0" stop-color="#7796a6"/><stop offset="1" stop-color="#415b6c"/></linearGradient>
+    <linearGradient id="dish" x2=".45" y2="1"><stop offset="0" stop-color="#ffe02d"/><stop offset=".5" stop-color="#ffca00"/><stop offset="1" stop-color="#ffb600"/></linearGradient>
+  </defs>
+  <g transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity=".23">
+    <path d="M47 210V94L101 40H292L346 94V292L291 346H125Z"/>
+    <path d="M61 188Q70 178 81 188L193 300Q201 308 193 317C115 399 -17 274 61 188Z"/>
+  </g>
+  <g transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity=".19">
+    <path d="M47 210V94L101 40H292L346 94V292L291 346H125Z"/>
+    <path d="M61 188Q70 178 81 188L193 300Q201 308 193 317C115 399 -17 274 61 188Z"/>
+  </g>
+  <path d="M47 210V94L101 40H292L346 94V292L291 346H125Z" fill="#17232c"/>
+  <g clip-path="url(#receiver)">
+    <path fill="url(#case)" d="M47 40H346V340H47Z"/>
+    <path fill="#0b141f" opacity=".35" d="M239 113L350 224V319L292 340H229Z"/>
+    <circle cx="66" cy="316" r="267" fill="url(#wave)" stroke="#8ba2af" stroke-width="2"/>
+    <path fill="#111f2b" opacity=".36" d="M198 152L337 291V340H196Z"/>
+    <circle cx="78" cy="297" r="186" fill="url(#field)" stroke="#93b1c3" stroke-width="2.5"/>
+    <path fill="#1c3244" opacity=".41" d="M143 227L253 337L302 341L170 200Z"/>
+    <path d="M49 200V95L102 42H291L344 95" stroke="#fff" stroke-opacity=".18" stroke-width="4" fill="none"/>
+    <circle cx="158" cy="219" r="20" fill="#192430" opacity=".83" filter="url(#ambient)"/>
+    <circle cx="156" cy="214" r="19.5" fill="#f9fafb"/>
+    <path fill="#142734" filter="url(#ambient)" opacity=".8" transform="translate(5 6)" d="M61 188Q70 178 81 188L193 300Q201 308 193 317C137 388 6 255 61 188Z"/>
+  </g>
+  <path fill="#a97502" d="M61 188Q70 178 81 188L193 300Q201 308 193 317C115 399 -17 274 61 188Z"/>
+  <path fill="url(#dish)" d="M62 186Q71 176 81 186L193 298Q201 306 193 314C117 390 -16 273 62 186Z"/>
+  <path d="M38 243Q39 210 62 186Q71 176 81 186L193 298L79 189Q71 181 64 189Q42 212 38 243Z" fill="#ffef8d"/>
+</svg>

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>セブン‐イレブン</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <linearGradient id="frame" x2=".36" y2="1"><stop offset="0" stop-color="#e6eef6"/><stop offset="0.5" stop-color="#fdfdfb"/><stop offset="1" stop-color="#d9dee7"/></linearGradient>
+    <linearGradient id="foot" x2=".36" y2="1"><stop offset="0" stop-color="#e2e6ed"/><stop offset="0.5" stop-color="#b4bdca"/><stop offset="1" stop-color="#939aa8"/></linearGradient>
+    <linearGradient id="glass" x2=".36" y2="1"><stop offset="0" stop-color="#319fde"/><stop offset="0.5" stop-color="#72c8ee"/><stop offset="1" stop-color="#49abe1"/></linearGradient>
+    <linearGradient id="paper" x2=".36" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#fffefa"/><stop offset="1" stop-color="#eceef2"/></linearGradient>
+    <linearGradient id="red" x2=".36" y2="1"><stop offset="0" stop-color="#ff2725"/><stop offset="0.5" stop-color="#f60015"/><stop offset="1" stop-color="#d50020"/></linearGradient>
+    <linearGradient id="green" x2=".36" y2="1"><stop offset="0" stop-color="#009545"/><stop offset="0.5" stop-color="#007238"/><stop offset="1" stop-color="#005b30"/></linearGradient>
+    <linearGradient id="orange" x2=".36" y2="1"><stop offset="0" stop-color="#ff992a"/><stop offset="0.5" stop-color="#ff6300"/><stop offset="1" stop-color="#f55000"/></linearGradient>
+    <clipPath id="roofCut"><path d="M26 142L46 61Q51 43 70 43H314Q333 43 338 61L358 142Q360 154 346 154H38Q24 154 26 142Z"/></clipPath>
+  </defs>
+  <g transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity="0.23">
+    <rect x="45" y="133" width="294" height="205" rx="4"/>
+    <rect x="38" y="324" width="308" height="15" rx="6"/>
+    <path d="M26 142L46 61Q51 43 70 43H314Q333 43 338 61L358 142Q360 154 346 154H38Q24 154 26 142Z"/>
+    <rect x="107" y="154" width="170" height="185" rx="9"/>
+  </g>
+  <g transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity="0.19">
+    <rect x="45" y="133" width="294" height="205" rx="4"/>
+    <rect x="38" y="324" width="308" height="15" rx="6"/>
+    <path d="M26 142L46 61Q51 43 70 43H314Q333 43 338 61L358 142Q360 154 346 154H38Q24 154 26 142Z"/>
+    <rect x="107" y="154" width="170" height="185" rx="9"/>
+  </g>
+  <rect x="45" y="133" width="294" height="205" rx="4" fill="url(#frame)"/>
+  <rect x="54" y="189" width="53" height="119" rx="0" fill="url(#glass)"/>
+  <rect x="54" y="189" width="53" height="119" rx="0" fill="none" stroke="#fff" stroke-width="2.5" stroke-opacity="0.94"/>
+  <rect x="277" y="189" width="53" height="119" rx="0" fill="url(#glass)"/>
+  <rect x="277" y="189" width="53" height="119" rx="0" fill="none" stroke="#fff" stroke-width="2.5" stroke-opacity="0.94"/>
+  <path d="M55 248L106 197V230L55 281ZM278 264L329 213V248L278 299Z" fill="#fff" opacity="0.34"/>
+  <rect x="38" y="324" width="308" height="15" rx="6" fill="url(#foot)"/>
+  <path d="M43 326H341" fill="none" stroke="#fcffff" stroke-width="2" stroke-opacity="0.82"/>
+  <rect x="45" y="148" width="294" height="26" rx="0" fill="#4d657f" opacity="0.14"/>
+  <rect x="107" y="154" width="170" height="185" rx="9" fill="#202948" opacity="0.46" transform="translate(2 4)" filter="url(#contact)"/>
+  <rect x="107" y="154" width="170" height="185" rx="9" fill="url(#paper)"/>
+  <rect x="107" y="154" width="170" height="185" rx="9" fill="none" stroke="#fff" stroke-width="2" stroke-opacity="0.77"/>
+  <path d="M26 142L46 61Q51 43 70 43H314Q333 43 338 61L358 142Q360 154 346 154H38Q24 154 26 142Z" fill="#262d44" opacity="0.48" transform="translate(1 6)" filter="url(#contact)"/>
+  <path d="M26 142L46 61Q51 43 70 43H314Q333 43 338 61L358 142Q360 154 346 154H38Q24 154 26 142Z" fill="url(#paper)"/>
+  <g clip-path="url(#roofCut)">
+    <rect x="24" y="59" width="336" height="20" rx="0" fill="url(#orange)"/>
+    <rect x="24" y="90" width="336" height="20" rx="0" fill="url(#green)"/>
+    <rect x="24" y="121" width="336" height="20" rx="0" fill="url(#red)"/>
+    <path d="M45 46H55L29 154H22ZM332 46H345L371 154H352Z" fill="#fff" opacity="0.15"/>
+  </g>
+  <path d="M26 142Q25 154 38 154H346Q359 154 358 142" fill="none" stroke="#b5bac3" stroke-width="2" stroke-opacity="0.72"/>
+  <path d="M133 174H237Q209 184 190 210H133Z" fill="url(#orange)"/>
+  <path d="M251 174V214Q231 219 221 244H178Q192 196 251 174ZM170 282H216L215 328H168Q168 304 170 282Z" fill="url(#red)"/>
+  <path d="M131 249H147V255H138V260H146V265H138V271H147V277H131ZM151 249H158V271H166V277H151ZM169 249H185V255H176V260H184V265H176V271H185V277H169ZM187 249H195L198 267L201 249H209L202 277H194ZM211 249H227V255H218V260H226V265H218V271H227V277H211ZM231 249H238V251Q253 244 253 257V277H246V258Q246 252 238 256V277H231Z" fill="url(#green)"/>
+</svg>

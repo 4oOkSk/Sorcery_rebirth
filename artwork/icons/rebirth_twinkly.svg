@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Twinkly</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <clipPath id="contour"><rect x="40" y="40" width="304" height="304" rx="23"/></clipPath>
+    <linearGradient id="deep" x2=".52" y2="1"><stop offset="0" stop-color="#4621da"/><stop offset="0.5" stop-color="#2e0cb6"/><stop offset="1" stop-color="#1b008b"/></linearGradient>
+    <linearGradient id="rim" x2=".41" y2="1"><stop offset="0" stop-color="#9272f8"/><stop offset="0.5" stop-color="#5943de"/><stop offset="1" stop-color="#4432b8"/></linearGradient>
+    <linearGradient id="shadow" x2=".88" y2=".93"><stop offset="0" stop-color="#0d004d"/><stop offset="1" stop-color="#140473"/></linearGradient>
+    <linearGradient id="paper" x2=".3" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#fffff7"/><stop offset="1" stop-color="#f3f1e9"/></linearGradient>
+    <linearGradient id="sky" x2=".3" y2="1"><stop offset="0" stop-color="#05e2ff"/><stop offset="1" stop-color="#00addc"/></linearGradient>
+    <linearGradient id="rose" x2=".3" y2="1"><stop offset="0" stop-color="#ff299e"/><stop offset="1" stop-color="#f50062"/></linearGradient>
+    <linearGradient id="gold" x2=".29" y2="1"><stop offset="0" stop-color="#ffd62e"/><stop offset="1" stop-color="#ffa800"/></linearGradient>
+    <linearGradient id="lime" x2=".37" y2="1"><stop offset="0" stop-color="#9ae400"/><stop offset="1" stop-color="#57bd00"/></linearGradient>
+  </defs>
+  <rect x="40" y="40" width="304" height="304" rx="23" transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity=".23"/>
+  <rect x="40" y="40" width="304" height="304" rx="23" transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity=".19"/>
+  <g clip-path="url(#contour)">
+    <path d="M40 40H344V344H40Z" fill="url(#rim)"/>
+    <rect x="43" y="43" width="298" height="298" rx="20" fill="url(#deep)"/>
+    <path d="M122.49 296.22L172.27 346H347V192.09L291.91 137L259 137.27L200.81 79.08L226 162L147 190L130 223Z" fill="url(#shadow)" opacity=".69"/>
+    <rect x="41.5" y="41.5" width="301" height="301" rx="21.5" fill="none" stroke="url(#rim)" stroke-width="3"/>
+    <path d="M166 127C164 115 179 78 187 73Q190 70 195 74C211 86 224 112 230 134C258 122 287 127 295 141C305 158 281 186 263 209C279 249 280 302 251 291C231 285 208 268 197 256Q194 253 191 257C163 286 139 304 128 300C107 291 110 241 121 214C104 199 73 172 75 154C78 135 112 126 138 132Q173 137 196 165Q202 165 212 160C214 141 200 102 189 92Q175 110 170 132Q165 137 166 127Z" transform="translate(1 5)" filter="url(#contact)" fill="#10034d" opacity=".64"/>
+    <path fill="url(#paper)" d="M166 127C164 115 179 78 187 73Q190 70 195 74C211 86 224 112 230 134C258 122 287 127 295 141C305 158 281 186 263 209C279 249 280 302 251 291C231 285 208 268 197 256Q194 253 191 257C163 286 139 304 128 300C107 291 110 241 121 214C104 199 73 172 75 154C78 135 112 126 138 132Q173 137 196 165Q202 165 212 160C214 141 200 102 189 92Q175 110 170 132Q165 137 166 127Z"/>
+    <path d="M78 154Q113 178 146 187T247 170Q229 243 251 291C231 285 208 268 197 256Q194 253 191 257C163 286 139 304 128 300Q150 238 121 214Z" fill="#d8e0fa" opacity=".14"/>
+    <circle cx="145" cy="204" r="17" fill="url(#sky)"/>
+    <circle cx="180" cy="191" r="16.4" fill="url(#rose)"/>
+    <circle cx="216" cy="184" r="16" fill="url(#gold)"/>
+    <circle cx="249" cy="197" r="15.5" fill="url(#lime)"/>
+  </g>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>PI · Package Installer</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <clipPath id="paper"><rect x="40" y="40" width="304" height="304" rx="23"/></clipPath>
+    <clipPath id="panel"><path d="M96 135H288V287H96Z"/></clipPath>
+    <linearGradient id="lilac" x2=".3" y2="1"><stop offset="0" stop-color="#eee9ff"/><stop offset=".56" stop-color="#e3dcfc"/><stop offset="1" stop-color="#d7ccf5"/></linearGradient>
+    <linearGradient id="ink" x2=".25" y2="1"><stop offset="0" stop-color="#42355d"/><stop offset="1" stop-color="#291e42"/></linearGradient>
+    <linearGradient id="edge" x2=".83" y2=".74"><stop offset="0" stop-color="#a39abb"/><stop offset=".43" stop-color="#afa2cf"/><stop offset="1" stop-color="#a490c7"/></linearGradient>
+    <linearGradient id="shade" x2=".89" y2=".66"><stop offset="0" stop-color="#3b225e" stop-opacity=".2"/><stop offset="1" stop-color="#48316c" stop-opacity=".035"/></linearGradient>
+  </defs>
+  <rect x="40" y="40" width="304" height="304" rx="23" fill="#10161c" opacity=".23" transform="translate(0 5)" filter="url(#ambient)"/>
+  <rect x="40" y="40" width="304" height="304" rx="23" fill="#10161c" opacity=".19" transform="translate(0 2)" filter="url(#contact)"/>
+  <g clip-path="url(#paper)">
+    <path d="M40 40H344V344H40Z" fill="url(#lilac)"/>
+    <path d="M81 300L142 361H363V160L280 77L274 126L297 175L293 291Z" fill="url(#shade)"/>
+    <path d="M87 126L111 82H274L299 126Z" fill="#fff" opacity=".43"/>
+    <g clip-path="url(#panel)">
+      <path d="M181 163C181 156.92 185.92 152 192 152C195.04 152 197.79 153.23 199.78 155.22L489.78 445.22L471 453ZM203 233L224 212C228.14 207.86 234.86 207.86 239 212L529 502L493 523ZM145 227C140.86 222.86 140.86 216.14 145 212C149.14 207.86 155.86 207.86 160 212L450 502L435 517ZM181 233L181 163L471 453L471 523Z" fill="url(#shade)"/>
+    </g>
+    <g fill="#433260" opacity=".26" transform="translate(1 3)" filter="url(#contact)">
+      <path d="M76 128Q76 123 79 118L102 78Q105 73 111 73H273Q279 73 282 78L305 118Q308 123 308 128V289Q308 306 291 306H93Q76 306 76 289ZM103 116H281L268 92H116ZM96 135V286H288V135Z" fill-rule="evenodd"/>
+      <path d="M181 163A11 11 0 0 1 203 163V233L224 212A10.6 10.6 0 0 1 239 227L200 266Q192 274 184 266L145 227A10.6 10.6 0 0 1 160 212L181 233Z"/>
+    </g>
+    <path d="M76 128Q76 123 79 118L102 78Q105 73 111 73H273Q279 73 282 78L305 118Q308 123 308 128V289Q308 306 291 306H93Q76 306 76 289ZM103 116H281L268 92H116ZM96 135V286H288V135Z" fill-rule="evenodd" fill="url(#ink)"/>
+    <path d="M79 118L102 78Q105 73 111 73H273Q279 73 282 78L305 118H283L268 92H116L102 118Z" fill="#a187c8" opacity=".15"/>
+    <path d="M181 163A11 11 0 0 1 203 163V233L224 212A10.6 10.6 0 0 1 239 227L200 266Q192 274 184 266L145 227A10.6 10.6 0 0 1 160 212L181 233Z" fill="url(#ink)"/>
+    <rect x="42.5" y="42.5" width="299" height="299" rx="20.5" stroke="url(#edge)" stroke-width="5" fill="none"/>
+    <path d="M46 321V63A17 17 0 0 1 63 46H321" stroke="#fff" stroke-width="2" stroke-opacity=".82" fill="none"/>
+  </g>
+</svg>

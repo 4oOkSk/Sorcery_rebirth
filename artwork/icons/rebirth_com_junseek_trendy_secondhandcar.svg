@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>二手车 / Used Cars</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <clipPath id="contour"><path d="M61 78h262q33 0 33 33v162q0 33 -33 33h-262q-33 0 -33 -33v-162q0 -33 33 -33Z"/></clipPath>
+    <clipPath id="field"><path d="M62 90h260q22 0 22 22v158q0 22 -22 22h-260q-22 0 -22 -22v-158q0 -22 22 -22Z"/></clipPath>
+    <linearGradient id="edge" x2=".32" y2="1"><stop offset="0" stop-color="#fff456"/><stop offset="0.5" stop-color="#ffc400"/><stop offset="1" stop-color="#c78306"/></linearGradient>
+    <linearGradient id="frame" x2=".32" y2="1"><stop offset="0" stop-color="#fff931"/><stop offset="0.5" stop-color="#ffd200"/><stop offset="1" stop-color="#ffaf00"/></linearGradient>
+    <linearGradient id="enamel" x2=".32" y2="1"><stop offset="0" stop-color="#ffc800"/><stop offset="0.5" stop-color="#ffe01c"/><stop offset="1" stop-color="#ffc200"/></linearGradient>
+    <linearGradient id="bolt" x2=".32" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="0.5" stop-color="#f1f2f4"/><stop offset="1" stop-color="#848693"/></linearGradient>
+    <linearGradient id="ink" x2=".32" y2="1"><stop offset="0" stop-color="#292733"/><stop offset="1" stop-color="#111118"/></linearGradient>
+  </defs>
+  <path d="M61 78h262q33 0 33 33v162q0 33 -33 33h-262q-33 0 -33 -33v-162q0 -33 33 -33Z" fill="#10161c" opacity="0.23" transform="translate(0 5)" filter="url(#ambient)"/>
+  <path d="M61 78h262q33 0 33 33v162q0 33 -33 33h-262q-33 0 -33 -33v-162q0 -33 33 -33Z" fill="#10161c" opacity="0.19" transform="translate(0 2)" filter="url(#contact)"/>
+  <g clip-path="url(#contour)">
+    <path d="M61 78h262q33 0 33 33v162q0 33 -33 33h-262q-33 0 -33 -33v-162q0 -33 33 -33Z" fill="url(#edge)"/>
+    <path d="M61 79h262q32 0 32 32v158q0 32 -32 32h-262q-32 0 -32 -32v-158q0 -32 32 -32Z" fill="url(#frame)"/>
+    <path d="M62 90h260q22 0 22 22v158q0 22 -22 22h-260q-22 0 -22 -22v-158q0 -22 22 -22Z" fill="#d49300"/>
+    <path d="M61 94h262q20 0 20 20v156q0 20 -20 20h-262q-20 0 -20 -20v-156q0 -20 20 -20Z" fill="url(#enamel)"/>
+    <path d="M41 266V113Q41 91 63 91H321Q343 91 343 114" fill="none" opacity="0.5" stroke="#ad6009" stroke-width="3"/>
+    <path d="M39 265Q39 294 64 294H321Q345 294 345 269" fill="none" opacity="0.95" stroke="#fff67a" stroke-width="3"/>
+    <path d="M32 119Q32 82 65 82H321Q351 82 351 111" fill="none" opacity="0.69" stroke="#ffffaf" stroke-width="3"/>
+    <path d="M59 112l12 12l15 -13l-13 -13Z" fill="#bd6a02" opacity="0.19"/>
+    <path d="M56 105a10 10 0 1 1 20 0a10 10 0 1 1 -20 0Z" fill="#824110" opacity="0.59" transform="translate(1 3)" filter="url(#contact)"/>
+    <path d="M56 105a10 10 0 1 1 20 0a10 10 0 1 1 -20 0Z" fill="url(#bolt)"/>
+    <path d="M58 101a6 3 0 1 1 12 0a6 3 0 1 1 -12 0Z" fill="#fff" opacity="0.54"/>
+    <path d="M59 283l12 12l15 -13l-13 -13Z" fill="#bd6a02" opacity="0.19"/>
+    <path d="M56 276a10 10 0 1 1 20 0a10 10 0 1 1 -20 0Z" fill="#824110" opacity="0.59" transform="translate(1 3)" filter="url(#contact)"/>
+    <path d="M56 276a10 10 0 1 1 20 0a10 10 0 1 1 -20 0Z" fill="url(#bolt)"/>
+    <path d="M58 272a6 3 0 1 1 12 0a6 3 0 1 1 -12 0Z" fill="#fff" opacity="0.54"/>
+    <path d="M309 112l12 12l15 -13l-13 -13Z" fill="#bd6a02" opacity="0.19"/>
+    <path d="M306 105a10 10 0 1 1 20 0a10 10 0 1 1 -20 0Z" fill="#824110" opacity="0.59" transform="translate(1 3)" filter="url(#contact)"/>
+    <path d="M306 105a10 10 0 1 1 20 0a10 10 0 1 1 -20 0Z" fill="url(#bolt)"/>
+    <path d="M308 101a6 3 0 1 1 12 0a6 3 0 1 1 -12 0Z" fill="#fff" opacity="0.54"/>
+    <path d="M309 283l12 12l15 -13l-13 -13Z" fill="#bd6a02" opacity="0.19"/>
+    <path d="M306 276a10 10 0 1 1 20 0a10 10 0 1 1 -20 0Z" fill="#824110" opacity="0.59" transform="translate(1 3)" filter="url(#contact)"/>
+    <path d="M306 276a10 10 0 1 1 20 0a10 10 0 1 1 -20 0Z" fill="url(#bolt)"/>
+    <path d="M308 272a6 3 0 1 1 12 0a6 3 0 1 1 -12 0Z" fill="#fff" opacity="0.54"/>
+    <g clip-path="url(#field)">
+      <path d="M51 230L122 301H355V208L341 189L295 192L261 155L190 160L136 182L99 203L94 186L45 198L57 210Z" fill="#e88a00" opacity="0.12"/>
+      <path d="M76 178Q94 164 137 158Q206 124 282 158Q309 163 327 178C295 163 238 166 193 178Q211 162 252 158Q204 137 155 161L195 167C154 170 149 159 76 178ZM49 186H95L91 198H76L65 230H51L62 198H45ZM94 194H115Q127 194 123 206Q121 214 113 217L117 230H104L100 219H95L91 230H79L87 207H107Q110 207 111 203H91ZM132 194H162L159 203H141L139 208H156L153 216H136L134 221H153L150 230H120ZM166 194H176L183 213L190 194H202L190 230H179L172 211L165 230H153ZM206 194H224C236 194 239 200 235 212Q230 230 215 230H194ZM215 203L209 221H215Q221 221 224 211Q227 203 221 203ZM237 194H249L253 207L266 194H279L257 218L253 230H241L245 217ZM271 189H296Q309 189 305 203L304 206Q301 215 291 215H285Q282 215 281 220H302L299 230H269L273 216Q276 205 286 205H292Q296 205 296 199H278L280 193H270ZM313 189H324L317 209H325L331 189H341L329 230H318L321 219H304Z" fill="#a86200" opacity="0.4" transform="translate(1 3)" filter="url(#contact)" fill-rule="evenodd"/>
+      <path d="M76 178Q94 164 137 158Q206 124 282 158Q309 163 327 178C295 163 238 166 193 178Q211 162 252 158Q204 137 155 161L195 167C154 170 149 159 76 178ZM49 186H95L91 198H76L65 230H51L62 198H45ZM94 194H115Q127 194 123 206Q121 214 113 217L117 230H104L100 219H95L91 230H79L87 207H107Q110 207 111 203H91ZM132 194H162L159 203H141L139 208H156L153 216H136L134 221H153L150 230H120ZM166 194H176L183 213L190 194H202L190 230H179L172 211L165 230H153ZM206 194H224C236 194 239 200 235 212Q230 230 215 230H194ZM215 203L209 221H215Q221 221 224 211Q227 203 221 203ZM237 194H249L253 207L266 194H279L257 218L253 230H241L245 217ZM271 189H296Q309 189 305 203L304 206Q301 215 291 215H285Q282 215 281 220H302L299 230H269L273 216Q276 205 286 205H292Q296 205 296 199H278L280 193H270ZM313 189H324L317 209H325L331 189H341L329 230H318L321 219H304Z" fill="url(#ink)" fill-rule="evenodd"/>
+    </g>
+  </g>
+</svg>

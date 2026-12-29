@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Perplexity</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <linearGradient id="paper" x2=".28" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".49" stop-color="#fffefa"/><stop offset="1" stop-color="#eeece8"/></linearGradient>
+    <clipPath id="contour"><path d="M40 131L108 39Q115 30 126 34L192 58L258 34Q269 30 276 39L344 131V253L276 345Q269 354 258 350L192 326L126 350Q115 354 108 345L40 253Z"/></clipPath>
+    <linearGradient id="teal" x2=".45" y2="1"><stop offset="0" stop-color="#1acbd0"/><stop offset=".48" stop-color="#00b0b8"/><stop offset="1" stop-color="#008992"/></linearGradient>
+    <linearGradient id="crease" x2=".62" y2="1"><stop offset="0" stop-color="#094e62"/><stop offset="1" stop-color="#057484"/></linearGradient>
+  </defs>
+  <path d="M40 131L108 39Q115 30 126 34L192 58L258 34Q269 30 276 39L344 131V253L276 345Q269 354 258 350L192 326L126 350Q115 354 108 345L40 253Z" transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity=".23"/>
+  <path d="M40 131L108 39Q115 30 126 34L192 58L258 34Q269 30 276 39L344 131V253L276 345Q269 354 258 350L192 326L126 350Q115 354 108 345L40 253Z" transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity=".19"/>
+  <g clip-path="url(#contour)">
+    <path d="M40 30H344V354H40Z" fill="url(#teal)"/>
+    <path d="M40 131L115 30L192 148.67H40ZM192 148.67L268 354L350 250Z" fill="#fff" opacity=".112"/>
+    <path d="M192 148.67V58L274 27ZM40 253L192 148.67L108 345ZM344 148.67V253L192 148.67Z" fill="url(#crease)" opacity=".17"/>
+    <path d="M41 253V132L110 40Q116 33 126 36L192 60L258 36Q268 33 274 40" fill="none" stroke="#bcfffa" stroke-width="4" stroke-opacity=".5"/>
+    <path d="M88 247L195 354H341L355 154.805L272.871 72.676L192 141L116.904 72V143L88 144Z" fill="#005662" opacity=".22"/>
+    <path d="M295.977 142.896H272.871V72.676L197.777 136.218V73.577H186.223V135.543L116.904 72V142.896H88.023V246.872H116.905V312L186.225 248.409V310.414H197.779V249.945L267.097 311.752V246.873H295.979V142.896ZM261.32 97.586V142.896H207.77L261.32 97.586ZM128.458 98.262L177.149 142.896H128.458V98.262ZM99.576 235.32V154.45H178.052L116.903 215.597V235.32H99.576ZM128.458 285.724V246.872H128.459V220.384L186.222 162.62V232.731L128.458 285.724ZM255.544 285.972L197.778 234.463V162.618L255.544 220.384V285.972ZM284.426 235.32H267.096V215.597L205.948 154.45H284.426V235.32Z" fill-rule="evenodd" transform="translate(1 4)" filter="url(#contact)" fill="#03414d" opacity=".63"/>
+    <path d="M295.977 142.896H272.871V72.676L197.777 136.218V73.577H186.223V135.543L116.904 72V142.896H88.023V246.872H116.905V312L186.225 248.409V310.414H197.779V249.945L267.097 311.752V246.873H295.979V142.896ZM261.32 97.586V142.896H207.77L261.32 97.586ZM128.458 98.262L177.149 142.896H128.458V98.262ZM99.576 235.32V154.45H178.052L116.903 215.597V235.32H99.576ZM128.458 285.724V246.872H128.459V220.384L186.222 162.62V232.731L128.458 285.724ZM255.544 285.972L197.778 234.463V162.618L255.544 220.384V285.972ZM284.426 235.32H267.096V215.597L205.948 154.45H284.426V235.32Z" fill="url(#paper)" fill-rule="evenodd"/>
+  </g>
+</svg>

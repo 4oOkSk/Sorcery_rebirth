@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Upwork</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <linearGradient id="paper" x2=".32" y2="1"><stop offset="0" stop-color="#85f64a"/><stop offset=".5" stop-color="#55e326"/><stop offset="1" stop-color="#3fc316"/></linearGradient>
+    <linearGradient id="ink" x2=".22" y2="1"><stop offset="0" stop-color="#434243"/><stop offset=".5" stop-color="#2c2b2c"/><stop offset="1" stop-color="#1d201c"/></linearGradient>
+    <clipPath id="contour"><path d="M78 46H306Q346 46 346 86V265Q346 305 306 305H177L98 352Q84 360 84 344V305H78Q38 305 38 265V86Q38 46 78 46Z"/></clipPath>
+    <linearGradient id="tail" x2="0" y2="1"><stop offset="0" stop-color="#31a410"/><stop offset="1" stop-color="#58d828"/></linearGradient>
+  </defs>
+  <path d="M78 46H306Q346 46 346 86V265Q346 305 306 305H177L98 352Q84 360 84 344V305H78Q38 305 38 265V86Q38 46 78 46Z" transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity=".23"/>
+  <path d="M78 46H306Q346 46 346 86V265Q346 305 306 305H177L98 352Q84 360 84 344V305H78Q38 305 38 265V86Q38 46 78 46Z" transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity=".19"/>
+  <g clip-path="url(#contour)">
+    <path d="M24 24H360V360H24Z" fill="url(#paper)"/>
+    <path d="M40 263V86Q40 48 78 48H306Q344 48 344 86" stroke="#c6ff91" stroke-width="4" fill="none" opacity=".8"/>
+    <path d="M84 305H177L84 358Z" fill="url(#tail)"/>
+    <path d="M38 267Q38 300 78 300H306Q346 300 346 267V305H38Z" fill="#3abb0e"/>
+    <path d="M87 205L182 300H346V179L296 129L222 141L178 97L154 119V152L99 97L84 133Z" fill="#1c8d0e" opacity=".27"/>
+    <g transform="translate(1 4)" filter="url(#contact)" fill="#208309" opacity=".64">
+      <path d="M257.61 193.58c-11.02 0 -21.35 -4.67 -30.74 -12.27l2.28 -10.76 0.08 -0.42c2.07 -11.43 8.49 -30.6 28.39 -30.6 14.92 0 27.03 12.12 27.03 27.03 -0.01 14.89 -12.12 27.02 -27.04 27.02zm0 -81.4c-25.39 0 -45.1 16.49 -53.1 43.66 -12.2 -18.34 -21.48 -40.36 -26.87 -58.92H150.28v71.12c-0.02 14.06 -11.41 25.46 -25.47 25.48 -14.05 -0.02 -25.43 -11.43 -25.45 -25.48V96.92H72v71.12c0 29.14 23.7 53.03 52.81 53.03 29.13 0 52.83 -23.89 52.83 -53.03v-11.9c5.29 11.07 11.82 22.29 19.74 32.21l-16.73 78.73h27.97l12.13 -57.1c10.63 6.79 22.85 11.09 36.86 11.09 30 0 54.39 -24.52 54.39 -54.5 0 -30 -24.39 -54.39 -54.39 -54.39z"/>
+    </g>
+    <path fill="url(#ink)" d="M257.61 193.58c-11.02 0 -21.35 -4.67 -30.74 -12.27l2.28 -10.76 0.08 -0.42c2.07 -11.43 8.49 -30.6 28.39 -30.6 14.92 0 27.03 12.12 27.03 27.03 -0.01 14.89 -12.12 27.02 -27.04 27.02zm0 -81.4c-25.39 0 -45.1 16.49 -53.1 43.66 -12.2 -18.34 -21.48 -40.36 -26.87 -58.92H150.28v71.12c-0.02 14.06 -11.41 25.46 -25.47 25.48 -14.05 -0.02 -25.43 -11.43 -25.45 -25.48V96.92H72v71.12c0 29.14 23.7 53.03 52.81 53.03 29.13 0 52.83 -23.89 52.83 -53.03v-11.9c5.29 11.07 11.82 22.29 19.74 32.21l-16.73 78.73h27.97l12.13 -57.1c10.63 6.79 22.85 11.09 36.86 11.09 30 0 54.39 -24.52 54.39 -54.5 0 -30 -24.39 -54.39 -54.39 -54.39z"/>
+  </g>
+</svg>

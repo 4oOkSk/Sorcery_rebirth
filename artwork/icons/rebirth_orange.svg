@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Orange</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <clipPath id="contour"><rect x="40" y="40" width="304" height="304" rx="23"/></clipPath>
+    <linearGradient id="orange" x2=".36" y2="1"><stop offset="0" stop-color="#ff8c16"/><stop offset=".54" stop-color="#ff6900"/><stop offset="1" stop-color="#eb5100"/></linearGradient>
+    <linearGradient id="card" x2=".4" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".65" stop-color="#fffefa"/><stop offset="1" stop-color="#f8eee2"/></linearGradient>
+  </defs>
+  <rect x="40" y="40" width="304" height="304" rx="23" transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity=".23"/>
+  <rect x="40" y="40" width="304" height="304" rx="23" transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity=".19"/>
+  <g clip-path="url(#contour)">
+    <path d="M40 40H344V344H40Z" fill="url(#orange)"/>
+    <path d="M41 325V41H336" fill="none" stroke="#ffe5aa" stroke-width="4" stroke-opacity=".57"/>
+    <path d="M41 318Q41 339 64 339H321Q343 339 344 318V345H40Z" fill="#af3900" opacity=".55"/>
+    <path d="M96 288L160 352H352V160L288 96H96Z" fill="#a63a00" opacity=".24"/>
+    <path d="M123.44 233.144H260.584V260.576H123.44Z" fill="#ff6a00"/>
+    <path d="M96 96H288V288H96V96ZM123.44 260.576H260.584V233.144H123.44V260.576Z" fill-rule="evenodd" transform="translate(1 4)" filter="url(#contact)" fill="#9c3102" opacity=".53"/>
+    <path d="M96 96H288V288H96V96ZM123.44 260.576H260.584V233.144H123.44V260.576Z" fill="url(#card)" fill-rule="evenodd"/>
+    <path d="M96 96H288L96 192Z" fill="#fff" opacity=".62"/>
+    <path d="M96 285H288V288H96Z" fill="#ddc5b7" opacity=".65"/>
+    <path d="M123.44 259.4H261" fill="none" stroke="#fff" stroke-width="2.4" stroke-opacity=".67"/>
+  </g>
+</svg>

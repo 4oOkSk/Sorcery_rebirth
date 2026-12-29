@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Wish</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <clipPath id="card"><rect x="40" y="40" width="304" height="304" rx="23"/></clipPath>
+    <linearGradient id="mint" x2=".39" y2="1"><stop offset="0" stop-color="#3ae98c"/><stop offset=".47" stop-color="#24d57d"/><stop offset="1" stop-color="#10be69"/></linearGradient>
+    <linearGradient id="ink" x2=".26" y2="1"><stop offset="0" stop-color="#183122"/><stop offset="1" stop-color="#081b11"/></linearGradient>
+    <linearGradient id="edge" x2=".62" y2=".94"><stop offset="0" stop-color="#a7ffd2"/><stop offset=".46" stop-color="#4aed93"/><stop offset="1" stop-color="#089951"/></linearGradient>
+    <linearGradient id="cast" gradientUnits="userSpaceOnUse" x1="139" y1="131" x2="231" y2="329"><stop offset="0" stop-color="#00582c" stop-opacity=".41"/><stop offset="1" stop-color="#006836" stop-opacity=".04"/></linearGradient>
+  </defs>
+  <rect x="40" y="40" width="304" height="304" rx="23" fill="#10161c" opacity=".23" transform="translate(0 5)" filter="url(#ambient)"/>
+  <rect x="40" y="40" width="304" height="304" rx="23" fill="#10161c" opacity=".19" transform="translate(0 2)" filter="url(#contact)"/>
+  <g clip-path="url(#card)">
+    <path d="M40 40H344V344H40Z" fill="url(#mint)"/>
+    <path d="M56 164L76 164L366 454L346 454ZM95 221Q105 184 97 164L117 164L407 454L385 511ZM120 231L107 191L397 481L410 521ZM79 231L56 164L346 454L369 521ZM130 181Q140 173 146 161L436 451L420 471ZM157.25 176.75Q159.5 179 162 181L452 471L447.25 466.75ZM146 205Q140 192 130 181L420 471L436 495ZM167 164Q177 168 187 164L477 454L457 454ZM167 231L167 164L457 454L457 521ZM231 181C232.05 176.82 230.78 173.36 228.44 171.02L518.44 461.02L521 471ZM212.48 179.75C218.61 185.87 239.35 187.61 249 197.26L539 487.26L502.48 469.75ZM198.03 226.64C195.46 224.06 194 220.83 194 217C194 210 200 207 208 209L498 499L488.03 516.64ZM212 222.72C216.68 227.39 224.18 229.07 230 225C236.24 221.03 236.37 216.41 232.39 212.43L522.39 502.43L502 512.72ZM198.75 197C195.25 193.5 194 189 194 183C194 169 208 161 222 161C232.36 161 240.21 163.94 244.72 168.45L534.72 458.45L488.75 487ZM261 140L280 140L570 430L551 430ZM280 169C290.3 157.97 309.25 158.3 318.56 167.6L608.56 457.6L570 459ZM305 231L305 183C305 178.34 303.5 174.89 301.23 172.62L591.23 462.62L595 521ZM261 231L261 140L551 430L551 521ZM165.7 149C165.7 142.76 170.76 137.7 177 137.7C180.12 137.7 182.95 138.96 184.99 141.01L474.99 431.01L455.7 439ZM169.01 156.99C166.96 154.95 165.7 152.12 165.7 149L455.7 439L459.01 446.99Z" fill="url(#cast)"/>
+    <g fill="#005832" transform="translate(1 3)" filter="url(#contact)" opacity=".39">
+      <path d="M56 164H76L95 221Q105 184 97 164H117L140 231H120L107 191Q105 207 98 231H79ZM130 181Q140 173 146 161Q152 173 162 181Q151 192 146 205Q140 192 130 181ZM167 164Q177 168 187 164V231H167ZM249 177C251 184 238 187 231 181C234 169 218 163 212 172C202 189 255 183 254 210C254 226 240 234 222 234C206 234 194 228 194 217C194 210 200 207 208 209C205 222 220 232 230 225C241 218 233 209 217 205C199 201 194 195 194 183C194 169 208 161 222 161C238 161 248 168 249 177ZM261 140H280V169C294 154 324 160 324 181V231H305V183C305 164 280 165 280 185V231H261Z"/>
+      <circle cx="177" cy="149" r="11.3"/>
+    </g>
+    <path d="M56 164H76L95 221Q105 184 97 164H117L140 231H120L107 191Q105 207 98 231H79ZM130 181Q140 173 146 161Q152 173 162 181Q151 192 146 205Q140 192 130 181ZM167 164Q177 168 187 164V231H167ZM249 177C251 184 238 187 231 181C234 169 218 163 212 172C202 189 255 183 254 210C254 226 240 234 222 234C206 234 194 228 194 217C194 210 200 207 208 209C205 222 220 232 230 225C241 218 233 209 217 205C199 201 194 195 194 183C194 169 208 161 222 161C238 161 248 168 249 177ZM261 140H280V169C294 154 324 160 324 181V231H305V183C305 164 280 165 280 185V231H261Z" fill="url(#ink)"/>
+    <circle cx="177" cy="149" r="11.3" fill="url(#ink)"/>
+    <rect x="40" y="40" width="304" height="304" rx="23" stroke="url(#edge)" stroke-width="6" stroke-opacity=".74" fill="none"/>
+  </g>
+</svg>

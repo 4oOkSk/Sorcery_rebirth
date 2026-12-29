@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Proton Calendar</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <linearGradient id="paper" x2=".28" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".49" stop-color="#fffefa"/><stop offset="1" stop-color="#eeece8"/></linearGradient>
+    <clipPath id="contour"><rect x="40" y="60" width="304" height="278" rx="27"/><rect x="93" y="32" width="28" height="54" rx="14"/><rect x="263" y="32" width="28" height="54" rx="14"/></clipPath>
+    <linearGradient id="azure" x2=".4" y2="1"><stop offset="0" stop-color="#1fb8ff"/><stop offset=".46" stop-color="#0098f5"/><stop offset="1" stop-color="#027bd3"/></linearGradient>
+    <linearGradient id="loop" x2=".3" y2="1"><stop offset="0" stop-color="#79daff"/><stop offset="1" stop-color="#0871c8"/></linearGradient>
+    <linearGradient id="fold" x2=".79" y2=".56"><stop offset="0" stop-color="#158ddb"/><stop offset=".52" stop-color="#98e1ff"/><stop offset="1" stop-color="#e7f9ff"/></linearGradient>
+    <linearGradient id="date" x2=".3" y2="1"><stop offset="0" stop-color="#007de5"/><stop offset="1" stop-color="#005fc9"/></linearGradient>
+  </defs>
+  <g transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity=".23"><rect x="40" y="60" width="304" height="278" rx="27"/><rect x="93" y="32" width="28" height="54" rx="14"/><rect x="263" y="32" width="28" height="54" rx="14"/></g>
+  <g transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity=".19"><rect x="40" y="60" width="304" height="278" rx="27"/><rect x="93" y="32" width="28" height="54" rx="14"/><rect x="263" y="32" width="28" height="54" rx="14"/></g>
+  <g clip-path="url(#contour)">
+    <path d="M40 60H344V339H40Z" fill="url(#azure)"/>
+    <path d="M42 91Q42 62 69 62H315Q342 62 342 91" fill="none" stroke="#beedff" stroke-width="4" stroke-opacity=".62"/>
+    <path d="M40 295H344V339H40Z" fill="#0066bb"/>
+    <rect x="40" y="80" width="304" height="247" rx="27" fill="#5cbffb"/>
+    <rect x="40" y="71" width="304" height="246" rx="27" fill="url(#azure)"/>
+    <path d="M99 85L121 107H161L121 67H99ZM269 85L291 107H331L291 67H269Z" fill="#015eaf" opacity=".28"/>
+    <rect x="93" y="32" width="28" height="56" rx="14" fill="url(#loop)" stroke="#006ac9" stroke-width="3"/>
+    <rect x="263" y="32" width="28" height="56" rx="14" fill="url(#loop)" stroke="#006ac9" stroke-width="3"/>
+    <path d="M75 297L124 345H352V148L311 107Z" fill="#005caa" opacity=".39"/>
+    <rect x="196" y="180" width="122" height="122.4" rx="26" transform="translate(1 4)" filter="url(#contact)" fill="#004e9a" opacity=".53"/>
+    <rect x="196" y="180" width="122" height="122.4" rx="26" fill="url(#date)"/>
+    <path d="M263.4 127.5685C268.4715 132.661 271.2645 139.4125 271.2435 146.5735V203.6305H318V121.4365C318 107.1565 306.345 95.5855 291.939 95.5855H92.061A25.9665 25.9665 0 0 0 66.063 119.599H244.143C251.43 119.599 258.2655 122.434 263.4 127.579Z" transform="translate(1 4)" filter="url(#contact)" fill="#004e98" opacity=".61"/>
+    <path d="M263.4 127.5685C268.4715 132.661 271.2645 139.4125 271.2435 146.5735V203.6305H318V121.4365C318 107.1565 306.345 95.5855 291.939 95.5855H92.061A25.9665 25.9665 0 0 0 66.063 119.599H244.143C251.43 119.599 258.2655 122.434 263.4 127.579Z" fill="url(#paper)"/>
+    <path d="M225.306 228.589V302.425H180.408V290.3815C180.408 284.2495 182.613 278.296 186.624 273.6235L225.306 228.5995Z" fill="url(#fold)"/>
+    <path d="M173.541 290.371C173.541 282.5905 176.334 275.041 181.416 269.14L230.4825 213.28C235.9635 207.0745 246.4845 203.62 254.2335 203.62H264.387V146.5735A20.1495 20.1495 0 0 0 244.143 126.4765H66V276.574C66 290.854 77.655 302.425 92.061 302.425H173.541V290.3815Z" transform="translate(1 4)" filter="url(#contact)" fill="#0059a3" opacity=".57"/>
+    <path d="M173.541 290.371C173.541 282.5905 176.334 275.041 181.416 269.14L230.4825 213.28C235.9635 207.0745 246.4845 203.62 254.2335 203.62H264.387V146.5735A20.1495 20.1495 0 0 0 244.143 126.4765H66V276.574C66 290.854 77.655 302.425 92.061 302.425H173.541V290.3815Z" fill="url(#paper)"/>
+    <path d="M266.97 282.3595C275.5485 282.3595 282.195 277.624 282.195 270.4315A10.0065 10.0065 0 0 0 273.9 260.236V260.0995A10.101 10.101 0 0 0 278.9925 256.4665A9.912 9.912 0 0 0 280.935 250.534C280.935 243.898 275.1705 239.1835 266.8335 239.1835C256.4385 239.1835 252.3015 246.6595 251.976 251.8885H260.8275A5.67 5.67 0 0 1 266.886 246.691C270.225 246.691 272.6505 248.749 272.6505 251.731C272.6505 254.7025 270.414 256.6975 264.9645 256.6975H261.8145V264.184H265.4475C271.0755 264.184 273.921 266.032 273.921 269.35S271.191 274.936 267.0435 274.936A7.0665 7.0665 0 0 1 259.8405 269.581H250.674C251.3355 277.2775 257.8455 282.412 266.9595 282.3595ZM287.97 246.7645V255.2275L296.265 249.6415V281.7715H304.875V239.8975H298.2075L287.9805 246.775Z" transform="translate(1 4)" filter="url(#contact)" fill="#003491" opacity=".55"/>
+    <path d="M266.97 282.3595C275.5485 282.3595 282.195 277.624 282.195 270.4315A10.0065 10.0065 0 0 0 273.9 260.236V260.0995A10.101 10.101 0 0 0 278.9925 256.4665A9.912 9.912 0 0 0 280.935 250.534C280.935 243.898 275.1705 239.1835 266.8335 239.1835C256.4385 239.1835 252.3015 246.6595 251.976 251.8885H260.8275A5.67 5.67 0 0 1 266.886 246.691C270.225 246.691 272.6505 248.749 272.6505 251.731C272.6505 254.7025 270.414 256.6975 264.9645 256.6975H261.8145V264.184H265.4475C271.0755 264.184 273.921 266.032 273.921 269.35S271.191 274.936 267.0435 274.936A7.0665 7.0665 0 0 1 259.8405 269.581H250.674C251.3355 277.2775 257.8455 282.412 266.9595 282.3595ZM287.97 246.7645V255.2275L296.265 249.6415V281.7715H304.875V239.8975H298.2075L287.9805 246.775Z" fill="#fff"/>
+  </g>
+</svg>

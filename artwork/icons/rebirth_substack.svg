@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Substack</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <clipPath id="contour"><path d="M331.64175 142.2065H52.345V104.6295h279.31v37.577zM52.345 176.259V351L192 272.9575 331.655 351V176.259H52.345zM331.655 33H52.345v37.577h279.31V33z"/></clipPath>
+    <linearGradient id="tangerine" x2=".37" y2="1"><stop offset="0" stop-color="#ff8635"/><stop offset="0.5" stop-color="#ff6719"/><stop offset="1" stop-color="#ee460b"/></linearGradient>
+    <linearGradient id="fold" x2=".87" y2=".45"><stop offset="0" stop-color="#ffa049"/><stop offset="1" stop-color="#ff6312"/></linearGradient>
+    <linearGradient id="edge" x2=".14" y2="1"><stop offset="0" stop-color="#ffbe72"/><stop offset="0.5" stop-color="#ff8e42"/><stop offset="1" stop-color="#c93c06"/></linearGradient>
+  </defs>
+  <path d="M331.64175 142.2065H52.345V104.6295h279.31v37.577zM52.345 176.259V351L192 272.9575 331.655 351V176.259H52.345zM331.655 33H52.345v37.577h279.31V33z" transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity=".23"/>
+  <path d="M331.64175 142.2065H52.345V104.6295h279.31v37.577zM52.345 176.259V351L192 272.9575 331.655 351V176.259H52.345zM331.655 33H52.345v37.577h279.31V33z" transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity=".19"/>
+  <g clip-path="url(#contour)">
+    <path d="M52 33H332V352H52Z" fill="url(#tangerine)"/>
+    <path d="M52 176H192V272.96L52 351Z" fill="url(#fold)"/>
+    <path d="M192 176L332 351L192 272.96Z" fill="#d23b00" opacity=".14"/>
+    <path d="M52 33H332L192 70.6H52ZM52 104.6H332L192 142.2H52Z" fill="#fff" opacity=".075"/>
+    <path d="M52 69.1H332M52 140.7H332M52 349.4L192 271.4L332 349.4" stroke="#bd3705" stroke-opacity=".59" stroke-width="4" fill="none"/>
+    <path d="M52 34.5H332M52 106.15H332M52 177.75H332" stroke="#ffbc72" stroke-width="3" fill="none"/>
+    <path d="M53 33V350M330 33V350" fill="none" stroke="url(#edge)" stroke-width="3" opacity=".58"/>
+  </g>
+</svg>

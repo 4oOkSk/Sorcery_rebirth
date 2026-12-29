@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Channel 4</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <linearGradient id="lime" x2=".68" y2="1"><stop offset="0" stop-color="#b0fa05"/><stop offset=".54" stop-color="#8ae500"/><stop offset="1" stop-color="#68c800"/></linearGradient>
+    <linearGradient id="green" x2=".4" y2="1"><stop offset="0" stop-color="#95ec02"/><stop offset="1" stop-color="#70cf00"/></linearGradient>
+    <clipPath id="tiles"><path d="M224 28L260 61L224 95ZM213 42V210H177V84ZM168 97V155L120 211H74ZM222 118L259 82V309H222ZM65 222H212V258H65ZM268 222H319V258H268ZM174 268H212V351H174ZM122 317H164V351H122ZM222 319H292V351H222Z"/></clipPath>
+  </defs>
+  <path d="M224 28L260 61L224 95ZM213 42V210H177V84ZM168 97V155L120 211H74ZM222 118L259 82V309H222ZM65 222H212V258H65ZM268 222H319V258H268ZM174 268H212V351H174ZM122 317H164V351H122ZM222 319H292V351H222Z" transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity=".23"/>
+  <path d="M224 28L260 61L224 95ZM213 42V210H177V84ZM168 97V155L120 211H74ZM222 118L259 82V309H222ZM65 222H212V258H65ZM268 222H319V258H268ZM174 268H212V351H174ZM122 317H164V351H122ZM222 319H292V351H222Z" transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity=".19"/>
+  <path d="M224 28L260 61L224 95ZM213 42V210H177V84ZM168 97V155L120 211H74ZM222 118L259 82V309H222ZM65 222H212V258H65ZM268 222H319V258H268ZM174 268H212V351H174ZM122 317H164V351H122ZM222 319H292V351H222Z" fill="#448a04" transform="translate(0 4)"/>
+  <g clip-path="url(#tiles)">
+    <path d="M64 24H321V357H64Z" fill="url(#lime)"/>
+    <path d="M219 112L262 74V310H219ZM60 219H217V262H60Z" fill="url(#green)"/>
+    <path d="M224 95V61H260ZM213 42L177 210H213ZM259 167V309H222ZM74 211L168 155V210ZM65 258L212 222V258ZM174 351L212 268V351ZM222 351L292 319V351Z" fill="#439e00" opacity=".19"/>
+    <path d="M224 94V29L259 61M178 210V85L214 41M74 212L168 97M223 309V118L259 82M66 258V223H212M268 258V223H319M175 351V269H212M123 351V318H164M223 351V320H292" fill="none" stroke="#dcff81" stroke-opacity=".72" stroke-width="4"/>
+  </g>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>PayPay</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <clipPath id="contour"><path d="M70 41H290Q336 41 336 88V163H340Q357 163 357 180V218Q357 234 340 234H336V296Q336 344 290 344H70Q27 344 27 301V84Q27 41 70 41Z"/></clipPath>
+    <clipPath id="cover"><rect x="44" y="41" width="292" height="301" rx="42"/></clipPath>
+    <linearGradient id="hinge" x2=".35" y2="1"><stop offset="0" stop-color="#ff3440"/><stop offset="0.5" stop-color="#cb0015"/><stop offset="1" stop-color="#980018"/></linearGradient>
+    <linearGradient id="leather" x2=".35" y2="1"><stop offset="0" stop-color="#ff273c"/><stop offset="0.5" stop-color="#f30021"/><stop offset="1" stop-color="#d7011c"/></linearGradient>
+    <linearGradient id="strap" x2=".35" y2="1"><stop offset="0" stop-color="#ff3949"/><stop offset="0.5" stop-color="#ef001c"/><stop offset="1" stop-color="#c90014"/></linearGradient>
+    <linearGradient id="button" x2=".35" y2="1"><stop offset="0" stop-color="#fff1e6"/><stop offset="0.5" stop-color="#ff9b9d"/><stop offset="1" stop-color="#fd727b"/></linearGradient>
+    <linearGradient id="paper" x2=".35" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#fffefa"/><stop offset="1" stop-color="#f1eff0"/></linearGradient>
+  </defs>
+  <path d="M70 41H290Q336 41 336 88V163H340Q357 163 357 180V218Q357 234 340 234H336V296Q336 344 290 344H70Q27 344 27 301V84Q27 41 70 41Z" fill="#10161c" transform="translate(0 5)" filter="url(#ambient)" opacity="0.23"/>
+  <path d="M70 41H290Q336 41 336 88V163H340Q357 163 357 180V218Q357 234 340 234H336V296Q336 344 290 344H70Q27 344 27 301V84Q27 41 70 41Z" fill="#10161c" transform="translate(0 2)" filter="url(#contact)" opacity="0.19"/>
+  <g clip-path="url(#contour)">
+    <path d="M70 41H290Q336 41 336 88V163H340Q357 163 357 180V218Q357 234 340 234H336V296Q336 344 290 344H70Q27 344 27 301V84Q27 41 70 41Z" fill="url(#hinge)"/>
+    <rect x="44" y="41" width="292" height="301" rx="42" fill="#79001a" transform="translate(-3 1)" filter="url(#contact)" opacity="0.55"/>
+    <rect x="44" y="41" width="292" height="301" rx="42" fill="url(#leather)"/>
+    <g clip-path="url(#cover)">
+      <path d="M238 141L345 248V348H129L99 318L128 214L57 143V119L191 127Z" fill="#8e0016" opacity="0.22"/>
+      <path d="M79 56h13M79 326h13M98 56h13M98 326h13M117 56h13M117 326h13M136 56h13M136 326h13M155 56h13M155 326h13M174 56h13M174 326h13M193 56h13M193 326h13M212 56h13M212 326h13M231 56h13M231 326h13M250 56h13M250 326h13M269 56h13M269 326h13M288 56h13M288 326h13M54 82v12M320 82v12M54 101v12M320 101v12M54 120v12M320 120v12M54 139v12M320 139v12M54 158v12M320 158v12M54 177v12M320 177v12M54 196v12M320 196v12M54 215v12M320 215v12M54 234v12M320 234v12M54 253v12M320 253v12M54 272v12M320 272v12M54 291v12M320 291v12M54 73Q56 63 67 58M307 59Q315 63 319 74M54 310Q57 320 67 323M307 323Q316 319 319 310" fill="none" stroke="#ffdbbe" stroke-width="3.3" stroke-opacity="0.9"/>
+      <path d="M57 100C151 90 258 125 258 186C258 240 186 262 129 263L114 318H99L146 142Q107 137 57 143ZM159 144L135 235C183 238 245 222 245 192C245 166 196 151 159 144Z" fill="#900013" transform="translate(3 6)" filter="url(#ambient)" opacity="0.58"/>
+      <path d="M57 100C151 90 258 125 258 186C258 240 186 262 129 263L114 318H99L146 142Q107 137 57 143ZM159 144L135 235C183 238 245 222 245 192C245 166 196 151 159 144Z" fill="url(#paper)" fill-rule="evenodd"/>
+      <rect x="44" y="41" width="292" height="301" rx="42" fill="none" stroke="#ffadb2" stroke-width="5" stroke-opacity="0.5"/>
+    </g>
+    <path d="M301 163H340Q357 163 357 180V215Q357 231 340 231H301A34 34 0 0 1 301 163Z" fill="#790010" transform="translate(0 6)" filter="url(#contact)" opacity="0.75"/>
+    <path d="M301 163H340Q357 163 357 180V215Q357 231 340 231H301A34 34 0 0 1 301 163Z" fill="url(#strap)"/>
+    <path d="M267 197A34 34 0 0 1 301 163H342Q354 163 357 177" fill="none" stroke="#ff9a9b" stroke-width="3" stroke-opacity="0.79"/>
+    <circle cx="303" cy="197" r="18" fill="#7a0012" transform="translate(1 4)" filter="url(#contact)" opacity="0.68"/>
+    <circle cx="303" cy="197" r="18" fill="url(#button)"/>
+    <circle cx="303" cy="197" r="17" fill="none" stroke="#ffe4da" stroke-width="2" stroke-opacity="0.59"/>
+    <path d="M70 41H290Q336 41 336 88V163H340Q357 163 357 180V218Q357 234 340 234H336V296Q336 344 290 344H70Q27 344 27 301V84Q27 41 70 41Z" fill="none" stroke="#ff8995" stroke-width="4" stroke-opacity="0.34"/>
+  </g>
+</svg>

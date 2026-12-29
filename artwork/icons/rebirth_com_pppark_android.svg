@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>PPPark！</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <clipPath id="panel"><path d="M58 337V171A134 134 0 0 1 326 171V337Z"/></clipPath>
+    <linearGradient id="edge" x2=".32" y2="1"><stop offset="0" stop-color="#5bdcff"/><stop offset="0.5" stop-color="#0c9cfd"/><stop offset="1" stop-color="#0066d2"/></linearGradient>
+    <linearGradient id="well" x2=".32" y2="1"><stop offset="0" stop-color="#00349a"/><stop offset="1" stop-color="#0879e0"/></linearGradient>
+    <linearGradient id="sky" x2=".32" y2="1"><stop offset="0" stop-color="#0470ed"/><stop offset="0.5" stop-color="#0256cd"/><stop offset="1" stop-color="#003b9f"/></linearGradient>
+    <linearGradient id="white" x2=".32" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#fff"/><stop offset="1" stop-color="#eceef3"/></linearGradient>
+    <linearGradient id="foot" x2=".32" y2="1"><stop offset="0" stop-color="#26aeff"/><stop offset="0.5" stop-color="#0086ef"/><stop offset="1" stop-color="#005ab9"/></linearGradient>
+    <linearGradient id="type" x2=".32" y2="1"><stop offset="0" stop-color="#093ba4"/><stop offset="1" stop-color="#001e77"/></linearGradient>
+  </defs>
+  <path d="M46 337V170A146 146 0 1 1 338 170V337ZM45 335h294q6 0 6 6v9q0 6 -6 6h-294q-6 0 -6 -6v-9q0 -6 6 -6Z" fill="#10161c" opacity="0.23" transform="translate(0 5)" filter="url(#ambient)"/>
+  <path d="M46 337V170A146 146 0 1 1 338 170V337ZM45 335h294q6 0 6 6v9q0 6 -6 6h-294q-6 0 -6 -6v-9q0 -6 6 -6Z" fill="#10161c" opacity="0.19" transform="translate(0 2)" filter="url(#contact)"/>
+  <path d="M46 337V170A146 146 0 1 1 338 170V337Z" fill="url(#edge)"/>
+  <path d="M58 337V171A134 134 0 0 1 326 171V337Z" fill="url(#well)"/>
+  <path d="M60 337V174A132 132 0 0 1 324 174V337Z" fill="url(#sky)"/>
+  <path d="M48 310V170A144 144 0 0 1 321 105" fill="none" opacity="0.6" stroke="#abeaff" stroke-width="3"/>
+  <g clip-path="url(#panel)">
+    <path d="M135 227L221 313H333V179L254 100L154 94Z" fill="#002875" opacity="0.38"/>
+    <path d="M133 84Q133 78 140 78H209C285 78 286 183 210 183H174V222Q174 228 168 228H140Q133 228 133 222ZM174 111V146H204C230 146 230 111 204 111Z" fill="#001349" opacity="0.67" transform="translate(2 6)" filter="url(#ambient)" fill-rule="evenodd"/>
+    <path d="M133 84Q133 78 140 78H209C285 78 286 183 210 183H174V222Q174 228 168 228H140Q133 228 133 222ZM174 111V146H204C230 146 230 111 204 111Z" fill="#bed2ec" transform="translate(0 2)" fill-rule="evenodd"/>
+    <path d="M133 84Q133 78 140 78H209C285 78 286 183 210 183H174V222Q174 228 168 228H140Q133 228 133 222ZM174 111V146H204C230 146 230 111 204 111Z" fill="url(#white)" fill-rule="evenodd"/>
+    <path d="M83 243h218q20 0 20 20v46q0 20 -20 20h-218q-20 0 -20 -20v-46q0 -20 20 -20Z" fill="#001349" opacity="0.7" transform="translate(1 6)" filter="url(#ambient)"/>
+    <path d="M83 243h218q20 0 20 20v46q0 20 -20 20h-218q-20 0 -20 -20v-46q0 -20 20 -20Z" fill="url(#white)"/>
+    <path d="M66 300V263Q66 246 84 246H299" fill="none" stroke="#fff" stroke-width="4"/>
+    <path d="M88 310Q86 285 88 275C90 257 120 258 120 276Q120 294 96 292V310Q92 317 88 310ZM96 284Q112 286 112 276Q112 269 103 270Q96 270 96 278Z" fill="url(#type)" transform="translate(0 0)" fill-rule="evenodd"/>
+    <path d="M88 310Q86 285 88 275C90 257 120 258 120 276Q120 294 96 292V310Q92 317 88 310ZM96 284Q112 286 112 276Q112 269 103 270Q96 270 96 278Z" fill="url(#type)" transform="translate(36 0)" fill-rule="evenodd"/>
+    <path d="M88 310Q86 285 88 275C90 257 120 258 120 276Q120 294 96 292V310Q92 317 88 310ZM96 284Q112 286 112 276Q112 269 103 270Q96 270 96 278Z" fill="url(#type)" transform="translate(72 0)" fill-rule="evenodd"/>
+    <path d="M210 284C197 278 186 302 197 309Q206 315 215 305Q226 317 226 306Q221 300 219 291Q218 284 210 284ZM210 291C214 292 209 306 203 303C197 300 205 289 210 291ZM229 285Q230 278 237 283Q245 276 252 281Q256 289 247 288Q237 287 238 297V308Q234 315 230 309ZM257 265Q261 257 265 265V282L279 277Q285 279 283 284L268 290L284 301Q286 308 279 309L265 300V309Q261 315 257 309ZM295 263C296 256 305 258 304 264L300 290Q294 296 291 289ZM288.5 304a5.5 6.5 0 1 1 11.0 0a5.5 6.5 0 1 1 -11.0 0Z" fill="url(#type)" fill-rule="evenodd"/>
+  </g>
+  <path d="M45 335h294q6 0 6 6v9q0 6 -6 6h-294q-6 0 -6 -6v-9q0 -6 6 -6Z" fill="url(#foot)"/>
+  <path d="M41 345Q41 337 48 337H336Q343 337 343 345" fill="none" opacity="0.76" stroke="#91dfff" stroke-width="3"/>
+</svg>

@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Bike Share</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <clipPath id="contour"><circle cx="192" cy="192" r="162"/></clipPath>
+    <clipPath id="hub"><circle cx="192" cy="192" r="117"/></clipPath>
+    <linearGradient id="tread" x2=".35" y2="1"><stop offset="0" stop-color="#ff133e"/><stop offset="0.5" stop-color="#db0029"/><stop offset="1" stop-color="#ae0020"/></linearGradient>
+    <linearGradient id="spokes" x2=".35" y2="1"><stop offset="0" stop-color="#bb0025"/><stop offset="0.5" stop-color="#d9002c"/><stop offset="1" stop-color="#b50020"/></linearGradient>
+    <linearGradient id="paper" x2=".35" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#fffefa"/><stop offset="1" stop-color="#f1eff0"/></linearGradient>
+  </defs>
+  <circle cx="192" cy="192" r="162" fill="#10161c" transform="translate(0 5)" filter="url(#ambient)" opacity="0.23"/>
+  <circle cx="192" cy="192" r="162" fill="#10161c" transform="translate(0 2)" filter="url(#contact)" opacity="0.19"/>
+  <g clip-path="url(#contour)">
+    <circle cx="192" cy="192" r="162" fill="url(#tread)"/>
+    <circle cx="192" cy="192" r="121" fill="#9e001e"/>
+    <circle cx="192" cy="192" r="117" fill="url(#spokes)"/>
+    <g transform="rotate(0 192 192)">
+      <path d="M192 75V309" fill="none" stroke="#8f001f" stroke-width="4" stroke-opacity="0.45"/>
+      <path d="M190 75V309" fill="none" stroke="#ff5a6f" stroke-width="2" stroke-opacity="0.47"/>
+    </g>
+    <g transform="rotate(20 192 192)">
+      <path d="M192 75V309" fill="none" stroke="#8f001f" stroke-width="4" stroke-opacity="0.45"/>
+      <path d="M190 75V309" fill="none" stroke="#ff5a6f" stroke-width="2" stroke-opacity="0.47"/>
+    </g>
+    <g transform="rotate(40 192 192)">
+      <path d="M192 75V309" fill="none" stroke="#8f001f" stroke-width="4" stroke-opacity="0.45"/>
+      <path d="M190 75V309" fill="none" stroke="#ff5a6f" stroke-width="2" stroke-opacity="0.47"/>
+    </g>
+    <g transform="rotate(60 192 192)">
+      <path d="M192 75V309" fill="none" stroke="#8f001f" stroke-width="4" stroke-opacity="0.45"/>
+      <path d="M190 75V309" fill="none" stroke="#ff5a6f" stroke-width="2" stroke-opacity="0.47"/>
+    </g>
+    <g transform="rotate(80 192 192)">
+      <path d="M192 75V309" fill="none" stroke="#8f001f" stroke-width="4" stroke-opacity="0.45"/>
+      <path d="M190 75V309" fill="none" stroke="#ff5a6f" stroke-width="2" stroke-opacity="0.47"/>
+    </g>
+    <g transform="rotate(100 192 192)">
+      <path d="M192 75V309" fill="none" stroke="#8f001f" stroke-width="4" stroke-opacity="0.45"/>
+      <path d="M190 75V309" fill="none" stroke="#ff5a6f" stroke-width="2" stroke-opacity="0.47"/>
+    </g>
+    <g transform="rotate(120 192 192)">
+      <path d="M192 75V309" fill="none" stroke="#8f001f" stroke-width="4" stroke-opacity="0.45"/>
+      <path d="M190 75V309" fill="none" stroke="#ff5a6f" stroke-width="2" stroke-opacity="0.47"/>
+    </g>
+    <g transform="rotate(140 192 192)">
+      <path d="M192 75V309" fill="none" stroke="#8f001f" stroke-width="4" stroke-opacity="0.45"/>
+      <path d="M190 75V309" fill="none" stroke="#ff5a6f" stroke-width="2" stroke-opacity="0.47"/>
+    </g>
+    <g transform="rotate(160 192 192)">
+      <path d="M192 75V309" fill="none" stroke="#8f001f" stroke-width="4" stroke-opacity="0.45"/>
+      <path d="M190 75V309" fill="none" stroke="#ff5a6f" stroke-width="2" stroke-opacity="0.47"/>
+    </g>
+    <circle cx="192" cy="192" r="118" fill="none" stroke="#970223" stroke-width="3" stroke-opacity="0.62"/>
+    <circle cx="192" cy="192" r="120" fill="none" stroke="#ff7385" stroke-width="2" stroke-opacity="0.58"/>
+    <g transform="rotate(0 192 192)">
+      <path d="M95.86 82A146 146 0 0 1 288.14 82L275.63 96.42A127 127 0 0 0 108.37 96.42Z" fill="url(#paper)"/>
+    </g>
+    <g transform="rotate(90 192 192)">
+      <path d="M95.86 82A146 146 0 0 1 288.14 82L275.63 96.42A127 127 0 0 0 108.37 96.42Z" fill="url(#paper)"/>
+    </g>
+    <g transform="rotate(180 192 192)">
+      <path d="M95.86 82A146 146 0 0 1 288.14 82L275.63 96.42A127 127 0 0 0 108.37 96.42Z" fill="url(#paper)"/>
+    </g>
+    <g transform="rotate(270 192 192)">
+      <path d="M95.86 82A146 146 0 0 1 288.14 82L275.63 96.42A127 127 0 0 0 108.37 96.42Z" fill="url(#paper)"/>
+    </g>
+    <g clip-path="url(#hub)">
+      <path d="M227 115L340 228V324H174.84L94.42 243.58L125 213H195L171 157L161 143L191.98 135.96L224 167.98L238 153.98L206 121.98Z" fill="#83001e" opacity="0.22"/>
+      <path d="M277 138L313 174V201L277 165Z" fill="#83001e" opacity="0.2"/>
+      <g transform="translate(1 4)" filter="url(#contact)" opacity=".25">
+        <circle cx="125" cy="213" r="39" fill="none" stroke="#74001a" stroke-width="8.5" stroke-opacity="1"/>
+        <circle cx="261" cy="213" r="37" fill="none" stroke="#74001a" stroke-width="8.5" stroke-opacity="1"/>
+        <path d="M125 213H195L240 157M125 213L174.5 161M195 213L166 139M163 139H189M209 118H224M224 118L261 214M187 233H204M195 213L201 233" fill="none" stroke="#74001a" stroke-width="8.4" stroke-opacity="1"/>
+        <path d="M125 213L162 199" fill="none" stroke="#74001a" stroke-width="5.2"/>
+        <path d="M169 181L178 202" fill="none" stroke="#74001a" stroke-width="7.8"/>
+        <circle cx="163" cy="139" r="4.3" fill="#74001a"/>
+        <circle cx="189" cy="139" r="4.3" fill="#74001a"/>
+        <circle cx="209" cy="118" r="4.3" fill="#74001a"/>
+        <circle cx="224" cy="118" r="4.3" fill="#74001a"/>
+        <circle cx="261" cy="214" r="4.3" fill="#74001a"/>
+        <circle cx="187" cy="233" r="4.3" fill="#74001a"/>
+        <circle cx="204" cy="233" r="4.3" fill="#74001a"/>
+        <path d="M242 138H277V167H253Z" fill="#74001a"/>
+        <circle cx="195" cy="213" r="7" fill="#74001a"/>
+        <circle cx="125" cy="213" r="5" fill="#74001a"/>
+      </g>
+      <g>
+        <circle cx="125" cy="213" r="39" fill="none" stroke="#fff" stroke-width="8.5" stroke-opacity="1"/>
+        <circle cx="261" cy="213" r="37" fill="none" stroke="#fff" stroke-width="8.5" stroke-opacity="1"/>
+        <path d="M125 213H195L240 157M125 213L174.5 161M195 213L166 139M163 139H189M209 118H224M224 118L261 214M187 233H204M195 213L201 233" fill="none" stroke="#fff" stroke-width="8.4" stroke-opacity="1"/>
+        <path d="M125 213L162 199" fill="none" stroke="#fff" stroke-width="5.2"/>
+        <path d="M169 181L178 202" fill="none" stroke="#fff" stroke-width="7.8"/>
+        <circle cx="163" cy="139" r="4.3" fill="#fff"/>
+        <circle cx="189" cy="139" r="4.3" fill="#fff"/>
+        <circle cx="209" cy="118" r="4.3" fill="#fff"/>
+        <circle cx="224" cy="118" r="4.3" fill="#fff"/>
+        <circle cx="261" cy="214" r="4.3" fill="#fff"/>
+        <circle cx="187" cy="233" r="4.3" fill="#fff"/>
+        <circle cx="204" cy="233" r="4.3" fill="#fff"/>
+        <path d="M242 138H277V167H253Z" fill="#fff"/>
+        <circle cx="195" cy="213" r="7" fill="#fff"/>
+        <circle cx="125" cy="213" r="5" fill="#fff"/>
+      </g>
+    </g>
+    <circle cx="192" cy="192" r="162" fill="none" stroke="#ff7c95" stroke-width="6" stroke-opacity="0.47"/>
+    <path d="M43 135A160 160 0 0 1 305 79" fill="none" stroke="#ffa6ae" stroke-width="3" stroke-opacity="0.63"/>
+  </g>
+</svg>

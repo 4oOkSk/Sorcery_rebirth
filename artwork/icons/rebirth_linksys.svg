@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Linksys</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <linearGradient id="antenna" x2=".32" y2="1"><stop offset="0" stop-color="#03bace"/><stop offset="0.5" stop-color="#008da1"/><stop offset="1" stop-color="#005776"/></linearGradient>
+    <linearGradient id="panel" x2=".32" y2="1"><stop offset="0" stop-color="#00bbcd"/><stop offset="0.5" stop-color="#009db3"/><stop offset="1" stop-color="#007f97"/></linearGradient>
+    <linearGradient id="edge" x2=".32" y2="1"><stop offset="0" stop-color="#81f3f4"/><stop offset="0.5" stop-color="#24bed5"/><stop offset="1" stop-color="#0494b6"/></linearGradient>
+    <linearGradient id="base" x2=".32" y2="1"><stop offset="0" stop-color="#00677e"/><stop offset="1" stop-color="#00445e"/></linearGradient>
+    <linearGradient id="ivory" x2=".32" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#fffefc"/><stop offset="1" stop-color="#f0efed"/></linearGradient>
+    <clipPath id="router"><path d="M30 285H354V306Q354 342 317 342H67Q30 342 30 306Z"/></clipPath>
+    <clipPath id="panelShape"><path d="M48 157Q53 130 83 130H301Q331 130 336 157L354 284Q358 310 328 310H56Q26 310 30 284Z"/></clipPath>
+  </defs>
+  <g transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity=".23"><path d="M74 152L72 54C72 39 95 37 98 53L114 152ZM270 152L286 53C289 37 312 39 312 54L310 152ZM48 157Q53 130 83 130H301Q331 130 336 157L354 284Q358 310 328 310H56Q26 310 30 284ZM30 285H354V306Q354 342 317 342H67Q30 342 30 306Z"/></g>
+  <g transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity=".19"><path d="M74 152L72 54C72 39 95 37 98 53L114 152ZM270 152L286 53C289 37 312 39 312 54L310 152ZM48 157Q53 130 83 130H301Q331 130 336 157L354 284Q358 310 328 310H56Q26 310 30 284ZM30 285H354V306Q354 342 317 342H67Q30 342 30 306Z"/></g>
+  <path d="M74 152L72 54C72 39 95 37 98 53L114 152ZM270 152L286 53C289 37 312 39 312 54L310 152Z" fill="url(#antenna)"/>
+  <path d="M75 139L73 54C73 43 89 40 95 50Q77 44 77 57L79 139ZM279 138L287 53C290 40 306 40 310 51Q294 43 291 57L283 138Z" fill="#6debf3" opacity=".75"/>
+  <path d="M30 285H354V306Q354 342 317 342H67Q30 342 30 306Z" fill="url(#base)" stroke="#1e849e" stroke-width="2.8"/>
+  <g clip-path="url(#router)">
+    <path d="M48 157Q53 130 83 130H301Q331 130 336 157L354 284Q358 310 328 310H56Q26 310 30 284Z" fill="#002137" transform="translate(1 5)" opacity=".45" filter="url(#contact)"/>
+  </g>
+  <g clip-path="url(#panelShape)">
+    <path d="M48 157Q53 130 83 130H301Q331 130 336 157L354 284Q358 310 328 310H56Q26 310 30 284Z" fill="url(#panel)"/>
+    <path d="M134.5 281L177.5 324H322.56L156.12 157.56H140ZM172.07 247.63L248.44 324H360.11L193.67 157.56H179ZM221.88 182.62L363 323.74V277.98L244.76 159.74Z" fill="#00425f" opacity=".25"/>
+    <path d="M233.3227 155C224.3851 155 217.1422 162.245 217.1422 171.1805C217.1422 180.1186 224.3872 187.3505 233.3227 187.361C242.2614 187.361 249.5032 180.1186 249.5032 171.1805C249.5032 162.2429 242.2609 155 233.3227 155ZM134.4967 157.562V281H246.3769V262.7877H156.1215V157.562ZM172.0657 157.562V247.631H246.3742V229.4098H193.6695V157.562Z" fill="#00394e" transform="translate(1 5)" opacity=".7" filter="url(#contact)"/>
+    <path d="M233.3227 155C224.3851 155 217.1422 162.245 217.1422 171.1805C217.1422 180.1186 224.3872 187.3505 233.3227 187.361C242.2614 187.361 249.5032 180.1186 249.5032 171.1805C249.5032 162.2429 242.2609 155 233.3227 155ZM134.4967 157.562V281H246.3769V262.7877H156.1215V157.562ZM172.0657 157.562V247.631H246.3742V229.4098H193.6695V157.562Z" fill="url(#ivory)"/>
+    <path d="M48 157Q53 130 83 130H301Q331 130 336 157L354 284Q358 310 328 310H56Q26 310 30 284Z" fill="none" stroke="url(#edge)" stroke-width="6" stroke-opacity="1"/>
+  </g>
+  <circle cx="147" cy="326" r="6.4" fill="#003d53"/>
+  <circle cx="147" cy="325" r="4.8" fill="#96d3e5"/>
+  <circle cx="192" cy="326" r="6.4" fill="#003d53"/>
+  <circle cx="192" cy="325" r="4.8" fill="#9bec40"/>
+  <circle cx="237" cy="326" r="6.4" fill="#003d53"/>
+  <circle cx="237" cy="325" r="4.8" fill="#96d3e5"/>
+</svg>

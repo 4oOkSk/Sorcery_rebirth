@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Tumblr</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <clipPath id="contour"><path d="M82 66H85Q89 40 114 40H296Q326 40 326 70V222L335 231Q339 236 332 236H326V310Q326 344 292 344H94Q77 344 67 331Q50 325 50 301V98Q50 66 82 66Z"/></clipPath>
+    <linearGradient id="back" x2=".57" y2="1"><stop offset="0" stop-color="#10d4ff"/><stop offset="0.5" stop-color="#00aff3"/><stop offset="1" stop-color="#0077ce"/></linearGradient>
+    <linearGradient id="blog" x2=".49" y2="1"><stop offset="0" stop-color="#113a5d"/><stop offset="0.5" stop-color="#052540"/><stop offset="1" stop-color="#00162d"/></linearGradient>
+    <linearGradient id="ink" x2=".56" y2="1"><stop offset="0" stop-color="#000d20"/><stop offset="1" stop-color="#001327"/></linearGradient>
+    <linearGradient id="arrow" x2=".82" y2=".48"><stop offset="0" stop-color="#00c7ff"/><stop offset="0.5" stop-color="#00a8f2"/><stop offset="1" stop-color="#0093e5"/></linearGradient>
+    <linearGradient id="logo" x2=".3" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#fcfcfa"/><stop offset="1" stop-color="#e6f2fc"/></linearGradient>
+    <clipPath id="front"><rect x="50" y="66" width="252" height="265" rx="30"/></clipPath>
+  </defs>
+  <path d="M82 66H85Q89 40 114 40H296Q326 40 326 70V222L335 231Q339 236 332 236H326V310Q326 344 292 344H94Q77 344 67 331Q50 325 50 301V98Q50 66 82 66Z" transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity=".23"/>
+  <path d="M82 66H85Q89 40 114 40H296Q326 40 326 70V222L335 231Q339 236 332 236H326V310Q326 344 292 344H94Q77 344 67 331Q50 325 50 301V98Q50 66 82 66Z" transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity=".19"/>
+  <g clip-path="url(#contour)">
+    <path d="M63 40H326V344H63Z" fill="url(#back)"/>
+    <path d="M87 66Q90 42 114 42H296Q324 42 324 70V216" fill="none" stroke="#5cdfff" stroke-width="4"/>
+    <rect x="50" y="66" width="252" height="265" rx="30" transform="translate(2 5)" filter="url(#contact)" fill="#001b3b" opacity=".54"/>
+    <rect x="50" y="66" width="252" height="265" rx="30" fill="url(#blog)"/>
+    <g clip-path="url(#front)">
+      <path d="M189 94L315 220V333H215.5L155.75 273.25L151 214L116 179L176 141Z" fill="url(#ink)" opacity=".72"/>
+      <path d="M160 94H189V143H224V179H189V228Q189 249 208 249H226V286H194C160 286 143 269 143 235V179H116V148C140 141 157 122 160 94Z" transform="translate(2 5)" filter="url(#contact)" fill="#001020" opacity=".72"/>
+      <path d="M160 94H189V143H224V179H189V228Q189 249 208 249H226V286H194C160 286 143 269 143 235V179H116V148C140 141 157 122 160 94Z" fill="url(#logo)"/>
+      <rect x="51" y="67" width="250" height="263" rx="29" fill="none" stroke="#496789" stroke-width="5"/>
+    </g>
+    <path d="M115 344V320H267Q276 320 276 310V235H252L294 196L326 231V310Q326 344 292 344Z" fill="#062442"/>
+    <path d="M115 344H292Q326 344 326 310V235" stroke="#2476a7" stroke-width="7" fill="none"/>
+    <path d="M115 338V317Q115 307 126 307H266Q277 307 277 296V235H254Q248 235 252 231L294 187L335 231Q339 235 332 235H309V308Q309 338 280 338Z" transform="translate(1 4)" filter="url(#contact)" fill="#001427" opacity=".81"/>
+    <path d="M115 338V317Q115 307 126 307H266Q277 307 277 296V235H254Q248 235 252 231L294 187L335 231Q339 235 332 235H309V308Q309 338 280 338Z" fill="url(#arrow)"/>
+    <path d="M116 321Q116 308 126 308H266Q278 308 278 296V235M252 233L294 189L333 231" stroke="#53daff" stroke-opacity=".79" stroke-width="3" fill="none"/>
+  </g>
+</svg>

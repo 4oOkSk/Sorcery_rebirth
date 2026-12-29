@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Dictionary.com</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <clipPath id="cover"><path d="M40 64Q40 40 64 40H320Q344 40 344 64V269Q344 307 309 307H81Q40 307 40 330Z"/></clipPath>
+    <linearGradient id="paper" x2=".18" y2="1"><stop offset="0" stop-color="#bfb69d"/><stop offset=".61" stop-color="#fffbed"/><stop offset="1" stop-color="#f3ead2"/></linearGradient>
+    <linearGradient id="binding" x2=".28" y2="1"><stop offset="0" stop-color="#003bad"/><stop offset="1" stop-color="#00227c"/></linearGradient>
+    <linearGradient id="blue" x2=".58" y2="1"><stop offset="0" stop-color="#0860e5"/><stop offset="1" stop-color="#003bb9"/></linearGradient>
+    <linearGradient id="spine" x2="1" y2=".05"><stop offset="0" stop-color="#0641b0"/><stop offset=".35" stop-color="#0352cd"/><stop offset="1" stop-color="#0038a1"/></linearGradient>
+    <linearGradient id="letter" x2=".54" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#f5f5ed"/></linearGradient>
+    <clipPath id="symbol"><path d="M209.2315 95.13075L130.56175 94.5A2.175 2.175 0 0 0 128.3505 96.62425V232.0325A2.39975 2.39975 0 0 0 129.554 234.0625L188.4965 268.23175A1.943 1.943 0 0 0 191.1355 267.56475A1.9575 1.9575 0 0 0 191.411 266.56425V139.99375A2.3925 2.3925 0 0 0 190.135 137.87675L158.844 120.78125A1.25425 1.25425 0 0 1 158.235 119.25875A1.25425 1.25425 0 0 1 159.66325 118.44675L216.24225 128.111A2.2475 2.2475 0 0 1 218.06925 130.3005V244.24875A2.22575 2.22575 0 0 0 220.3095 246.48175H220.56325C262.4755 241.8055 291.03325 212.4575 291.64225 171.74875C292.20775 126.21875 258.3285 95.76875 209.2315 95.13075Z"/></clipPath>
+  </defs>
+  <rect x="40" y="40" width="304" height="304" rx="23" transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity=".23"/>
+  <rect x="40" y="40" width="304" height="304" rx="23" transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity=".19"/>
+  <rect x="40" y="40" width="304" height="304" rx="23" fill="url(#binding)"/>
+  <path fill="url(#paper)" d="M58 324Q58 300 85 300H294Q321 300 336 281V317Q336 335 318 335H73Q58 335 58 324Z"/>
+  <path fill="#c4b996" opacity=".74" d="M75 319H316Q329 318 335 311Q330 322 316 322ZM91 328H322L313 330H78Z"/>
+  <path d="M48 319Q56 302 92 302H306Q335 302 341 281Q339 313 308 313H91Q57 313 48 319Z" fill="#001d61" filter="url(#contact)" opacity=".55"/>
+  <g clip-path="url(#cover)">
+    <path fill="url(#blue)" d="M40 40H344V330H40Z"/>
+    <path fill="url(#spine)" d="M40 40H94V321H40Z"/>
+    <path fill="#00277b" opacity=".38" d="M91 40H95V311H91Z"/>
+    <path fill="#68a5ff" opacity=".53" d="M40 321V40H344V68Q340 43 318 43H64Q43 43 43 64Z"/>
+    <path fill="#002278" opacity=".31" d="M127 233L210 316H357V208L262 113L130 99Z"/>
+  </g>
+  <path d="M209.2315 95.13075L130.56175 94.5A2.175 2.175 0 0 0 128.3505 96.62425V232.0325A2.39975 2.39975 0 0 0 129.554 234.0625L188.4965 268.23175A1.943 1.943 0 0 0 191.1355 267.56475A1.9575 1.9575 0 0 0 191.411 266.56425V139.99375A2.3925 2.3925 0 0 0 190.135 137.87675L158.844 120.78125A1.25425 1.25425 0 0 1 158.235 119.25875A1.25425 1.25425 0 0 1 159.66325 118.44675L216.24225 128.111A2.2475 2.2475 0 0 1 218.06925 130.3005V244.24875A2.22575 2.22575 0 0 0 220.3095 246.48175H220.56325C262.4755 241.8055 291.03325 212.4575 291.64225 171.74875C292.20775 126.21875 258.3285 95.76875 209.2315 95.13075Z" fill="#001350" opacity=".6" transform="translate(1 4)" filter="url(#contact)"/>
+  <path d="M209.2315 95.13075L130.56175 94.5A2.175 2.175 0 0 0 128.3505 96.62425V232.0325A2.39975 2.39975 0 0 0 129.554 234.0625L188.4965 268.23175A1.943 1.943 0 0 0 191.1355 267.56475A1.9575 1.9575 0 0 0 191.411 266.56425V139.99375A2.3925 2.3925 0 0 0 190.135 137.87675L158.844 120.78125A1.25425 1.25425 0 0 1 158.235 119.25875A1.25425 1.25425 0 0 1 159.66325 118.44675L216.24225 128.111A2.2475 2.2475 0 0 1 218.06925 130.3005V244.24875A2.22575 2.22575 0 0 0 220.3095 246.48175H220.56325C262.4755 241.8055 291.03325 212.4575 291.64225 171.74875C292.20775 126.21875 258.3285 95.76875 209.2315 95.13075Z" fill="url(#letter)"/>
+  <path d="M123 94L163 116L192 143V276L123 240Z" fill="#27417a" opacity=".075" clip-path="url(#symbol)"/>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Arc</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <linearGradient id="green" x2=".32" y2="1"><stop offset="0" stop-color="#35d788"/><stop offset="0.5" stop-color="#1fc375"/><stop offset="1" stop-color="#13ae57"/></linearGradient>
+    <linearGradient id="ivory" x2=".32" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#fffefa"/><stop offset="1" stop-color="#f2f1ef"/></linearGradient>
+    <clipPath id="tile"><rect x="40" y="40" width="304" height="304" rx="23"/></clipPath>
+  </defs>
+  <rect x="40" y="40" width="304" height="304" rx="23" fill="#10161c" opacity=".23" transform="translate(0 5)" filter="url(#ambient)"/>
+  <rect x="40" y="40" width="304" height="304" rx="23" fill="#10161c" opacity=".19" transform="translate(0 2)" filter="url(#contact)"/>
+  <rect x="40" y="40" width="304" height="304" rx="23" fill="#07954b" transform="translate(0 3)"/>
+  <rect x="40" y="40" width="304" height="304" rx="23" fill="url(#green)"/>
+  <g clip-path="url(#tile)">
+    <path d="M107 275L188 356H356V218L201 77L135 111L91 181Z" fill="#00652f" opacity=".29"/>
+    <path d="M135 249L194 308L301 200L240 139L185 206Z" fill="#00662d" opacity=".15"/>
+    <rect x="40" y="40" width="304" height="304" rx="23" fill="none" stroke="#98ffbd" stroke-width="5" stroke-opacity=".31"/>
+    <path d="M311.0000 192.0000A119 119 0 1 1 192.0000 73.0000A13 13 0 0 1 192.0000 99.0000A93 93 0 1 0 285.0000 192.0000A13 13 0 0 1 311.0000 192.0000ZM134.7244 249.2756A81 81 0 1 1 249.2756 249.2756A13 13 0 0 1 230.8909 230.8909A55 55 0 1 0 153.1091 230.8909A13 13 0 0 1 134.7244 249.2756ZM162.8054 225.5846A44.5 44.5 0 1 1 221.1946 225.5846A12.5 12.5 0 0 1 204.7932 206.7168A19.5 19.5 0 1 0 179.2068 206.7168A12.5 12.5 0 0 1 162.8054 225.5846Z" fill="#046837" opacity=".53" transform="translate(1 4)" filter="url(#contact)"/>
+    <path d="M311.0000 192.0000A119 119 0 1 1 192.0000 73.0000A13 13 0 0 1 192.0000 99.0000A93 93 0 1 0 285.0000 192.0000A13 13 0 0 1 311.0000 192.0000ZM134.7244 249.2756A81 81 0 1 1 249.2756 249.2756A13 13 0 0 1 230.8909 230.8909A55 55 0 1 0 153.1091 230.8909A13 13 0 0 1 134.7244 249.2756ZM162.8054 225.5846A44.5 44.5 0 1 1 221.1946 225.5846A12.5 12.5 0 0 1 204.7932 206.7168A19.5 19.5 0 1 0 179.2068 206.7168A12.5 12.5 0 0 1 162.8054 225.5846Z" fill="url(#ivory)"/>
+  </g>
+</svg>

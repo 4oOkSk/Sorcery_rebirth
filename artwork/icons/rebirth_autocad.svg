@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>AutoCAD</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <clipPath id="contour"><path d="M32 94Q32 80 44 73L96 43Q104 39 116 39H311Q330 39 330 58V84H339Q352 84 352 98V330Q352 343 339 343H72Q52 343 52 322V317L44 322Q32 328 32 314Z"/></clipPath>
+    <linearGradient id="cover" x2=".36" y2="1"><stop offset="0" stop-color="#ff0957"/><stop offset="0.5" stop-color="#e30048"/><stop offset="1" stop-color="#c1003b"/></linearGradient>
+    <linearGradient id="plate" x2=".36" y2="1"><stop offset="0" stop-color="#fa0c57"/><stop offset="0.5" stop-color="#e80047"/><stop offset="1" stop-color="#c20036"/></linearGradient>
+    <linearGradient id="page" x2=".36" y2="1"><stop offset="0" stop-color="#f5f3ef"/><stop offset="0.5" stop-color="#fff9f7"/><stop offset="1" stop-color="#e2cbd7"/></linearGradient>
+    <linearGradient id="ivory" x2=".6" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#fdfcfa"/><stop offset="1" stop-color="#eeeef2"/></linearGradient>
+  </defs>
+  <path d="M32 94Q32 80 44 73L96 43Q104 39 116 39H311Q330 39 330 58V84H339Q352 84 352 98V330Q352 343 339 343H72Q52 343 52 322V317L44 322Q32 328 32 314Z" fill="#10161c" opacity=".23" transform="translate(0 5)" filter="url(#ambient)"/>
+  <path d="M32 94Q32 80 44 73L96 43Q104 39 116 39H311Q330 39 330 58V84H339Q352 84 352 98V330Q352 343 339 343H72Q52 343 52 322V317L44 322Q32 328 32 314Z" fill="#10161c" opacity=".19" transform="translate(0 2)" filter="url(#contact)"/>
+  <g clip-path="url(#contour)">
+    <path d="M12 12H372V372H12Z" fill="url(#cover)"/>
+    <path d="M32 97H356V350H32Z" fill="#8f002f" opacity=".65"/>
+    <path d="M32 53L110 30H330V304H71L32 331Z" fill="#490524" opacity=".57" transform="translate(2 5)" filter="url(#contact)"/>
+    <path d="M32 53L110 30H330V304H71L32 331Z" fill="url(#plate)"/>
+    <path d="M32 79L107 37V283L32 331Z" fill="#9a0034" opacity=".42"/>
+    <path d="M37 85L108 42H310Q325 42 327 57" fill="none" opacity=".62" stroke="#ff9eb3" stroke-width="4"/>
+    <path d="M61 291L128 358H366V157L323 115L303 127L303 85L231 105L116 207Z" fill="#740128" opacity=".35"/>
+    <path d="M314.1947625 114.851575V276.63895H106.8705L84.37665 290.1054625V295.1601625C84.37665 302.7944125 90.6765375 309.0518875 98.3107875 309.0518875H322.5V114.851575H314.1947625Z" fill="#480019" opacity=".59" transform="translate(1 4)" filter="url(#contact)"/>
+    <path d="M314.1947625 114.851575V276.63895H106.8705L84.37665 290.1054625V295.1601625C84.37665 302.7944125 90.6765375 309.0518875 98.3107875 309.0518875H322.5V114.851575H314.1947625Z" fill="url(#page)"/>
+    <path d="M103.5558 70.9481125V71.11885L61.5 96.3097V291.12445L103.8744375 265.76395H303.3197625V84.8398375C303.3197625 77.2055875 297.041625 70.9481125 289.407375 70.9481125H103.5558ZM185.181375 114.5546875H221.077575L253.532925 222.7739875H225.3895125L219.20925 198.963175H186.7539L180.5518875 222.4760125H154.2778875L185.181375 114.5546875ZM202.51395 132.1624L191.7031125 179.1891625H213.9620625L202.51395 132.1624Z" fill="#660023" opacity=".58" transform="translate(1 4)" filter="url(#contact)"/>
+    <path d="M103.5558 70.9481125V71.11885L61.5 96.3097V291.12445L103.8744375 265.76395H303.3197625V84.8398375C303.3197625 77.2055875 297.041625 70.9481125 289.407375 70.9481125H103.5558ZM185.181375 114.5546875H221.077575L253.532925 222.7739875H225.3895125L219.20925 198.963175H186.7539L180.5518875 222.4760125H154.2778875L185.181375 114.5546875ZM202.51395 132.1624L191.7031125 179.1891625H213.9620625L202.51395 132.1624Z" fill="#eebfc9" transform="translate(0 2)"/>
+    <path d="M103.5558 70.9481125V71.11885L61.5 96.3097V291.12445L103.8744375 265.76395H303.3197625V84.8398375C303.3197625 77.2055875 297.041625 70.9481125 289.407375 70.9481125H103.5558ZM185.181375 114.5546875H221.077575L253.532925 222.7739875H225.3895125L219.20925 198.963175H186.7539L180.5518875 222.4760125H154.2778875L185.181375 114.5546875ZM202.51395 132.1624L191.7031125 179.1891625H213.9620625L202.51395 132.1624Z" fill="url(#ivory)"/>
+    <path d="M61.5 96.31L103.56 71.12L103.87 265.76L61.5 291.12Z" fill="#cfbfce" opacity=".42"/>
+    <path d="M103.56 71.12V265.76L116 266V71.12Z" fill="#fff" opacity=".55"/>
+  </g>
+</svg>

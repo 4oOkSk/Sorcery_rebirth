@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Guilded</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <linearGradient id="gold" x2=".32" y2="1"><stop offset="0" stop-color="#ffdd39"/><stop offset="0.5" stop-color="#ffc509"/><stop offset="1" stop-color="#f6b400"/></linearGradient>
+    <linearGradient id="rind" x2=".32" y2="1"><stop offset="0" stop-color="#dfa200"/><stop offset="1" stop-color="#c68c00"/></linearGradient>
+    <linearGradient id="ebony" x2="0.5" y2="1"><stop offset="0" stop-color="#3b3b3c"/><stop offset="0.5" stop-color="#27282b"/><stop offset="1" stop-color="#191a20"/></linearGradient>
+    <clipPath id="contour"><path d="M77 40H307A35 35 0 0 1 342 75V278Q342 305 317 312V333Q317 346 306 339L273 314H77Q42 314 42 279V75A35 35 0 0 1 77 40Z"/></clipPath>
+    <clipPath id="shield"><path d="M101 101H282L281 137H141Q145 193 192 226Q211 212 224.5 193H187Q173 180 170 158H279Q263 225 192 269Q98 215 101 101Z"/></clipPath>
+  </defs>
+  <g transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity=".23">
+    <path d="M77 40H307A35 35 0 0 1 342 75V278Q342 305 317 312V333Q317 346 306 339L273 314H77Q42 314 42 279V75A35 35 0 0 1 77 40Z"/>
+    <path d="M77 40H307A35 35 0 0 1 342 75V278Q342 305 317 312V333Q317 346 306 339L273 314H77Q42 314 42 279V75A35 35 0 0 1 77 40Z" transform="translate(0 6)"/>
+  </g>
+  <g transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity=".19">
+    <path d="M77 40H307A35 35 0 0 1 342 75V278Q342 305 317 312V333Q317 346 306 339L273 314H77Q42 314 42 279V75A35 35 0 0 1 77 40Z"/>
+    <path d="M77 40H307A35 35 0 0 1 342 75V278Q342 305 317 312V333Q317 346 306 339L273 314H77Q42 314 42 279V75A35 35 0 0 1 77 40Z" transform="translate(0 6)"/>
+  </g>
+  <path d="M77 40H307A35 35 0 0 1 342 75V278Q342 305 317 312V333Q317 346 306 339L273 314H77Q42 314 42 279V75A35 35 0 0 1 77 40Z" fill="url(#rind)" transform="translate(0 6)"/>
+  <path d="M77 40H307A35 35 0 0 1 342 75V278Q342 305 317 312V333Q317 346 306 339L273 314H77Q42 314 42 279V75A35 35 0 0 1 77 40Z" fill="url(#gold)"/>
+  <g clip-path="url(#contour)">
+    <path d="M42 277V75A35 35 0 0 1 77 40H307A35 35 0 0 1 342 75" fill="none" stroke="#fff7c8" stroke-width="6" opacity=".55"/>
+    <path d="M273 314H317V340Z" fill="#fff08c" opacity=".29"/>
+    <path d="M101 101H282L281 137H141Q145 193 192 226Q211 212 224.5 193H187Q173 180 170 158H279Q263 225 192 269Q98 215 101 101Z" fill="#995000" opacity=".27" transform="translate(8 8)"/>
+    <path d="M101 101H282L281 137H141Q145 193 192 226Q211 212 224.5 193H187Q173 180 170 158H279Q263 225 192 269Q98 215 101 101Z" fill="#9e5a00" opacity=".41" transform="translate(1 3)" filter="url(#contact)"/>
+    <path d="M101 101H282L281 137H141Q145 193 192 226Q211 212 224.5 193H187Q173 180 170 158H279Q263 225 192 269Q98 215 101 101Z" fill="url(#ebony)"/>
+    <g clip-path="url(#shield)">
+      <path d="M101 101H282L281 137H141Z" fill="#fff" opacity=".045"/>
+      <path d="M101 101H282M170 158H279" fill="none" stroke="#fff" stroke-width="4" opacity=".18"/>
+    </g>
+  </g>
+</svg>

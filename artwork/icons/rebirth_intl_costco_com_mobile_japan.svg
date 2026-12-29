@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Costco</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <linearGradient id="scarlet" x2=".32" y2="1"><stop offset="0" stop-color="#ff2342"/><stop offset="0.5" stop-color="#e90020"/><stop offset="1" stop-color="#cc001b"/></linearGradient>
+    <linearGradient id="blue" x2=".32" y2="1"><stop offset="0" stop-color="#117df0"/><stop offset="0.5" stop-color="#0060d8"/><stop offset="1" stop-color="#034dbf"/></linearGradient>
+    <linearGradient id="paper" x2=".32" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#fdfcf9"/><stop offset="1" stop-color="#efefef"/></linearGradient>
+    <clipPath id="contour"><rect x="40" y="43" width="304" height="298" rx="33"/></clipPath>
+  </defs>
+  <g transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity=".23">
+    <rect x="40" y="43" width="304" height="298" rx="33"/>
+    <rect x="40" y="47" width="304" height="298" rx="33"/>
+  </g>
+  <g transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity=".19">
+    <rect x="40" y="43" width="304" height="298" rx="33"/>
+    <rect x="40" y="47" width="304" height="298" rx="33"/>
+  </g>
+  <rect x="40" y="43" width="304" height="298" rx="33" fill="#01459e" transform="translate(0 4)"/>
+  <g clip-path="url(#contour)">
+    <path d="M38 41H346V345H38Z" fill="url(#paper)"/>
+    <path d="M40 79H43V303H40ZM341 79H344V303H341Z" fill="#a1afc1"/>
+    <path d="M36 38H348V79H36Z" fill="url(#scarlet)"/>
+    <path d="M40 79V76A33 33 0 0 1 73 43H311A33 33 0 0 1 344 76V79" fill="none" stroke="#ffb09f" stroke-width="6" opacity=".4"/>
+    <path d="M118.38 248.13L177.25 307H349V184.1L275 110.1L143 172Z" fill="#2a344f" opacity=".115"/>
+    <path d="M268 115L257.5 166C232 144 195 151 178 174C160 199 179 229 215 221Q233 218 249 207L237 257C157 281 97 250 109 192C121 136 193 95 268 115Z" fill="#2e3140" opacity=".21" transform="translate(2 5)" filter="url(#ambient)"/>
+    <path d="M268 115L257.5 166C232 144 195 151 178 174C160 199 179 229 215 221Q233 218 249 207L237 257C157 281 97 250 109 192C121 136 193 95 268 115Z" fill="#fff" stroke="#fff" stroke-width="12"/>
+    <path d="M268 115L257.5 166C232 144 195 151 178 174C160 199 179 229 215 221Q233 218 249 207L237 257C157 281 97 250 109 192C121 136 193 95 268 115Z" fill="url(#scarlet)"/>
+    <path d="M37 303H346V344H37Z" fill="url(#blue)"/>
+    <path d="M40 302H344" fill="none" stroke="#fff" stroke-width="2" opacity=".8"/>
+  </g>
+</svg>

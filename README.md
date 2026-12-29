@@ -14,7 +14,7 @@ A continuation of [SorceryIconPack](https://github.com/sorcererxw/SorceryIconPac
 
 Each new illustration draws its concept and silhouette from the application's function and recognizable brand, using Sorcery's thin paper layers, edge highlights and directional shadows. Designs are reviewed together for repeated constructions and at 48 px on light and dark backgrounds. Public app-store listings and upstream artwork supply identity references; original Sorcery artwork supplies the style. Individual sources and artwork hashes are recorded in [catalog/icons.json](catalog/icons.json) and [third-party notices](THIRD_PARTY_NOTICES.md).
 
-Batch 1 replaces **18 of 675** GPT illustrations with custom layered SVG artwork. The remaining 657 illustrations and the optically adjusted Snapchat are 384 px transparent PNGs. The APK packages all Rebirth designs as **192 × 192 PNGs** for launcher compatibility. The inherited collection retains its original PNG bytes. Building uses checked-in artwork and runs offline.
+All **675** former GPT illustrations have been redrawn as custom layered SVG artwork (`384 × 384` viewBox); only the optically adjusted Snapchat remains a 384 px transparent PNG. The APK packages all Rebirth designs as **192 × 192 PNGs** for launcher compatibility. The inherited collection retains its original PNG bytes. Building uses checked-in artwork and runs offline.
 
 ## Apply
 
@@ -56,12 +56,12 @@ New project code is licensed under **GPL-2.0-only**. Original Sorcery material f
 
 ## 中文
 
-Sorcery_rebirth 收录 676 张 Rebirth 与 1,683 张原版图标。首批已将 675 张 GPT 插画中的 18 张重绘成剪纸 SVG，其余 657 张和单独调整过大小的 Snapchat 保留 384 像素 PNG。APK 使用 192 像素 Rebirth 图标，原版 PNG 保持原始字节。124 组现代应用映射直接复用原版，选择“全部”即可跨集搜索支付宝、微信和包名。
+Sorcery_rebirth 收录 676 张 Rebirth 与 1,683 张原版图标。全部 675 张新图标已重绘为分层剪纸 SVG 源稿，仅单独调整过视觉大小的 Snapchat 保留 384 像素 PNG。APK 使用 192 像素 Rebirth 图标，原版 PNG 保持原始字节。124 组现代应用映射直接复用原版，选择“全部”即可跨集搜索支付宝、微信和包名。
 
 安装 Release 中的 APK，在桌面或 Global Icon Pack 中选择 **Sorcery_rebirth**。独立包名支持与原包共存。包内有离线搜索和图标选择界面，支持 Android 8.0 及以上。具体数量见 `catalog/stats.json`，来源按图标登记。
 
 ## 日本語
 
-Sorcery_rebirth は Rebirth 676 点と原版 1,683 点を収録しています。GPT イラスト 675 点のうち、最初の 18 点を切り絵風の SVG に描き直しました。残りの 657 点とサイズ調整済みの Snapchat は 384 px PNG です。APK 内の Rebirth は 192 px PNG で、原版の画像データはそのままです。124 件の対応には原版を直接使用し、「すべて」で両方のコレクションを検索できます。
+Sorcery_rebirth は Rebirth 676 点と原版 1,683 点を収録しています。新アイコン 675 点はすべて切り絵風の階層 SVG に描き直し済みで、サイズ調整済みの Snapchat のみ 384 px PNG です。APK 内の Rebirth は 192 px PNG で、原版の画像データはそのままです。124 件の対応には原版を直接使用し、「すべて」で両方のコレクションを検索できます。
 
 Release の APK をインストールし、ランチャーまたは Global Icon Pack で **Sorcery_rebirth** を選択してください。Android 8.0 以降に対応し、元の Sorcery と共存できます。SVG・PNG 原画、対応アプリ一覧、出典、ギャラリー、ビルドツールを公開しています。

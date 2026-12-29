@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Boosty</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <linearGradient id="ivory" x2=".29" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset=".54" stop-color="#fcfcfb"/><stop offset="1" stop-color="#f1f0ef"/></linearGradient>
+    <linearGradient id="edge" x2=".4" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity=".42"/><stop offset=".48" stop-color="#ffffff" stop-opacity=".05"/><stop offset="1" stop-color="#080e23" stop-opacity=".24"/></linearGradient>
+    <clipPath id="contour"><circle cx="192" cy="192" r="161"/></clipPath>
+    <linearGradient id="ember" x2=".38" y2="1"><stop offset="0" stop-color="#ff7834"/><stop offset=".48" stop-color="#fc5615"/><stop offset="1" stop-color="#ee3905"/></linearGradient>
+    <linearGradient id="flash" x2="1" y2=".6"><stop offset="0" stop-color="#fff2e6"/><stop offset=".5" stop-color="#fff"/><stop offset="1" stop-color="#f8eee6"/></linearGradient>
+  </defs>
+  <circle cx="192" cy="192" r="161" transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity=".23"/>
+  <circle cx="192" cy="192" r="161" transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity=".19"/>
+  <g clip-path="url(#contour)">
+    <path d="M30 30H354V354H30Z" fill="url(#ember)"/>
+    <path d="M5 320L153 30H211L112 320Z" fill="#ffb33d" opacity=".14"/>
+    <path d="M203 78L256 131L277 151L362 236V362H194L116 284L133 214Z" fill="#9c2003" opacity=".24"/>
+    <path d="M103.2795 214.2015L142.6095 78H203.0485L190.86 120.218L190.499 120.9495L158.408 232.413H188.333C175.7835 263.6585 166.008 288.1495 159.016 305.8765C103.764 305.278 88.317 265.7105 101.826 218.904M159.263 306L232.128 201.1675H201.253L228.138 133.974C274.232 138.8 295.9395 175.109 283.1525 219.018C269.52 266.195 214.268 306 160.46 306H159.2535Z" fill="#932203" opacity=".46" filter="url(#contact)" transform="translate(1 4)"/>
+    <path d="M103.2795 214.2015L142.6095 78H203.0485L190.86 120.218L190.499 120.9495L158.408 232.413H188.333C175.7835 263.6585 166.008 288.1495 159.016 305.8765C103.764 305.278 88.317 265.7105 101.826 218.904" fill="url(#ivory)"/>
+    <path d="M159.263 306L232.128 201.1675H201.253L228.138 133.974C274.232 138.8 295.9395 175.109 283.1525 219.018C269.52 266.195 214.268 306 160.46 306H159.2535Z" fill="url(#flash)"/>
+    <path d="M158.98 306L232.13 201.17L221 227Z" fill="#edc7b2" opacity=".48"/>
+    <circle cx="192" cy="192" r="161" fill="none" stroke="url(#edge)" stroke-width="5"/>
+  </g>
+</svg>

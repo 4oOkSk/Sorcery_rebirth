@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Investing.com</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <clipPath id="contour">
+      <rect x="35" y="35" width="314" height="283" rx="34"/>
+      <path d="M94 310H128L115 340Q113 345 107 345H87Q79 345 82 337ZM256 310H290L302 337Q305 345 297 345H277Q271 345 269 340ZM167 313H217L222 337H231Q243 337 243 350H141Q141 337 153 337H162Z"/>
+    </clipPath>
+    <clipPath id="screen"><rect x="52" y="52" width="280" height="248" rx="19"/></clipPath>
+    <linearGradient id="frame" x2=".48" y2="1"><stop offset="0" stop-color="#44536a"/><stop offset="1" stop-color="#233147"/></linearGradient>
+    <linearGradient id="glass" x2=".86" y2="1"><stop offset="0" stop-color="#202d3f"/><stop offset="1" stop-color="#0c1520"/></linearGradient>
+    <linearGradient id="gold" x2=".29" y2="1"><stop offset="0" stop-color="#ffe239"/><stop offset=".55" stop-color="#ffbb00"/><stop offset="1" stop-color="#ff9d00"/></linearGradient>
+    <linearGradient id="stand" x2=".1" y2="1"><stop offset="0" stop-color="#0f1522"/><stop offset="1" stop-color="#384963"/></linearGradient>
+  </defs>
+  <g transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity=".23">
+    <rect x="35" y="35" width="314" height="283" rx="34"/>
+    <path d="M94 310H128L115 340Q113 345 107 345H87Q79 345 82 337ZM256 310H290L302 337Q305 345 297 345H277Q271 345 269 340ZM167 313H217L222 337H231Q243 337 243 350H141Q141 337 153 337H162Z"/>
+  </g>
+  <g transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity=".19">
+    <rect x="35" y="35" width="314" height="283" rx="34"/>
+    <path d="M94 310H128L115 340Q113 345 107 345H87Q79 345 82 337ZM256 310H290L302 337Q305 345 297 345H277Q271 345 269 340ZM167 313H217L222 337H231Q243 337 243 350H141Q141 337 153 337H162Z"/>
+  </g>
+  <path d="M94 310H128L115 340Q113 345 107 345H87Q79 345 82 337ZM256 310H290L302 337Q305 345 297 345H277Q271 345 269 340ZM167 313H217L222 337H231Q243 337 243 350H141Q141 337 153 337H162Z" fill="url(#stand)"/>
+  <path d="M141 350Q141 337 153 337H231Q243 337 243 350Z" fill="url(#frame)"/>
+  <rect x="35" y="35" width="314" height="283" rx="34" fill="url(#frame)"/>
+  <path fill="none" stroke="#9fb5cf" stroke-opacity=".38" stroke-width="3" d="M37 282V69Q37 37 69 37H315Q347 37 347 69"/>
+  <rect x="52" y="54" width="280" height="248" rx="19" fill="#536683"/>
+  <g clip-path="url(#screen)">
+    <path d="M52 52H332V300H52Z" fill="url(#glass)"/>
+    <rect x="52" y="55" width="280" height="255" rx="20" fill="none" stroke="#03080d" filter="url(#contact)" stroke-width="8" opacity=".59"/>
+    <path fill="#263448" d="M47 284L102 242L143 271L212 213L255 246L340 181V309H47Z"/>
+    <path fill="#050c17" opacity=".8" d="M46 277L102 234L143 263L212 202L255 236L345 169V211L257 278L212 242L144 300L102 268L54 306Z"/>
+    <path fill="url(#gold)" d="M46 269L102 225L143 257L212 195L255 230L337 168V194L255 257L212 221L144 283L102 251L46 295Z"/>
+    <path d="M46 270L102 226L143 258L212 196L255 231L337 169" fill="none" stroke="#ffed6f" stroke-width="2"/>
+    <path d="M66 85H77V130H66ZM82 130V97H92V101C99 93 114 94 114 109V130H104V111C104 102 92 102 92 111V130ZM115 97H126L133 119L140 97H151L138 130H127ZM182 116H160C161 124 169 125 176 120L181 125C169 137 150 130 150 113C150 90 185 89 182 116ZM160 109H172C171 101 161 101 160 109ZM183 125L188 119C194 124 203 126 203 121C203 116 184 120 184 107C184 94 202 93 212 100L208 106C202 103 194 102 194 106C194 110 213 108 213 120C213 133 194 135 183 125ZM216 89L226 86V97H233V105H226V118Q226 124 233 121V129Q216 135 216 119ZM236 130V98L246 96V130ZM251 130V97H261V101C268 93 283 94 283 109V130H273V111C273 102 261 102 261 111V130ZM309 97H319V128Q319 143 301 142Q293 142 287 137L292 131Q308 140 309 125C300 133 285 127 285 112C285 97 300 91 309 100ZM295 112C295 124 309 124 309 112C309 101 295 101 295 112Z" fill="#fff" fill-rule="evenodd"/>
+    <path d="M236 85L247 81V90L236 93Z" fill="url(#gold)"/>
+    <rect x="239" y="164" width="4.5" height="4.5" fill="#fff"/>
+    <path d="M264 153C263 146 248 145 248 158C248 169 261 170 264 162M269 158A8.5 9.5 0 1 0 286 158A8.5 9.5 0 1 0 269 158M291 168V148M291 154C294 146 304 146 304 154V168M304 154C307 146 317 146 317 154V168" fill="none" stroke="#fff" stroke-width="3.3"/>
+  </g>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Miro</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <clipPath id="contour"><rect x="40" y="40" width="304" height="304" rx="23"/></clipPath>
+    <linearGradient id="paper" x2=".34" y2="1"><stop offset="0" stop-color="#2b2275"/><stop offset="0.5" stop-color="#1a105d"/><stop offset="1" stop-color="#0e0746"/></linearGradient>
+    <linearGradient id="ivory" x2=".34" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#fbfaf7"/><stop offset="1" stop-color="#eaeaf0"/></linearGradient>
+    <clipPath id="strips"><path d="M236.484 93H207.675L233.25 132.666L179.163 93H150.32925l25.5915 51.975L121.8255 93H93l25.1625 67.08075L93 291h28.8255L175.9125 150.62625L150.32925 291h28.8255L233.25 138.3255L207.66675 291h28.81725L291 123.294L236.484 93Z"/></clipPath>
+    <linearGradient id="bend" x2=".88" y2=".55"><stop offset="0" stop-color="#fffeff"/><stop offset="0.5" stop-color="#e4e3f2"/><stop offset="1" stop-color="#c7c3e6"/></linearGradient>
+  </defs>
+  <rect x="40" y="40" width="304" height="304" rx="23" fill="#10161c" opacity=".23" transform="translate(0 5)" filter="url(#ambient)"/>
+  <rect x="40" y="40" width="304" height="304" rx="23" fill="#10161c" opacity=".19" transform="translate(0 2)" filter="url(#contact)"/>
+  <g clip-path="url(#contour)">
+    <path d="M0 0H384V384H0Z" fill="url(#paper)"/>
+    <path d="M41 322V63Q41 41 63 41H321Q333 41 339 50" fill="none" opacity=".16" stroke="#fff" stroke-width="3"/>
+    <path d="M93 291L168 366H370V202.294L291 123.294L233 136L179.163 93L176 148L121.8255 93L119 160Z" fill="#06032c" opacity=".52"/>
+    <path d="M236.484 93H207.675L233.25 132.666L179.163 93H150.32925l25.5915 51.975L121.8255 93H93l25.1625 67.08075L93 291h28.8255L175.9125 150.62625L150.32925 291h28.8255L233.25 138.3255L207.66675 291h28.81725L291 123.294L236.484 93Z" fill="#050321" opacity=".64" transform="translate(1 4)" filter="url(#contact)"/>
+    <g clip-path="url(#strips)">
+      <path d="M0 0H384V384H0Z" fill="url(#ivory)"/>
+      <path d="M93 93H121.8255L175.92075 144.975L175.9125 150.62625L118.1625 160.08075Z" fill="url(#bend)"/>
+      <path d="M150.32925 93H179.163L233.25 132.666V138.3255L175.9125 150.62625V144.975Z" fill="url(#bend)"/>
+      <path d="M207.675 93H236.484L291 123.294L233.25 138.3255V132.666Z" fill="url(#bend)"/>
+      <path d="M93 291L175.92 150.63L121.82 291ZM150.32 291L233.25 138.33L179.15 291ZM207.66 291L291 123.29L236.47 291Z" fill="#c1bdec" opacity=".24"/>
+    </g>
+    <rect x="40" y="40" width="304" height="304" rx="23" fill="none" stroke="#dddfff" stroke-width="6" opacity=".18"/>
+  </g>
+</svg>

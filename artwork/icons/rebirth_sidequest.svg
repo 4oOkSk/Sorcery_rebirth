@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>SideQuest</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <linearGradient id="strap" x2=".35" y2="1"><stop offset="0" stop-color="#7037b5"/><stop offset="1" stop-color="#361066"/></linearGradient>
+    <linearGradient id="shell" x2=".23" y2="1"><stop offset="0" stop-color="#bd7aff"/><stop offset=".48" stop-color="#8324ec"/><stop offset="1" stop-color="#530fa7"/></linearGradient>
+    <linearGradient id="visor" x2=".7" y2=".7"><stop offset="0" stop-color="#ac3aff"/><stop offset=".48" stop-color="#9026fe"/><stop offset="1" stop-color="#7816ed"/></linearGradient>
+    <linearGradient id="cart" x2=".16" y2="1"><stop offset="0" stop-color="#00e1e5"/><stop offset=".65" stop-color="#00bcd5"/><stop offset="1" stop-color="#0091ab"/></linearGradient>
+    <linearGradient id="shadow" x2=".65" y2=".7"><stop offset="0" stop-color="#361174" stop-opacity=".46"/><stop offset="1" stop-color="#6211db" stop-opacity="0"/></linearGradient>
+    <clipPath id="front"><path d="M44 229C44 179 66 161 113 161H275Q340 161 340 229V263C340 296 315 319 284 319H239C206 319 223 289 192 289S178 319 145 319H100C69 319 44 296 44 263Z"/></clipPath>
+    <clipPath id="card"><path d="M47 99Q42 79 62 74L148 52Q169 47 174 69L201 191L75 206Z"/></clipPath>
+  </defs>
+  <path d="M47 99Q42 79 62 74L148 52Q169 47 174 69L183 106H194Q195 94 207 94H227Q241 94 241 106Q291 117 307 161Q330 177 338 207Q355 208 355 227V265Q355 280 337 284Q327 335 279 335H239C209 335 218 305 192 305S175 335 145 335H105Q57 335 47 284Q29 280 29 265V227Q29 208 47 207Q50 188 65 171Z" fill="#10161c" opacity=".23" filter="url(#ambient)" transform="translate(0 5)"/>
+  <path d="M47 99Q42 79 62 74L148 52Q169 47 174 69L183 106H194Q195 94 207 94H227Q241 94 241 106Q291 117 307 161Q330 177 338 207Q355 208 355 227V265Q355 280 337 284Q327 335 279 335H239C209 335 218 305 192 305S175 335 145 335H105Q57 335 47 284Q29 280 29 265V227Q29 208 47 207Q50 188 65 171Z" fill="#10161c" opacity=".19" filter="url(#contact)" transform="translate(0 2)"/>
+  <path d="M149 122Q183 98 227 103Q292 108 307 171H277Q254 119 156 143Z" fill="url(#strap)" stroke="#9667ca" stroke-width="2"/>
+  <g fill="url(#strap)" stroke="#ac82ee" stroke-opacity=".49" stroke-width="3">
+    <rect x="194" y="94" width="47" height="83" rx="11"/>
+    <rect x="29" y="207" width="326" height="77" rx="17"/>
+  </g>
+  <path d="M44 229Q44 154 113 154H275Q340 154 340 229V269Q340 335 279 335H239C209 335 218 305 192 305S175 335 145 335H105Q44 335 44 269Z" fill="url(#shell)" stroke="#ca96fc" stroke-opacity=".46" stroke-width="2.5"/>
+  <g clip-path="url(#front)">
+    <path d="M44 161H340V319H44Z" fill="url(#visor)"/>
+    <path d="M82 211L191 320H329V304L206 181Z" fill="url(#shadow)"/>
+    <path d="M70 191L196 176C211 174 213 194 198 196L72 211C57 213 55 193 70 191Z" fill="#bc70ff"/>
+    <path d="M70 188L196 173C209 171 211 188 198 191L72 206C59 208 57 190 70 188Z" fill="#280951"/>
+    <path d="M202 162H275Q333 162 340 219Q330 166 275 165H202Z" fill="#ebc7ff" opacity=".34"/>
+  </g>
+  <g clip-path="url(#card)">
+    <path d="M40 43H204V208H40Z" fill="url(#cart)"/>
+    <path d="M47 99Q42 79 62 74L148 52Q169 47 174 69" fill="none" stroke="#7affff" stroke-opacity=".63" stroke-width="6"/>
+    <path d="M94 165L141 212L224 202V165L139 80L97 99L73 134Z" fill="#005891" opacity=".21"/>
+    <g transform="rotate(-8 120 127)">
+      <path d="M69 126L94 86L108 110H113L116 104L104 82H146L169 123H143L140 127L143 133H169L146 171H98L114 147L111 142H104L90 164ZM80 123L94 100L98 106L92 116H116L129 94H118L115 89H140L119 123ZM124 127L144 93L158 116H150L145 106L132 127L143 148L150 139H157L144 161ZM78 129L90 151L94 145L89 135H115L126 157H115L111 164H138L118 129Z" fill="#00506a" fill-rule="evenodd" opacity=".56" transform="translate(1 3)" filter="url(#contact)"/>
+      <path d="M69 126L94 86L108 110H113L116 104L104 82H146L169 123H143L140 127L143 133H169L146 171H98L114 147L111 142H104L90 164ZM80 123L94 100L98 106L92 116H116L129 94H118L115 89H140L119 123ZM124 127L144 93L158 116H150L145 106L132 127L143 148L150 139H157L144 161ZM78 129L90 151L94 145L89 135H115L126 157H115L111 164H138L118 129Z" fill="#fff" fill-rule="evenodd"/>
+    </g>
+    <path d="M86 193L113 190A3.5 3.5 0 0 1 114 197L87 200A3.5 3.5 0 0 1 86 193Z" fill="#eaffff"/>
+  </g>
+</svg>

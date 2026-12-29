@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Freelancer</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <clipPath id="contour"><circle cx="192" cy="192" r="161"/></clipPath>
+    <linearGradient id="ocean" x2=".32" y2="1"><stop offset="0" stop-color="#1abcff"/><stop offset="0.5" stop-color="#00a6f6"/><stop offset="1" stop-color="#0086e6"/></linearGradient>
+    <linearGradient id="shade" x2=".85" y2=".85"><stop offset="0" stop-color="#005da3"/><stop offset="1" stop-color="#005da3" stop-opacity=".26"/></linearGradient>
+    <linearGradient id="breast" x2=".32" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e7f5ff"/></linearGradient>
+    <linearGradient id="wing" x2=".2" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#c1e7ff"/></linearGradient>
+    <linearGradient id="glint" gradientUnits="userSpaceOnUse" x1="40" y1="36" x2="106.89" y2="147.79"><stop offset="0" stop-color="#e2faff"/><stop offset=".57" stop-color="#e2faff" stop-opacity=".89"/><stop offset="1" stop-color="#e2faff" stop-opacity="0"/></linearGradient>
+  </defs>
+  <circle cx="192" cy="192" r="161" fill="#10161c" opacity=".23" transform="translate(0 5)" filter="url(#ambient)"/>
+  <circle cx="192" cy="192" r="161" fill="#10161c" opacity=".19" transform="translate(0 2)" filter="url(#contact)"/>
+  <g clip-path="url(#contour)">
+    <path d="M31 31H353V353H31Z" fill="url(#ocean)"/>
+    <path d="M33 192A159 159 0 0 1 267 52" fill="none" stroke="url(#glint)" stroke-width="4" stroke-opacity=".51"/>
+    <path d="M31 282L313 68L147 31H31Z" fill="#7edfff" opacity=".16"/>
+    <path d="M123.78 288.7L195 360H369V152.3L318 101.3L215 116L206.89 101.3L179 133L66 122.87L140 202L170.76 242.78Z" fill="url(#shade)" opacity=".44"/>
+    <path d="M214.008 101.298L231.165 125.364L318 101.298ZM123.7815 288.702L170.7585 242.775L142.4925 212.43ZM206.889 101.298L181.7835 123.915L224.0145 125.49ZM109.302 101.3085L118.3005 119.7885L168.0075 122.8755ZM135.8985 197.1315L172.617 128.6505L66 122.865ZM140.172 201.4575L174.8535 238.7115L213.105 201.2265L224.97 131.3805L178.3605 128.9865Z" fill="#074584" opacity=".57" transform="translate(1 4)" filter="url(#contact)"/>
+    <path d="M214.008 101.298L231.165 125.364L318 101.298ZM206.889 101.298L181.7835 123.915L224.0145 125.49Z" fill="#fff"/>
+    <path d="M214.008 101.298L231.165 125.364L318 101.298L232 114Z" fill="#c6e5f8"/>
+    <path d="M123.7815 288.702L170.7585 242.775L142.4925 212.43Z" fill="url(#wing)"/>
+    <path d="M123.7815 288.702L142.4925 212.43L148 245Z" fill="#fff"/>
+    <path d="M109.302 101.3085L118.3005 119.7885L168.0075 122.8755Z" fill="#d5ecff"/>
+    <path d="M135.8985 197.1315L172.617 128.6505L66 122.865Z" fill="url(#wing)"/>
+    <path d="M66 122.865L172.617 128.6505L120 146Z" fill="#fff" opacity=".71"/>
+    <path d="M140.172 201.4575L174.8535 238.7115L213.105 201.2265L224.97 131.3805L178.3605 128.9865Z" fill="url(#breast)"/>
+    <path d="M178.3605 128.9865L174.8535 238.7115L213.105 201.2265Z" fill="#bbdbef" opacity=".74"/>
+  </g>
+</svg>

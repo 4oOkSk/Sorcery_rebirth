@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>UPS</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <clipPath id="contour"><path d="M40 116Q40 104 48 98L111 45Q117 40 126 40H330Q344 40 344 54V288Q344 297 337 303L298 339Q292 344 282 344H54Q40 344 40 330Z"/></clipPath>
+    <linearGradient id="kraft" x2=".65" y2="1"><stop offset="0" stop-color="#fbbf50"/><stop offset="0.5" stop-color="#eca137"/><stop offset="1" stop-color="#d78a28"/></linearGradient>
+    <linearGradient id="lid" x2=".5" y2="1"><stop offset="0" stop-color="#ffda33"/><stop offset="1" stop-color="#ffb900"/></linearGradient>
+    <linearGradient id="side" x2=".72" y2="1"><stop offset="0" stop-color="#985129"/><stop offset="0.5" stop-color="#703016"/><stop offset="1" stop-color="#512214"/></linearGradient>
+    <linearGradient id="seal" x2=".21" y2="1"><stop offset="0" stop-color="#632820"/><stop offset="0.5" stop-color="#43190f"/><stop offset="1" stop-color="#31100c"/></linearGradient>
+    <linearGradient id="paper" x2=".22" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f7f2e8"/></linearGradient>
+    <linearGradient id="badge" x2=".38" y2="1"><stop offset="0" stop-color="#ffe653"/><stop offset="1" stop-color="#ffbd02"/></linearGradient>
+    <clipPath id="panel"><rect x="40" y="96" width="258" height="248" rx="13"/></clipPath>
+  </defs>
+  <path d="M40 116Q40 104 48 98L111 45Q117 40 126 40H330Q344 40 344 54V288Q344 297 337 303L298 339Q292 344 282 344H54Q40 344 40 330Z" transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity=".23"/>
+  <path d="M40 116Q40 104 48 98L111 45Q117 40 126 40H330Q344 40 344 54V288Q344 297 337 303L298 339Q292 344 282 344H54Q40 344 40 330Z" transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity=".19"/>
+  <g clip-path="url(#contour)">
+    <path d="M40 40H344V344H40Z" fill="url(#side)"/>
+    <path d="M40 40H348L290 98L44 110Z" fill="url(#lid)"/>
+    <path d="M114 96L165 40H216L166 96Z" fill="url(#seal)"/>
+    <path d="M40 116Q40 104 48 98L111 45Q117 40 126 40H330Q344 40 344 54" stroke="#ffed97" stroke-width="6" opacity=".72" fill="none"/>
+    <path d="M291 99L341 48M298 339L337 303Q344 297 344 288V54Q344 50 342 47" stroke="#ba7539" stroke-width="6" stroke-opacity=".68" fill="none"/>
+    <g clip-path="url(#panel)">
+      <path d="M40 96H298V345H40Z" fill="url(#kraft)"/>
+      <path d="M40 331V109Q40 97 53 97H285Q297 97 297 109" stroke="#ffe390" stroke-width="5" fill="none"/>
+      <path d="M40 331Q40 342 53 342H285Q297 342 297 331" stroke="#ac5b1b" stroke-width="5" fill="none"/>
+      <path d="M125 191L274 340H298V228L166 96L134 146Z" fill="#803a0f" opacity=".13"/>
+      <path d="M202 147L226 171H247V154L288 188L271 202L298 229V121L283 106Z" fill="#7c3b0d" opacity=".16"/>
+      <path d="M114 96H166V161Q166 171 176 171H247V154L288 188L247 221V203H159Q114 203 114 159Z" transform="translate(1 4)" filter="url(#contact)" fill="#712e0a" opacity=".53"/>
+      <path d="M114 96H166V161Q166 171 176 171H247V154L288 188L247 221V203H159Q114 203 114 159Z" fill="url(#seal)"/>
+      <path d="M114 98H166" stroke="#b56c4b" stroke-width="4" fill="none"/>
+      <circle cx="258" cy="188" r="8.8" fill="url(#paper)"/>
+      <rect x="200" y="106" width="85" height="43" rx="7" transform="translate(1 4)" filter="url(#contact)" fill="#782f0c" opacity=".52"/>
+      <rect x="200" y="106" width="85" height="43" rx="7" fill="url(#paper)"/>
+      <path d="M211 114H275V123H211ZM211 132H275V141H211Z" fill="#431d0e"/>
+      <path d="M60 221Q120 190 180 221V278Q180 310 120 333Q60 310 60 278Z" transform="translate(1 4)" filter="url(#contact)" fill="#7e3909" opacity=".48"/>
+      <path d="M60 221Q120 190 180 221V278Q180 310 120 333Q60 310 60 278Z" fill="#2f1006"/>
+      <path d="M63 223Q120 194 177 223V278Q177 308 120 329Q63 308 63 278ZM68 244V278Q68 305 120 323Q172 305 172 278V223Q116 212 68 244Z" fill="url(#badge)" fill-rule="evenodd"/>
+      <path d="M72 248H80.5V275Q80.5 283 88 280V248H97V286Q72 295 72 276Z" fill="url(#badge)"/>
+      <path d="M104 248Q110 245 117 245C130 245 136 254 136 267Q136 289 113 289V305H104ZM113 254V280Q127 281 127 267Q127 252 113 254Z" fill="url(#badge)" fill-rule="evenodd"/>
+      <path d="M165 248V257C159 253 151 253 151 258C151 264 166 265 166 277C166 289 154 293 143 287V277C150 282 157 282 157 277C157 271 143 270 143 258C143 247 154 242 165 248Z" fill="url(#badge)"/>
+    </g>
+  </g>
+</svg>

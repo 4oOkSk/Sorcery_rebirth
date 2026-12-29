@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Dolby</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <linearGradient id="back" x2="1" y2=".2"><stop offset="0" stop-color="#16299d"/><stop offset="0.5" stop-color="#0c2179"/><stop offset="1" stop-color="#091858"/></linearGradient>
+    <linearGradient id="wrap" x2=".46" y2="1"><stop offset="0" stop-color="#2a50ce"/><stop offset="0.5" stop-color="#1732a6"/><stop offset="1" stop-color="#0c2086"/></linearGradient>
+    <linearGradient id="paper" x2=".4" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#fffefa"/><stop offset="1" stop-color="#e5e9f5"/></linearGradient>
+    <clipPath id="outline"><path d="M52 93V91Q52 56 86 63Q192 86 298 63Q332 56 332 91V93L345 99Q357 105 357 120V267Q357 282 345 288L332 294Q332 326 298 320Q192 299 86 320Q52 326 52 294L39 288Q27 282 27 267V120Q27 105 39 99Z"/></clipPath>
+    <clipPath id="screen"><path d="M52 91Q52 56 86 63Q192 86 298 63Q332 56 332 91V291Q332 323 298 317Q192 296 86 317Q52 323 52 291Z"/></clipPath>
+  </defs>
+  <path d="M52 93V91Q52 56 86 63Q192 86 298 63Q332 56 332 91V93L345 99Q357 105 357 120V267Q357 282 345 288L332 294Q332 326 298 320Q192 299 86 320Q52 326 52 294L39 288Q27 282 27 267V120Q27 105 39 99Z" transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity=".23"/>
+  <path d="M52 93V91Q52 56 86 63Q192 86 298 63Q332 56 332 91V93L345 99Q357 105 357 120V267Q357 282 345 288L332 294Q332 326 298 320Q192 299 86 320Q52 326 52 294L39 288Q27 282 27 267V120Q27 105 39 99Z" transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity=".19"/>
+  <g clip-path="url(#outline)">
+    <path d="M25 58H359V324H25Z" fill="url(#back)"/>
+    <path d="M26 118L52 93V294L26 266ZM332 93L358 118V266L332 294Z" fill="#4166fa" opacity=".2"/>
+    <path d="M27 124Q27 105 39 99L52 93V98L40 103Q28 109 27 124ZM332 93L345 99Q357 105 357 124Q355 109 344 103L332 98Z" fill="#577afa"/>
+    <path d="M52 91Q52 56 86 63Q192 86 298 63Q332 56 332 91V291Q332 323 298 317Q192 296 86 317Q52 323 52 291Z" fill="#050d42" filter="url(#ambient)" transform="translate(0 4)"/>
+    <g clip-path="url(#screen)">
+      <path d="M51 59H333V320H51Z" fill="url(#wrap)"/>
+      <path d="M52 278V91Q52 56 86 63Q192 86 298 63Q332 56 332 91Q329 61 298 67Q192 90 86 67Q55 61 55 91Z" fill="#6894ff" opacity=".78"/>
+      <path d="M102 255L170 323H340V187L282 129L223 151L202 179L166 143L137 206Z" fill="#040c50" opacity=".36"/>
+      <path d="M102 128.73V255.27H120.66C155.52 255.27 183.945 226.86 183.945 192S155.52 128.73 120.66 128.73H102ZM263.34 128.73C228.48 128.73 200.055 157.14 200.055 192S228.48 255.27 263.34 255.27H282V128.73H263.34Z" fill="#070d46" opacity=".62" filter="url(#contact)" transform="translate(2 5)"/>
+      <path d="M102 128.73V255.27H120.66C155.52 255.27 183.945 226.86 183.945 192S155.52 128.73 120.66 128.73H102ZM263.34 128.73C228.48 128.73 200.055 157.14 200.055 192S228.48 255.27 263.34 255.27H282V128.73H263.34Z" fill="url(#paper)"/>
+    </g>
+  </g>
+</svg>

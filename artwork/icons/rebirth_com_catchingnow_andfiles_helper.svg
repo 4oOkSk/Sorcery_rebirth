@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>AndroMeld</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <clipPath id="contour"><rect x="40" y="40" width="304" height="304" rx="23"/></clipPath>
+    <clipPath id="page"><path d="M40 40H216L176 132Q172 141 176 150L234 257Q239 266 234 276L193 344H40Z"/></clipPath>
+    <linearGradient id="emerald" x2=".5" y2="1"><stop offset="0" stop-color="#09ce84"/><stop offset="1" stop-color="#009654"/></linearGradient>
+    <linearGradient id="case" x2=".6" y2="1"><stop offset="0" stop-color="#21dc95"/><stop offset="1" stop-color="#00b975"/></linearGradient>
+    <linearGradient id="screen" x2=".32" y2="1"><stop offset="0" stop-color="#4df7b1"/><stop offset="1" stop-color="#14d98c"/></linearGradient>
+    <linearGradient id="pageColor" x2=".55" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#efefed"/></linearGradient>
+    <linearGradient id="etch" x2=".26" y2="1"><stop offset="0" stop-color="#a7acab"/><stop offset="1" stop-color="#c3c7c5"/></linearGradient>
+  </defs>
+  <rect x="40" y="40" width="304" height="304" rx="23" transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity=".23"/>
+  <rect x="40" y="40" width="304" height="304" rx="23" transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity=".19"/>
+  <g clip-path="url(#contour)">
+    <path fill="url(#emerald)" d="M40 40H344V344H40Z"/>
+    <path d="M332 95L360 123V353H301L219 272Z" fill="#004b33" opacity=".21"/>
+    <g transform="rotate(15 252 187)">
+      <rect x="192" y="72" width="120" height="230" rx="20" transform="translate(4 6)" fill="#004c32" filter="url(#ambient)" opacity=".66"/>
+      <rect x="192" y="72" width="120" height="230" rx="20" fill="url(#case)" stroke="#75ffd4" stroke-opacity=".54" stroke-width="2"/>
+      <rect x="201" y="90" width="102" height="197" rx="9" fill="url(#screen)" stroke="#048156" stroke-width="2"/>
+      <path d="M202 110V100Q202 91 211 91H293Q302 91 302 100" stroke="#aeffcd" stroke-width="2" fill="none" opacity=".68"/>
+      <rect x="243" y="79" width="18" height="4" rx="2" fill="#02744c"/>
+      <path d="M212 151A13 13 0 0 1 238 151A3.5 3.5 0 0 1 231 151A6 6 0 0 0 219 151A3.5 3.5 0 0 1 212 151ZM266 151A13 13 0 0 1 292 151A3.5 3.5 0 0 1 285 151A6 6 0 0 0 273 151A3.5 3.5 0 0 1 266 151Z" fill="#001c16"/>
+    </g>
+    <path fill="#004129" opacity=".5" filter="url(#contact)" transform="translate(6 3)" d="M40 40H216L176 132Q172 141 176 150L234 257Q239 266 234 276L193 344H40Z"/>
+    <g clip-path="url(#page)">
+      <path fill="url(#pageColor)" d="M40 40H240V344H40Z"/>
+      <g fill="none" stroke="#fff" stroke-width="10" transform="translate(1 3)">
+        <path d="M69 235A78 84 0 1 1 110 276M35 245C89 264 81 220 136 232Q185 234 175 207L157 148Q154 137 142 140L94 152Q81 156 85 169L98 224M32 258C95 283 80 235 135 249Q146 250 155 247M32 272C91 295 92 249 128 263M112 207L124 169Q125 165 128 169L154 201M126 208L140 204"/>
+      </g>
+      <path d="M69 235A78 84 0 1 1 110 276M35 245C89 264 81 220 136 232Q185 234 175 207L157 148Q154 137 142 140L94 152Q81 156 85 169L98 224M32 258C95 283 80 235 135 249Q146 250 155 247M32 272C91 295 92 249 128 263M112 207L124 169Q125 165 128 169L154 201M126 208L140 204" fill="none" stroke="url(#etch)" stroke-width="8.5"/>
+      <g fill="#b5bab8">
+        <circle cx="155" cy="247" r="4.25"/><circle cx="128" cy="263" r="4.25"/>
+        <circle cx="112" cy="207" r="4.25"/><circle cx="154" cy="201" r="4.25"/>
+        <circle cx="126" cy="208" r="4.25"/><circle cx="140" cy="204" r="4.25"/>
+      </g>
+    </g>
+  </g>
+</svg>

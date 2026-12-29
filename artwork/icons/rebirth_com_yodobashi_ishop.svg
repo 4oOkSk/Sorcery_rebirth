@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Yodobashi</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <clipPath id="tag"><path d="M92 30H270Q279 30 285 36L307 58Q313 64 313 72V317Q313 342 288 342H91Q67 342 67 317V56Q67 30 92 30Z"/></clipPath>
+    <linearGradient id="paper" x2=".57" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#ebeae6"/></linearGradient>
+    <linearGradient id="red" x2=".34" y2="1"><stop offset="0" stop-color="#ff3b20"/><stop offset="1" stop-color="#ee100b"/></linearGradient>
+    <linearGradient id="ruby" x2=".46" y2="1"><stop offset="0" stop-color="#e30812"/><stop offset="1" stop-color="#bd000d"/></linearGradient>
+  </defs>
+  <path fill-rule="evenodd" d="M92 30H270Q279 30 285 36L312 63Q318 69 318 77V323Q318 351 290 351H96Q67 351 67 317V56Q67 30 92 30ZM272 59A9 9 0 1 0 290 59A9 9 0 1 0 272 59Z" transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity=".23"/>
+  <path fill-rule="evenodd" d="M92 30H270Q279 30 285 36L312 63Q318 69 318 77V323Q318 351 290 351H96Q67 351 67 317V56Q67 30 92 30ZM272 59A9 9 0 1 0 290 59A9 9 0 1 0 272 59Z" transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity=".19"/>
+  <path fill="url(#paper)" fill-rule="evenodd" d="M92 30H270Q279 30 285 36L312 63Q318 69 318 77V323Q318 351 290 351H96Q67 351 67 317V56Q67 30 92 30ZM272 59A9 9 0 1 0 290 59A9 9 0 1 0 272 59Z"/>
+  <g clip-path="url(#tag)">
+    <path fill="url(#red)" fill-rule="evenodd" d="M67 30H313V184H67ZM271 59A10 10 0 1 0 291 59A10 10 0 1 0 271 59Z"/>
+    <path fill="#ffb29e" opacity=".5" d="M67 297V30H270L285 36Q277 33 269 33H93Q70 33 70 56Z"/>
+    <path fill="#9d030b" opacity=".77" d="M271 59A10 10 0 0 1 291 59A10 10 0 0 0 271 62Z"/>
+    <path fill="url(#ruby)" d="M67 182H313V342H67Z"/>
+    <path d="M122 310L163 351H328V128L301 101L244 157L188 101L123 106L181 218Z" fill="#8b0007" opacity=".2"/>
+    <path d="M122 101H175L205 166L244 101H301L175 310H121L181 217Z" fill="#88000b" opacity=".56" filter="url(#contact)" transform="translate(1 4)"/>
+    <path fill="url(#paper)" d="M122 101H175L205 166L244 101H301L175 310H121L181 217Z"/>
+    <path d="M181 217L166 187L205 166Z" fill="#dfd8d4" opacity=".47"/>
+  </g>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Sparkasse</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <linearGradient id="red" x2=".32" y2="1"><stop offset="0" stop-color="#ff2321"/><stop offset="0.5" stop-color="#fa0204"/><stop offset="1" stop-color="#dd0001"/></linearGradient>
+    <linearGradient id="coin" x2=".32" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#fcfbf8"/><stop offset="1" stop-color="#e6ded9"/></linearGradient>
+    <clipPath id="contour"><rect x="40" y="40" width="304" height="304" rx="23"/></clipPath>
+    <linearGradient id="ivory" x2=".58" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#fdfcfa"/><stop offset="1" stop-color="#efefed"/></linearGradient>
+    <clipPath id="savings"><path d="M145.81287 193.862035v17.255425h132.53625v63.367755c0.27676 15.535025 -13.14984 29.04671 -28.709175 28.709175H134.35912c-15.50417 0.28611 -28.995285 -13.203135 -28.709175 -28.709175v-11.45375H237.8898v-17.255425H105.65088v-63.367755c-0.287045 -15.501365 13.205005 -28.99622 28.70824 -28.70824h115.280825c15.559335 -0.339405 28.985 13.178825 28.709175 28.709175v11.45375H145.81287Z"/></clipPath>
+  </defs>
+  <rect x="40" y="40" width="304" height="304" rx="23" fill="#10161c" opacity=".23" transform="translate(0 5)" filter="url(#ambient)"/>
+  <rect x="40" y="40" width="304" height="304" rx="23" fill="#10161c" opacity=".19" transform="translate(0 2)" filter="url(#contact)"/>
+  <g clip-path="url(#contour)">
+    <path d="M0 0H384V384H0Z" fill="url(#red)"/>
+    <path d="M40 321V63A23 23 0 0 1 63 40H321L63 44A19 19 0 0 0 44 63Z" fill="#fff" opacity=".41"/>
+    <path d="M344 63V321A23 23 0 0 1 321 344H63L321 340A19 19 0 0 0 340 321Z" fill="#7a0607" opacity=".3"/>
+    <path d="M105 282L191 368H359V225L273 157L214 88L170 124L198 152L111 174Z" fill="#a40000" opacity=".37"/>
+    <rect x="145" y="137" width="94" height="9" rx="4.5" fill="#ff9487" opacity=".51"/>
+    <rect x="145" y="135" width="94" height="9" rx="4.5" fill="#ad0000"/>
+    <rect x="150" y="135" width="84" height="4" rx="2" fill="#730000" opacity=".8"/>
+    <path d="M191.853205 136.372625c15.897805 0 28.785845 -12.88804 28.785845 -28.785845S207.751945 78.8 191.853205 78.8 163.066425 91.68804 163.066425 107.58678s12.888975 28.785845 28.78678 28.785845Z" fill="#980000" opacity=".7" transform="translate(1 4)" filter="url(#contact)"/>
+    <path d="M191.853205 136.372625c15.897805 0 28.785845 -12.88804 28.785845 -28.785845S207.751945 78.8 191.853205 78.8 163.066425 91.68804 163.066425 107.58678s12.888975 28.785845 28.78678 28.785845Z" fill="url(#coin)"/>
+    <path d="M145.81287 193.862035v17.255425h132.53625v63.367755c0.27676 15.535025 -13.14984 29.04671 -28.709175 28.709175H134.35912c-15.50417 0.28611 -28.995285 -13.203135 -28.709175 -28.709175v-11.45375H237.8898v-17.255425H105.65088v-63.367755c-0.287045 -15.501365 13.205005 -28.99622 28.70824 -28.70824h115.280825c15.559335 -0.339405 28.985 13.178825 28.709175 28.709175v11.45375H145.81287Z" fill="#970000" opacity=".73" transform="translate(2 5)" filter="url(#contact)"/>
+    <path d="M145.81287 193.862035v17.255425h132.53625v63.367755c0.27676 15.535025 -13.14984 29.04671 -28.709175 28.709175H134.35912c-15.50417 0.28611 -28.995285 -13.203135 -28.709175 -28.709175v-11.45375H237.8898v-17.255425H105.65088v-63.367755c-0.287045 -15.501365 13.205005 -28.99622 28.70824 -28.70824h115.280825c15.559335 -0.339405 28.985 13.178825 28.709175 28.709175v11.45375H145.81287Z" fill="url(#ivory)"/>
+    <g clip-path="url(#savings)">
+      <path d="M96 211H150L242 265H96Z" fill="#dfd5d3" opacity=".26"/>
+    </g>
+  </g>
+</svg>

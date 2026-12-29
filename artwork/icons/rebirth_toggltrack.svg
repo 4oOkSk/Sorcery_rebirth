@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Toggl Track</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <clipPath id="contour"><circle cx="192" cy="192" r="159"/></clipPath>
+    <linearGradient id="pink" x2=".41" y2="1"><stop offset="0" stop-color="#ff61c4"/><stop offset="0.5" stop-color="#e932a2"/><stop offset="1" stop-color="#c00785"/></linearGradient>
+    <linearGradient id="trim" x2=".24" y2="1"><stop offset="0" stop-color="#ffa5e3"/><stop offset="0.5" stop-color="#f55bbf"/><stop offset="1" stop-color="#a0086b"/></linearGradient>
+    <linearGradient id="cast" x2="1" y2="1"><stop offset="0" stop-color="#740046"/><stop offset="1" stop-color="#d31d8f"/></linearGradient>
+    <linearGradient id="ivory" x2=".44" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#fffefd"/><stop offset="1" stop-color="#f7eef7"/></linearGradient>
+  </defs>
+  <circle cx="192" cy="192" r="159" transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity=".23"/>
+  <circle cx="192" cy="192" r="159" transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity=".19"/>
+  <g clip-path="url(#contour)">
+    <circle cx="192" cy="192" r="159" fill="url(#trim)"/>
+    <circle cx="192" cy="191.5" r="153.5" fill="url(#pink)"/>
+    <path d="M115.63 268.37A108 108 0 0 0 268.37 115.63L370 217.26V370H217.26Z" fill="url(#cast)" opacity=".47"/>
+    <path fill-rule="evenodd" d="M192 84a108 108 0 1 0 0 216 108 108 0 0 0 0 -216zm-7.947 38.898h15.894v78.813h-15.894zm-6.66 18.477v16.101a40.032 40.032 0 1 0 29.223 0V141.375a55.314 55.314 0 1 1 -51.021 94.968 55.305 55.305 0 0 1 21.789 -94.968z" transform="translate(1 5)" filter="url(#contact)" fill="#810652" opacity=".6"/>
+    <path fill="url(#ivory)" fill-rule="evenodd" d="M192 84a108 108 0 1 0 0 216 108 108 0 0 0 0 -216zm-7.947 38.898h15.894v78.813h-15.894zm-6.66 18.477v16.101a40.032 40.032 0 1 0 29.223 0V141.375a55.314 55.314 0 1 1 -51.021 94.968 55.305 55.305 0 0 1 21.789 -94.968z"/>
+    <path d="M85.5 192A106.5 106.5 0 0 1 298.5 192" fill="none" stroke="#fff" stroke-width="3"/>
+  </g>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Expedia</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <clipPath id="contour"><rect x="40" y="40" width="304" height="304" rx="23"/></clipPath>
+    <linearGradient id="navy" x2=".32" y2="1"><stop offset="0" stop-color="#2b3d72"/><stop offset="0.5" stop-color="#18254e"/><stop offset="1" stop-color="#0d163a"/></linearGradient>
+    <linearGradient id="ivory" x2=".38" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#fefdfb"/><stop offset="1" stop-color="#efede9"/></linearGradient>
+    <linearGradient id="shade" x2=".85" y2=".85"><stop offset="0" stop-color="#050821"/><stop offset="1" stop-color="#050821" stop-opacity=".26"/></linearGradient>
+    <linearGradient id="route" x2="1" y2=".4"><stop offset="0" stop-color="#101838"/><stop offset="1" stop-color="#21396e"/></linearGradient>
+    <clipPath id="arrow"><path d="M148.1584 261.0054C148.1584 262.7914 146.7672 264.1732 144.9906 264.1732H123.0886A3.1302 3.1302 0 0 1 119.9208 261.0054V239.1034C119.9208 237.3268 121.312 235.945 123.0886 235.945H145C146.786 235.945 148.1678 237.3268 148.1678 239.1128ZM262.0958 247.037L240.4006 268.6382C238.812 270.2174 236.4338 269.1364 236.4338 266.7582V169.158L175.8978 229.694A5.0102 5.0102 0 0 1 171.9404 231.292H155.9886A3.008 3.008 0 0 1 152.8114 228.1148V212.163C152.8114 210.283 153.3096 209.1926 154.4 208.1962L214.936 147.6602H117.3452C114.967 147.6602 113.8766 145.282 115.4652 143.7028L137.057 121.9982C138.3448 120.7104 139.736 119.8174 141.9168 119.8174H249.81C257.8376 119.8174 264.2766 126.2658 264.2766 134.2934V242.1866C264.1826 244.358 263.3836 245.6458 262.0958 247.037Z"/></clipPath>
+    <linearGradient id="glint" gradientUnits="userSpaceOnUse" x1="40" y1="36" x2="181.49" y2="178.51"><stop offset="0" stop-color="#fff"/><stop offset=".57" stop-color="#fff" stop-opacity=".89"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+  </defs>
+  <rect x="40" y="40" width="304" height="304" rx="23" fill="#10161c" opacity=".23" transform="translate(0 5)" filter="url(#ambient)"/>
+  <rect x="40" y="40" width="304" height="304" rx="23" fill="#10161c" opacity=".19" transform="translate(0 2)" filter="url(#contact)"/>
+  <g clip-path="url(#contour)">
+    <rect x="40" y="40" width="304" height="304" rx="23" fill="url(#navy)"/>
+    <path d="M41 318V63Q41 41 63 41H320" fill="none" stroke="url(#glint)" stroke-width="4" stroke-opacity=".32"/>
+    <path d="M40 317Q42 340 64 340H320Q342 340 344 317V347H40Z" fill="#172134" opacity=".21"/>
+    <path d="M40 188L188 40H249L40 249Z" fill="#fff" opacity=".043"/>
+    <path d="M93 291L163 361H360V162L290 92L146 137Z" fill="url(#shade)" opacity=".62"/>
+    <path d="M42 317Q42 342 65 342H319Q342 342 342 319V65Q342 42 319 42" fill="none" stroke="#8499c7" stroke-width="4" stroke-opacity=".21"/>
+    <path d="M258.4298 79.2H125.5702A46.436 46.436 0 0 0 79.2 125.5702V258.4298A46.3608 46.3608 0 0 0 125.5702 304.8H258.4298A46.3608 46.3608 0 0 0 304.8 258.4298V125.5702C304.894 100.0022 284.0918 79.2 258.4298 79.2Z" fill="#03091e" opacity=".65" transform="translate(1 5)" filter="url(#contact)"/>
+    <path d="M258.4298 79.2H125.5702A46.436 46.436 0 0 0 79.2 125.5702V258.4298A46.3608 46.3608 0 0 0 125.5702 304.8H258.4298A46.3608 46.3608 0 0 0 304.8 258.4298V125.5702C304.894 100.0022 284.0918 79.2 258.4298 79.2ZM148.1584 261.0054C148.1584 262.7914 146.7672 264.1732 144.9906 264.1732H123.0886A3.1302 3.1302 0 0 1 119.9208 261.0054V239.1034C119.9208 237.3268 121.312 235.945 123.0886 235.945H145C146.786 235.945 148.1678 237.3268 148.1678 239.1128ZM262.0958 247.037L240.4006 268.6382C238.812 270.2174 236.4338 269.1364 236.4338 266.7582V169.158L175.8978 229.694A5.0102 5.0102 0 0 1 171.9404 231.292H155.9886A3.008 3.008 0 0 1 152.8114 228.1148V212.163C152.8114 210.283 153.3096 209.1926 154.4 208.1962L214.936 147.6602H117.3452C114.967 147.6602 113.8766 145.282 115.4652 143.7028L137.057 121.9982C138.3448 120.7104 139.736 119.8174 141.9168 119.8174H249.81C257.8376 119.8174 264.2766 126.2658 264.2766 134.2934V242.1866C264.1826 244.358 263.3836 245.6458 262.0958 247.037Z" fill="url(#ivory)" fill-rule="evenodd"/>
+    <g clip-path="url(#arrow)">
+      <path d="M110 110H280V284H110Z" fill="url(#route)"/>
+      <path d="M149 235L269 115V275H236V170L174 232Z" fill="#47629a" opacity=".41"/>
+      <path d="M110 149L140 116H268L236 148Z" fill="#0c1532" opacity=".33"/>
+    </g>
+  </g>
+</svg>

@@ -11,7 +11,7 @@
     <string name="apply_title">应用图标包</string>
     <string name="apply_guide">在桌面启动器的图标包设置或 Global Icon Pack 中选择 Sorcery_rebirth。</string>
     <string name="about">关于</string>
-    <string name="notices">版权所有 2026 4oOkSk\n原版 Sorcery © sorcererxw 及贡献者。代码与原版图稿采用 GPL-2.0 许可，不提供担保。\n\nRebirth 收录分层 SVG、GPT 插画与调整过视觉大小的 Snapchat。参考资料包括 Simple Icons（CC0）、公开商店和上游项目。商标归各自权利人所有，F-Droid 图稿保留 CC-BY-SA-3.0 许可。逐项许可见源码目录。</string>
+    <string name="notices">版权所有 2026 4oOkSk\n原版 Sorcery © sorcererxw 及贡献者。代码与原版图稿采用 GPL-2.0 许可，不提供担保。\n\nRebirth 收录 675 张分层剪纸 SVG 与调整过视觉大小的 Snapchat。参考资料包括 Simple Icons（CC0）、公开商店和上游项目。商标归各自权利人所有，F-Droid 图稿保留 CC-BY-SA-3.0 许可。逐项许可见源码目录。</string>
     <string name="source">源码和许可</string>
     <string name="browser_error">需要浏览器才能打开源码链接。</string>
     <string name="icon_error">无法载入图标：%1$s</string>

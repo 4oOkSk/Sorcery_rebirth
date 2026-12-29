@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>三井住友銀行</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <linearGradient id="dark" x2=".36" y2="1"><stop offset="0" stop-color="#006346"/><stop offset="0.5" stop-color="#00503a"/><stop offset="1" stop-color="#003d2a"/></linearGradient>
+    <linearGradient id="foil" x2=".36" y2="1"><stop offset="0" stop-color="#ffff48"/><stop offset="0.5" stop-color="#d9ed00"/><stop offset="1" stop-color="#a0c300"/></linearGradient>
+    <linearGradient id="paper" x2=".36" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#fffefa"/><stop offset="1" stop-color="#eceef2"/></linearGradient>
+    <clipPath id="signCut"><rect x="40" y="45" width="304" height="294" rx="50"/></clipPath>
+  </defs>
+  <g transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity="0.23">
+    <rect x="40" y="45" width="304" height="294" rx="50"/>
+  </g>
+  <g transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity="0.19">
+    <rect x="40" y="45" width="304" height="294" rx="50"/>
+  </g>
+  <rect x="40" y="45" width="304" height="294" rx="50" fill="url(#dark)"/>
+  <g clip-path="url(#signCut)">
+    <path d="M64 242L170 348H357V192L330 165L296 188L277 165L261 184L240 162L204 206L135 137L113 190L108 188Z" fill="#002117" opacity="0.28"/>
+    <path d="M64 192L86 178V228L64 242ZM90 176L110 151V200L90 225ZM114 148L135 137V187L114 198Z" fill="#051f0a" opacity="0.73" transform="translate(1 4)" filter="url(#contact)"/>
+    <path d="M64 192L86 178V228L64 242ZM90 176L110 151V200L90 225ZM114 148L135 137V187L114 198Z" fill="url(#foil)"/>
+    <path d="M64 192L86 178L64 242ZM90 176L110 151L90 225ZM114 148L135 137L114 198Z" fill="#ffff83" opacity="0.26"/>
+    <path d="M65 240V192L86 179M91 223V176L110 153M115 196V149L134 138" fill="none" stroke="#ffff8c" stroke-width="1.8" stroke-opacity="0.74"/>
+    <g fill-rule="evenodd">
+      <path d="M179 165L179 178H175Q173 169 165 169Q159 169 159 176C159 185 182 186 182 201C182 217 165 221 151 214L150 201H154Q157 212 166 212C174 212 177 202 168 196L158 189C143 179 154 155 179 165ZM185 216V213Q190 213 190 209L193 162H197L218 201L236 162H240L243 208Q243 213 248 213V216H229V213Q235 213 234 209L232 180L215 216H212L198 181L196 209Q196 213 202 213V216ZM250 162H267C284 162 286 179 276 186C290 189 293 216 270 216H250V213Q255 213 255 208V170Q255 165 250 165ZM264 167V185H268C277 185 277 167 267 167ZM264 189V211H270C282 211 282 189 267 189ZM329 164L330 178H326Q323 166 313 166C291 166 291 212 315 212Q324 212 328 201H332L329 214C304 224 287 211 287 190C287 169 304 156 329 164Z" fill="#001d1a" opacity="0.8" transform="translate(1 4)" filter="url(#contact)"/>
+      <path d="M179 165L179 178H175Q173 169 165 169Q159 169 159 176C159 185 182 186 182 201C182 217 165 221 151 214L150 201H154Q157 212 166 212C174 212 177 202 168 196L158 189C143 179 154 155 179 165ZM185 216V213Q190 213 190 209L193 162H197L218 201L236 162H240L243 208Q243 213 248 213V216H229V213Q235 213 234 209L232 180L215 216H212L198 181L196 209Q196 213 202 213V216ZM250 162H267C284 162 286 179 276 186C290 189 293 216 270 216H250V213Q255 213 255 208V170Q255 165 250 165ZM264 167V185H268C277 185 277 167 267 167ZM264 189V211H270C282 211 282 189 267 189ZM329 164L330 178H326Q323 166 313 166C291 166 291 212 315 212Q324 212 328 201H332L329 214C304 224 287 211 287 190C287 169 304 156 329 164Z" fill="url(#paper)"/>
+    </g>
+  </g>
+  <rect x="40" y="45" width="304" height="294" rx="50" fill="none" stroke="#7ac6a5" stroke-width="3.5" stroke-opacity="0.63"/>
+  <path d="M42 144V95Q42 47 90 47H271" fill="none" stroke="#c4f6ce" stroke-width="2" stroke-opacity="0.37"/>
+</svg>

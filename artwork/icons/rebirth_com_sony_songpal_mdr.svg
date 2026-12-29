@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Sound Connect</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <linearGradient id="play" x2=".35" y2="1"><stop offset="0" stop-color="#437efd"/><stop offset="1" stop-color="#2158f7"/></linearGradient>
+    <linearGradient id="tangerine" x2=".75" y2="1"><stop offset="0" stop-color="#ff8136"/><stop offset=".63" stop-color="#ff6417"/><stop offset="1" stop-color="#ef490b"/></linearGradient>
+    <linearGradient id="gold" x2="1" y2=".3"><stop offset="0" stop-color="#ffe026"/><stop offset="1" stop-color="#ffbe00"/></linearGradient>
+    <linearGradient id="pearl" x2=".24" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#f7f4eb"/></linearGradient>
+  </defs>
+  <path d="M127 50Q127 23 151 33L326 117Q339 123 339 137Q339 150 329 155L245 200A105 105 0 1 1 127 143Z" transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity=".23"/>
+  <path d="M127 50Q127 23 151 33L326 117Q339 123 339 137Q339 150 329 155L245 200A105 105 0 1 1 127 143Z" transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity=".19"/>
+  <path fill="#193fb8" d="M127 50Q127 25 151 33L329 120Q339 125 339 137Q339 150 329 155L147 251L127 243Z"/>
+  <path fill="url(#play)" d="M132 45Q132 24 151 33L329 118Q348 129 329 141L132 243Z"/>
+  <path fill="#a2ccff" opacity=".55" d="M132 137V45Q132 24 151 33L329 118L151 36Q135 29 135 45V137Z"/>
+  <path fill="#132978" opacity=".28" d="M127 144Q201 119 249 190L211 209L127 201Z"/>
+  <circle cx="151" cy="249" r="105" fill="#bf3c0b"/>
+  <path fill="#de8e07" d="M46 249Q46 189 92 157L63 288L55 292Q46 271 46 249Z"/>
+  <circle cx="151" cy="241" r="104" fill="url(#tangerine)"/>
+  <path fill="#ab380d" opacity=".24" d="M55.5 282.2L237.3 182.96L239.7 186.8L57.8 287Z"/>
+  <path fill="url(#gold)" d="M132 138.75A104 104 0 0 0 55.5 282.2L132 241Z"/>
+  <path fill="#985517" opacity=".16" d="M128 140L132 139V241L128 243Z"/>
+  <path fill="url(#pearl)" d="M132 138.75A104 104 0 0 1 237.3 182.96L132 241Z"/>
+  <path fill="#fff" opacity=".49" d="M48 228A104 104 0 0 1 220 163Q192 140 151 140Q68 142 48 228Z"/>
+</svg>

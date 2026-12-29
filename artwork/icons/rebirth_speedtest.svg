@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>nPerf</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <clipPath id="contour"><circle cx="192" cy="192" r="160"/></clipPath>
+    <linearGradient id="rim" x2=".32" y2="1"><stop offset="0" stop-color="#23b8ff"/><stop offset="0.5" stop-color="#0198f6"/><stop offset="1" stop-color="#0065c9"/></linearGradient>
+    <linearGradient id="dial" x2=".4" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#f9fcff"/><stop offset="1" stop-color="#e7f1fa"/></linearGradient>
+    <linearGradient id="down" x2=".2" y2="1"><stop offset="0" stop-color="#a1d90e"/><stop offset="0.5" stop-color="#88c700"/><stop offset="1" stop-color="#71ad00"/></linearGradient>
+    <linearGradient id="up" x2=".3" y2="1"><stop offset="0" stop-color="#00d5c5"/><stop offset="0.5" stop-color="#00bfa9"/><stop offset="1" stop-color="#009d8b"/></linearGradient>
+    <linearGradient id="letter" x2=".35" y2="1"><stop offset="0" stop-color="#1599ee"/><stop offset="0.5" stop-color="#0078ce"/><stop offset="1" stop-color="#005aaf"/></linearGradient>
+    <clipPath id="face"><circle cx="192" cy="192" r="144"/></clipPath>
+  </defs>
+  <circle cx="192" cy="192" r="160" transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity=".23"/>
+  <circle cx="192" cy="192" r="160" transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity=".19"/>
+  <g clip-path="url(#contour)">
+    <circle cx="192" cy="192" r="160" fill="url(#rim)"/>
+    <path d="M32 192A160 160 0 0 1 352 192A160 156 0 0 0 32 192Z" fill="#caefff" opacity=".64"/>
+    <circle cx="192" cy="194" r="145" fill="#0056b6" opacity=".55"/>
+    <circle cx="192" cy="192" r="144" fill="url(#dial)"/>
+    <g clip-path="url(#face)">
+      <path d="M265.72 79.78L279.72 93.78A9.5 9.5 0 0 1 273 110H161C135 110 115 130 115 156V215L132 232Q134 234 132 235L108 269Q105 273 102 269L88 255L90 230V145Q90 86 147 86Z" fill="#486632" opacity=".08"/>
+      <path d="M126 252L140 266H163V205A41.5 41.5 0 0 1 233.85 175.65L219.85 161.65L182 138L138 168ZM238.5 145.5L252.5 159.5C264 171 271 187 271 205V266H246L232 252Z" fill="#205d99" opacity=".095"/>
+      <path d="M112.93 300.07L126.93 314.07A10 10 0 0 0 134 317H254C290 317 318 290 318 253V180H334Q339 180 336 175L322 161L294 135L266 165L280 179H295V239Q295 293 240 293H120Z" fill="#024c77" opacity=".082"/>
+      <path d="M82 216V142C82 105 110 77 147 77H259A9.5 9.5 0 0 1 259 96H147C121 96 101 116 101 142V216H116Q121 216 118 221L94 255Q91 259 88 255L64 221Q61 216 66 216Z" transform="translate(1 4)" filter="url(#contact)" fill="#284969" opacity=".25"/>
+      <path fill="url(#down)" d="M82 216V142C82 105 110 77 147 77H259A9.5 9.5 0 0 1 259 96H147C121 96 101 116 101 142V216H116Q121 216 118 221L94 255Q91 259 88 255L64 221Q61 216 66 216Z"/>
+      <path d="M82 216H101L91 254Z" fill="#fff" opacity=".11"/>
+      <path d="M284 166H268Q263 166 266 161L291 126Q294 122 297 126L322 161Q325 166 320 166H304V239C304 276 276 303 240 303H120A10 10 0 0 1 120 283H240C265 283 284 264 284 239Z" transform="translate(1 4)" filter="url(#contact)" fill="#215878" opacity=".26"/>
+      <path fill="url(#up)" d="M284 166H268Q263 166 266 161L291 126Q294 122 297 126L322 161Q325 166 320 166H304V239C304 276 276 303 240 303H120A10 10 0 0 1 120 283H240C265 283 284 264 284 239Z"/>
+      <path d="M294 125L304 166H284Z" fill="#fff" opacity=".14"/>
+      <path d="M126 252V137A11.5 11.5 0 0 1 149 137V147C160 134 175 127 193 127C229 127 257 155 257 191V252H232V191A41.5 41.5 0 0 0 149 191V252Z" transform="translate(1 4)" filter="url(#contact)" fill="#134c8b" opacity=".27"/>
+      <path fill="url(#letter)" d="M126 252V137A11.5 11.5 0 0 1 149 137V147C160 134 175 127 193 127C229 127 257 155 257 191V252H232V191A41.5 41.5 0 0 0 149 191V252Z"/>
+      <path d="M126 250H149M232 250H257" fill="none" stroke="#004a9f" stroke-width="3" stroke-opacity=".55"/>
+    </g>
+  </g>
+</svg>

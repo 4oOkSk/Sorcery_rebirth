@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Mi Fitness</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <clipPath id="contour"><path d="M31 192a161 165 0 1 1 322 0a161 165 0 1 1 -322 0Z"/></clipPath>
+    <clipPath id="face"><path d="M36 190a156 159 0 1 1 312 0a156 159 0 1 1 -312 0Z"/></clipPath>
+    <linearGradient id="edge" x2=".32" y2="1"><stop offset="0" stop-color="#797c8a"/><stop offset=".48" stop-color="#606475"/><stop offset="1" stop-color="#515769"/></linearGradient>
+    <linearGradient id="graphite" x2="1" y2="1"><stop offset="0" stop-color="#46474f"/><stop offset=".5" stop-color="#30313b"/><stop offset="1" stop-color="#2b2e39"/></linearGradient>
+    <linearGradient id="cast" x2=".87" y2="1"><stop offset=".3" stop-color="#070711" stop-opacity=".32"/><stop offset="1" stop-color="#11121a" stop-opacity=".06"/></linearGradient>
+    <linearGradient id="sun" x1="0" y1="1" x2=".82" y2="0"><stop offset="0" stop-color="#ffd332"/><stop offset="0.25" stop-color="#ffaa16"/><stop offset="0.5" stop-color="#ff6921"/><stop offset="0.75" stop-color="#ff3241"/><stop offset="1" stop-color="#ff234d"/></linearGradient>
+    <linearGradient id="bevel" x1="0" y1="1" x2=".85" y2="0"><stop offset="0" stop-color="#c1750a"/><stop offset="0.5" stop-color="#c34116"/><stop offset="1" stop-color="#a3143f"/></linearGradient>
+  </defs>
+  <path d="M31 192a161 165 0 1 1 322 0a161 165 0 1 1 -322 0Z" fill="#10161c" opacity="0.23" transform="translate(0 5)" filter="url(#ambient)"/>
+  <path d="M31 192a161 165 0 1 1 322 0a161 165 0 1 1 -322 0Z" fill="#10161c" opacity="0.19" transform="translate(0 2)" filter="url(#contact)"/>
+  <g clip-path="url(#contour)">
+    <path d="M31 192a161 165 0 1 1 322 0a161 165 0 1 1 -322 0Z" fill="url(#edge)"/>
+    <g clip-path="url(#face)">
+      <path d="M36 31H348V349H36Z" fill="url(#graphite)"/>
+      <path d="M37 217L223 33Q272 42 307 83L74 290Q44 254 37 217Z" fill="#fff" opacity=".021"/>
+      <path d="M37 190A155 158 0 0 1 316 95.2" fill="none" opacity=".15" stroke="#c6c7e3" stroke-width="2"/>
+      <path d="M108 272L200 364H369V199L276 106C319 164 286 291 192 291Q140 291 108 272Z" fill="url(#cast)"/>
+      <path d="M75 189a117 120 0 1 1 234 0a117 120 0 1 1 -234 0ZM121 189a71 73 0 1 1 142 0a71 73 0 1 1 -142 0Z" fill="#010106" opacity="0.8" transform="translate(3 7)" filter="url(#ambient)" fill-rule="evenodd"/>
+      <path d="M75 189a117 120 0 1 1 234 0a117 120 0 1 1 -234 0ZM121 189a71 73 0 1 1 142 0a71 73 0 1 1 -142 0Z" fill="url(#bevel)" transform="translate(0 3)" fill-rule="evenodd"/>
+      <path d="M75 189a117 120 0 1 1 234 0a117 120 0 1 1 -234 0ZM121 189a71 73 0 1 1 142 0a71 73 0 1 1 -142 0Z" fill="url(#sun)" fill-rule="evenodd"/>
+      <path d="M75 189A117 120 0 0 1 275 104C203 33 83 83 75 189Z" fill="#fff" opacity="0.45"/>
+      <path d="M121 191A71 73 0 0 0 263 191" fill="none" opacity="0.53" stroke="#ffefac" stroke-width="2"/>
+    </g>
+  </g>
+</svg>

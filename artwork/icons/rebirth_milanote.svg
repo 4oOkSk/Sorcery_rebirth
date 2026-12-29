@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Milanote</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <clipPath id="contour"><rect x="40" y="40" width="304" height="304" rx="23"/></clipPath>
+    <linearGradient id="paper" x2=".34" y2="1"><stop offset="0" stop-color="#51515c"/><stop offset="0.5" stop-color="#43424d"/><stop offset="1" stop-color="#3c3945"/></linearGradient>
+    <linearGradient id="ivory" x2=".34" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#fbfaf7"/><stop offset="1" stop-color="#eaeaf0"/></linearGradient>
+    <linearGradient id="recess" x2=".34" y2="1"><stop offset="0" stop-color="#211f2a"/><stop offset="1" stop-color="#45434e"/></linearGradient>
+  </defs>
+  <rect x="40" y="40" width="304" height="304" rx="23" fill="#10161c" opacity=".23" transform="translate(0 5)" filter="url(#ambient)"/>
+  <rect x="40" y="40" width="304" height="304" rx="23" fill="#10161c" opacity=".19" transform="translate(0 2)" filter="url(#contact)"/>
+  <g clip-path="url(#contour)">
+    <path d="M0 0H384V384H0Z" fill="url(#paper)"/>
+    <path d="M111.39 272.61L192 353.22H357V195.78L272.61 111.39Z" fill="#12101c" opacity=".21"/>
+    <rect x="40" y="40" width="304" height="304" rx="23" fill="none" stroke="#c9cddd" stroke-width="11" opacity=".41"/>
+    <path d="M41 322V63Q41 41 63 41H321Q333 41 339 50" fill="none" opacity=".14" stroke="#fff" stroke-width="3"/>
+    <path d="M125 123L191 192L254 124L255 253H124Z" fill="url(#recess)"/>
+    <path d="M192 78c62.9565 0 114 51.0435 114 114s-51.0435 114 -114 114S78 254.9565 78 192S129.0435 78 192 78ZM192 200.9585L221.0415 230H162.9585ZM230 162.9585v58.083L200.9585 192ZM154 221.0415V162.9585L183.0415 192ZM238.7115 242.198a6.3175 6.3175 0 0 0 3.4865 -3.4865l-0.0285 0.0855a6.3175 6.3175 0 0 0 0.494 -2.47V147.673a6.3365 6.3365 0 0 0 -10.811 -4.4745L192 183.0415L152.1475 143.189a6.3365 6.3365 0 0 0 -10.811 4.4745v88.673a6.3365 6.3365 0 0 0 6.327 6.327h88.673c0.874 0 1.71 -0.171 2.47 -0.494l-0.095 0.038Z" fill="#100e17" opacity=".6" transform="translate(1 4)" filter="url(#contact)"/>
+    <path d="M192 78c62.9565 0 114 51.0435 114 114s-51.0435 114 -114 114S78 254.9565 78 192S129.0435 78 192 78ZM192 200.9585L221.0415 230H162.9585ZM230 162.9585v58.083L200.9585 192ZM154 221.0415V162.9585L183.0415 192ZM238.7115 242.198a6.3175 6.3175 0 0 0 3.4865 -3.4865l-0.0285 0.0855a6.3175 6.3175 0 0 0 0.494 -2.47V147.673a6.3365 6.3365 0 0 0 -10.811 -4.4745L192 183.0415L152.1475 143.189a6.3365 6.3365 0 0 0 -10.811 4.4745v88.673a6.3365 6.3365 0 0 0 6.327 6.327h88.673c0.874 0 1.71 -0.171 2.47 -0.494l-0.095 0.038Z" fill="url(#ivory)"/>
+  </g>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Safety</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <clipPath id="contour"><path d="M146 73A46 46 0 0 1 238 73V311A46 46 0 0 1 146 311ZM66 212L272 93A46 46 0 0 1 318 173L112 292A46 46 0 0 1 66 212ZM112 92L318 211A46 46 0 0 1 272 291L66 172A46 46 0 0 1 112 92Z"/></clipPath>
+    <linearGradient id="pole" x2=".32" y2="1"><stop offset="0" stop-color="#2388ef"/><stop offset="0.5" stop-color="#0562d8"/><stop offset="1" stop-color="#0158cd"/></linearGradient>
+    <linearGradient id="wing" x2="1" y2=".45"><stop offset="0" stop-color="#3789ff"/><stop offset="0.5" stop-color="#0c65ef"/><stop offset="1" stop-color="#0454cb"/></linearGradient>
+    <linearGradient id="upper" x2="1" y2=".64"><stop offset="0" stop-color="#288bf4"/><stop offset="1" stop-color="#0055b8"/></linearGradient>
+    <linearGradient id="coral" x2=".32" y2="1"><stop offset="0" stop-color="#f5503c"/><stop offset="0.5" stop-color="#ee3526"/><stop offset="1" stop-color="#d5291c"/></linearGradient>
+    <linearGradient id="vermillion" x2=".32" y2="1"><stop offset="0" stop-color="#ff503c"/><stop offset="0.5" stop-color="#ff3c29"/><stop offset="1" stop-color="#eb3021"/></linearGradient>
+    <linearGradient id="fold" gradientUnits="userSpaceOnUse" x1="190" y1="243" x2="225" y2="303"><stop offset="0" stop-color="#001d73" stop-opacity=".29"/><stop offset="1" stop-color="#001d73" stop-opacity="0"/></linearGradient>
+  </defs>
+  <path d="M146 73A46 46 0 0 1 238 73V311A46 46 0 0 1 146 311ZM66 212L272 93A46 46 0 0 1 318 173L112 292A46 46 0 0 1 66 212ZM112 92L318 211A46 46 0 0 1 272 291L66 172A46 46 0 0 1 112 92Z" fill="#10161c" opacity="0.23" transform="translate(0 5)" filter="url(#ambient)"/>
+  <path d="M146 73A46 46 0 0 1 238 73V311A46 46 0 0 1 146 311ZM66 212L272 93A46 46 0 0 1 318 173L112 292A46 46 0 0 1 66 212ZM112 92L318 211A46 46 0 0 1 272 291L66 172A46 46 0 0 1 112 92Z" fill="#10161c" opacity="0.19" transform="translate(0 2)" filter="url(#contact)"/>
+  <g clip-path="url(#contour)">
+    <path d="M146 73A46 46 0 0 1 238 73V311A46 46 0 0 1 146 311Z" fill="url(#pole)"/>
+    <path d="M192 192H238V311A46 46 0 0 1 192 357Z" fill="#2078ff" opacity="0.75"/>
+    <path d="M66 212L272 93A46 46 0 0 1 318 173L112 292A46 46 0 0 1 66 212Z" fill="url(#upper)"/>
+    <path d="M192 191L334 109Q352 153 318 173L238 219Z" fill="#003d9b" opacity="0.39"/>
+    <path d="M112 92L318 211A46 46 0 0 1 272 291L66 172A46 46 0 0 1 112 92Z" fill="url(#wing)"/>
+    <path d="M211 150L318 211A46 46 0 0 1 335 275L201 198Z" fill="#003eaf" opacity="0.35"/>
+    <path d="M111 292L276 192L356 272L208 361L134 287Z" fill="url(#fold)"/>
+    <path d="M112 92L276 192L112 292A46 46 0 0 1 66 212L100 192L66 172A46 46 0 0 1 112 92Z" fill="#082060" opacity="0.34" transform="translate(3 5)" filter="url(#ambient)"/>
+    <path d="M112 92L276 192L112 292A46 46 0 0 1 66 212L100 192L66 172A46 46 0 0 1 112 92Z" fill="url(#coral)"/>
+    <path d="M100 192H276L112 292A46 46 0 0 1 66 212Z" fill="url(#vermillion)"/>
+    <path d="M45 141A45 45 0 0 1 112 94L271 191M146 89V73A46 46 0 0 1 238 73M240 114L272 95Q306 75 332 107" fill="none" opacity="0.28" stroke="#fff" stroke-width="3"/>
+    <path d="M57 219Q63 211 74 206L100 192H239L101 195Z" fill="#ff927b" opacity="0.4"/>
+  </g>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Proton Drive</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <linearGradient id="paper" x2=".28" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".49" stop-color="#fffefa"/><stop offset="1" stop-color="#eeece8"/></linearGradient>
+    <clipPath id="contour"><path d="M35 84Q35 55 64 55H139Q153 55 163 64L184 82Q191 88 204 88H320Q349 88 349 117V299Q349 328 320 328H64Q35 328 35 299Z"/></clipPath>
+    <linearGradient id="tab" x2=".31" y2="1"><stop offset="0" stop-color="#ff76a4"/><stop offset=".42" stop-color="#e81764"/><stop offset="1" stop-color="#b50b54"/></linearGradient>
+    <linearGradient id="folder" x2=".38" y2="1"><stop offset="0" stop-color="#ff5194"/><stop offset=".52" stop-color="#fa3481"/><stop offset="1" stop-color="#df1b66"/></linearGradient>
+    <linearGradient id="leaf" x2=".35" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#f1d6e4"/></linearGradient>
+  </defs>
+  <path d="M35 84Q35 55 64 55H139Q153 55 163 64L184 82Q191 88 204 88H320Q349 88 349 117V299Q349 328 320 328H64Q35 328 35 299Z" transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity=".23"/>
+  <path d="M35 84Q35 55 64 55H139Q153 55 163 64L184 82Q191 88 204 88H320Q349 88 349 117V299Q349 328 320 328H64Q35 328 35 299Z" transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity=".19"/>
+  <g clip-path="url(#contour)">
+    <path d="M35 55H349V328H35Z" fill="url(#tab)"/>
+    <path d="M37 120V84Q37 57 64 57H139Q152 57 162 66L183 84Q191 90 204 90H320" fill="none" stroke="#ffb8ce" stroke-width="4"/>
+    <path d="M35 104H101Q115 104 124 111L151 129H349V333H35Z" fill="url(#folder)"/>
+    <path d="M35 104H101Q115 104 124 111L151 129H349" fill="none" stroke="#ffacc4" stroke-width="4" stroke-opacity=".67"/>
+    <path d="M74 296L115 337H355V172L308 125L114 143Z" fill="#a20b4b" opacity=".4"/>
+    <path d="M318 144.2475V278.5425C318 292.8225 306.345 304.3935 291.939 304.3935H274.929V169.5A30.7125 30.7125 0 0 0 244.164 138.903L145.254 139.4595A9.9015 9.9015 0 0 1 139.479 137.6535L117.5025 122.1765A30.639 30.639 0 0 0 99.7155 116.5485H67.05A25.935 25.935 0 0 1 92.061 97.575H140.9595C145.8945 97.575 150.7035 99.129 154.662 102.027L171.0315 113.934C175.0215 116.832 179.82 118.386 184.7655 118.386H291.939A25.9455 25.9455 0 0 1 318 144.2475Z" transform="translate(1 4)" filter="url(#contact)" fill="#970641" opacity=".59"/>
+    <path d="M318 144.2475V278.5425C318 292.8225 306.345 304.3935 291.939 304.3935H274.929V169.5A30.7125 30.7125 0 0 0 244.164 138.903L145.254 139.4595A9.9015 9.9015 0 0 1 139.479 137.6535L117.5025 122.1765A30.639 30.639 0 0 0 99.7155 116.5485H67.05A25.935 25.935 0 0 1 92.061 97.575H140.9595C145.8945 97.575 150.7035 99.129 154.662 102.027L171.0315 113.934C175.0215 116.832 179.82 118.386 184.7655 118.386H291.939A25.9455 25.9455 0 0 1 318 144.2475Z" fill="url(#leaf)"/>
+    <path d="M264.4185 169.5V304.425H92.061A25.9455 25.9455 0 0 1 66 278.5635V127.0485H99.705C103.905 127.0485 108.021 128.3295 111.444 130.755L133.4415 146.253A20.37 20.37 0 0 0 145.3065 149.9595L244.0275 149.4135A20.181 20.181 0 0 1 264.4185 169.5Z" transform="translate(1 4)" filter="url(#contact)" fill="#970641" opacity=".71"/>
+    <path d="M264.4185 169.5V304.425H92.061A25.9455 25.9455 0 0 1 66 278.5635V127.0485H99.705C103.905 127.0485 108.021 128.3295 111.444 130.755L133.4415 146.253A20.37 20.37 0 0 0 145.3065 149.9595L244.0275 149.4135A20.181 20.181 0 0 1 264.4185 169.5Z" fill="url(#paper)"/>
+    <path d="M35 299Q35 323 64 323H320Q349 323 349 299V328H35Z" fill="#b20f53"/>
+  </g>
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>郵便局アプリ</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <clipPath id="contour"><rect x="40" y="44" width="304" height="296" rx="31"/></clipPath>
+    <clipPath id="pocket"><rect x="56" y="69" width="272" height="244" rx="15"/></clipPath>
+    <clipPath id="flap"><path d="M56 203V84Q56 69 71 69H313Q328 69 328 84V203L204 293Q192 302 180 293Z"/></clipPath>
+    <linearGradient id="paper" x2=".35" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="0.5" stop-color="#f4f3ee"/><stop offset="1" stop-color="#e2e3ea"/></linearGradient>
+    <linearGradient id="blue" x2=".35" y2="1"><stop offset="0" stop-color="#0067e5"/><stop offset="1" stop-color="#0036cb"/></linearGradient>
+    <linearGradient id="stripe" x2=".35" y2="1"><stop offset="0" stop-color="#ff3a41"/><stop offset="1" stop-color="#e30013"/></linearGradient>
+    <linearGradient id="lining" x2=".35" y2="1"><stop offset="0" stop-color="#a2000b"/><stop offset="1" stop-color="#f01923"/></linearGradient>
+    <linearGradient id="red" x2=".35" y2="1"><stop offset="0" stop-color="#fa3238"/><stop offset="0.5" stop-color="#e61017"/><stop offset="1" stop-color="#d50714"/></linearGradient>
+  </defs>
+  <rect x="40" y="44" width="304" height="296" rx="31" fill="#10161c" transform="translate(0 5)" filter="url(#ambient)" opacity="0.23"/>
+  <rect x="40" y="44" width="304" height="296" rx="31" fill="#10161c" transform="translate(0 2)" filter="url(#contact)" opacity="0.19"/>
+  <g clip-path="url(#contour)">
+    <rect x="40" y="44" width="304" height="296" rx="31" fill="url(#paper)"/>
+    <path d="M50 40H81L-223 344H-254Z" fill="url(#stripe)"/>
+    <path d="M112 40H143L-161 344H-192Z" fill="url(#blue)"/>
+    <path d="M174 40H205L-99 344H-130Z" fill="url(#stripe)"/>
+    <path d="M236 40H267L-37 344H-68Z" fill="url(#blue)"/>
+    <path d="M298 40H329L25 344H-6Z" fill="url(#stripe)"/>
+    <path d="M360 40H391L87 344H56Z" fill="url(#blue)"/>
+    <path d="M422 40H453L149 344H118Z" fill="url(#stripe)"/>
+    <path d="M484 40H515L211 344H180Z" fill="url(#blue)"/>
+    <path d="M546 40H577L273 344H242Z" fill="url(#stripe)"/>
+    <path d="M608 40H639L335 344H304Z" fill="url(#blue)"/>
+    <rect x="56" y="69" width="272" height="244" rx="15" fill="url(#lining)"/>
+    <g clip-path="url(#pocket)">
+      <path d="M54 312L192 202L330 312Z" fill="#b0000d" opacity="0.44"/>
+      <path d="M54 314L192 207L330 314Z" fill="url(#red)"/>
+      <path d="M56 203V84Q56 69 71 69H313Q328 69 328 84V203L204 293Q192 302 180 293Z" fill="#74000a" transform="translate(1 5)" filter="url(#ambient)" opacity="0.82"/>
+      <path d="M56 203V84Q56 69 71 69H313Q328 69 328 84V203L204 293Q192 302 180 293Z" fill="url(#red)"/>
+      <g clip-path="url(#flap)">
+        <path d="M270 117L335 182V255L239 300L114 175V153H128L114 139Z" fill="#8e000c" opacity="0.26"/>
+        <path d="M114 117H270V139H114ZM114 153H270V175H205V240H179V175H114Z" fill="#87000d" transform="translate(1 4)" filter="url(#contact)" opacity="0.56"/>
+        <path d="M114 117H270V139H114ZM114 153H270V175H205V240H179V175H114Z" fill="url(#paper)"/>
+        <path d="M56 203V84Q56 69 71 69H313Q328 69 328 84V203L204 293Q192 302 180 293Z" fill="none" stroke="#ff9295" stroke-width="3" stroke-opacity="0.65"/>
+      </g>
+    </g>
+    <rect x="40" y="44" width="304" height="296" rx="31" fill="none" stroke="#fff" stroke-width="5" stroke-opacity="0.42"/>
+    <rect x="56" y="69" width="272" height="244" rx="15" fill="none" stroke="#ae0012" stroke-width="2" stroke-opacity="0.47"/>
+  </g>
+</svg>

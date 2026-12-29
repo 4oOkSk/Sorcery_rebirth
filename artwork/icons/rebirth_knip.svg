@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>KNIP</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <linearGradient id="lining" x2=".32" y2="1"><stop offset="0" stop-color="#02898d"/><stop offset="0.5" stop-color="#00666e"/><stop offset="1" stop-color="#00434e"/></linearGradient>
+    <linearGradient id="pocket" x2=".32" y2="1"><stop offset="0" stop-color="#00a1a4"/><stop offset="0.5" stop-color="#00898d"/><stop offset="1" stop-color="#00727b"/></linearGradient>
+    <linearGradient id="rag" x2=".32" y2="1"><stop offset="0" stop-color="#fffbf1"/><stop offset="1" stop-color="#f8eddd"/></linearGradient>
+    <linearGradient id="tag" x2="1" y2=".4"><stop offset="0" stop-color="#252b2c"/><stop offset="0.5" stop-color="#101517"/><stop offset="1" stop-color="#1b1e1e"/></linearGradient>
+    <linearGradient id="cream" x2=".32" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#fffffd"/><stop offset="1" stop-color="#f2f1ef"/></linearGradient>
+    <clipPath id="wallet"><rect x="43" y="40" width="298" height="304" rx="57"/></clipPath>
+    <clipPath id="print"><rect x="78" y="97" width="228" height="130" rx="15"/></clipPath>
+  </defs>
+  <g transform="translate(0 5)" fill="#10161c" opacity=".23" filter="url(#ambient)"><rect x="43" y="40" width="298" height="304" rx="57"/></g>
+  <g transform="translate(0 2)" fill="#10161c" opacity=".19" filter="url(#contact)"><rect x="43" y="40" width="298" height="304" rx="57"/></g>
+  <g clip-path="url(#wallet)">
+    <rect x="43" y="40" width="298" height="304" rx="57" fill="url(#lining)"/>
+    <g transform="rotate(-3 192 180)">
+      <rect x="63" y="62" width="258" height="248" rx="27" fill="#00393c" opacity=".55" transform="translate(1 6)" filter="url(#contact)"/>
+      <rect x="63" y="62" width="258" height="248" rx="27" fill="url(#rag)"/>
+      <rect x="63" y="62" width="258" height="248" rx="27" fill="none" stroke="#fff" stroke-width="3" stroke-opacity=".73"/>
+    </g>
+    <g transform="rotate(-14 192 163)">
+      <rect x="78" y="97" width="228" height="130" rx="15" fill="#5f473a" opacity=".35" transform="translate(1 6)" filter="url(#contact)"/>
+      <rect x="78" y="97" width="228" height="130" rx="15" fill="url(#tag)"/>
+      <g clip-path="url(#print)">
+        <path d="M79 198L115 258H348V188L311 127L263 144L251 127L226 137L220 127L186 155L169 127L116 163Z" fill="#030609" opacity=".35"/>
+        <path d="M76 127H104L97 155L123 127H148L113 162L132 198H108L94 172L89 178L84 198H62ZM155 127H172L192 168L202 127H222L204 198H187L166 157L156 198H137ZM232 127H252L234 198H214Z" fill="url(#cream)"/>
+      </g>
+      <path d="M263 127H291C326 127 313 175 281 175H270L264 198H245ZM278 144L274 159H284C297 159 302 144 289 144Z" fill="url(#cream)" fill-rule="evenodd"/>
+    </g>
+    <path d="M43 287Q43 259 72 259H312Q341 259 341 287V354H43Z" fill="#004449" opacity=".4" transform="translate(0 -2)" filter="url(#contact)"/>
+    <path d="M43 287Q43 259 72 259H312Q341 259 341 287V354H43Z" fill="url(#pocket)"/>
+    <path d="M43 287Q43 259 72 259H312Q341 259 341 287V354H43Z" fill="none" stroke="#54dcce" stroke-width="3" stroke-opacity=".5"/>
+    <rect x="43" y="40" width="298" height="304" rx="57" fill="none" stroke="#60e3e2" stroke-width="5" stroke-opacity=".36"/>
+  </g>
+</svg>

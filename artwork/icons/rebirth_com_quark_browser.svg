@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>夸克</title>
+  <defs>
+    <clipPath id="contour"><path d="M29 191A163 166 0 1 1 355 191A163 166 0 1 1 29 191ZM110 193C110 243 146 276 183 276Q194 276 193 265C190 223 213 208 242 209Q272 211 271 183C271 139 238 108 193 108C147 108 110 146 110 193Z"/></clipPath>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <linearGradient id="base" x2="1" y2=".6"><stop offset="0" stop-color="#002497"/><stop offset="0.5" stop-color="#082987"/><stop offset="1" stop-color="#520db4"/></linearGradient>
+    <linearGradient id="violet" x2=".79" y2="1"><stop offset="0" stop-color="#2021cb"/><stop offset="0.5" stop-color="#5814eb"/><stop offset="1" stop-color="#8e41ff"/></linearGradient>
+    <linearGradient id="blue" x2="1" y2=".75"><stop offset="0" stop-color="#078bff"/><stop offset="0.5" stop-color="#005dff"/><stop offset="1" stop-color="#0041de"/></linearGradient>
+    <linearGradient id="turquoise" x2=".96" y2=".5"><stop offset="0" stop-color="#1dedff"/><stop offset="0.5" stop-color="#00caff"/><stop offset="1" stop-color="#00afff"/></linearGradient>
+  </defs>
+  <path d="M29 191A163 166 0 1 1 355 191A163 166 0 1 1 29 191ZM110 193C110 243 146 276 183 276Q194 276 193 265C190 223 213 208 242 209Q272 211 271 183C271 139 238 108 193 108C147 108 110 146 110 193Z" fill="#10161c" opacity="0.23" transform="translate(0 5)" filter="url(#ambient)"/>
+  <path d="M29 191A163 166 0 1 1 355 191A163 166 0 1 1 29 191ZM110 193C110 243 146 276 183 276Q194 276 193 265C190 223 213 208 242 209Q272 211 271 183C271 139 238 108 193 108C147 108 110 146 110 193Z" fill="#10161c" opacity="0.19" transform="translate(0 2)" filter="url(#contact)"/>
+  <path d="M29 191A163 166 0 1 1 355 191A163 166 0 1 1 29 191ZM110 193C110 243 146 276 183 276Q194 276 193 265C190 223 213 208 242 209Q272 211 271 183C271 139 238 108 193 108C147 108 110 146 110 193Z" fill="url(#base)" fill-rule="evenodd"/>
+  <g clip-path="url(#contour)">
+    <path d="M109 323Q174 372 258 336C349 301 388 179 319 88L242 271Z" fill="url(#violet)"/>
+    <path d="M72 69C133 1 245 1 307 70C356 120 347 185 299 232L229 300Q178 350 115 332C48 302 10 230 28 164Z" fill="#1f006e" opacity="0.54" transform="translate(4 8)" filter="url(#ambient)"/>
+    <path d="M72 69C133 1 245 1 307 70C356 120 347 185 299 232L229 300Q178 350 115 332C48 302 10 230 28 164Z" fill="url(#blue)"/>
+    <path d="M121 332Q172 345 228 300L301 231Q346 185 336 135C347 188 312 224 296 241L224 311Q178 349 121 332Z" fill="#0635be" opacity="0.43"/>
+    <path d="M75 74A163 166 0 0 1 302 68Q192 -13 75 74Z" fill="#51c0ff" opacity="0.4"/>
+    <path d="M30 219C47 109 228 47 271 182Q267 126 225 96L87 88Z" fill="#03197d" opacity="0.67"/>
+    <path d="M30 219C20 141 58 53 132 51Q203 47 248 115C192 61 32 121 30 219Z" fill="#05217d" opacity="0.55" transform="translate(3 7)" filter="url(#ambient)"/>
+    <path d="M30 219C16 136 52 53 132 51Q203 47 248 115C192 61 32 121 30 219Z" fill="url(#turquoise)"/>
+    <path d="M72 78Q160 14 234 96Q154 21 72 78Z" fill="#8fffff" opacity="0.75"/>
+  </g>
+</svg>

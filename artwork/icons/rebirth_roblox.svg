@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Roblox</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <linearGradient id="alloy" x2=".32" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#eeeeef"/><stop offset="1" stop-color="#cfd4dc"/></linearGradient>
+    <linearGradient id="cut" x2="1" y2=".3"><stop offset="0" stop-color="#52545c"/><stop offset="0.5" stop-color="#25282f"/><stop offset="1" stop-color="#383b42"/></linearGradient>
+    <linearGradient id="shade" x2=".32" y2="1"><stop offset="0" stop-color="#15171c"/><stop offset="1" stop-color="#353942"/></linearGradient>
+    <clipPath id="sheet"><path d="M273.2676 330.1748 34.8 265.8392 98.745 27.8252 337.2 92.1608ZM228.1848 154.934l-66.5532 -18.3078 -17.8164 66.4398 66.5532 18.3078z"/></clipPath>
+  </defs>
+  <path d="M98.745 27.8252L337.2 92.1608L350.2 115.1608L286.2676 353.1748L47.8 288.8392L34.8 265.8392ZM174.6316 159.6262L161.6661 207.9765L210.3684 221.3738L223.3339 173.0235Z" fill="#10161c" transform="translate(0 5)" filter="url(#ambient)" opacity=".23"/>
+  <path d="M98.745 27.8252L337.2 92.1608L350.2 115.1608L286.2676 353.1748L47.8 288.8392L34.8 265.8392ZM174.6316 159.6262L161.6661 207.9765L210.3684 221.3738L223.3339 173.0235Z" fill="#10161c" transform="translate(0 2)" filter="url(#contact)" opacity=".19"/>
+  <path d="M273.2676 330.1748 34.8 265.8392 98.745 27.8252 337.2 92.1608ZM228.1848 154.934l-66.5532 -18.3078 -17.8164 66.4398 66.5532 18.3078z" fill="url(#cut)" transform="translate(13 23)"/>
+  <path d="M161.632 136.626L143.815 203.066l13 23L174.632 159.626Z" fill="url(#shade)"/>
+  <path d="M228.185 154.934L161.632 136.626l13 23L241.185 177.934Z" fill="url(#cut)"/>
+  <path d="M34.8 265.839L273.268 330.175l13 23L47.8 288.839Z" fill="url(#cut)"/>
+  <path d="M273.268 330.175L337.2 92.161l13 23L286.268 353.175Z" fill="url(#shade)"/>
+  <path d="M273.2676 330.1748 34.8 265.8392 98.745 27.8252 337.2 92.1608ZM228.1848 154.934l-66.5532 -18.3078 -17.8164 66.4398 66.5532 18.3078z" fill="url(#alloy)"/>
+  <g clip-path="url(#sheet)">
+    <path d="M34.8 265.839L143.815 203.066L161.632 136.626L98.745 27Z" fill="#fff" opacity=".2"/>
+    <path d="M143.815 203.066L273.268 330.175L337.2 92.161L228.185 154.934Z" fill="#a0adbb" opacity=".13"/>
+    <path d="M273.2676 330.1748 34.8 265.8392 98.745 27.8252 337.2 92.1608ZM228.1848 154.934l-66.5532 -18.3078 -17.8164 66.4398 66.5532 18.3078z" fill="none" stroke="#fff" stroke-width="5" stroke-opacity=".61"/>
+  </g>
+  <path d="M34.8 265.839L273.268 330.175l13 23L47.8 288.839Z" fill="none" stroke="#dfeaef" stroke-width="2.5" stroke-opacity=".29"/>
+  <path d="M273.268 330.175L337.2 92.161l13 23L286.268 353.175Z" fill="none" stroke="#dfeaef" stroke-width="2.5" stroke-opacity=".33"/>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Dailymotion</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <linearGradient id="back" x2=".46" y2="1"><stop offset="0" stop-color="#d132ef"/><stop offset="1" stop-color="#a30dc6"/></linearGradient>
+    <linearGradient id="tab" x2=".5" y2="1"><stop offset="0" stop-color="#d09cff"/><stop offset="1" stop-color="#9659f4"/></linearGradient>
+    <linearGradient id="letter" x2=".47" y2="1"><stop offset="0" stop-color="#a10aff"/><stop offset="1" stop-color="#6b00eb"/></linearGradient>
+    <linearGradient id="video" x2=".5" y2="1"><stop offset="0" stop-color="#38036c"/><stop offset="1" stop-color="#590996"/></linearGradient>
+    <linearGradient id="play" x2=".41" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#f3ebff"/></linearGradient>
+  </defs>
+  <path d="M34 125Q34 104 55 104H79Q79 80 101 80H112Q112 58 132 58L329 51Q354 50 354 75L341 222Q340 243 318 243L315 257Q313 274 292 274H289Q260 333 182 333H54Q34 333 34 313V294Q34 276 55 276V163Q34 163 34 143Z" transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity=".23"/>
+  <path d="M34 125Q34 104 55 104H79Q79 80 101 80H112Q112 58 132 58L329 51Q354 50 354 75L341 222Q340 243 318 243L315 257Q313 274 292 274H289Q260 333 182 333H54Q34 333 34 313V294Q34 276 55 276V163Q34 163 34 143Z" transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity=".19"/>
+  <path fill="#6f039e" d="M34 125Q34 104 55 104H79Q79 80 101 80H112Q112 58 132 58L329 51Q354 50 354 75L341 222Q340 243 318 243L315 257Q313 274 292 274H289Q260 333 182 333H54Q34 333 34 313V294Q34 276 55 276V163Q34 163 34 143Z"/>
+  <path d="M109 120L112 78Q112 58 132 58L329 51Q354 50 354 75L341 222Q340 243 318 243Z" fill="url(#back)"/>
+  <path d="M112 78Q112 58 132 58L329 51Q345 50 351 64Q343 54 329 54L132 61Q116 61 112 78Z" fill="#ed8fff"/>
+  <rect x="281" y="66" width="57" height="10" rx="5" fill="url(#play)" transform="rotate(-2 281 66)"/>
+  <path d="M96 85L313 91Q341 91 339 117L325 242H119Z" fill="#4a006f" opacity=".5" filter="url(#ambient)"/>
+  <path d="M74 213L79 99Q80 79 101 80L307 86Q331 87 329 109L315 255Q313 275 292 275Z" fill="url(#tab)"/>
+  <path d="M79 99Q80 79 101 80L307 86Q321 86 326 98Q318 89 307 89L101 83Q84 82 79 99Z" fill="#ebc6ff"/>
+  <rect x="255" y="98" width="57" height="10" rx="5" transform="rotate(2 255 98)" fill="url(#play)"/>
+  <path d="M100 119H236Q321 143 314 260Q307 278 283 270Z" fill="#511997" opacity=".36"/>
+  <rect x="53" y="142" width="214" height="156" rx="27" fill="url(#video)"/>
+  <path fill="#28024e" opacity=".42" d="M134 245L166 277H232L250 277L182 211L138 208Z"/>
+  <path fill="#240042" opacity=".54" d="M53 177Q53 160 75 160H182C239 160 257 221 222 257Q239 219 207 186Q192 170 160 170H65Z" filter="url(#contact)"/>
+  <path d="M34 125Q34 104 55 104H183C343 104 343 333 183 333H54Q34 333 34 313V294Q34 276 55 276H182C258 276 258 163 182 163H54Q34 163 34 143Z" fill="#4b05b0"/>
+  <path d="M34 123Q34 103 55 103H183C343 103 343 329 183 329H54Q34 329 34 310V293Q34 272 55 272H182C258 272 258 159 182 159H54Q34 159 34 140Z" fill="url(#letter)"/>
+  <path d="M34 140V123Q34 103 55 103H183Q237 103 270 136Q234 106 183 106H55Q37 106 37 123ZM34 295Q34 272 55 272H182Q215 272 232 241Q218 275 182 275H55Q37 275 34 295Z" fill="#e098ff" opacity=".55"/>
+  <path d="M132 193Q132 181 143 187L182 211Q190 216 182 222L143 246Q132 252 132 240Z" fill="#220138" opacity=".76" filter="url(#contact)" transform="translate(1 4)"/>
+  <path d="M132 193Q132 181 143 187L182 211Q190 216 182 222L143 246Q132 252 132 240Z" fill="url(#play)"/>
+</svg>

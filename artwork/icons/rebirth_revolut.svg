@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Revolut</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <linearGradient id="graphite" x2=".32" y2="1"><stop offset="0" stop-color="#4d535c"/><stop offset=".5" stop-color="#353b43"/><stop offset="1" stop-color="#282e36"/></linearGradient>
+    <linearGradient id="edge" x2=".65" y2="1"><stop offset="0" stop-color="#a8aeb6"/><stop offset=".5" stop-color="#828a95"/><stop offset="1" stop-color="#737c89"/></linearGradient>
+    <linearGradient id="stemShadow" gradientUnits="userSpaceOnUse" x1="152" x2="240.049" y1="0" y2="0"><stop offset="0" stop-color="#070b12"/><stop offset="1" stop-color="#070b12" stop-opacity="0"/></linearGradient>
+    <linearGradient id="steel" x2="1" y2=".68"><stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#f7f8fa"/><stop offset="1" stop-color="#dfe3e9"/></linearGradient>
+    <clipPath id="contour"><rect x="40" y="40" width="304" height="304" rx="23"/></clipPath>
+    <clipPath id="monogram"><path d="M272.2197 146.6094C272.2197 112.0872 244.1082 84 209.5527 84H105.816v34.7445h98.8038c15.6384 0 28.593 12.2859 28.8783 27.387 0.144 7.56 -2.6946 14.697 -7.9902 20.0916 -5.2974 5.3982 -12.375 8.3727 -19.9296 8.3727H167.0898a2.4804 2.4804 0 0 0 -2.4795 2.4768v30.879c0 0.5265 0.162 1.0278 0.468 1.4508L230.3814 300h47.8026l-65.4543 -90.846c32.9625 -1.6542 59.49 -29.3508 59.49 -62.5446ZM146.0487 137.3061H105.816V300h40.2336Z"/></clipPath>
+  </defs>
+  <rect x="40" y="40" width="304" height="304" rx="23" fill="#10161c" opacity=".23" transform="translate(0 5)" filter="url(#ambient)"/>
+  <rect x="40" y="40" width="304" height="304" rx="23" fill="#10161c" opacity=".19" transform="translate(0 2)" filter="url(#contact)"/>
+  <g clip-path="url(#contour)">
+    <path d="M0 0H384V384H0Z" fill="url(#graphite)"/>
+    <path d="M40 156L156 40H239L40 239Z" fill="#fff" opacity=".038"/>
+    <path d="M40 251L251 40H263L40 263Z" fill="#fff" opacity=".048"/>
+    <g fill="#070b12" opacity=".24">
+      <path d="M105.816 118.7445L165.078 178.0065V209.403L319.675 364H364V212.514L253.865 102.379L210 98H105.816Z"/>
+      <path d="M105.816 300L169.816 364H240.049V231.306L146.049 137.306H105.816Z" fill="url(#stemShadow)"/>
+      <path d="M165.078 209.403L230.3814 300L294.3814 364H342.184L278.184 300L212.73 209.154Z"/>
+    </g>
+    <rect x="43.5" y="43.5" width="297" height="297" rx="19.5" fill="none" stroke="url(#edge)" stroke-width="7" opacity=".88"/>
+    <path d="M272.2197 146.6094C272.2197 112.0872 244.1082 84 209.5527 84H105.816v34.7445h98.8038c15.6384 0 28.593 12.2859 28.8783 27.387 0.144 7.56 -2.6946 14.697 -7.9902 20.0916 -5.2974 5.3982 -12.375 8.3727 -19.9296 8.3727H167.0898a2.4804 2.4804 0 0 0 -2.4795 2.4768v30.879c0 0.5265 0.162 1.0278 0.468 1.4508L230.3814 300h47.8026l-65.4543 -90.846c32.9625 -1.6542 59.49 -29.3508 59.49 -62.5446ZM146.0487 137.3061H105.816V300h40.2336Z" fill="#03060a" opacity=".73" transform="translate(2 5)" filter="url(#contact)"/>
+    <path d="M272.2197 146.6094C272.2197 112.0872 244.1082 84 209.5527 84H105.816v34.7445h98.8038c15.6384 0 28.593 12.2859 28.8783 27.387 0.144 7.56 -2.6946 14.697 -7.9902 20.0916 -5.2974 5.3982 -12.375 8.3727 -19.9296 8.3727H167.0898a2.4804 2.4804 0 0 0 -2.4795 2.4768v30.879c0 0.5265 0.162 1.0278 0.468 1.4508L230.3814 300h47.8026l-65.4543 -90.846c32.9625 -1.6542 59.49 -29.3508 59.49 -62.5446ZM146.0487 137.3061H105.816V300h40.2336Z" fill="url(#steel)"/>
+    <g clip-path="url(#monogram)">
+      <path d="M164 207L212 207L286 312Z" fill="#a3aab8" opacity=".34"/>
+      <path d="M103 72H285L250 96H103Z" fill="#fff" opacity=".46"/>
+    </g>
+  </g>
+</svg>

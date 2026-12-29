@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>モバイルICOCA</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <linearGradient id="cap" x2=".36" y2="1"><stop offset="0" stop-color="#fff561"/><stop offset="0.5" stop-color="#ffd600"/><stop offset="1" stop-color="#f0a800"/></linearGradient>
+    <linearGradient id="rim" x2=".36" y2="1"><stop offset="0" stop-color="#0aafcb"/><stop offset="0.5" stop-color="#0283a1"/><stop offset="1" stop-color="#006a85"/></linearGradient>
+    <linearGradient id="blue" x2=".36" y2="1"><stop offset="0" stop-color="#5ddeed"/><stop offset="0.5" stop-color="#21c9df"/><stop offset="1" stop-color="#00aac4"/></linearGradient>
+    <linearGradient id="orange" x2=".36" y2="1"><stop offset="0" stop-color="#ffda62"/><stop offset="0.5" stop-color="#ffa322"/><stop offset="1" stop-color="#f47c00"/></linearGradient>
+    <linearGradient id="mouth" x2=".36" y2="1"><stop offset="0" stop-color="#c83644"/><stop offset="1" stop-color="#ff686c"/></linearGradient>
+    <linearGradient id="tongue" x2=".36" y2="1"><stop offset="0" stop-color="#ffacad"/><stop offset="1" stop-color="#ff8589"/></linearGradient>
+    <linearGradient id="lower" x2=".36" y2="1"><stop offset="0" stop-color="#ffcf53"/><stop offset="1" stop-color="#ff8e15"/></linearGradient>
+    <clipPath id="mouthCut"><path d="M111 224C138 216 142 177 192 177S248 215 273 224C244 228 232 259 192 259S139 228 111 224Z"/></clipPath>
+    <clipPath id="faceCut"><path d="M41 188C41 111 107 47 192 47S343 111 343 188C343 281 277 350 192 350S41 281 41 188Z"/></clipPath>
+  </defs>
+  <g transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity="0.23">
+    <path d="M38 190C38 100 107 30 192 30S346 100 346 190C346 282 277 353 192 353S38 282 38 190Z"/>
+  </g>
+  <g transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity="0.19">
+    <path d="M38 190C38 100 107 30 192 30S346 100 346 190C346 282 277 353 192 353S38 282 38 190Z"/>
+  </g>
+  <path d="M38 190C38 100 107 30 192 30S346 100 346 190C346 282 277 353 192 353S38 282 38 190Z" fill="url(#rim)"/>
+  <path d="M38 190C38 100 107 30 192 30S346 100 346 190L342 203H42Z" fill="url(#cap)"/>
+  <path d="M40 190C40 101 108 32 192 32S344 101 344 190" fill="none" stroke="#fff89e" stroke-width="3" stroke-opacity="0.72"/>
+  <path d="M38 190C38 109 105 44 192 44S346 109 346 190L342 215H42Z" fill="#111622"/>
+  <path d="M41 188C41 111 107 47 192 47S343 111 343 188C343 281 277 350 192 350S41 281 41 188Z" fill="url(#blue)"/>
+  <g clip-path="url(#faceCut)">
+    <path d="M42 187C42 113 108 49 192 49S342 113 342 187" fill="none" stroke="#c0ffff" stroke-width="3" stroke-opacity="0.7"/>
+    <path d="M94 223L234 363H362V281L292 211L222 195Z" fill="#00687f" opacity="0.31"/>
+    <path d="M99 225C86 222 86 210 100 207C135 200 133 136 192 136S250 200 284 207C302 211 299 225 287 225C271 233 261 237 243 252C223 269 214 275 192 275S161 269 141 252Q119 233 99 225Z" fill="#0f4c63" opacity="0.46" transform="translate(2 5)" filter="url(#contact)"/>
+    <path d="M99 225C86 222 86 210 100 207C135 200 133 136 192 136S250 200 284 207C302 211 299 225 287 225C271 233 261 237 243 252C223 269 214 275 192 275S161 269 141 252Q119 233 99 225Z" fill="url(#orange)"/>
+    <path d="M99 225C86 222 86 210 100 207C135 200 133 136 192 136S250 200 284 207C302 211 299 225 287 225C271 233 261 237 243 252C223 269 214 275 192 275S161 269 141 252Q119 233 99 225Z" fill="none" stroke="#15131d" stroke-width="4" stroke-opacity="0.99"/>
+    <path d="M96 212C137 201 134 140 192 140Q219 140 237 166" fill="none" stroke="#ffeb88" stroke-width="3" stroke-opacity="0.8"/>
+    <path d="M111 224C138 216 142 177 192 177S248 215 273 224C244 228 232 259 192 259S139 228 111 224Z" fill="url(#mouth)"/>
+    <g clip-path="url(#mouthCut)">
+      <path d="M118 243Q184 187 264 240L229 265H165Z" fill="url(#tongue)"/>
+    </g>
+    <path d="M111 224C138 216 142 177 192 177S248 215 273 224C244 228 232 259 192 259S139 228 111 224Z" fill="none" stroke="#1a121c" stroke-width="3.5" stroke-opacity="0.99"/>
+    <path d="M98 225C135 220 145 258 192 258S250 220 287 225C285 235 263 232 244 253C221 275 206 276 192 276C175 276 164 273 140 253C120 233 99 234 98 225Z" fill="url(#lower)"/>
+    <path d="M98 225C135 220 145 258 192 258S250 220 287 225C285 235 263 232 244 253C221 275 206 276 192 276C175 276 164 273 140 253C120 233 99 234 98 225Z" fill="none" stroke="#16131c" stroke-width="3.8" stroke-opacity="0.99"/>
+    <path d="M90 113Q86 109 92 108L151 119Q156 123 150 124L91 114ZM234 119L293 108Q299 109 294 114L235 124Q230 123 234 119ZM168 164Q166 159 171 161L178 168Q179 173 175 171ZM207 168L214 161Q219 159 217 164L210 171Q206 173 207 168Z" fill="#10151e"/>
+  </g>
+</svg>

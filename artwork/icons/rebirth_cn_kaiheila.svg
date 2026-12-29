@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>KOOK</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <clipPath id="contour"><path d="M103 34H281Q354 34 354 107V241Q354 299 294 311V346Q294 355 286 350L227 314H103Q30 314 30 241V107Q30 34 103 34Z"/></clipPath>
+    <linearGradient id="lime" x2=".65" y2="1"><stop offset="0" stop-color="#a9f500"/><stop offset=".5" stop-color="#82e500"/><stop offset="1" stop-color="#6dcc00"/></linearGradient>
+    <linearGradient id="type" x2=".45" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#f2f4ef"/></linearGradient>
+    <linearGradient id="ink" x2=".5" y2="1"><stop offset="0" stop-color="#191a17"/><stop offset="1" stop-color="#040705"/></linearGradient>
+  </defs>
+  <path d="M103 34H281Q354 34 354 107V241Q354 299 294 311V346Q294 355 286 350L227 314H103Q30 314 30 241V107Q30 34 103 34Z" transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity=".23"/>
+  <path d="M103 34H281Q354 34 354 107V241Q354 299 294 311V346Q294 355 286 350L227 314H103Q30 314 30 241V107Q30 34 103 34Z" transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity=".19"/>
+  <g clip-path="url(#contour)">
+    <path d="M29 33H355V354H29Z" fill="url(#lime)"/>
+    <path d="M30 246V100Q30 34 103 34H281Q332 34 348 74Q328 39 281 39H104Q34 39 34 104Z" fill="#e2ff86" opacity=".72"/>
+    <path d="M59 218L170 329L308 365L368 299V161L321 122L164 187Z" fill="#428900" opacity=".19"/>
+    <path d="M30 235Q37 309 104 309H228L295 347L291 356L226 315H30ZM290 307Q349 297 354 235V320H290Z" fill="#529e09"/>
+    <path d="M74 122H321L329 134L310 219H261L256 243H244L232 219H60L53 206Z" fill="#235100" filter="url(#ambient)" transform="translate(1 6)" opacity=".62"/>
+    <path d="M74 122H321L329 134L310 219H261L256 243H244L232 219H60L53 206Z" fill="url(#ink)"/>
+    <path fill="url(#type)" fill-rule="evenodd" d="M82 133H104L100 151L118 133H139L140 136L114 167L127 195L124 201H104L94 182L90 201H67ZM153 133H192L199 140L187 194L179 201H139L132 194L144 140ZM162 153L156 180H168L174 153ZM214 133H252L259 140L247 194L239 201H200L193 194L205 140ZM223 153L217 180H229L235 153ZM267 133H288L284 151L301 133H321L322 136L297 167L310 195L308 201H287L278 182L274 201H252Z"/>
+  </g>
+</svg>

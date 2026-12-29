@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Castorama</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <linearGradient id="ivory" x2=".29" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset=".54" stop-color="#fcfcfb"/><stop offset="1" stop-color="#f1f0ef"/></linearGradient>
+    <linearGradient id="edge" x2=".4" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity=".42"/><stop offset=".48" stop-color="#ffffff" stop-opacity=".05"/><stop offset="1" stop-color="#080e23" stop-opacity=".24"/></linearGradient>
+    <clipPath id="contour"><path d="M180 34Q192 26 204 34L345 128Q354 134 354 144Q354 157 340 157H330V321Q330 344 307 344H77Q54 344 54 321V157H44Q30 157 30 144Q30 134 39 128Z"/></clipPath>
+    <linearGradient id="wall" x2=".3" y2="1"><stop offset="0" stop-color="#0084fd"/><stop offset=".48" stop-color="#0065dd"/><stop offset="1" stop-color="#004cbf"/></linearGradient>
+  </defs>
+  <path d="M180 34Q192 26 204 34L345 128Q354 134 354 144Q354 157 340 157H330V321Q330 344 307 344H77Q54 344 54 321V157H44Q30 157 30 144Q30 134 39 128Z" transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity=".23"/>
+  <path d="M180 34Q192 26 204 34L345 128Q354 134 354 144Q354 157 340 157H330V321Q330 344 307 344H77Q54 344 54 321V157H44Q30 157 30 144Q30 134 39 128Z" transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity=".19"/>
+  <g clip-path="url(#contour)">
+    <path d="M26 28H358V346H26Z" fill="url(#wall)"/>
+    <path d="M28 143L192 33L356 143V181L192 71L28 181Z" fill="#003996" opacity=".52"/>
+    <path d="M28 136L192 25L356 136V173L192 62L28 173Z" fill="#248bff"/>
+    <path d="M192 25L356 136V173L192 62Z" fill="#0063d5"/>
+    <path d="M120 267L199 346H333V163L286 116H244V190L205 151Z" fill="#002a86" opacity=".37"/>
+    <path d="M166.971 249.2586C149.7261 249.2586 137.3331 234.7272 137.3331 214.704C137.3331 197.3052 149.2239 181.5345 165.5859 181.5345C184.0134 181.5345 194.3004 196.5762 194.3004 196.5762L218.1063 169.8624C210.7353 161.2602 197.0625 146.5182 165.432 146.5182C129.8892 146.5182 98.9391 174.7791 98.9391 215.0118C98.9391 253.6164 127.0866 284.121 165.8937 284.121C197.1192 284.121 211.0269 267.7833 218.8677 258.7761L195.9366 234.7272C195.9366 234.7353 184.4751 249.2586 166.971 249.2586ZM242.8923 118.8V199.7028H226.1739A15.552 15.552 0 1 0 226.1739 230.8068H242.8923V313.2H285.0528V118.8H242.8923Z" fill="#002c83" opacity=".64" transform="translate(1 4)" filter="url(#contact)"/>
+    <path d="M166.971 249.2586C149.7261 249.2586 137.3331 234.7272 137.3331 214.704C137.3331 197.3052 149.2239 181.5345 165.5859 181.5345C184.0134 181.5345 194.3004 196.5762 194.3004 196.5762L218.1063 169.8624C210.7353 161.2602 197.0625 146.5182 165.432 146.5182C129.8892 146.5182 98.9391 174.7791 98.9391 215.0118C98.9391 253.6164 127.0866 284.121 165.8937 284.121C197.1192 284.121 211.0269 267.7833 218.8677 258.7761L195.9366 234.7272C195.9366 234.7353 184.4751 249.2586 166.971 249.2586ZM242.8923 118.8V199.7028H226.1739A15.552 15.552 0 1 0 226.1739 230.8068H242.8923V313.2H285.0528V118.8H242.8923Z" fill="url(#ivory)"/>
+    <path d="M180 34Q192 26 204 34L345 128Q354 134 354 144Q354 157 340 157H330V321Q330 344 307 344H77Q54 344 54 321V157H44Q30 157 30 144Q30 134 39 128Z" fill="none" stroke="url(#edge)" stroke-width="5"/>
+  </g>
+</svg>

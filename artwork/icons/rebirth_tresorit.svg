@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Tresorit</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <clipPath id="contour"><path d="M40 73Q40 48 65 48H151Q165 48 173 61L179 71H313Q339 71 339 97V106Q344 112 344 121V312Q344 338 318 338H66Q40 338 40 312Z"/></clipPath>
+    <linearGradient id="sheet" x2=".44" y2="1"><stop offset="0" stop-color="#03bbf7"/><stop offset="0.5" stop-color="#009edd"/><stop offset="1" stop-color="#007ece"/></linearGradient>
+    <linearGradient id="inside" x2=".3" y2="1"><stop offset="0" stop-color="#027fc1"/><stop offset="1" stop-color="#005991"/></linearGradient>
+    <linearGradient id="shade" x2="1" y2=".93"><stop offset="0" stop-color="#003474"/><stop offset="1" stop-color="#0056a8"/></linearGradient>
+    <linearGradient id="mark" x2=".51" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#f9fcff"/><stop offset="1" stop-color="#e6f5ff"/></linearGradient>
+    <clipPath id="tab"><path d="M40 73Q40 48 65 48H151Q165 48 173 61L196 97H319Q344 97 344 122V312Q344 338 318 338H66Q40 338 40 312Z"/></clipPath>
+  </defs>
+  <path d="M40 73Q40 48 65 48H151Q165 48 173 61L179 71H313Q339 71 339 97V106Q344 112 344 121V312Q344 338 318 338H66Q40 338 40 312Z" transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity=".23"/>
+  <path d="M40 73Q40 48 65 48H151Q165 48 173 61L179 71H313Q339 71 339 97V106Q344 112 344 121V312Q344 338 318 338H66Q40 338 40 312Z" transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity=".19"/>
+  <g clip-path="url(#contour)">
+    <path d="M40 71H344V338H40Z" fill="url(#inside)"/>
+    <path d="M180 71H313Q339 71 339 97" fill="none" stroke="#68c9f4" stroke-width="6"/>
+    <path d="M179 71L208 100H187Z" fill="#004e8c"/>
+    <g clip-path="url(#tab)">
+      <path d="M40 48H344V338H40Z" fill="url(#sheet)"/>
+      <path d="M40 313V73Q40 48 65 48H151Q165 48 173 61L196 97H319Q344 97 344 122L341 122Q341 100 319 100H194L170 63Q163 51 151 51H65Q43 51 43 73Z" fill="#78ddff" opacity=".81"/>
+      <path d="M40 312Q40 336 66 336H318Q344 336 344 312" stroke="#0260aa" stroke-width="4" fill="none" opacity=".65"/>
+      <path d="M106 263L191 348H355V241L278 164L192 121L106 173Z" fill="url(#shade)" opacity=".47"/>
+      <path d="M192 114L278 164V263L192 313L106 263V164ZM125 175V204L217 151L192 136ZM125 226V252L192 291L259 252V175L236 162Z" fill-rule="evenodd" transform="translate(1 4)" filter="url(#contact)" fill="#064d87" opacity=".47"/>
+      <path d="M192 114L278 164V263L192 313L106 263V164ZM125 175V204L217 151L192 136ZM125 226V252L192 291L259 252V175L236 162Z" fill-rule="evenodd" fill="url(#mark)"/>
+      <path d="M106 164L125 175V252L106 263Z" fill="#c0eaff" opacity=".26"/>
+    </g>
+  </g>
+</svg>

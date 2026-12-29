@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Titanium (Helium)</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <linearGradient id="night" x2=".32" y2="1"><stop offset="0" stop-color="#282b46"/><stop offset="0.5" stop-color="#1d2036"/><stop offset="1" stop-color="#141629"/></linearGradient>
+    <linearGradient id="rim" x2=".32" y2="1"><stop offset="0" stop-color="#999ebd"/><stop offset="0.5" stop-color="#707793"/><stop offset="1" stop-color="#515677"/></linearGradient>
+    <linearGradient id="orbit" x2=".32" y2="1"><stop offset="0" stop-color="#888bb5"/><stop offset="1" stop-color="#585a83"/></linearGradient>
+    <linearGradient id="moon" x2=".32" y2="1"><stop offset="0" stop-color="#c6c6e3"/><stop offset="0.5" stop-color="#a5a6ce"/><stop offset="1" stop-color="#888abd"/></linearGradient>
+    <linearGradient id="paper" x2=".32" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#fdfcf9"/><stop offset="1" stop-color="#efefef"/></linearGradient>
+    <clipPath id="sky"><circle cx="192" cy="191" r="157.5"/></clipPath>
+  </defs>
+  <circle cx="192" cy="192" r="162" fill="#10161c" opacity=".23" transform="translate(0 5)" filter="url(#ambient)"/>
+  <circle cx="192" cy="192" r="162" fill="#10161c" opacity=".19" transform="translate(0 2)" filter="url(#contact)"/>
+  <circle cx="192" cy="192" r="162" fill="url(#rim)"/>
+  <circle cx="192" cy="191" r="157.5" fill="url(#night)"/>
+  <circle cx="192" cy="192" r="160" fill="none" stroke="#c6d5fa" stroke-width="2.3" opacity=".33"/>
+  <g clip-path="url(#sky)">
+    <path d="M134.72 247.28L246 358.56H360V243.44L249.28 132.72Z" fill="#040518" opacity=".3"/>
+    <path d="M64 190A128 55 0 0 1 320 190A128 55 0 0 1 64 190ZM74 190A118 45 0 0 1 310 190A118 45 0 0 1 74 190Z" fill="url(#orbit)" fill-rule="evenodd" transform="rotate(-30 192 190)"/>
+    <circle cx="192" cy="190" r="73" fill="#25283e"/>
+    <path d="M111 190A81 81 0 1 1 273 190A81 81 0 1 1 111 190ZM125 190A67 67 0 1 1 259 190A67 67 0 1 1 125 190Z" fill="#030216" fill-rule="evenodd" opacity=".66" transform="translate(1 5)" filter="url(#contact)"/>
+    <path d="M111 190A81 81 0 1 1 273 190A81 81 0 1 1 111 190ZM125 190A67 67 0 1 1 259 190A67 67 0 1 1 125 190Z" fill="#b7bcd4" fill-rule="evenodd" transform="translate(0 3)"/>
+    <path d="M111 190A81 81 0 1 1 273 190A81 81 0 1 1 111 190ZM125 190A67 67 0 1 1 259 190A67 67 0 1 1 125 190Z" fill="url(#paper)" fill-rule="evenodd"/>
+    <path d="M65.2 271.8l16 16a28 28 0 0 0 39.6 -39.6l-16 -16Z" fill="#05071c" opacity=".28"/>
+    <circle cx="85" cy="252" r="28" fill="#080925" opacity=".59" transform="translate(1 4)" filter="url(#contact)"/>
+    <circle cx="85" cy="252" r="28" fill="#61658a" transform="translate(0 3)"/>
+    <circle cx="85" cy="252" r="28" fill="url(#moon)"/>
+    <path d="M58 252a27 27 0 0 1 46 -19" fill="none" stroke="#eff0ff" stroke-width="2.5" opacity=".53"/>
+    <path d="M279.2 147.8l16 16a28 28 0 0 0 39.6 -39.6l-16 -16Z" fill="#05071c" opacity=".28"/>
+    <circle cx="299" cy="128" r="28" fill="#080925" opacity=".59" transform="translate(1 4)" filter="url(#contact)"/>
+    <circle cx="299" cy="128" r="28" fill="#61658a" transform="translate(0 3)"/>
+    <circle cx="299" cy="128" r="28" fill="url(#moon)"/>
+    <path d="M272 128a27 27 0 0 1 46 -19" fill="none" stroke="#eff0ff" stroke-width="2.5" opacity=".53"/>
+  </g>
+</svg>

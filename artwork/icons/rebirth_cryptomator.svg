@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Cryptomator</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <clipPath id="shield"><path d="M56 184Q56 165 73 161Q133 149 192 171Q251 149 311 161Q328 165 328 184V246C328 302 267 337 192 337C117 337 56 302 56 246Z"/></clipPath>
+    <linearGradient id="shell" x2=".45" y2="1"><stop offset="0" stop-color="#dbe0e4"/><stop offset=".49" stop-color="#c2c8cd"/><stop offset="1" stop-color="#a5acb3"/></linearGradient>
+    <linearGradient id="iron" x2=".34" y2="1"><stop offset="0" stop-color="#46555b"/><stop offset="1" stop-color="#293439"/></linearGradient>
+    <linearGradient id="guard" x2=".55" y2="1"><stop offset="0" stop-color="#62c65e"/><stop offset="1" stop-color="#309638"/></linearGradient>
+    <linearGradient id="keyhole" x2=".64" y2="1"><stop offset="0" stop-color="#1d282c"/><stop offset="1" stop-color="#343e42"/></linearGradient>
+  </defs>
+  <path d="M40 184Q40 154 73 145C77 77 127 30 192 30C257 30 307 77 311 145Q344 154 344 184V247C344 318 271 354 192 354C113 354 40 318 40 247Z" transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity=".23"/>
+  <path d="M40 184Q40 154 73 145C77 77 127 30 192 30C257 30 307 77 311 145Q344 154 344 184V247C344 318 271 354 192 354C113 354 40 318 40 247Z" transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity=".19"/>
+  <path fill="url(#shell)" d="M40 184Q40 154 73 145C77 77 127 30 192 30C257 30 307 77 311 145Q344 154 344 184V247C344 318 271 354 192 354C113 354 40 318 40 247Z"/>
+  <path fill="#f9fbff" opacity=".56" d="M73 145C77 77 127 30 192 30C257 30 307 77 311 145Q287 35 192 35Q97 35 73 145Z"/>
+  <path fill="url(#iron)" d="M94 142C97 91 139 52 192 52C245 52 287 91 290 142Q237 138 192 154Q147 138 94 142Z"/>
+  <path fill="#141e24" opacity=".58" d="M94 142C97 91 139 52 192 52C245 52 287 91 290 142C282 95 243 57 192 57C141 57 102 95 94 142Z"/>
+  <path fill="#14242a" opacity=".48" d="M119 125L136 142Q162 143 192 153L204 149L171 116ZM205 125L223 143L272 140L260 113Z"/>
+  <path fill="#e5fff1" d="M119 125C122 83 176 83 179 125ZM205 125C208 83 262 83 265 125Z"/>
+  <path fill="#f6fafc" opacity=".63" d="M43 214V185Q43 155 71 150Q131 140 192 162Q253 140 313 150Q340 155 341 185Q336 157 310 154Q251 145 192 166Q132 145 75 154Q46 157 46 185Z"/>
+  <g clip-path="url(#shield)">
+    <path d="M56 149H328V337H56Z" fill="url(#guard)"/>
+    <path d="M192 171V337H328V149Z" fill="#217b31" opacity=".1"/>
+    <path d="M56 182V246C56 302 117 337 192 337C267 337 328 302 328 246V181L332 342H48Z" fill="#135729" opacity=".5" transform="translate(0 -4)"/>
+    <path d="M166 294L217 345L328 305L218 195L168 239L185 256Z" fill="#13592a" opacity=".39"/>
+    <path d="M178 248A32 32 0 1 1 206 248L217 296H167Z" fill="url(#keyhole)"/>
+    <path d="M160 219A32 32 0 1 1 224 219Q218 192 192 192Q166 192 160 219Z" fill="#13232b"/>
+  </g>
+</svg>

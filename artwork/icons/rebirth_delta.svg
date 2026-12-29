@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Delta</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <clipPath id="top"><rect x="40" y="40" width="292" height="292" rx="27"/></clipPath>
+    <linearGradient id="aubergine" x2=".68" y2="1"><stop offset="0" stop-color="#a643c2"/><stop offset="1" stop-color="#86319f"/></linearGradient>
+    <linearGradient id="orchid" x2=".6" y2="1"><stop offset="0" stop-color="#db91ed"/><stop offset=".51" stop-color="#c46be3"/><stop offset="1" stop-color="#b961d8"/></linearGradient>
+    <linearGradient id="white" x2=".5" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#f7f2fb"/></linearGradient>
+  </defs>
+  <g transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity=".23">
+    <rect x="40" y="40" width="292" height="292" rx="27"/>
+    <rect x="53" y="53" width="291" height="291" rx="27"/>
+  </g>
+  <g transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity=".19">
+    <rect x="40" y="40" width="292" height="292" rx="27"/>
+    <rect x="53" y="53" width="291" height="291" rx="27"/>
+  </g>
+  <rect x="53" y="53" width="291" height="291" rx="27" fill="url(#aubergine)"/>
+  <g clip-path="url(#top)">
+    <path fill="url(#orchid)" d="M40 40H332V332H40Z"/>
+    <path fill="#fbe6ff" opacity=".47" d="M40 318V40H332V68Q328 43 305 43H67Q43 43 43 67Z"/>
+    <path fill="#7a248e" opacity=".15" d="M95 206L228 339H346V139L286 79L179 184Z"/>
+    <path fill="#77228c" d="M93 204L111 222Q144 242 162 211H196L231 246V285L245 299H300V244L286 230H259L218 189L259 148H300V93L286 79L231 135L184 167H146Z"/>
+    <path fill="#641279" transform="translate(2 4)" filter="url(#contact)" opacity=".6" d="M147 167H183L231 119V79H286V134H248L200 182L248 230H286V285H231V245L183 197H147A34 34 0 1 1 147 167Z"/>
+    <path fill="url(#white)" d="M147 167H183L231 119V79H286V134H248L200 182L248 230H286V285H231V245L183 197H147A34 34 0 1 1 147 167Z"/>
+    <path fill="#e8daf4" d="M200 182L214 196L196 210L183 197Z" opacity=".52"/>
+  </g>
+</svg>

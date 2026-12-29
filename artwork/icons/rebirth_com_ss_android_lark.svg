@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>飞书 Feishu</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <linearGradient id="plume" x2=".78" y2="1"><stop offset="0" stop-color="#00e4bc"/><stop offset="1" stop-color="#00cba4"/></linearGradient>
+    <linearGradient id="head" x2=".39" y2="1"><stop offset="0" stop-color="#144db6"/><stop offset="1" stop-color="#083995"/></linearGradient>
+    <linearGradient id="wing" x2=".92" y2=".6"><stop offset="0" stop-color="#3b81ff"/><stop offset=".66" stop-color="#2766fa"/><stop offset="1" stop-color="#1e59ea"/></linearGradient>
+  </defs>
+  <path d="M30 155L31 138Q32 129 39 135Q94 185 157 220Q174 211 196 195C160 137 137 103 83 64Q75 58 83 50H223Q262 50 282 128Q317 118 351 135Q355 138 354 146C324 169 328 221 284 268Q227 334 145 335Q83 335 36 297Q30 290 30 277Z" transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity=".23"/>
+  <path d="M30 155L31 138Q32 129 39 135Q94 185 157 220Q174 211 196 195C160 137 137 103 83 64Q75 58 83 50H223Q262 50 282 128Q317 118 351 135Q355 138 354 146C324 169 328 221 284 268Q227 334 145 335Q83 335 36 297Q30 290 30 277Z" transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity=".19"/>
+  <path fill="#143fba" d="M30 155L31 138Q32 129 39 135Q94 185 157 220Q174 211 196 195C160 137 137 103 83 64Q75 58 83 50H223Q262 50 282 128Q317 118 351 135Q355 138 354 146C324 169 328 221 284 268Q227 334 145 335Q83 335 36 297Q30 290 30 277Z"/>
+  <path fill="#009676" d="M79 59Q78 53 85 50H222Q260 50 282 128L211 221C172 156 142 109 84 65Z"/>
+  <path fill="url(#plume)" d="M82 56Q76 50 85 49H223Q263 50 282 128L203 199Q154 109 82 56Z"/>
+  <path fill="#94ffe6" opacity=".55" d="M84 58Q74 49 85 49H223Q244 49 261 77Q240 52 223 52H87Q81 52 84 58Z"/>
+  <path fill="#00688a" opacity=".22" d="M197 188Q250 121 278 116L285 143L216 218Z"/>
+  <path fill="#072f83" d="M142 232C223 190 241 121 308 125Q334 125 353 137L354 146C318 172 333 240 258 277Z"/>
+  <path fill="url(#head)" d="M145 226C221 192 243 123 308 125Q335 125 352 135Q357 138 351 141C317 163 333 234 263 267L182 271Z"/>
+  <path fill="#679afa" opacity=".48" d="M207 182C246 142 269 123 308 125Q335 125 352 135L352 138Q330 128 307 128Q265 128 207 182Z"/>
+  <path fill="#08256b" opacity=".34" d="M151 220Q277 270 319 198L290 263L186 281Z"/>
+  <path fill="url(#wing)" d="M32 139Q32 129 39 135Q124 211 207 241C261 262 302 253 319 210C299 268 228 325 145 325Q85 325 40 288Q32 282 32 273Z"/>
+  <path fill="#91bfff" opacity=".6" d="M32 268V139Q32 129 39 135Q127 213 207 241Q124 214 39 139Q35 135 35 141Z"/>
+</svg>

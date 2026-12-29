@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>企业微信</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <clipPath id="contour"><path d="M30 189C30 103 102 39 192 39C282 39 354 103 354 189Q354 243 315 285Q308 292 322 331Q328 352 302 347Q273 341 252 330Q225 338 192 338C102 338 30 275 30 189Z"/></clipPath>
+    <linearGradient id="ocean" x2=".46" y2="1"><stop offset="0" stop-color="#1293fe"/><stop offset=".56" stop-color="#0069de"/><stop offset="1" stop-color="#004fb5"/></linearGradient>
+    <linearGradient id="paper" x2=".4" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#f0f6ff"/></linearGradient>
+    <linearGradient id="leaf" x2=".65" y2="1"><stop offset="0" stop-color="#a8ef00"/><stop offset="1" stop-color="#5ccc00"/></linearGradient>
+    <linearGradient id="sky" x2=".46" y2="1"><stop offset="0" stop-color="#4ddfff"/><stop offset="1" stop-color="#00a2f9"/></linearGradient>
+    <linearGradient id="orange" x2=".42" y2="1"><stop offset="0" stop-color="#ffb200"/><stop offset="1" stop-color="#ff7100"/></linearGradient>
+    <linearGradient id="sun" x2=".7" y2="1"><stop offset="0" stop-color="#fffc31"/><stop offset="1" stop-color="#ffbe00"/></linearGradient>
+  </defs>
+  <path d="M30 189C30 103 102 39 192 39C282 39 354 103 354 189Q354 243 315 285Q308 292 322 331Q328 352 302 347Q273 341 252 330Q225 338 192 338C102 338 30 275 30 189Z" transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity=".23"/>
+  <path d="M30 189C30 103 102 39 192 39C282 39 354 103 354 189Q354 243 315 285Q308 292 322 331Q328 352 302 347Q273 341 252 330Q225 338 192 338C102 338 30 275 30 189Z" transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity=".19"/>
+  <g clip-path="url(#contour)">
+    <path d="M25 32H363V352H25Z" fill="url(#ocean)"/>
+    <path fill="#98dcff" opacity=".52" d="M29 190V35H350V150Q316 44 192 43Q53 44 29 190Z"/>
+    <path fill="#003573" opacity=".27" d="M30 189C30 275 102 333 192 333Q225 333 252 325Q313 353 323 337V353H26Z"/>
+    <path fill="#002970" opacity=".24" d="M91 223L161 293L104 273L181 350H370V268L254 152L231 107L155 93L91 174Z"/>
+    <path fill="#002567" opacity=".56" filter="url(#ambient)" transform="translate(2 6)" d="M278 162L258 159C250 121 214 100 175 100C130 100 97 132 97 171Q97 206 130 227L126 252L149 239Q179 248 204 236L219 252Q191 269 151 260L123 275Q102 285 105 262L109 237Q76 213 76 171C76 119 120 79 175 79C225 79 271 111 278 162Z"/>
+    <path fill="url(#paper)" d="M278 162L258 159C250 121 214 100 175 100C130 100 97 132 97 171Q97 206 130 227L126 252L149 239Q179 248 204 236L219 252Q191 269 151 260L123 275Q102 285 105 262L109 237Q76 213 76 171C76 119 120 79 175 79C225 79 271 111 278 162Z"/>
+    <path d="M264 245L323 304L367 256L320 209L265 223L245 198L213 231L270 288Z" fill="#00285b" opacity=".26"/>
+    <path fill="#002c72" opacity=".66" filter="url(#contact)" transform="translate(2 5)" d="M291 218Q280 205 267 204A16 16 0 1 1 283 188Q286 201 297 212ZM281 251Q293 241 294 228A16 16 0 1 1 310 244Q297 246 287 257ZM247 242Q257 253 270 255A16 16 0 1 1 254 271Q252 258 241 248ZM257 208Q246 218 244 231A16 16 0 1 1 228 215Q241 213 251 202Z"/>
+    <path fill="url(#leaf)" d="M291 218Q280 205 267 204A16 16 0 1 1 283 188Q286 201 297 212Z"/>
+    <path fill="url(#sky)" d="M281 251Q293 241 294 228A16 16 0 1 1 310 244Q297 246 287 257Z"/>
+    <path fill="url(#orange)" d="M247 242Q257 253 270 255A16 16 0 1 1 254 271Q252 258 241 248Z"/>
+    <path fill="url(#sun)" d="M257 208Q246 218 244 231A16 16 0 1 1 228 215Q241 213 251 202Z"/>
+  </g>
+</svg>

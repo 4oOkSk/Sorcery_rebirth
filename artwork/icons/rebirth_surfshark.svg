@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Surfshark</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <clipPath id="contour"><path d="M32 335Q37 319 56 308C16 264 28 176 78 117C127 58 195 44 256 64C293 76 325 69 352 42C354 76 333 101 305 115C335 126 351 161 340 183Q336 191 329 185C307 163 284 176 284 204C284 248 352 290 352 319Q352 339 333 339H38Q34 339 32 335Z"/></clipPath>
+    <linearGradient id="ocean" x2=".65" y2="1"><stop offset="0" stop-color="#00c7c5"/><stop offset="0.5" stop-color="#00abb1"/><stop offset="1" stop-color="#008b91"/></linearGradient>
+    <linearGradient id="fin" x2="1" y2=".1"><stop offset="0" stop-color="#00b7bb"/><stop offset="0.5" stop-color="#00d7d6"/><stop offset="1" stop-color="#32fcf5"/></linearGradient>
+    <linearGradient id="curl" x2=".7" y2="1"><stop offset="0" stop-color="#61fff8"/><stop offset="0.5" stop-color="#0de9e8"/><stop offset="1" stop-color="#00b7be"/></linearGradient>
+    <linearGradient id="tube" x2=".1" y2="1"><stop offset="0" stop-color="#004246"/><stop offset="0.5" stop-color="#007078"/><stop offset="1" stop-color="#00aeae"/></linearGradient>
+    <linearGradient id="cave" x2=".87" y2=".7"><stop offset="0" stop-color="#00252f"/><stop offset="0.5" stop-color="#004a50"/><stop offset="1" stop-color="#006069"/></linearGradient>
+    <linearGradient id="road" x2=".9" y2=".26"><stop offset="0" stop-color="#66fbeb"/><stop offset="0.5" stop-color="#36dad6"/><stop offset="1" stop-color="#1db9b2"/></linearGradient>
+    <linearGradient id="s" x2=".42" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9ffff"/></linearGradient>
+    <clipPath id="crest"><path d="M32 335Q37 319 56 308C16 264 28 176 78 117C127 58 195 44 256 64C293 76 325 69 352 42C354 76 333 101 305 115Q189 145 162 280L56 313Z"/></clipPath>
+    <clipPath id="roadBed"><path d="M172 280C174 205 211 180 250 200Q314 232 273 324V331H151V324Z"/></clipPath>
+  </defs>
+  <path d="M32 335Q37 319 56 308C16 264 28 176 78 117C127 58 195 44 256 64C293 76 325 69 352 42C354 76 333 101 305 115C335 126 351 161 340 183Q336 191 329 185C307 163 284 176 284 204C284 248 352 290 352 319Q352 339 333 339H38Q34 339 32 335Z" transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity=".23"/>
+  <path d="M32 335Q37 319 56 308C16 264 28 176 78 117C127 58 195 44 256 64C293 76 325 69 352 42C354 76 333 101 305 115C335 126 351 161 340 183Q336 191 329 185C307 163 284 176 284 204C284 248 352 290 352 319Q352 339 333 339H38Q34 339 32 335Z" transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity=".19"/>
+  <g clip-path="url(#contour)">
+    <path d="M28 40H354V340H28Z" fill="url(#tube)"/>
+    <path d="M32 335Q37 319 56 308C16 264 28 176 78 117C127 58 195 44 256 64C293 76 325 69 352 42C354 76 333 101 305 115Q189 145 162 280L56 313Z" fill="url(#ocean)"/>
+    <path d="M188 48L357 30C342 111 238 102 198 161Q221 107 188 48Z" fill="url(#fin)"/>
+    <path d="M352 42C345 85 301 100 265 114Q237 127 207 179L311 129L361 84Z" fill="#007983"/>
+    <path d="M32 244Q37 281 72 305L55 313Q33 295 32 244Z" fill="#007b83"/>
+    <path d="M172 280C174 205 211 180 250 200Q314 232 273 324H151Z" fill="url(#cave)"/>
+    <path d="M174 245C186 177 250 109 296 109C328 109 350 155 340 183Q312 155 283 205Q235 172 174 245Z" fill="#00565c" opacity=".49"/>
+    <path d="M174 245C194 178 251 112 297 112C329 112 355 162 340 183Q336 190 328 184C298 153 211 177 174 245Z" fill="url(#curl)"/>
+    <path d="M174 245C197 195 290 148 329 185Q338 192 340 182C320 145 227 138 174 245Z" fill="#00b2b8"/>
+    <path d="M181 226C208 166 254 112 297 112Q318 112 335 142Q313 113 294 116C252 119 211 172 181 226Z" fill="#a1fff5" opacity=".72"/>
+    <g clip-path="url(#roadBed)">
+      <path d="M32 332C57 280 220 287 220 253Q220 246 205 241C258 236 281 259 248 294Q224 319 182 332Z" fill="#00222a" opacity=".58" filter="url(#contact)" transform="translate(3 4)"/>
+    </g>
+    <path d="M28 331H338Q350 331 352 319V341H28Z" fill="#00696e"/>
+    <path d="M32 332C57 280 220 287 220 253Q220 246 205 241C258 236 281 259 248 294Q224 319 182 332Z" fill="url(#road)"/>
+    <path d="M32 332C57 280 220 287 220 253C223 291 61 284 32 332Z" fill="#affff7"/>
+    <path d="M86 315L159 294L186 300L125 322ZM187 287Q213 278 226 267H247Q236 281 215 291Z" fill="#fff"/>
+    <g clip-path="url(#crest)">
+      <path d="M86 224L149 287L240 198L240 133L200 93L164 110L133 181Z" fill="#004953" opacity=".16"/>
+      <path d="M91 226Q83 226 84 218L86 204Q87 197 95 197C117 197 127 183 129 158C132 116 156 91 194 91Q202 91 202 99V111Q202 119 194 119C169 119 160 135 158 160C155 200 131 226 98 226Z" transform="translate(1 4)" filter="url(#contact)" fill="#00555a" opacity=".34"/>
+      <path d="M91 226Q83 226 84 218L86 204Q87 197 95 197C117 197 127 183 129 158C132 116 156 91 194 91Q202 91 202 99V111Q202 119 194 119C169 119 160 135 158 160C155 200 131 226 98 226Z" fill="url(#s)"/>
+    </g>
+    <path d="M32 262C25 216 43 158 78 117C127 58 195 44 256 64C293 76 325 69 352 42" fill="none" stroke="#89ffff" stroke-width="5" opacity=".44"/>
+  </g>
+</svg>

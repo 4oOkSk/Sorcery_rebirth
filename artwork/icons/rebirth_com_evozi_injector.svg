@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>HTTP Injector</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <clipPath id="contour"><rect x="40" y="40" width="304" height="304" rx="23"/></clipPath>
+    <linearGradient id="graphite" x2=".47" y2="1"><stop offset="0" stop-color="#405966"/><stop offset="1" stop-color="#1e3240"/></linearGradient>
+    <linearGradient id="aqua" x2=".41" y2="1"><stop offset="0" stop-color="#00abff"/><stop offset="1" stop-color="#0076ec"/></linearGradient>
+    <linearGradient id="blue" x2=".2" y2="1"><stop offset="0" stop-color="#1488ef"/><stop offset="1" stop-color="#0068d2"/></linearGradient>
+    <linearGradient id="body" x2=".35" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#e5eaf0"/></linearGradient>
+    <linearGradient id="jet" x2=".4" y2="1"><stop offset="0" stop-color="#ff7600"/><stop offset="1" stop-color="#ffb600"/></linearGradient>
+  </defs>
+  <rect x="40" y="40" width="304" height="304" rx="23" transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity=".23"/>
+  <rect x="40" y="40" width="304" height="304" rx="23" transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity=".19"/>
+  <g clip-path="url(#contour)">
+    <path fill="url(#graphite)" d="M40 40H344V344H40Z"/>
+    <path fill="url(#blue)" d="M40 286H344V344H40Z"/>
+    <path fill="#091722" opacity=".26" d="M128 235L184 291L191 325L216 350H353V222L195 60L192 119L178 121Z"/>
+    <path fill="#061320" filter="url(#ambient)" opacity=".57" transform="translate(2 6)" d="M155 165L155 130H229V165L255 191V237L227 222L222 240H203V257H224V267H159V257H180V240H159L156 217L128 237V191Z"/>
+    <path d="M176 260Q165 279 173 296L178 290Q178 305 192 327Q206 305 206 290L211 296Q219 279 208 260Z" fill="url(#jet)"/>
+    <path d="M184 264Q176 272 180 287L184 282Q184 293 192 306Q200 293 200 282L204 287Q208 272 200 264Z" fill="#ffe42b"/>
+    <path d="M159 161L130 189Q128 191 128 196V233Q128 241 135 236L159 216ZM225 161L254 189Q256 191 256 196V233Q256 241 249 236L225 216Z" fill="url(#aqua)"/>
+    <rect x="179" y="231" width="26" height="30" fill="#c4c9cf"/>
+    <path fill="#fff" d="M159 256H225V267H159Z"/>
+    <rect x="187" y="59" width="10" height="56" rx="5" fill="#fff"/>
+    <path d="M171 131V123Q171 113 181 113H203Q213 113 213 123V131" fill="none" stroke="#f7f8fa" stroke-width="10"/>
+    <path fill="url(#aqua)" d="M160 174C187 156 191 193 224 176V235H160Z"/>
+    <rect x="160.5" y="131.5" width="63" height="102" rx="7" stroke="url(#body)" stroke-width="11" fill="none"/>
+    <path d="M41 330V63Q41 41 63 41H321" stroke="#afc9d6" opacity=".32" stroke-width="3" fill="none"/>
+  </g>
+</svg>

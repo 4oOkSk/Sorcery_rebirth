@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Google Street View</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <linearGradient id="sun" x2=".32" y2="1"><stop offset="0" stop-color="#ffdf35"/><stop offset="0.5" stop-color="#ffc900"/><stop offset="1" stop-color="#f6b300"/></linearGradient>
+    <linearGradient id="coal" x2=".32" y2="1"><stop offset="0" stop-color="#3c4047"/><stop offset="1" stop-color="#222328"/></linearGradient>
+    <linearGradient id="road" x2="1" y2="0.4"><stop offset="0" stop-color="#ffeb69"/><stop offset="0.5" stop-color="#ffd51b"/><stop offset="1" stop-color="#f4ae00"/></linearGradient>
+    <clipPath id="face"><rect x="40" y="40" width="304" height="299" rx="23"/></clipPath>
+  </defs>
+  <rect x="40" y="40" width="304" height="304" rx="23" fill="#10161c" opacity=".23" transform="translate(0 5)" filter="url(#ambient)"/>
+  <rect x="40" y="40" width="304" height="304" rx="23" fill="#10161c" opacity=".19" transform="translate(0 2)" filter="url(#contact)"/>
+  <rect x="40" y="40" width="304" height="304" rx="23" fill="#c38707"/>
+  <rect x="40" y="40" width="304" height="299" rx="23" fill="url(#sun)"/>
+  <rect x="41.5" y="41.5" width="301" height="296" rx="21.5" fill="none" stroke="#fff" stroke-width="3" opacity=".27"/>
+  <g clip-path="url(#face)">
+    <path d="M64 297.7L203.95 157.76L296 249.81V318H84.3Z" fill="#b57a05" opacity=".33"/>
+    <path d="M203.947 157.76L64.011 297.707V102.667A18.347 18.347 0 0 1 82.283 84.384H203.819A65.877 65.877 0 0 0 192.757 120.949C192.757 134.56 196.896 147.221 203.957 157.749ZM147.989 136.96A28.8 28.8 0 0 0 147.168 130.091H115.808V142.272H133.835C133.845 145.504 131.403 150.325 127.168 153.205C124.416 155.083 120.704 156.384 115.797 156.384C107.072 156.384 99.669 150.496 97.024 142.571A20.128 20.128 0 0 1 97.024 129.813C99.669 121.888 107.072 116 115.797 116C122.197 116 126.325 118.859 128.491 120.885L138.229 111.403A32.192 32.192 0 0 0 115.808 102.667A33.525 33.525 0 1 0 115.808 169.728C124.853 169.728 132.48 166.752 138.027 161.632C144.352 155.797 148 147.168 148 136.96Z" fill="#ffed8a" fill-rule="evenodd" transform="translate(0 2)"/>
+    <path d="M203.947 157.76L64.011 297.707V102.667A18.347 18.347 0 0 1 82.283 84.384H203.819A65.877 65.877 0 0 0 192.757 120.949C192.757 134.56 196.896 147.221 203.957 157.749ZM147.989 136.96A28.8 28.8 0 0 0 147.168 130.091H115.808V142.272H133.835C133.845 145.504 131.403 150.325 127.168 153.205C124.416 155.083 120.704 156.384 115.797 156.384C107.072 156.384 99.669 150.496 97.024 142.571A20.128 20.128 0 0 1 97.024 129.813C99.669 121.888 107.072 116 115.797 116C122.197 116 126.325 118.859 128.491 120.885L138.229 111.403A32.192 32.192 0 0 0 115.808 102.667A33.525 33.525 0 1 0 115.808 169.728C124.853 169.728 132.48 166.752 138.027 161.632C144.352 155.797 148 147.168 148 136.96Z" fill="url(#coal)" fill-rule="evenodd"/>
+    <path d="M174.464 233.707C174.464 228.256 176.277 223.093 179.488 218.784L82.283 316H174.475V233.717Z" fill="url(#coal)"/>
+    <path d="M292 199Q306 203 318 212V302Q318 316 304 316H261Z" fill="url(#coal)"/>
+    <path d="M295.627 297.717V199.947A118.123 118.123 0 0 0 259.04 194.08A120 120 0 0 0 187.243 218.24C182.709 221.867 179.808 227.445 179.808 233.707V316H277.333A18.347 18.347 0 0 0 295.616 297.717Z" fill="url(#coal)"/>
+    <path d="M64 297.707L203.947 157.76L222.24 176.043L82.283 316H64Z" fill="url(#road)"/>
+    <path d="M64 297.707L203.947 157.76" fill="none" stroke="#fff6a6" stroke-width="2" opacity=".71"/>
+    <path d="M215.94 164.05L352 300.11V127.7L302.15 77.85Z" fill="#4c2c08" opacity=".15"/>
+    <path d="M198.091 120.949A60.949 60.949 0 1 1 320.011 120.949A60.949 60.949 0 0 1 198.091 120.949Z" fill="#562d05" opacity=".48" transform="translate(2 6)" filter="url(#ambient)"/>
+    <path d="M198.091 120.949A60.949 60.949 0 1 1 320.011 120.949A60.949 60.949 0 0 1 198.091 120.949Z" fill="#191b24" transform="translate(0 3)"/>
+    <path d="M198.091 120.949A60.949 60.949 0 1 1 320.011 120.949A60.949 60.949 0 0 1 198.091 120.949Z" fill="url(#coal)"/>
+    <path d="M199 121A60 60 0 0 1 304 81" fill="none" stroke="#fff" stroke-width="2" opacity=".16"/>
+  </g>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>SimpleLogin</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <linearGradient id="rose" x2=".36" y2="1"><stop offset="0" stop-color="#ff5278"/><stop offset="1" stop-color="#ee1750"/></linearGradient>
+    <linearGradient id="lilac" x2=".4" y2="1"><stop offset="0" stop-color="#c032ed"/><stop offset="1" stop-color="#8f12b2"/></linearGradient>
+    <linearGradient id="lining" x2=".31" y2="1"><stop offset="0" stop-color="#e9157b"/><stop offset="1" stop-color="#8d034a"/></linearGradient>
+    <linearGradient id="pocket" x2=".54" y2="1"><stop offset="0" stop-color="#f71a88"/><stop offset=".55" stop-color="#d6056d"/><stop offset="1" stop-color="#b30060"/></linearGradient>
+    <linearGradient id="letter" x2=".32" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#efeef4"/></linearGradient>
+    <clipPath id="front"><path d="M46 187Q46 178 50 174L186 271Q192 275 198 271L334 174Q338 178 338 187V327Q338 354 311 354H73Q46 354 46 327Z"/></clipPath>
+  </defs>
+  <path d="M46 326V185Q46 168 60 158L40 105Q33 83 54 74L159 32Q180 24 187 46L198 80L211 49Q218 29 237 37L331 76Q352 84 345 105L323 159Q338 169 338 185V326Q338 354 311 354H73Q46 354 46 326Z" fill="#10161c" transform="translate(0 5)" opacity=".23" filter="url(#ambient)"/>
+  <path d="M46 326V185Q46 168 60 158L40 105Q33 83 54 74L159 32Q180 24 187 46L198 80L211 49Q218 29 237 37L331 76Q352 84 345 105L323 159Q338 169 338 185V326Q338 354 311 354H73Q46 354 46 326Z" fill="#10161c" transform="translate(0 2)" opacity=".19" filter="url(#contact)"/>
+  <path d="M46 185Q46 165 66 155L192 101L318 155Q338 165 338 185V280H46Z" fill="#94044a"/>
+  <path d="M40 105Q33 83 54 74L159 32Q180 24 187 46L216 137L75 200Z" fill="url(#rose)" stroke="#ff719c" stroke-width="2"/>
+  <path d="M40 98L118 108L185 46L189 59L124 122Q121 125 115 124L43 115Z" fill="#b70b47" opacity=".49"/>
+  <path d="M39 94L116 104L185 43L189 56L123 116Q120 119 115 118L41 107Z" fill="#fff"/>
+  <path d="M172 141L211 49Q218 29 237 37L331 76Q352 84 345 105L306 200Z" fill="url(#lilac)" stroke="#d05cf0" stroke-width="2"/>
+  <path d="M209 57L261 111L346 94L344 110L263 127Q257 129 253 125L203 72Z" fill="#630883" opacity=".5"/>
+  <path d="M210 53L261 107L346 92L345 105L263 122Q257 124 253 120L205 67Z" fill="#fff"/>
+  <path d="M50 180L177 125Q192 118 207 125L334 180L192 293Z" fill="url(#lining)" stroke="#f651a6" stroke-width="3"/>
+  <rect x="92" y="155" width="200" height="152" rx="15" fill="#68032c" transform="translate(2 4)" filter="url(#contact)" opacity=".58"/>
+  <rect x="92" y="155" width="200" height="152" rx="15" fill="url(#letter)"/>
+  <g fill="#d4d4dd">
+    <rect x="117" y="177" width="150" height="11" rx="5.5"/>
+    <rect x="117" y="199" width="150" height="11" rx="5.5"/>
+    <rect x="147" y="221" width="90" height="11" rx="5.5"/>
+  </g>
+  <path d="M50 177L192 276L334 177" fill="none" stroke="#630535" stroke-width="20" opacity=".24" filter="url(#contact)"/>
+  <g clip-path="url(#front)">
+    <path d="M46 170H338V354H46Z" fill="url(#pocket)"/>
+    <path d="M47 184L186 286L70 354H46ZM337 184L197 286L313 354H338Z" fill="#f50a83" opacity=".23"/>
+    <path d="M44 167L192 267L340 167V191L217 278L322 359H301L205 287L201 290Q192 297 183 290L179 287L83 359H62L167 278L44 191Z" fill="#fff"/>
+    <path d="M93 256Q106 265 125 269Q130 310 93 331Q56 310 61 269Q80 265 93 256Z" fill="#660531" transform="translate(1 3)" opacity=".45" filter="url(#contact)"/>
+    <path d="M93 256Q106 265 125 269Q130 310 93 331Q56 310 61 269Q80 265 93 256Z" fill="#fff"/>
+    <path d="M93 265Q106 273 118 275Q118 305 93 322Q68 305 68 275Q80 273 93 265Z" fill="none" stroke="#d2066c" stroke-width="5"/>
+    <path d="M77 290L82 285L91 294L106 278L111 283L91 304Z" fill="#d2066c"/>
+  </g>
+</svg>

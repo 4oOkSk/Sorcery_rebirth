@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Statista</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <linearGradient id="folder" x2=".32" y2="1"><stop offset="0" stop-color="#2e5a84"/><stop offset=".5" stop-color="#113763"/><stop offset="1" stop-color="#07234c"/></linearGradient>
+    <linearGradient id="report" x2=".32" y2="1"><stop offset="0" stop-color="#194773"/><stop offset=".5" stop-color="#0b3464"/><stop offset="1" stop-color="#0b2e56"/></linearGradient>
+    <linearGradient id="edge" x2=".52" y2="1"><stop offset="0" stop-color="#9bc2e6"/><stop offset=".56" stop-color="#699aca"/><stop offset="1" stop-color="#6293bf"/></linearGradient>
+    <linearGradient id="curve" x2=".56" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#f7fafd"/><stop offset="1" stop-color="#e1ebf4"/></linearGradient>
+    <clipPath id="contour"><path d="M40 66Q40 43 63 43H149Q159 43 167 51L181 65H315Q326 65 326 76V83Q344 86 344 104V318Q344 341 321 341H63Q40 341 40 318Z"/></clipPath>
+    <linearGradient id="ivory" x2=".58" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#fdfcfa"/><stop offset="1" stop-color="#efefed"/></linearGradient>
+  </defs>
+  <path d="M40 66Q40 43 63 43H149Q159 43 167 51L181 65H315Q326 65 326 76V83Q344 86 344 104V318Q344 341 321 341H63Q40 341 40 318Z" fill="#10161c" opacity=".23" transform="translate(0 5)" filter="url(#ambient)"/>
+  <path d="M40 66Q40 43 63 43H149Q159 43 167 51L181 65H315Q326 65 326 76V83Q344 86 344 104V318Q344 341 321 341H63Q40 341 40 318Z" fill="#10161c" opacity=".19" transform="translate(0 2)" filter="url(#contact)"/>
+  <g clip-path="url(#contour)">
+    <path d="M0 0H384V384H0Z" fill="url(#folder)"/>
+    <path d="M40 100V66Q40 43 63 43H149L63 47Q44 47 44 66Z" fill="#bddeff" opacity=".46"/>
+    <path d="M58 76Q58 65 69 65H315Q326 65 326 76V110H58Z" fill="#9abfe0"/>
+    <path d="M58 76Q58 65 69 65H315Q326 65 326 76Q325 68 315 68H69Q60 68 58 76Z" fill="#e6f4ff"/>
+    <path d="M40 105Q40 82 63 82H322Q344 82 344 104V348H40Z" fill="url(#report)"/>
+    <g transform="translate(0 9)">
+    <g fill="#000e29" opacity=".25">
+      <path d="M86.56984 237.70072L196.86912 348H360V163.3L295.3 98.6L102 107Z"/>
+      <path d="M88.69 305.435L131.255 348H360V228.932L297.417 166.349L184 271L97 292Z"/>
+    </g>
+    <path d="M297.41696 166.34856a7.92 7.92 0 0 1 -1.90608 0.2552s-31.72752 0.5984 -45.3552 7.73872a95.568 95.568 0 0 0 -29.37616 26.80304l-7.788 11.26488c-1.15632 1.60952 -2.2616 3.21376 -2.56344 3.56576l-2.3672 3.36864 -7.1896 10.36112s-19.16288 27.66104 -46.31704 41.74104c-28.16 14.63352 -65.01616 13.67432 -68.0328 13.574v15.08496A7.392 7.392 0 0 0 93.91608 307.6h196.11416a7.392 7.392 0 0 0 7.38584 -7.39552Z" fill="#000b21" opacity=".84" transform="translate(2 5)" filter="url(#contact)"/>
+    <path d="M297.41696 166.34856a7.92 7.92 0 0 1 -1.90608 0.2552s-31.72752 0.5984 -45.3552 7.73872a95.568 95.568 0 0 0 -29.37616 26.80304l-7.788 11.26488c-1.15632 1.60952 -2.2616 3.21376 -2.56344 3.56576l-2.3672 3.36864 -7.1896 10.36112s-19.16288 27.66104 -46.31704 41.74104c-28.16 14.63352 -65.01616 13.67432 -68.0328 13.574v15.08496A7.392 7.392 0 0 0 93.91608 307.6h196.11416a7.392 7.392 0 0 0 7.38584 -7.39552Z" fill="url(#curve)"/>
+    <path d="M93.96536 96.4a7.392 7.392 0 0 0 -7.39552 7.39552v133.9052H87.632s31.78032 -0.59928 45.25664 -7.69032a95.832 95.832 0 0 0 29.3656 -26.85144l7.9464 -11.21648 2.51416 -3.57456c0.30184 -0.352 1.60248 -2.26248 2.35664 -3.36864s4.03128 -5.72528 7.19928 -10.35232a149.072 149.072 0 0 1 46.30824 -41.74104c29.36648 -15.08496 68.288 -13.57312 68.288 -13.57312h0.59928V104.24696A7.392 7.392 0 0 0 290.0804 96.4Z" fill="#000c21" opacity=".83" transform="translate(2 5)" filter="url(#contact)"/>
+    <path d="M93.96536 96.4a7.392 7.392 0 0 0 -7.39552 7.39552v133.9052H87.632s31.78032 -0.59928 45.25664 -7.69032a95.832 95.832 0 0 0 29.3656 -26.85144l7.9464 -11.21648 2.51416 -3.57456c0.30184 -0.352 1.60248 -2.26248 2.35664 -3.36864s4.03128 -5.72528 7.19928 -10.35232a149.072 149.072 0 0 1 46.30824 -41.74104c29.36648 -15.08496 68.288 -13.57312 68.288 -13.57312h0.59928V104.24696A7.392 7.392 0 0 0 290.0804 96.4Z" fill="url(#ivory)"/>
+    </g>
+    <path d="M44 105Q44 86 63 86H322Q340 86 340 104V318Q340 337 321 337H63Q44 337 44 318Z" fill="none" stroke="url(#edge)" stroke-width="8" opacity=".87"/>
+  </g>
+</svg>

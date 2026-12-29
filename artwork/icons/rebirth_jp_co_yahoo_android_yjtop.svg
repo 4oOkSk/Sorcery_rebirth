@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Yahoo! JAPAN</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <linearGradient id="envelope" x2=".36" y2="1"><stop offset="0" stop-color="#ff2235"/><stop offset="0.5" stop-color="#db001b"/><stop offset="1" stop-color="#95031a"/></linearGradient>
+    <linearGradient id="inner" x2=".36" y2="1"><stop offset="0" stop-color="#e50020"/><stop offset="0.5" stop-color="#970015"/><stop offset="1" stop-color="#790014"/></linearGradient>
+    <linearGradient id="paper" x2=".36" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#fffefa"/><stop offset="1" stop-color="#eceef2"/></linearGradient>
+    <linearGradient id="letter" x2=".36" y2="1"><stop offset="0" stop-color="#fffefd"/><stop offset="0.5" stop-color="#f3f2f6"/><stop offset="1" stop-color="#d4d8e1"/></linearGradient>
+    <linearGradient id="flaps" x2=".36" y2="1"><stop offset="0" stop-color="#ff2235"/><stop offset="0.5" stop-color="#e00020"/><stop offset="1" stop-color="#b4001e"/></linearGradient>
+    <linearGradient id="fold" x2=".36" y2="1"><stop offset="0" stop-color="#fa1830"/><stop offset="0.5" stop-color="#d9001b"/><stop offset="1" stop-color="#aa001c"/></linearGradient>
+    <clipPath id="mailCut"><path d="M28 148Q28 135 41 127L173 33Q192 20 211 33L343 127Q356 135 356 148V324Q356 357 323 357H61Q28 357 28 324Z"/></clipPath>
+    <clipPath id="flapsCut"><path d="M28 135L192 221L356 135V362H28Z"/></clipPath>
+  </defs>
+  <g transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity="0.23">
+    <path d="M28 148Q28 135 41 127L173 33Q192 20 211 33L343 127Q356 135 356 148V324Q356 357 323 357H61Q28 357 28 324Z"/>
+  </g>
+  <g transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity="0.19">
+    <path d="M28 148Q28 135 41 127L173 33Q192 20 211 33L343 127Q356 135 356 148V324Q356 357 323 357H61Q28 357 28 324Z"/>
+  </g>
+  <path d="M28 148Q28 135 41 127L173 33Q192 20 211 33L343 127Q356 135 356 148V324Q356 357 323 357H61Q28 357 28 324Z" fill="url(#envelope)"/>
+  <path d="M30 148Q30 136 42 128L174 35Q192 23 210 35L342 128Q354 136 354 148" fill="none" stroke="#ff8586" stroke-width="3" stroke-opacity="0.77"/>
+  <g clip-path="url(#mailCut)">
+    <path d="M30 135L125 94H265L354 135L192 265Z" fill="url(#inner)"/>
+  </g>
+  <rect x="68" y="93" width="248" height="181" rx="21" fill="#650218" opacity="0.53" transform="translate(1 4)" filter="url(#contact)"/>
+  <rect x="68" y="93" width="248" height="181" rx="21" fill="url(#letter)"/>
+  <path d="M70 194V114Q70 95 89 95H295Q314 95 314 114V194" fill="none" stroke="#fff" stroke-width="3" stroke-opacity="0.92"/>
+  <g clip-path="url(#mailCut)">
+    <path d="M28 135L192 221L356 135V362H28Z" fill="#6c0410" opacity="0.25" transform="translate(0 -4)" filter="url(#contact)"/>
+    <path d="M28 135L192 221L356 135V362H28Z" fill="url(#flaps)"/>
+    <path d="M28 135L192 221L356 135" fill="none" stroke="#ff9d99" stroke-width="3" stroke-opacity="0.73"/>
+    <g clip-path="url(#flapsCut)">
+      <path d="M22 355L158 240Q192 210 226 240L362 355V365H22Z" fill="#8c0018" opacity="0.5" transform="translate(0 -2)" filter="url(#contact)"/>
+      <path d="M22 355L158 240Q192 210 226 240L362 355V365H22Z" fill="url(#fold)"/>
+      <path d="M30 348L158 240Q192 210 226 240L354 348" fill="none" stroke="#ff5b5e" stroke-width="2" stroke-opacity="0.39"/>
+    </g>
+    <path d="M133 327L172 366H246L207 327ZM230 326L270 366H305L251 312Z" fill="#750015" opacity=".18"/>
+    <path d="M90 227H161V235L142 237L177 279L211 249L192 246V238L252 239L251 247L232 250L185 290V317L207 319V327H133V319L156 317V291L110 238L90 236ZM272 225L301 233L261 299L246 295ZM239 305L257 310L249 331L230 326Z" fill="#690119" opacity="0.68" transform="translate(1 3)" filter="url(#contact)"/>
+    <path d="M90 227H161V235L142 237L177 279L211 249L192 246V238L252 239L251 247L232 250L185 290V317L207 319V327H133V319L156 317V291L110 238L90 236ZM272 225L301 233L261 299L246 295ZM239 305L257 310L249 331L230 326Z" fill="url(#paper)"/>
+  </g>
+  <path d="M30 314V148Q30 142 33 137" fill="none" stroke="#ff8586" stroke-width="3" stroke-opacity="0.65"/>
+</svg>

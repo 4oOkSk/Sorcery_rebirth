@@ -11,7 +11,7 @@
     <string name="apply_title">アイコンパックを適用</string>
     <string name="apply_guide">ランチャーのアイコンパック設定または Global Icon Pack で Sorcery_rebirth を選んでください。</string>
     <string name="about">情報</string>
-    <string name="notices">Copyright 2026 4oOkSk\n原版 Sorcery © sorcererxw と貢献者。コードと原画は GPL-2.0 で提供され、無保証です。\n\nRebirth には SVG、GPT イラスト、表示サイズを調整した Snapchat が含まれます。参考資料は Simple Icons（CC0）、公開ストアと各プロジェクトです。商標は各権利者に帰属し、F-Droid は CC-BY-SA-3.0 を維持します。個別のライセンスはソースをご覧ください。</string>
+    <string name="notices">Copyright 2026 4oOkSk\n原版 Sorcery © sorcererxw と貢献者。コードと原画は GPL-2.0 で提供され、無保証です。\n\nRebirth には 675 点の階層 SVG と表示サイズを調整した Snapchat が含まれます。参考資料は Simple Icons（CC0）、公開ストアと各プロジェクトです。商標は各権利者に帰属し、F-Droid は CC-BY-SA-3.0 を維持します。個別のライセンスはソースをご覧ください。</string>
     <string name="source">ソースとライセンス</string>
     <string name="browser_error">リンクを開くにはブラウザが必要です。</string>
     <string name="icon_error">読み込めません：%1$s</string>

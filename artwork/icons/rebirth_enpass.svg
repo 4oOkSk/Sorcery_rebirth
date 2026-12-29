@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Enpass</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <linearGradient id="blue" x2=".3" y2="1"><stop offset="0" stop-color="#3978ee"/><stop offset="0.5" stop-color="#225bd2"/><stop offset="1" stop-color="#214abc"/></linearGradient>
+    <linearGradient id="lock" x2=".25" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#fffefb"/><stop offset="1" stop-color="#eaeef6"/></linearGradient>
+    <clipPath id="disc"><circle cx="192" cy="192" r="162"/></clipPath>
+  </defs>
+  <circle cx="192" cy="192" r="162" transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity=".23"/>
+  <circle cx="192" cy="192" r="162" transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity=".19"/>
+  <g clip-path="url(#disc)">
+    <circle cx="192" cy="192" r="162" fill="url(#blue)"/>
+    <path d="M30 192A162 162 0 0 1 354 192C345 96 277 36 192 36C107 36 38 100 30 192Z" fill="#7fb8ff" opacity=".67"/>
+    <path d="M126 276L215 365H355V184L283 113L251 166L230 233Z" fill="#161d73" opacity=".43"/>
+    <path d="M159 152C165 132 191 126 207 135Q236 145 232 176L226 175C225 144 181 131 159 152Z" fill="#13398e" opacity=".53"/>
+    <path d="M124 104H260C282 104 296 123 292 143L267 257C263 275 250 287 231 287H153C135 287 121 275 117 257L92 143C88 123 102 104 124 104ZM173 209V249Q173 259 183 259H201Q211 259 211 249V209A40 40 0 1 0 173 209Z" transform="translate(2 5)" filter="url(#contact)" fill="#0f2474" opacity=".57"/>
+    <path d="M124 104H260C282 104 296 123 292 143L267 257C263 275 250 287 231 287H153C135 287 121 275 117 257L92 143C88 123 102 104 124 104ZM173 209V249Q173 259 183 259H201Q211 259 211 249V209A40 40 0 1 0 173 209Z" fill="url(#lock)"/>
+    <path d="M96 155Q87 110 126 105H260Q281 105 290 127Q277 108 260 109H126Q93 111 96 155Z" fill="#fff"/>
+  </g>
+</svg>

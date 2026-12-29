@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>RetroArch</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <linearGradient id="case" x2=".32" y2="1"><stop offset="0" stop-color="#59595d"/><stop offset=".5" stop-color="#404148"/><stop offset="1" stop-color="#34353b"/></linearGradient>
+    <linearGradient id="edge" x2=".4" y2="1"><stop offset="0" stop-color="#b2b6be"/><stop offset=".46" stop-color="#8e96a1"/><stop offset="1" stop-color="#7e8691"/></linearGradient>
+    <linearGradient id="panel" x2=".68" y2="1"><stop offset="0" stop-color="#303032"/><stop offset="0.5" stop-color="#1a1a1b"/><stop offset="1" stop-color="#131315"/></linearGradient>
+    <linearGradient id="buttons" x2=".32" y2="1"><stop offset="0" stop-color="#fefefa"/><stop offset="1" stop-color="#ecebe8"/></linearGradient>
+    <clipPath id="contour"><path d="M80 73H129V84H255V73H304Q332 73 337 112L355 263C359 301 325 329 292 305L249 272H135L92 305C59 329 25 301 29 263L47 112Q52 73 80 73Z"/></clipPath>
+    <clipPath id="invader"><path d="M140.4 120.6L156 139.8H124.8l-7.2 28.8H98.4l7.2 -28.8H86.4L72 197.4h38.4l-4.8 19.2h33.6L114 245.4h28.2l23.4 -28.8h52.8l23.4 28.8h28.2l-25.2 -28.8h33.6l-4.8 -19.2H312l-14.4 -57.6h-19.2l7.2 28.8h-19.2l-7.2 -28.8H228l15.6 -19.2h-20.4l-16.8 19.2h-28.8L160.8 120.6ZM142.8 159H162v19.2H142.8ZM222.05 159h19.2v19.2h-19.2Z"/></clipPath>
+  </defs>
+  <path d="M80 73H129V84H255V73H304Q332 73 337 112L355 263C359 301 325 329 292 305L249 272H135L92 305C59 329 25 301 29 263L47 112Q52 73 80 73Z" fill="#10161c" opacity=".23" transform="translate(0 5)" filter="url(#ambient)"/>
+  <path d="M80 73H129V84H255V73H304Q332 73 337 112L355 263C359 301 325 329 292 305L249 272H135L92 305C59 329 25 301 29 263L47 112Q52 73 80 73Z" fill="#10161c" opacity=".19" transform="translate(0 2)" filter="url(#contact)"/>
+  <g clip-path="url(#contour)">
+    <path d="M0 0H384V384H0Z" fill="url(#case)"/>
+    <path d="M24 115V65H361V115H342L330 90H54L42 115Z" fill="#090a0c"/>
+    <path d="M50 85H128V76H50ZM256 85H335V76H256Z" fill="#55565a"/>
+    <path d="M48 104H336L360 255L296 282L251 257H133L88 282L24 255Z" fill="url(#panel)"/>
+    <path d="M46 113L53 96H331L338 113" fill="none" stroke="#a9abae" stroke-width="3" opacity=".22"/>
+    <path d="M72 197.4L116.8 242.2L114 245.4L200.6 332H364V206.2L297.6 139.8H278.4L283.6 160.6L243.6 120.6H223.2L206.4 139.8H180L160.8 120.6H140.4L156 139.8H124.8L120.96 155.16L105.6 139.8H86.4Z" fill="#04070e" opacity=".18"/>
+    <path d="M80 76.5H125.5V87.5H258.5V76.5H304Q329 76.5 333.55 112.42L351.53 263.4C355.24 298.7 324.53 324.21 294.1 302.2L250.19 268.5H133.81L89.9 302.2C59.47 324.21 28.76 298.7 32.47 263.4L50.45 112.42Q55 76.5 80 76.5Z" fill="none" stroke="url(#edge)" stroke-width="7" opacity=".86"/>
+    <path d="M140.4 120.6L156 139.8H124.8l-7.2 28.8H98.4l7.2 -28.8H86.4L72 197.4h38.4l-4.8 19.2h33.6L114 245.4h28.2l23.4 -28.8h52.8l23.4 28.8h28.2l-25.2 -28.8h33.6l-4.8 -19.2H312l-14.4 -57.6h-19.2l7.2 28.8h-19.2l-7.2 -28.8H228l15.6 -19.2h-20.4l-16.8 19.2h-28.8L160.8 120.6ZM142.8 159H162v19.2H142.8ZM222.05 159h19.2v19.2h-19.2Z" fill="#000" opacity=".86" transform="translate(3 6)" filter="url(#contact)"/>
+    <path d="M140.4 120.6L156 139.8H124.8l-7.2 28.8H98.4l7.2 -28.8H86.4L72 197.4h38.4l-4.8 19.2h33.6L114 245.4h28.2l23.4 -28.8h52.8l23.4 28.8h28.2l-25.2 -28.8h33.6l-4.8 -19.2H312l-14.4 -57.6h-19.2l7.2 28.8h-19.2l-7.2 -28.8H228l15.6 -19.2h-20.4l-16.8 19.2h-28.8L160.8 120.6ZM142.8 159H162v19.2H142.8ZM222.05 159h19.2v19.2h-19.2Z" fill="url(#buttons)"/>
+    <g clip-path="url(#invader)">
+      <path d="M70 197H313V257H70Z" fill="#bec6d2" opacity=".3"/>
+      <path d="M82 119H271L244 144H100Z" fill="#fff" opacity=".85"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Chase</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <linearGradient id="north" x2=".52" y2="1"><stop offset="0" stop-color="#1697ff"/><stop offset="1" stop-color="#005bd8"/></linearGradient>
+    <linearGradient id="east" x1=".39" x2=".65" y2="1"><stop offset="0" stop-color="#0063d5"/><stop offset="1" stop-color="#0079ee"/></linearGradient>
+    <linearGradient id="south" x2=".78" y2="1"><stop offset="0" stop-color="#0048ab"/><stop offset="1" stop-color="#0074ea"/></linearGradient>
+    <linearGradient id="west" x1="1" x2=".08" y2=".5"><stop offset="0" stop-color="#138fff"/><stop offset="1" stop-color="#0053c7"/></linearGradient>
+    <linearGradient id="overlap" gradientUnits="userSpaceOnUse" x1="130" y1="0" x2="167" y2="0">
+      <stop offset="0" stop-color="#001338" stop-opacity=".78"/><stop offset=".14" stop-color="#001849" stop-opacity=".54"/>
+      <stop offset=".5" stop-color="#002359" stop-opacity=".19"/><stop offset="1" stop-color="#002766" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="shine" x2=".48" y2="1"><stop offset="0" stop-color="#9cdfff" stop-opacity=".72"/><stop offset="1" stop-color="#49acff" stop-opacity=".06"/></linearGradient>
+    <clipPath id="sheet"><path d="M130 30H254L354 130H130Z"/></clipPath>
+    <clipPath id="octagon"><path d="M134 30H250Q255 30 259 34L350 125Q354 129 354 134V250Q354 255 350 259L259 350Q255 354 250 354H134Q129 354 125 350L34 259Q30 255 30 250V134Q30 129 34 125L125 34Q129 30 134 30Z"/></clipPath>
+  </defs>
+  <path d="M134 30H250Q255 30 259 34L350 125Q354 129 354 134V250Q354 255 350 259L259 350Q255 354 250 354H134Q129 354 125 350L34 259Q30 255 30 250V134Q30 129 34 125L125 34Q129 30 134 30ZM130 130V254H254V130Z" transform="translate(0 9)" filter="url(#ambient)" fill="#10161c" opacity=".23" fill-rule="evenodd"/>
+  <path d="M134 30H250Q255 30 259 34L350 125Q354 129 354 134V250Q354 255 350 259L259 350Q255 354 250 354H134Q129 354 125 350L34 259Q30 255 30 250V134Q30 129 34 125L125 34Q129 30 134 30ZM130 130V254H254V130Z" transform="translate(0 6)" filter="url(#contact)" fill="#10161c" opacity=".19" fill-rule="evenodd"/>
+  <path d="M134 30H250Q255 30 259 34L350 125Q354 129 354 134V250Q354 255 350 259L259 350Q255 354 250 354H134Q129 354 125 350L34 259Q30 255 30 250V134Q30 129 34 125L125 34Q129 30 134 30ZM130 130V254H254V130Z" transform="translate(0 4)" fill="#00347b" fill-rule="evenodd"/>
+  <g clip-path="url(#octagon)">
+    <path d="M130 30H254L354 130V254L254 354H130L30 254V130ZM130 130V254H254V130Z" fill="#00327c" fill-rule="evenodd"/>
+    <g clip-path="url(#sheet)">
+      <rect x="130" y="30" width="224" height="100" fill="url(#north)"/>
+      <path d="M130 125H354V130H130Z" fill="#003d98"/>
+      <path d="M130 123H354V125H130Z" fill="#66bdff" opacity=".43"/>
+      <rect x="130" y="30" width="37" height="100" fill="url(#overlap)"/>
+    </g>
+    <g transform="rotate(90 192 192)" clip-path="url(#sheet)">
+      <rect x="130" y="30" width="224" height="100" fill="url(#east)"/>
+      <path d="M130 125H354V130H130Z" fill="#004cae"/>
+      <path d="M130 122H354V125H130Z" fill="#79cbff" opacity=".62"/>
+      <rect x="130" y="30" width="37" height="100" fill="url(#overlap)"/>
+    </g>
+    <g transform="rotate(180 192 192)" clip-path="url(#sheet)">
+      <rect x="130" y="30" width="224" height="100" fill="url(#south)"/>
+      <path d="M130 125H354V130H130Z" fill="#0054ba"/>
+      <path d="M130 122H354V125H130Z" fill="#8bd5ff" opacity=".71"/>
+      <rect x="130" y="30" width="37" height="100" fill="url(#overlap)"/>
+    </g>
+    <g transform="rotate(270 192 192)" clip-path="url(#sheet)">
+      <rect x="130" y="30" width="224" height="100" fill="url(#west)"/>
+      <path d="M130 125H354V130H130Z" fill="#003581"/>
+      <path d="M130 123H354V125H130Z" fill="#75bbff" opacity=".45"/>
+      <rect x="130" y="30" width="37" height="100" fill="url(#overlap)"/>
+    </g>
+    <path d="M134 30H250Q255 30 259 34L350 125Q354 129 354 134V250Q354 255 350 259L259 350Q255 354 250 354H134Q129 354 125 350L34 259Q30 255 30 250V134Q30 129 34 125L125 34Q129 30 134 30Z" fill="none" stroke="url(#shine)" stroke-width="7"/>
+  </g>
+</svg>

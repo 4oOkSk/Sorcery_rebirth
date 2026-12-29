@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Canva</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <linearGradient id="teal" x2=".38" y2="1"><stop offset="0" stop-color="#0ae4df"/><stop offset=".55" stop-color="#00c3d0"/><stop offset="1" stop-color="#00a4bb"/></linearGradient>
+    <linearGradient id="violet" x2=".72" y2="1"><stop offset="0" stop-color="#ad46ff"/><stop offset=".53" stop-color="#8923f9"/><stop offset="1" stop-color="#6513d9"/></linearGradient>
+    <linearGradient id="ribbon" x2=".92" y2=".6"><stop offset="0" stop-color="#0075ff"/><stop offset=".44" stop-color="#0053ee"/><stop offset="1" stop-color="#1225cb"/></linearGradient>
+  </defs>
+  <path d="M35 63Q35 54 44 53L211 37Q220 36 220 45L222 162L339 155Q348 155 347 164L342 213Q357 213 355 224L338 340Q337 349 328 348L127 329Q118 328 120 318L122 309L54 317Q44 318 44 308L43 284Q29 285 30 276L37 181L42 173Z" fill="#10161c" opacity=".23" transform="translate(0 5)" filter="url(#ambient)"/>
+  <path d="M35 63Q35 54 44 53L211 37Q220 36 220 45L222 162L339 155Q348 155 347 164L342 213Q357 213 355 224L338 340Q337 349 328 348L127 329Q118 328 120 318L122 309L54 317Q44 318 44 308L43 284Q29 285 30 276L37 181L42 173Z" fill="#10161c" opacity=".19" transform="translate(0 2)" filter="url(#contact)"/>
+  <path d="M35 63Q35 54 44 53L211 37Q220 36 220 45L224 296L54 317Q44 318 44 308Z" fill="url(#teal)"/>
+  <path d="M37 89V63Q37 56 44 55L195 40" stroke="#72fff0" stroke-width="3" fill="none"/>
+  <circle cx="114" cy="118" r="46" fill="#fffcf8"/>
+  <path d="M120 135Q124 55 216 40L221 135Z" fill="#253676" opacity=".47" filter="url(#contact)"/>
+  <path d="M120 132C120 86 162 41 211 37Q220 36 220 45L221 132Z" fill="url(#violet)"/>
+  <path d="M141 193L346 213Q357 214 355 224L338 340Q337 349 328 348L127 329Q118 328 120 318Z" fill="url(#violet)"/>
+  <path d="M141 193L346 213L334 295L125 292Z" fill="#460398" opacity=".31"/>
+  <path d="M37 187Q37 178 47 177L339 160Q348 160 347 169L337 272Q336 281 327 281L38 289Q28 289 30 280Z" fill="#131753" opacity=".56" filter="url(#contact)"/>
+  <path d="M37 182Q37 173 47 172L339 155Q348 155 347 164L337 267Q336 276 327 276L38 284Q28 284 30 275Z" fill="url(#ribbon)"/>
+  <path d="M38 185Q38 174 47 174L339 157" stroke="#66b7ff" stroke-opacity=".75" stroke-width="3" fill="none"/>
+  <g fill="#fff">
+    <path d="M115 207C123 192 117 185 107 187C88 190 72 220 75 239C79 269 110 263 123 229L128 232C121 253 107 269 89 268C69 268 56 252 59 229C62 202 87 177 111 180C130 181 136 201 122 211C117 215 111 214 115 207Z"/>
+    <path d="M156 216C152 203 132 211 124 229C116 249 127 274 149 251C154 265 170 264 180 238L177 233C169 253 160 259 164 239L171 216C174 208 161 207 156 216ZM150 217C161 218 149 253 140 252C130 251 141 217 150 217Z" fill-rule="evenodd"/>
+    <path d="M175 254L182 215C183 207 197 209 193 220L192 226Q208 202 217 213C226 222 207 253 219 250Q228 245 232 226L237 228C233 246 223 261 212 260C192 259 214 217 205 220C198 222 188 246 185 256C184 262 173 262 175 254Z"/>
+    <path d="M232 220Q234 207 245 211C242 224 245 244 248 250Q255 246 261 231C247 225 252 199 265 200C275 201 273 215 269 226Q276 227 283 218L285 222Q280 231 267 232C261 249 245 272 237 254Q230 236 232 220ZM263 224C266 217 268 204 263 207Q257 213 263 224Z" fill-rule="evenodd"/>
+    <path d="M306 216C302 203 282 211 274 229C266 249 277 274 299 251C304 265 320 264 330 238L327 233C319 253 310 259 314 239L321 216C324 208 311 207 306 216ZM300 217C311 218 299 253 290 252C280 251 291 217 300 217Z" fill-rule="evenodd"/>
+  </g>
+</svg>

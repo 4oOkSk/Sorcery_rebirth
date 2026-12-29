@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Pexels</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <clipPath id="contour"><rect x="40" y="40" width="304" height="304" rx="23"/></clipPath>
+    <linearGradient id="jade" x2=".34" y2="1"><stop offset="0" stop-color="#0bb289"/><stop offset=".52" stop-color="#009672"/><stop offset="1" stop-color="#017f61"/></linearGradient>
+    <linearGradient id="matte" x2=".15" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".63" stop-color="#fffefa"/><stop offset="1" stop-color="#e6eee9"/></linearGradient>
+    <clipPath id="print"><path d="M97.5 84A13.5 13.5 0 0 0 84 97.5V286.5A13.5 13.5 0 0 0 97.5 300H286.5A13.5 13.5 0 0 0 300 286.5V97.5A13.5 13.5 0 0 0 286.5 84H97.5ZM158.25 144.75H205.6935A34.587 34.587 0 0 1 211.3365 213.4632V239.25H158.25V144.75ZM171.75 158.25V225.75H197.8356V200.4195H205.6926A21.087 21.087 0 1 0 205.6926 158.25H171.75Z" fill-rule="evenodd"/></clipPath>
+  </defs>
+  <rect x="40" y="40" width="304" height="304" rx="23" transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity=".23"/>
+  <rect x="40" y="40" width="304" height="304" rx="23" transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity=".19"/>
+  <g clip-path="url(#contour)">
+    <path d="M40 40H344V344H40Z" fill="url(#jade)"/>
+    <path d="M41 326V41H337" fill="none" stroke="#c3fae0" stroke-width="4" stroke-opacity=".49"/>
+    <path d="M40 290L119 183L179 247L276 113L344 192V344H40Z" fill="#05624a" opacity=".34"/>
+    <path d="M89 297L144 352H350V145L295 88Z" fill="#003e30" opacity=".33"/>
+    <path d="M132 117H268V258H132Z" fill="url(#jade)"/>
+    <path d="M97.5 84A13.5 13.5 0 0 0 84 97.5V286.5A13.5 13.5 0 0 0 97.5 300H286.5A13.5 13.5 0 0 0 300 286.5V97.5A13.5 13.5 0 0 0 286.5 84H97.5ZM158.25 144.75H205.6935A34.587 34.587 0 0 1 211.3365 213.4632V239.25H158.25V144.75ZM171.75 158.25V225.75H197.8356V200.4195H205.6926A21.087 21.087 0 1 0 205.6926 158.25H171.75Z" fill-rule="evenodd" transform="translate(1 4)" filter="url(#contact)" fill="#01432d" opacity=".72"/>
+    <path d="M97.5 84A13.5 13.5 0 0 0 84 97.5V286.5A13.5 13.5 0 0 0 97.5 300H286.5A13.5 13.5 0 0 0 300 286.5V97.5A13.5 13.5 0 0 0 286.5 84H97.5ZM158.25 144.75H205.6935A34.587 34.587 0 0 1 211.3365 213.4632V239.25H158.25V144.75ZM171.75 158.25V225.75H197.8356V200.4195H205.6926A21.087 21.087 0 1 0 205.6926 158.25H171.75Z" fill-rule="evenodd" fill="url(#matte)"/>
+    <g clip-path="url(#print)">
+      <path d="M84 262L133 201L210 300H84Z" fill="#b8d7ca" opacity=".32"/>
+      <path d="M157 300L257 178L300 225V300Z" fill="#c5e2d7" opacity=".43"/>
+      <path d="M84 263L133 201L161 237L156 232L133 207L84 266Z" fill="#fff"/>
+    </g>
+  </g>
+</svg>

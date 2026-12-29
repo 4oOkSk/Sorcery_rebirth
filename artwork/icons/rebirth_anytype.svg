@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Anytype</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <linearGradient id="board" x2=".32" y2="1"><stop offset="0" stop-color="#e24252"/><stop offset="0.5" stop-color="#cf2335"/><stop offset="1" stop-color="#9d1924"/></linearGradient>
+    <linearGradient id="salmon" x2=".32" y2="1"><stop offset="0" stop-color="#ff8290"/><stop offset="0.5" stop-color="#ff5969"/><stop offset="1" stop-color="#f24053"/></linearGradient>
+    <linearGradient id="pages" x2=".32" y2="1"><stop offset="0" stop-color="#b4987d"/><stop offset="0.5" stop-color="#fffbea"/><stop offset="1" stop-color="#efe3ce"/></linearGradient>
+    <linearGradient id="binding" x2="1" y2="0"><stop offset="0" stop-color="#ff98a0"/><stop offset="0.5" stop-color="#fa5a69"/><stop offset="1" stop-color="#e93649"/></linearGradient>
+    <linearGradient id="gold" x2=".32" y2="1"><stop offset="0" stop-color="#ffdb3c"/><stop offset="1" stop-color="#ffb900"/></linearGradient>
+    <linearGradient id="blue" x2=".32" y2="1"><stop offset="0" stop-color="#70dcff"/><stop offset="1" stop-color="#2bbdfa"/></linearGradient>
+    <linearGradient id="ivory" x2=".32" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#fffefa"/><stop offset="1" stop-color="#f2f1ef"/></linearGradient>
+    <clipPath id="face"><path d="M66 40H287Q314 40 314 67V288Q314 314 288 314H62Q40 314 40 329V66Q40 40 66 40Z"/></clipPath>
+  </defs>
+  <g transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity=".23">
+    <rect x="40" y="42" width="282" height="301" rx="26"/>
+    <rect x="288" y="93" width="55" height="69" rx="13"/>
+    <rect x="289" y="173" width="54" height="69" rx="13"/>
+  </g>
+  <g transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity=".19">
+    <rect x="40" y="42" width="282" height="301" rx="26"/>
+    <rect x="288" y="93" width="55" height="69" rx="13"/>
+    <rect x="289" y="173" width="54" height="69" rx="13"/>
+  </g>
+  <rect x="40" y="42" width="282" height="301" rx="26" fill="url(#board)"/>
+  <rect x="51" y="267" width="264" height="70" rx="20" fill="url(#pages)"/>
+  <path d="M59 328H292Q307 328 313 318Q309 331 291 331H59Z" fill="#b59483" opacity=".55"/>
+  <path d="M55 324H291Q312 324 314 306V271H50Z" fill="#6e231e" opacity=".22"/>
+  <rect x="288" y="93" width="55" height="69" rx="13" fill="#8c4512" opacity=".4" transform="translate(1 3)" filter="url(#contact)"/>
+  <rect x="288" y="93" width="55" height="69" rx="13" fill="url(#gold)"/>
+  <rect x="289" y="173" width="54" height="69" rx="13" fill="#293a64" opacity=".35" transform="translate(1 3)" filter="url(#contact)"/>
+  <rect x="289" y="173" width="54" height="69" rx="13" fill="url(#blue)"/>
+  <path d="M66 40H287Q314 40 314 67V288Q314 314 288 314H62Q40 314 40 329V66Q40 40 66 40Z" fill="#91252a" opacity=".49" transform="translate(2 5)" filter="url(#contact)"/>
+  <path d="M66 40H287Q314 40 314 67V288Q314 314 288 314H62Q40 314 40 329V66Q40 40 66 40Z" fill="url(#salmon)"/>
+  <g clip-path="url(#face)">
+    <rect x="40" y="39" width="35" height="286" rx="4" fill="url(#binding)"/>
+    <path d="M70 40H75V315H70Z" fill="#b22731" opacity=".35"/>
+    <path d="M75 39H79V315H75Z" fill="#ffaeb7" opacity=".78"/>
+    <path d="M66 40H287Q314 40 314 67V288Q314 314 288 314H62Q40 314 40 329V66Q40 40 66 40Z" fill="none" stroke="#ffd0d4" stroke-width="7" stroke-opacity=".42"/>
+    <path d="M109 249L179 319H320V156L262 98L120 109Z" fill="#a21e38" opacity=".18"/>
+    <path d="M136.3309 90.4H233.6691A38.8506 38.8506 0 0 1 272.6 129.3309V226.6691A38.8506 38.8506 0 0 1 233.6691 265.6H136.3309A38.8506 38.8506 0 0 1 97.4 226.6691V129.3309A38.8506 38.8506 0 0 1 136.3309 90.4ZM211.7691 146.3691V124.4691H143.7112V146.3691ZM211.7691 146.3691V231.5309H233.6691V146.3691ZM166.75 231.5309A35.2809 35.2809 0 1 0 166.75 160.9691A35.2809 35.2809 0 0 0 166.75 231.5309Z" fill="#802137" opacity=".49" transform="translate(1 5)" filter="url(#contact)"/>
+    <path d="M136.3309 90.4H233.6691A38.8506 38.8506 0 0 1 272.6 129.3309V226.6691A38.8506 38.8506 0 0 1 233.6691 265.6H136.3309A38.8506 38.8506 0 0 1 97.4 226.6691V129.3309A38.8506 38.8506 0 0 1 136.3309 90.4ZM211.7691 146.3691V124.4691H143.7112V146.3691ZM211.7691 146.3691V231.5309H233.6691V146.3691ZM166.75 231.5309A35.2809 35.2809 0 1 0 166.75 160.9691A35.2809 35.2809 0 0 0 166.75 231.5309Z" fill="url(#ivory)"/>
+  </g>
+</svg>

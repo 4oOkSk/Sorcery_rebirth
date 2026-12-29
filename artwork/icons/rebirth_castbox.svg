@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Castbox</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <linearGradient id="paper" x2=".22" y2="1"><stop offset="0" stop-color="#fffdf3"/><stop offset=".55" stop-color="#fff4da"/><stop offset="1" stop-color="#f3dfbd"/></linearGradient>
+    <linearGradient id="cloth" x2=".47" y2="1"><stop offset="0" stop-color="#ff8212"/><stop offset=".54" stop-color="#ff5b00"/><stop offset="1" stop-color="#f54301"/></linearGradient>
+    <linearGradient id="spine" x2="1" y2="0"><stop offset="0" stop-color="#b92a00"/><stop offset=".58" stop-color="#ee4202"/><stop offset="1" stop-color="#cf3003"/></linearGradient>
+    <linearGradient id="bookmark" x2=".54" y2="1"><stop offset="0" stop-color="#ff4e20"/><stop offset="1" stop-color="#ed1f08"/></linearGradient>
+    <clipPath id="cover"><path d="M71 85L300 74Q327 73 327 101V303Q327 329 301 329H71Z"/></clipPath>
+  </defs>
+  <path d="M45 100Q45 79 66 74L278 30Q291 27 291 48L302 47Q315 46 315 76Q338 85 338 121V322Q338 355 305 355H70Q45 355 45 329Z" transform="translate(0 5)" fill="#10161c" opacity=".23" filter="url(#ambient)"/>
+  <path d="M45 100Q45 79 66 74L278 30Q291 27 291 48L302 47Q315 46 315 76Q338 85 338 121V322Q338 355 305 355H70Q45 355 45 329Z" transform="translate(0 2)" fill="#10161c" opacity=".19" filter="url(#contact)"/>
+  <path d="M45 100Q45 76 68 74H290Q338 74 338 121V322Q338 355 305 355H70Q45 355 45 329Z" fill="url(#cloth)"/>
+  <path d="M58 82L278 30Q291 27 291 48V101H57Z" fill="url(#paper)" stroke="#eadac3" stroke-width="2"/>
+  <path d="M58 82L302 47Q315 46 315 60V99H58Z" fill="url(#paper)" stroke="#eadac3" stroke-width="2"/>
+  <path d="M61 82L303 48" fill="none" stroke="#fffef8" stroke-width="3"/>
+  <path d="M54 307L311 90Q333 92 333 118V319Q333 348 303 348H69Q54 348 54 340Z" fill="url(#paper)"/>
+  <path d="M60 337H303Q323 337 328 319" fill="none" stroke="#fffaf1" stroke-width="4"/>
+  <path d="M56 79Q45 85 45 103V329Q45 353 68 355Q44 336 71 331V85Z" fill="url(#spine)"/>
+  <path d="M67 89L300 78Q327 77 327 105V307Q327 333 301 333H67Z" fill="#a82a00" opacity=".57" filter="url(#contact)"/>
+  <g clip-path="url(#cover)">
+    <path d="M66 70H330V333H66Z" fill="url(#cloth)"/>
+    <path d="M72 327V86L241 78" fill="none" stroke="#ffac42" stroke-width="3"/>
+    <path d="M141 269L208 336H340V240L295 195L290 202L260 180L240 184L226 156L222 172L190 141L101 234Z" fill="#bf2904" opacity=".2"/>
+    <path d="M97 183A11.5 11.5 0 0 1 120 183Q120 193 127 193Q134 193 134 184V163A11.5 11.5 0 0 1 157 163V171Q157 180 164 180Q171 180 171 171V151A11.5 11.5 0 0 1 194 151V176Q194 185 201 185Q208 185 208 176V161A11.5 11.5 0 0 1 231 161V236A11.5 11.5 0 0 1 208 236V211Q208 202 201 202Q194 202 194 211V236A11.5 11.5 0 0 1 171 236V205Q171 197 164 197Q157 197 157 205V259A11.5 11.5 0 0 1 134 259V217Q134 208 127 208Q120 208 120 217V224A11.5 11.5 0 0 1 97 224ZM242 189A11.5 11.5 0 0 1 265 189V234A11.5 11.5 0 0 1 242 234ZM276 209A11.5 11.5 0 0 1 299 209V222A11.5 11.5 0 0 1 276 222Z" transform="translate(1 4)" fill="#8f2601" opacity=".56" filter="url(#contact)"/>
+    <path d="M97 183A11.5 11.5 0 0 1 120 183Q120 193 127 193Q134 193 134 184V163A11.5 11.5 0 0 1 157 163V171Q157 180 164 180Q171 180 171 171V151A11.5 11.5 0 0 1 194 151V176Q194 185 201 185Q208 185 208 176V161A11.5 11.5 0 0 1 231 161V236A11.5 11.5 0 0 1 208 236V211Q208 202 201 202Q194 202 194 211V236A11.5 11.5 0 0 1 171 236V205Q171 197 164 197Q157 197 157 205V259A11.5 11.5 0 0 1 134 259V217Q134 208 127 208Q120 208 120 217V224A11.5 11.5 0 0 1 97 224Z" fill="#fffef8"/>
+    <rect x="242" y="177.5" width="23" height="68" rx="11.5" fill="#fffef8"/>
+    <rect x="276" y="197.5" width="23" height="36" rx="11.5" fill="#fffef8"/>
+  </g>
+  <path d="M238 77Q240 66 250 66L260 76Z" fill="#a32a00"/>
+  <path d="M246 66H288Q294 66 294 73V140L272 123L250 140V73Q250 66 246 66Z" fill="#962001" transform="translate(2 4)" opacity=".68" filter="url(#contact)"/>
+  <path d="M246 66H288Q294 66 294 73V140L272 123L250 140V73Q250 66 246 66Z" fill="url(#bookmark)"/>
+  <path d="M251 137V74Q251 68 249 67H288" fill="none" stroke="#ff8257" stroke-width="2"/>
+</svg>

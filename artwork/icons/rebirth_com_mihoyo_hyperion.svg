@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>米游社</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <linearGradient id="bubble" x2=".32" y2="1"><stop offset="0" stop-color="#09eeff"/><stop offset="0.5" stop-color="#00caef"/><stop offset="1" stop-color="#02a9e0"/></linearGradient>
+    <linearGradient id="paper" x2=".32" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="0.5" stop-color="#fff"/><stop offset="1" stop-color="#f3f9ff"/></linearGradient>
+    <linearGradient id="edge" x2=".32" y2="1"><stop offset="0" stop-color="#348eff"/><stop offset="0.5" stop-color="#0872ff"/><stop offset="1" stop-color="#0c56f4"/></linearGradient>
+    <linearGradient id="glass" x2=".32" y2="1"><stop offset="0" stop-color="#60d3ff"/><stop offset="1" stop-color="#aaedff"/></linearGradient>
+  </defs>
+  <path d="M197 180C287 177 320 211 320 267Q320 313 284 330L289 351Q290 365 277 357L255 343C169 367 83 342 89 263Q93 192 197 180ZM73 181C58 126 68 81 115 70C134 65 145 78 141 99Q137 120 140 151Q143 172 127 181L96 198Q80 205 73 181ZM183 131C178 76 187 39 229 27C253 19 270 28 265 54Q258 97 260 126Q261 146 244 150L208 157Q186 160 183 131ZM83 307C51 268 58 211 96 185C125 165 198 140 229 142C267 143 281 179 292 216C311 280 273 306 203 323Q162 334 134 333L102 352C87 361 69 350 75 331Z" fill="#10161c" opacity="0.23" transform="translate(0 5)" filter="url(#ambient)"/>
+  <path d="M197 180C287 177 320 211 320 267Q320 313 284 330L289 351Q290 365 277 357L255 343C169 367 83 342 89 263Q93 192 197 180ZM73 181C58 126 68 81 115 70C134 65 145 78 141 99Q137 120 140 151Q143 172 127 181L96 198Q80 205 73 181ZM183 131C178 76 187 39 229 27C253 19 270 28 265 54Q258 97 260 126Q261 146 244 150L208 157Q186 160 183 131ZM83 307C51 268 58 211 96 185C125 165 198 140 229 142C267 143 281 179 292 216C311 280 273 306 203 323Q162 334 134 333L102 352C87 361 69 350 75 331Z" fill="#10161c" opacity="0.19" transform="translate(0 2)" filter="url(#contact)"/>
+  <path d="M197 180C287 177 320 211 320 267Q320 313 284 330L289 351Q290 365 277 357L255 343C169 367 83 342 89 263Q93 192 197 180Z" fill="#028cc4" transform="translate(0 3)"/>
+  <path d="M197 180C287 177 320 211 320 267Q320 313 284 330L289 351Q290 365 277 357L255 343C169 367 83 342 89 263Q93 192 197 180Z" fill="url(#bubble)"/>
+  <path d="M257 198Q323 215 318 273Q310 239 293 228Z" fill="#8efffd" opacity="0.5"/>
+  <path d="M73 181C58 126 68 81 115 70C134 65 145 78 141 99Q137 120 140 151Q143 172 127 181L96 198Q80 205 73 181ZM183 131C178 76 187 39 229 27C253 19 270 28 265 54Q258 97 260 126Q261 146 244 150L208 157Q186 160 183 131Z" fill="#243f69" opacity="0.31" transform="translate(1 4)" filter="url(#contact)"/>
+  <path d="M73 181C58 126 68 81 115 70C134 65 145 78 141 99Q137 120 140 151Q143 172 127 181L96 198Q80 205 73 181ZM183 131C178 76 187 39 229 27C253 19 270 28 265 54Q258 97 260 126Q261 146 244 150L208 157Q186 160 183 131Z" fill="url(#paper)"/>
+  <path d="M99 185Q90 150 94 138Q96 131 109 127Q113 126 113 132Q113 155 119 173ZM213 141Q208 106 212 98Q217 91 228 90Q234 89 233 97Q231 122 234 139Z" fill="url(#glass)"/>
+  <path d="M82 178C68 123 79 88 115 79Q136 74 132 96Q128 121 132 154Q134 165 125 170L95 186Q85 191 82 178ZM194 130C188 71 198 43 233 35Q260 28 255 51Q248 94 250 126Q251 137 239 139L208 144Q194 147 194 130Z" fill="none" stroke="url(#edge)" stroke-width="10"/>
+  <path d="M83 307C51 268 58 211 96 185C125 165 198 140 229 142C267 143 281 179 292 216C311 280 273 306 203 323Q162 334 134 333L102 352C87 361 69 350 75 331Z" fill="#07367b" opacity="0.49" transform="translate(3 6)" filter="url(#ambient)"/>
+  <path d="M83 307C51 268 58 211 96 185C125 165 198 140 229 142C267 143 281 179 292 216C311 280 273 306 203 323Q162 334 134 333L102 352C87 361 69 350 75 331Z" fill="url(#paper)"/>
+  <path d="M97 305C64 270 70 217 104 195C139 173 199 154 226 155C257 156 264 176 279 219C297 269 263 296 202 310Q161 321 132 318L100 337Q84 346 88 331Z" fill="none" stroke="url(#edge)" stroke-width="11"/>
+  <g transform="rotate(-18 177 242)">
+    <path d="M134 225h0q8 0 8 8v19q0 8 -8 8h0q-8 0 -8 -8v-19q0 -8 8 -8ZM219 225h0q8 0 8 8v19q0 8 -8 8h0q-8 0 -8 -8v-19q0 -8 8 -8Z" fill="url(#edge)"/>
+  </g>
+</svg>

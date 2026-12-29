@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>JR東日本アプリ</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <linearGradient id="lower" x2=".36" y2="1"><stop offset="0" stop-color="#0d6a32"/><stop offset="1" stop-color="#003b1e"/></linearGradient>
+    <linearGradient id="green" x2=".36" y2="1"><stop offset="0" stop-color="#079445"/><stop offset="0.5" stop-color="#007d35"/><stop offset="1" stop-color="#006127"/></linearGradient>
+    <linearGradient id="white" x2=".36" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#fffefb"/><stop offset="1" stop-color="#eceef2"/></linearGradient>
+    <clipPath id="sign"><rect x="25" y="72" width="328" height="230" rx="25"/></clipPath>
+  </defs>
+  <g transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity="0.23">
+    <rect x="27" y="78" width="333" height="235" rx="27"/>
+  </g>
+  <g transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity="0.19">
+    <rect x="27" y="78" width="333" height="235" rx="27"/>
+  </g>
+  <rect x="27" y="78" width="333" height="235" rx="27" fill="url(#lower)"/>
+  <rect x="27" y="78" width="333" height="235" rx="27" fill="none" stroke="#78c992" stroke-width="2.5" stroke-opacity="0.6"/>
+  <rect x="26" y="75" width="330" height="231" rx="25" fill="#f9f9ea"/>
+  <rect x="25" y="72" width="328" height="230" rx="25" fill="url(#green)"/>
+  <g clip-path="url(#sign)">
+    <path d="M72 244L144 316H367V192L302 127L168 126L163 216L144 223L95 174L73 190Z" fill="#003117" opacity="0.24"/>
+    <path d="M62 174H95V208Q95 227 124 227H130Q160 227 160 211V119H284C323 119 325 205 286 205H268L308 255H266L201 173H275C285 173 285 150 275 150H192V212C192 244 168 260 128 260C83 260 62 243 62 216Z" fill="#043619" opacity="0.35" transform="translate(1 4)" filter="url(#contact)"/>
+    <path d="M62 174H95V208Q95 227 124 227H130Q160 227 160 211V119H284C323 119 325 205 286 205H268L308 255H266L201 173H275C285 173 285 150 275 150H192V212C192 244 168 260 128 260C83 260 62 243 62 216Z" fill="url(#white)"/>
+    <path d="M63 175H94M161 216V120H284Q299 120 307 135" fill="none" stroke="#fff" stroke-width="2.5" stroke-opacity="0.8"/>
+  </g>
+  <rect x="25" y="72" width="328" height="230" rx="25" fill="none" stroke="#72df9b" stroke-width="2.5" stroke-opacity="0.42"/>
+</svg>

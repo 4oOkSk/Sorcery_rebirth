@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Undertale</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <linearGradient id="paper" x2=".32" y2="1"><stop offset="0" stop-color="#ff3641"/><stop offset=".5" stop-color="#e31120"/><stop offset="1" stop-color="#c50111"/></linearGradient>
+    <linearGradient id="ink" x2=".22" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset=".5" stop-color="#fbfaf8"/><stop offset="1" stop-color="#f1f0ef"/></linearGradient>
+    <clipPath id="contour"><path d="M72 32H112V52H152V72H172V96H212V72H232V52H272V32H312V52H332V72H352V232H312V272H272V312H232V352H152V312H112V272H72V232H32V72H52V52H72Z"/></clipPath>
+  </defs>
+  <path d="M72 32H112V52H152V72H172V96H212V72H232V52H272V32H312V52H332V72H352V232H312V272H272V312H232V352H152V312H112V272H72V232H32V72H52V52H72Z" transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity=".23"/>
+  <path d="M72 32H112V52H152V72H172V96H212V72H232V52H272V32H312V52H332V72H352V232H312V272H272V312H232V352H152V312H112V272H72V232H32V72H52V52H72Z" transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity=".19"/>
+  <g clip-path="url(#contour)">
+    <path d="M24 24H360V360H24Z" fill="url(#paper)"/>
+    <path d="M35 230V75H55V55H75V35H112M172 99H215V75H235V55H275V35H312" stroke="#ff8c87" stroke-width="6" fill="none"/>
+    <path d="M192 96H212V72H232V52H272V32H312V52H332V72H352V232L192 352Z" fill="#a6000d" opacity=".13"/>
+    <path d="M96 216L236 356L355 237V187L264 96L210 150H162Z" fill="#940111" opacity=".38"/>
+    <path d="M35 229H75V269H115V309H155V349H229V309H269V269H309V229H352" stroke="#a9000b" stroke-width="6" fill="none"/>
+    <g transform="translate(1 4)" filter="url(#contact)" fill="#810010" opacity=".64">
+      <path d="M120 96v12H108V120H96v96h24v24h24v24h24v24h48v-24h24v-24h24v-24h24V120h-12V108H264V96h-24v12h-24V120h-12v24h-24V120H168V108H144V96z"/>
+    </g>
+    <path fill="url(#ink)" d="M120 96v12H108V120H96v96h24v24h24v24h24v24h48v-24h24v-24h24v-24h24V120h-12V108H264V96h-24v12h-24V120h-12v24h-24V120H168V108H144V96z"/>
+    <path d="M192 144H204V120H216V108H240V96H264V108H276V120H288V216H264V240H240V264H216V288H192Z" fill="#f3dedf" opacity=".32"/>
+  </g>
+</svg>

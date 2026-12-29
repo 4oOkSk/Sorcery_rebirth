@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Telenor</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <clipPath id="contour"><path d="M188 141C197 81 244 34 302 34C330 34 351 44 352 63C354 93 306 102 246 118C224 124 206 128 204 145C267 167 330 259 324 316C321 341 303 355 279 351C221 342 180 244 186 162C167 158 132 196 103 230C83 254 71 265 52 260C28 254 25 227 38 205C66 158 137 134 188 141Z"/></clipPath>
+    <linearGradient id="lagoon" x2=".35" y2="1"><stop offset="0" stop-color="#2dc9ff"/><stop offset="0.5" stop-color="#00abf3"/><stop offset="1" stop-color="#007fd9"/></linearGradient>
+    <linearGradient id="top" x2=".88" y2=".65"><stop offset="0" stop-color="#00a9f5"/><stop offset="0.5" stop-color="#27c4ff"/><stop offset="1" stop-color="#008de7"/></linearGradient>
+    <linearGradient id="left" x2=".55" y2="1"><stop offset="0" stop-color="#20bfff"/><stop offset="0.5" stop-color="#00a5ed"/><stop offset="1" stop-color="#0482da"/></linearGradient>
+    <linearGradient id="petal" x2=".96" y2=".24"><stop offset="0" stop-color="#0283dc"/><stop offset="0.5" stop-color="#00a4f4"/><stop offset="1" stop-color="#1bbcff"/></linearGradient>
+  </defs>
+  <path d="M188 141C197 81 244 34 302 34C330 34 351 44 352 63C354 93 306 102 246 118C224 124 206 128 204 145C267 167 330 259 324 316C321 341 303 355 279 351C221 342 180 244 186 162C167 158 132 196 103 230C83 254 71 265 52 260C28 254 25 227 38 205C66 158 137 134 188 141Z" transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity=".23"/>
+  <path d="M188 141C197 81 244 34 302 34C330 34 351 44 352 63C354 93 306 102 246 118C224 124 206 128 204 145C267 167 330 259 324 316C321 341 303 355 279 351C221 342 180 244 186 162C167 158 132 196 103 230C83 254 71 265 52 260C28 254 25 227 38 205C66 158 137 134 188 141Z" transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity=".19"/>
+  <g clip-path="url(#contour)">
+    <path d="M25 29H355V355H25Z" fill="url(#lagoon)"/>
+    <path d="M188 141C197 81 244 34 302 34C330 34 351 44 352 63C354 93 306 102 246 118C224 124 206 128 204 145L186 162Z" fill="url(#top)"/>
+    <path d="M352 63C354 93 306 102 246 118C224 124 206 128 204 145L194 149C215 103 345 109 352 63Z" fill="#0076bf"/>
+    <path d="M188 141L204 145L186 162C167 158 132 196 103 230C83 254 71 265 52 260C28 254 25 227 38 205C66 158 137 134 188 141Z" fill="url(#left)"/>
+    <path d="M32 226C60 154 150 135 188 141L186 145Q82 140 32 226Z" fill="#86dbff" opacity=".79"/>
+    <path d="M32 233C47 281 85 246 99 228Q164 149 190 157L186 162C167 158 132 196 103 230C83 254 71 265 52 260Q34 255 32 233Z" fill="#006db4"/>
+    <path d="M204 145C267 167 330 259 324 316C321 341 303 355 279 351C221 342 180 244 186 162Z" fill="url(#petal)"/>
+    <path d="M204 145Q329 252 305 342C337 312 296 189 204 145Z" fill="#81e0ff" opacity=".24"/>
+    <path d="M186 162C191 237 220 326 279 346Q309 353 324 316C321 341 303 355 279 351C221 342 180 244 186 162Z" fill="#006bb3"/>
+    <path d="M188 141C197 81 244 34 302 34Q342 34 351 57C327 16 213 45 188 141Z" fill="#88e2ff"/>
+    <path d="M186 162L188 141L204 145Z" fill="#008adb" opacity=".52"/>
+  </g>
+</svg>

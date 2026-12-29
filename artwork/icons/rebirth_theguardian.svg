@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>The Guardian</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <clipPath id="contour"><path d="M49 94Q49 78 78 73L282 39Q294 37 295 49L296 60Q315 56 316 70V80Q329 78 330 89V98Q336 102 336 114V327Q336 344 319 344H72Q49 344 49 322Z"/></clipPath>
+    <linearGradient id="cloth" x2=".43" y2="1"><stop offset="0" stop-color="#284a8a"/><stop offset="0.5" stop-color="#123368"/><stop offset="1" stop-color="#071f48"/></linearGradient>
+    <linearGradient id="binding" x2="1" y2="0"><stop offset="0" stop-color="#0c2047"/><stop offset="0.33333" stop-color="#24457e"/><stop offset="0.66667" stop-color="#0b214c"/><stop offset="1" stop-color="#061839"/></linearGradient>
+    <linearGradient id="leaf" x2=".6" y2="1"><stop offset=".43" stop-color="#f4f7fc"/><stop offset=".64" stop-color="#b9c3d5"/><stop offset="1" stop-color="#8a94ac"/></linearGradient>
+    <linearGradient id="paper" x2=".4" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#fbfaf6"/><stop offset="1" stop-color="#e8e9f2"/></linearGradient>
+    <linearGradient id="rim" x2=".3" y2="1"><stop offset="0" stop-color="#7393cf"/><stop offset="0.5" stop-color="#4c6da8"/><stop offset="1" stop-color="#3d5f96"/></linearGradient>
+    <linearGradient id="ink" x2=".75" y2="1"><stop offset="0" stop-color="#020d22"/><stop offset="1" stop-color="#071838"/></linearGradient>
+  </defs>
+  <path d="M49 94Q49 78 78 73L282 39Q294 37 295 49L296 60Q315 56 316 70V80Q329 78 330 89V98Q336 102 336 114V327Q336 344 319 344H72Q49 344 49 322Z" transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity=".23"/>
+  <path d="M49 94Q49 78 78 73L282 39Q294 37 295 49L296 60Q315 56 316 70V80Q329 78 330 89V98Q336 102 336 114V327Q336 344 319 344H72Q49 344 49 322Z" transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity=".19"/>
+  <g clip-path="url(#contour)">
+    <path d="M49 94Q49 78 78 73L282 39Q294 37 295 49L296 60Q315 56 316 70V80Q329 78 330 89V98Q336 102 336 114V327Q336 344 319 344H72Q49 344 49 322Z" fill="url(#cloth)"/>
+    <path d="M57 97Q54 81 88 76L296 55V113H57Z" fill="#091c3c"/>
+    <path d="M68 98Q59 78 85 72L282 39Q294 37 295 49L297 76Z" fill="#7b8aa4"/>
+    <path d="M71 98Q64 81 86 77L283 44Q290 43 291 50L293 76Z" fill="url(#leaf)"/>
+    <path d="M74 81Q78 78 86 77L283 44Q288 43 290 47" fill="none" stroke="#fff" stroke-width="1.6"/>
+    <path d="M69 99Q64 82 88 79L303 58Q315 57 316 70V92Z" fill="#64738f"/>
+    <path d="M72 99Q69 86 89 84L304 63Q311 62 312 71V92Z" fill="url(#leaf)"/>
+    <path d="M77 87Q81 85 89 84L304 63Q309 62 311 67" fill="none" stroke="#fff" stroke-width="1.6"/>
+    <path d="M70 100Q66 88 88 88L320 79Q330 79 330 89V110Z" fill="#687894"/>
+    <path d="M73 100Q72 93 88 93L320 84Q326 84 326 90V110Z" fill="url(#leaf)"/>
+    <path d="M78 94Q82 93 88 93L320 84Q324 84 325 87" fill="none" stroke="#fff" stroke-width="1.6"/>
+    <path d="M49 89Q50 96 74 96H319Q336 96 336 114V345H49Z" fill="url(#cloth)"/>
+    <path d="M49 89Q51 96 79 96V344H49Z" fill="url(#binding)"/>
+    <path d="M50 89Q51 97 75 97H319Q335 97 335 115" fill="none" stroke="#82a2dc" stroke-width="4" stroke-opacity=".58"/>
+    <path d="M132.27 290.22L192.05 350H339V212L271 144L248 140L268 175L215 122L162 152Z" fill="url(#ink)" opacity=".49"/>
+    <path d="M215 122V126C149 139 149 305 215 317V321C151 322 105 280 105 223C105 165 151 121 215 122ZM225 122Q250 124 271 144V182H267L225 126ZM210 222H286V226L274 233V296Q253 316 225 320V233L210 226Z" transform="translate(1 5)" filter="url(#contact)" fill="#030e24" opacity=".65"/>
+    <path fill="url(#paper)" d="M215 122V126C149 139 149 305 215 317V321C151 322 105 280 105 223C105 165 151 121 215 122ZM225 122Q250 124 271 144V182H267L225 126ZM210 222H286V226L274 233V296Q253 316 225 320V233L210 226Z"/>
+    <path d="M50 89V322Q50 343 72 343H319Q335 343 335 325V114Q335 97 319 97" fill="none" stroke="url(#rim)" stroke-width="5"/>
+  </g>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Flud</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <clipPath id="tile"><rect x="40" y="40" width="304" height="304" rx="23"/></clipPath>
+    <linearGradient id="lagoon" x2=".4" y2="1"><stop offset="0" stop-color="#12c1b7"/><stop offset=".55" stop-color="#00aca7"/><stop offset="1" stop-color="#009c9e"/></linearGradient>
+    <linearGradient id="tide" x2="1" y2=".16"><stop offset="0" stop-color="#009c99"/><stop offset="1" stop-color="#007f83"/></linearGradient>
+    <linearGradient id="pearl" x2=".55" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset=".64" stop-color="#fffefa"/><stop offset="1" stop-color="#e8f4f2"/></linearGradient>
+  </defs>
+  <rect x="40" y="40" width="304" height="304" rx="23" transform="translate(0 5)" fill="#10161c" opacity=".23" filter="url(#ambient)"/>
+  <rect x="40" y="40" width="304" height="304" rx="23" transform="translate(0 2)" fill="#10161c" opacity=".19" filter="url(#contact)"/>
+  <g clip-path="url(#tile)">
+    <path d="M40 40H344V344H40Z" fill="url(#lagoon)"/>
+    <path d="M192 98L355 261V355H262L153 246L159 178Z" fill="#005c68" opacity=".29"/>
+    <path d="M40 295C162 259 171 341 344 281V344H40Z" fill="url(#tide)"/>
+    <path d="M40 295C162 259 171 341 344 281V284C171 344 162 262 40 298Z" fill="#007172" opacity=".23"/>
+    <path d="M192 98C180 128 137 170 137 209A54 54 0 1 0 245 209C245 171 203 135 192 98Z" transform="translate(2 5)" fill="#054854" opacity=".46" filter="url(#contact)"/>
+    <path d="M192 98C180 128 137 170 137 209A54 54 0 1 0 245 209C245 171 203 135 192 98Z" fill="url(#pearl)"/>
+    <path d="M192 98C180 128 137 170 137 209Q137 238 164 256C137 203 185 164 192 98Z" fill="#fff" opacity=".76"/>
+    <rect x="40" y="40" width="304" height="304" rx="23" stroke="#fff" stroke-width="5" stroke-opacity=".16" fill="none"/>
+    <path d="M42 307V63A21 21 0 0 1 63 42H318" stroke="#e7fffb" stroke-opacity=".36" stroke-width="3" fill="none"/>
+  </g>
+</svg>

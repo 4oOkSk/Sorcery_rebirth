@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Shopify</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <linearGradient id="lime" x2=".55" y2="1"><stop offset="0" stop-color="#afd84c"/><stop offset=".48" stop-color="#98c536"/><stop offset="1" stop-color="#84b82a"/></linearGradient>
+    <linearGradient id="pleat" x2="1" y2=".42"><stop offset="0" stop-color="#629a34"/><stop offset="1" stop-color="#477f29"/></linearGradient>
+    <linearGradient id="loop" x2=".23" y2="1"><stop offset="0" stop-color="#aacd3c"/><stop offset="1" stop-color="#7baa26"/></linearGradient>
+    <linearGradient id="paper" x2=".26" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#f9faee"/></linearGradient>
+    <clipPath id="front"><path d="M48 316L76 132Q77 126 83 124L253 72V354L53 322Q47 321 48 316Z"/></clipPath>
+  </defs>
+  <path d="M48 316L76 132Q77 126 83 124L111 115C128 36 178 10 207 42Q233 41 242 76L253 72L278 94L299 97Q304 98 305 105L336 321Q337 327 331 329L253 354L53 322Q47 321 48 316ZM125 111L151 103Q165 57 194 46C176 31 139 63 125 111ZM166 98L205 86Q202 66 200 58Q176 69 166 98ZM219 82L229 79Q224 62 214 57Z" fill-rule="evenodd" fill="#10161c" transform="translate(0 5)" filter="url(#ambient)" opacity=".23"/>
+  <path d="M48 316L76 132Q77 126 83 124L111 115C128 36 178 10 207 42Q233 41 242 76L253 72L278 94L299 97Q304 98 305 105L336 321Q337 327 331 329L253 354L53 322Q47 321 48 316ZM125 111L151 103Q165 57 194 46C176 31 139 63 125 111ZM166 98L205 86Q202 66 200 58Q176 69 166 98ZM219 82L229 79Q224 62 214 57Z" fill-rule="evenodd" fill="#10161c" transform="translate(0 2)" filter="url(#contact)" opacity=".19"/>
+  <path d="M116 122C130 49 181 12 202 47Q213 62 213 99" stroke="url(#loop)" stroke-width="14" fill="none"/>
+  <path d="M154 114C165 66 215 7 238 88" stroke="url(#loop)" stroke-width="14" fill="none"/>
+  <path d="M252 72L278 94L299 97Q304 98 305 105L336 321Q337 327 331 329L253 354H252Z" fill="url(#pleat)"/>
+  <path d="M253 73L278 94L295 340L253 354Z" fill="#356428" opacity=".19"/>
+  <path d="M278 94L299 97Q304 98 305 105L335 320L300 104Z" fill="#bbdd79" opacity=".27"/>
+  <g clip-path="url(#front)">
+    <path d="M46 70H253V354H46Z" fill="url(#lime)"/>
+    <path d="M98 285L189 376H263V190L211 138L173 151L118 185L128 225L187 284L141 283L111 253Z" fill="#548524" opacity=".23"/>
+    <path d="M211 138L197 176C178 167 152 169 152 186C152 202 202 202 202 252C202 304 151 325 98 285L109 253C132 272 155 274 155 257C155 238 114 236 114 195C114 148 166 119 211 138Z" transform="translate(1 4)" fill="#486f18" opacity=".39" filter="url(#contact)"/>
+    <path d="M211 138L197 176C178 167 152 169 152 186C152 202 202 202 202 252C202 304 151 325 98 285L109 253C132 272 155 274 155 257C155 238 114 236 114 195C114 148 166 119 211 138Z" fill="url(#paper)"/>
+    <path d="M48 316L76 132Q77 126 83 124L253 72V354" fill="none" stroke="#d8f394" stroke-width="5" stroke-opacity=".63"/>
+  </g>
+</svg>

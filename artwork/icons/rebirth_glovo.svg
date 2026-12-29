@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Glovo</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <clipPath id="contour"><circle cx="192" cy="192" r="161"/></clipPath>
+    <linearGradient id="sun" x2=".32" y2="1"><stop offset="0" stop-color="#ffde41"/><stop offset="0.5" stop-color="#ffc60a"/><stop offset="1" stop-color="#ffad00"/></linearGradient>
+    <linearGradient id="ink" x2=".32" y2="1"><stop offset="0" stop-color="#38373b"/><stop offset="0.5" stop-color="#27262a"/><stop offset="1" stop-color="#18191f"/></linearGradient>
+    <linearGradient id="rim" x2=".45" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".42"/><stop offset=".53" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#231529" stop-opacity=".19"/></linearGradient>
+  </defs>
+  <circle cx="192" cy="192" r="161" fill="#10161c" transform="translate(0 5)" filter="url(#ambient)" opacity=".23"/>
+  <circle cx="192" cy="192" r="161" fill="#10161c" transform="translate(0 2)" filter="url(#contact)" opacity=".19"/>
+  <g clip-path="url(#contour)">
+    <path d="M16 16H368V368H16Z" fill="url(#sun)"/>
+    <path d="M19 239L233 25H302L21 306Z" fill="#fff8a2" opacity=".24"/>
+    <path d="M62 103L339 380H263L19 136Z" fill="#f19300" opacity=".2"/>
+    <path d="M175 249L280 354H364V220L243 99L240 164L195 231Z" fill="#a25c0b" opacity=".17"/>
+    <path d="M178 300L238 360H294L206 272Z" fill="#9a4f0a" opacity=".16"/>
+    <path d="M192.114 78C152.5465 78 120.3605 110.186 120.3605 149.7535C120.3605 164.7255 125.0535 179.2605 133.7745 191.5535L135.779 194.223L173.114 246.9955S177.579 254.358 187.6395 254.358H196.579C206.421 254.358 211.114 246.9955 211.114 246.9955L248.449 194.223L250.2255 191.563A70.585 70.585 0 0 0 263.6395 149.7535C263.858 110.186 231.672 78 192.1045 78ZM192.114 113.0835A36.4515 36.4515 0 0 1 228.556 149.5255C228.556 157.3535 226.086 164.5165 221.621 170.777L219.607 173.437L192.114 212.3395L164.6115 173.6745L162.6165 170.777A36.556 36.556 0 0 1 155.672 149.5255A36.4515 36.4515 0 0 1 192.114 113.0835ZM172.0025 286.5535C172.0025 297.0605 180.486 305.772 191.6675 306C203.286 306 211.779 297.2885 211.779 286.4395C211.779 275.6095 203.286 266.8885 191.886 266.8885C180.486 266.8885 172.0025 275.6 172.0025 286.5535Z" fill="#8c520a" transform="translate(1 4)" filter="url(#contact)" opacity=".4"/>
+    <path d="M192.114 78C152.5465 78 120.3605 110.186 120.3605 149.7535C120.3605 164.7255 125.0535 179.2605 133.7745 191.5535L135.779 194.223L173.114 246.9955S177.579 254.358 187.6395 254.358H196.579C206.421 254.358 211.114 246.9955 211.114 246.9955L248.449 194.223L250.2255 191.563A70.585 70.585 0 0 0 263.6395 149.7535C263.858 110.186 231.672 78 192.1045 78ZM192.114 113.0835A36.4515 36.4515 0 0 1 228.556 149.5255C228.556 157.3535 226.086 164.5165 221.621 170.777L219.607 173.437L192.114 212.3395L164.6115 173.6745L162.6165 170.777A36.556 36.556 0 0 1 155.672 149.5255A36.4515 36.4515 0 0 1 192.114 113.0835Z" fill="url(#ink)"/>
+    <path d="M172.0025 286.5535C172.0025 297.0605 180.486 305.772 191.6675 306C203.286 306 211.779 297.2885 211.779 286.4395C211.779 275.6095 203.286 266.8885 191.886 266.8885C180.486 266.8885 172.0025 275.6 172.0025 286.5535Z" fill="url(#ink)"/>
+    <circle cx="192" cy="192" r="161" fill="none" stroke="url(#rim)" stroke-width="5"/>
+  </g>
+</svg>

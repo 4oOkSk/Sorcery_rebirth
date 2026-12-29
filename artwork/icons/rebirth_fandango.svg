@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Fandango</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <linearGradient id="ticket" x2=".65" y2="1"><stop offset="0" stop-color="#ff8b10"/><stop offset="0.5" stop-color="#ff6c00"/><stop offset="1" stop-color="#f45400"/></linearGradient>
+    <linearGradient id="paper" x2=".35" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#fffefa"/><stop offset="1" stop-color="#f6efe5"/></linearGradient>
+    <clipPath id="slip"><path d="M62 62H322V151C283 159 283 225 322 233V322H62V233C101 225 101 159 62 151Z"/></clipPath>
+  </defs>
+  <g transform="rotate(-15 192 192)">
+    <path d="M62 62H322V151C283 159 283 225 322 233V322H62V233C101 225 101 159 62 151Z" transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity=".23"/>
+    <path d="M62 62H322V151C283 159 283 225 322 233V322H62V233C101 225 101 159 62 151Z" transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity=".19"/>
+    <g clip-path="url(#slip)">
+      <path d="M62 62H322V322H62Z" fill="url(#ticket)"/>
+      <path d="M62 88V62H322V66H66V152H62Z" fill="#ffc060"/>
+      <path d="M62 319H319V232Q285 215 293 180Q289 217 323 229V322H62Z" fill="#c14500"/>
+      <path d="M77 311L84 323H310L232 188L189 191L153 131H232L306 259L315 217L232 73L136 100L142 220Z" fill="#ca3200" opacity=".28"/>
+      <path d="M268 62H322V322H268Z" fill="#ffc058" opacity=".18"/>
+      <path d="M266 62H270V81H266ZM266 95H270V114H266ZM266 128H270V147H266ZM266 161H270V180H266ZM266 194H270V213H266ZM266 227H270V246H266ZM266 260H270V279H266ZM266 293H270V312H266Z" fill="#bd3700" opacity=".42"/>
+      <path d="M77 73H232V131H153V188H232V245H153V311H77V244C116 226 116 158 77 140Z" transform="translate(1 4)" filter="url(#contact)" fill="#9a2400" opacity=".42"/>
+      <path d="M77 73H232V131H153V188H232V245H153V311H77V244C116 226 116 158 77 140Z" fill="url(#paper)"/>
+    </g>
+  </g>
+</svg>

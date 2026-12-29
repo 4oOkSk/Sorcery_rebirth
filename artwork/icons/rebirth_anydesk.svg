@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>AnyDesk</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <clipPath id="contour"><path d="M30 178L139 69Q153 55 167 69L192 94L217 69Q231 55 245 69L354 178Q368 192 354 206L245 315Q231 329 217 315L192 290L167 315Q153 329 139 315L30 206Q16 192 30 178Z"/></clipPath>
+    <linearGradient id="coral" x2=".36" y2="1"><stop offset="0" stop-color="#ff5047"/><stop offset="0.5" stop-color="#ff2d2b"/><stop offset="1" stop-color="#e51c27"/></linearGradient>
+    <linearGradient id="ivory" x2=".6" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#fffefd"/><stop offset="1" stop-color="#f0e9e9"/></linearGradient>
+  </defs>
+  <path d="M30 178L139 69Q153 55 167 69L192 94L217 69Q231 55 245 69L354 178Q368 192 354 206L245 315Q231 329 217 315L192 290L167 315Q153 329 139 315L30 206Q16 192 30 178Z" fill="#10161c" opacity=".23" transform="translate(0 5)" filter="url(#ambient)"/>
+  <path d="M30 178L139 69Q153 55 167 69L192 94L217 69Q231 55 245 69L354 178Q368 192 354 206L245 315Q231 329 217 315L192 290L167 315Q153 329 139 315L30 206Q16 192 30 178Z" fill="#10161c" opacity=".19" transform="translate(0 2)" filter="url(#contact)"/>
+  <g clip-path="url(#contour)">
+    <path d="M12 12H372V372H12Z" fill="url(#coral)"/>
+    <path d="M192 94L290 192L192 290L112 210Z" fill="#ad0e26" opacity=".36"/>
+    <path d="M153 55L290 192H16Z" fill="#ff7067" opacity=".4"/>
+    <path d="M153 55L290 192L153 329Z" fill="#fa3231"/>
+    <path d="M26 182L142 66Q153 55 166 67L192 94L217 69Q232 54 244 68L315 139L242 73Q231 63 220 74L192 100L163 72Q153 62 143 72Z" fill="#ffbfaf" opacity=".60"/>
+    <path d="M64 192L194 322L222 337L324 315L366 238L319 192L231 104L215 126L281 192Z" fill="#940825" opacity=".34"/>
+    <path d="M152.92125 103.568125L64.5 192L152.92125 280.431875L241.353125 192ZM231.238125 103.674375L211.5925 123.330625L280.54875 191.925625L211.5925 260.881875L231.24875 280.1875L319.5 191.925625Z" fill="#78062b" opacity=".49" transform="translate(1 4)" filter="url(#contact)"/>
+    <path d="M152.92125 103.568125L64.5 192L152.92125 280.431875L241.353125 192ZM231.238125 103.674375L211.5925 123.330625L280.54875 191.925625L211.5925 260.881875L231.24875 280.1875L319.5 191.925625Z" fill="#ffc2ba" transform="translate(0 2)"/>
+    <path d="M152.92125 103.568125L64.5 192L152.92125 280.431875L241.353125 192ZM231.238125 103.674375L211.5925 123.330625L280.54875 191.925625L211.5925 260.881875L231.24875 280.1875L319.5 191.925625Z" fill="url(#ivory)"/>
+    <path d="M64.5 192H241.35L152.92 280.43Z" fill="#d2c5d0" opacity=".26"/>
+    <path d="M64.5 192L152.92 103.57V192Z" fill="#fff" opacity=".79"/>
+    <path d="M280.55 191.93H319.5L231.25 280.19L211.59 260.88Z" fill="#d7cddd" opacity=".33"/>
+  </g>
+</svg>

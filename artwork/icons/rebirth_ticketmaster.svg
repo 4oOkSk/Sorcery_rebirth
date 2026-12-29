@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Ticketmaster</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <clipPath id="contour"><path d="M64 52H320Q344 52 344 76V173A19 19 0 0 0 344 211V308Q344 332 320 332H64Q40 332 40 308V76Q40 52 64 52Z"/></clipPath>
+    <linearGradient id="ticket" x2=".56" y2="1"><stop offset="0" stop-color="#0979ff"/><stop offset="0.5" stop-color="#0062ee"/><stop offset="1" stop-color="#0041ca"/></linearGradient>
+    <linearGradient id="stub" x2=".18" y2="1"><stop offset="0" stop-color="#157ffe"/><stop offset="0.5" stop-color="#0051dc"/><stop offset="1" stop-color="#073bb1"/></linearGradient>
+    <linearGradient id="cast" x2=".9" y2="1"><stop offset="0" stop-color="#00268a"/><stop offset="1" stop-color="#0339b7"/></linearGradient>
+    <linearGradient id="paper" x2=".42" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#fbfafa"/><stop offset="1" stop-color="#e5efff"/></linearGradient>
+    <clipPath id="body"><rect x="40" y="52" width="253" height="280"/></clipPath>
+  </defs>
+  <path d="M64 52H320Q344 52 344 76V173A19 19 0 0 0 344 211V308Q344 332 320 332H64Q40 332 40 308V76Q40 52 64 52Z" transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity=".23"/>
+  <path d="M64 52H320Q344 52 344 76V173A19 19 0 0 0 344 211V308Q344 332 320 332H64Q40 332 40 308V76Q40 52 64 52Z" transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity=".19"/>
+  <g clip-path="url(#contour)">
+    <path d="M40 52H344V332H40Z" fill="url(#ticket)"/>
+    <path d="M293 52H344V332H293Z" fill="url(#stub)"/>
+    <path d="M40 297V76Q40 53 64 53H320Q343 53 343 76L340.5 76Q340.5 55.5 320 55.5H64Q43.5 55.5 43.5 76Z" fill="#6cbdff" opacity=".8"/>
+    <path d="M344 173A19 19 0 0 0 344 211V308Q344 330 320 330H64Q40 330 40 308" fill="none" stroke="#003395" stroke-width="5"/>
+    <g clip-path="url(#body)">
+      <path d="M210 95L303 188V328H180.23L135 282.77L153 209L117 173L148 148Z" fill="url(#cast)" opacity=".57"/>
+      <path d="M210 95L197 140H232L223 173H188L171 231Q161 265 189 258L211 251L200 286C177 299 141 297 130 276Q121 257 131 226L147 173H117L125 140H155L165 108Z" transform="translate(1 4)" filter="url(#contact)" fill="#043897" opacity=".5"/>
+      <path d="M210 95L197 140H232L223 173H188L171 231Q161 265 189 258L211 251L200 286C177 299 141 297 130 276Q121 257 131 226L147 173H117L125 140H155L165 108Z" fill="url(#paper)"/>
+    </g>
+    <path d="M293 52V332" stroke="#0034a2" stroke-width="5" stroke-opacity=".44" fill="none"/>
+    <path d="M293 59V77M293 90V108M293 121V139M293 152V170M293 183V201M293 214V232M293 245V263M293 276V294M293 307V325" fill="none" stroke="#f8fcff" stroke-width="4.5"/>
+  </g>
+</svg>

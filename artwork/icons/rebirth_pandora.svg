@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Pandora</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <clipPath id="contour"><circle cx="192" cy="192" r="161"/></clipPath>
+    <clipPath id="monogram"><path d="M92.879 78V306H154.04A10.3075 10.3075 0 0 0 164.3475 295.6925V251.8975H179.6615C254.5215 251.8975 285.14 209.6985 285.14 160.3555C285.1305 99.4415 238.8465 78 195.289 78H92.879Z"/></clipPath>
+    <linearGradient id="vinyl" x2=".3" y2="1"><stop offset="0" stop-color="#345bb6"/><stop offset=".48" stop-color="#1b419f"/><stop offset="1" stop-color="#0a2977"/></linearGradient>
+    <linearGradient id="pearl" x2=".41" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".46" stop-color="#fdfdff"/><stop offset="1" stop-color="#e0e9ff"/></linearGradient>
+  </defs>
+  <circle cx="192" cy="192" r="161" transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity=".23"/>
+  <circle cx="192" cy="192" r="161" transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity=".19"/>
+  <g clip-path="url(#contour)">
+    <circle cx="192" cy="192" r="161" fill="url(#vinyl)"/>
+    <path d="M31 192A161 161 0 0 1 353 192A161 155 0 0 0 31 192Z" fill="#8bacff"/>
+    <path d="M192 192L9 170L74 56ZM192 192L375 214L310 328Z" fill="#fff" opacity=".057"/>
+    <circle cx="192" cy="192" r="140" fill="none" stroke="#88b7ff" stroke-width="3" stroke-opacity=".26"/>
+    <circle cx="192" cy="192" r="130" fill="none" stroke="#030e50" stroke-width="5" stroke-opacity=".16"/>
+    <path d="M92.879 306L148 361H361V198L265 102L131 119Z" fill="#031649" opacity=".36"/>
+    <path d="M92.879 78V306H154.04A10.3075 10.3075 0 0 0 164.3475 295.6925V251.8975H179.6615C254.5215 251.8975 285.14 209.6985 285.14 160.3555C285.1305 99.4415 238.8465 78 195.289 78H92.879Z" transform="translate(1 4)" filter="url(#contact)" fill="#020d3f" opacity=".7"/>
+    <path d="M92.879 78V306H154.04A10.3075 10.3075 0 0 0 164.3475 295.6925V251.8975H179.6615C254.5215 251.8975 285.14 209.6985 285.14 160.3555C285.1305 99.4415 238.8465 78 195.289 78H92.879Z" fill="url(#pearl)"/>
+    <g clip-path="url(#monogram)">
+      <path d="M92 225C159 225 176 98 292 116V66H92Z" fill="#fff"/>
+      <path d="M92 277C157 269 185 145 292 159V278L92 326Z" fill="#9bb6eb" opacity=".18"/>
+      <path d="M127 312Q187 204 277 204L285 318Z" fill="#fff" opacity=".53"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>LBRY</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <linearGradient id="base" x2=".32" y2="1"><stop offset="0" stop-color="#00b483"/><stop offset="0.5" stop-color="#008555"/><stop offset="1" stop-color="#006e49"/></linearGradient>
+    <linearGradient id="sheet" x2=".32" y2="1"><stop offset="0" stop-color="#5bfabb"/><stop offset="0.5" stop-color="#16e6a2"/><stop offset="1" stop-color="#00cd87"/></linearGradient>
+    <linearGradient id="cover" x2=".32" y2="1"><stop offset="0" stop-color="#15b88b"/><stop offset="0.5" stop-color="#0aa47d"/><stop offset="1" stop-color="#008a70"/></linearGradient>
+    <linearGradient id="binding" x2=".32" y2="1"><stop offset="0" stop-color="#00805d"/><stop offset="1" stop-color="#01b186"/></linearGradient>
+    <linearGradient id="cream" x2=".32" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#fffffd"/><stop offset="1" stop-color="#f2f1ef"/></linearGradient>
+    <clipPath id="basePage"><path d="M44 209L214 117L342 235L173 334L44 260Z"/></clipPath>
+    <clipPath id="middlePage"><path d="M38 161L201 112L329 193L165 286L38 219Z"/></clipPath>
+    <clipPath id="topPage"><path d="M38 163L206 59L338 131L173 229L60 168Z"/></clipPath>
+  </defs>
+  <g transform="translate(0 5)" fill="#10161c" opacity=".23" filter="url(#ambient)">
+    <path d="M44 209L214 117L342 235L173 334L44 260Z" transform="translate(0 4)"/>
+    <path d="M44 209L214 117L342 235L173 334L44 260Z"/>
+    <path d="M30 158L201 103L347 193L165 297L30 224Z" transform="translate(0 4)"/>
+    <path d="M30 158L201 103L347 193L165 297L30 224Z"/>
+    <path d="M30 158L206 49L354 130L173 240L60 179L30 196Z"/>
+    <path d="M165 286L333 186L324 176L354 174L350 204L342 195L165 297Z"/>
+  </g>
+  <g transform="translate(0 2)" fill="#10161c" opacity=".19" filter="url(#contact)">
+    <path d="M44 209L214 117L342 235L173 334L44 260Z" transform="translate(0 4)"/>
+    <path d="M44 209L214 117L342 235L173 334L44 260Z"/>
+    <path d="M30 158L201 103L347 193L165 297L30 224Z" transform="translate(0 4)"/>
+    <path d="M30 158L201 103L347 193L165 297L30 224Z"/>
+    <path d="M30 158L206 49L354 130L173 240L60 179L30 196Z"/>
+    <path d="M165 286L333 186L324 176L354 174L350 204L342 195L165 297Z"/>
+  </g>
+  <path d="M44 209L214 117L342 235L173 334L44 260Z" transform="translate(0 4)" fill="#00553c"/>
+  <path d="M44 209L214 117L342 235L173 334L44 260Z" fill="url(#base)"/>
+  <g clip-path="url(#basePage)">
+    <path d="M30 158L201 103L347 193L165 297L30 224Z" fill="#004739" opacity=".76" transform="translate(1 8)" filter="url(#contact)"/>
+    <path d="M165 293L191 319L342 232L304 194Z" fill="#005f42" opacity=".34"/>
+  </g>
+  <path d="M30 158L201 103L347 193L165 297L30 224Z" transform="translate(0 4)" fill="#029e70"/>
+  <path d="M30 158L201 103L347 193L165 297L30 224Z" fill="url(#cream)"/>
+  <path d="M38 161L201 112L329 193L165 286L38 219Z" fill="url(#sheet)"/>
+  <path d="M38 161L145 134L126 173L38 219Z" fill="url(#binding)"/>
+  <g clip-path="url(#middlePage)">
+    <path d="M60 179L173 239L314 153L329 168L212 256H189L76 195Z" fill="#00805e" opacity=".47"/>
+    <path d="M30 158L206 49L354 130L173 240L60 179L30 196Z" fill="#006645" opacity=".5" transform="translate(1 7)" filter="url(#contact)"/>
+  </g>
+  <path d="M30 158L206 49L354 130L173 240L60 179L30 196Z" fill="url(#cream)"/>
+  <path d="M38 163L206 59L338 131L173 229L60 168V180L38 193Z" fill="url(#cover)"/>
+  <path d="M60 180L38 193V163L60 168Z" fill="url(#binding)"/>
+  <path d="M38 163L206 59L338 131L206 64Z" fill="#70ffd5" opacity=".6"/>
+  <g clip-path="url(#topPage)">
+    <path d="M175.9 177.8L240.9 242.8L302 214.4L230.2 142.6L187 144Z" fill="#00654d" opacity=".2"/>
+    <path d="M175 119Q175 113 181 116L229 142Q235 145 229 149L181 177Q175 181 175 174Z" fill="#026044" opacity=".48" transform="translate(1 4)" filter="url(#contact)"/>
+    <path d="M175 119Q175 113 181 116L229 142Q235 145 229 149L181 177Q175 181 175 174Z" fill="url(#cream)"/>
+  </g>
+  <path d="M165 286L333 186L324 176L354 174L350 204L342 195L165 297Z" fill="url(#cream)"/>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Flightradar24</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <clipPath id="contour"><circle cx="192" cy="192" r="161"/></clipPath>
+    <clipPath id="scope"><circle cx="192" cy="190" r="148"/></clipPath>
+    <linearGradient id="rim" x2=".45" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#ced7e4"/></linearGradient>
+    <linearGradient id="blue" x2=".71" y2="1"><stop offset="0" stop-color="#0478c5"/><stop offset="1" stop-color="#003771"/></linearGradient>
+    <linearGradient id="pulse" x1=".2" y1="0" x2=".8" y2="1"><stop offset="0" stop-color="#e2fbff"/><stop offset="1" stop-color="#34baff" stop-opacity=".25"/></linearGradient>
+    <linearGradient id="jet" x2=".7" y2="1"><stop offset="0" stop-color="#fff035"/><stop offset="1" stop-color="#ffb600"/></linearGradient>
+  </defs>
+  <circle cx="192" cy="192" r="161" transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity=".23"/>
+  <circle cx="192" cy="192" r="161" transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity=".19"/>
+  <circle cx="192" cy="192" r="161" fill="#9ca8b7"/>
+  <circle cx="192" cy="190" r="159" fill="url(#rim)"/>
+  <g clip-path="url(#scope)">
+    <circle cx="192" cy="190" r="148" fill="url(#blue)"/>
+    <path fill="url(#pulse)" d="M192 191L56 290L107 343Z"/>
+    <path fill="none" stroke="#84dcff" stroke-width="4" stroke-opacity=".13" d="M44 191H340M192 42V338"/>
+    <g fill="none" stroke="#dff4ff" stroke-width="3.8">
+      <circle cx="192" cy="191" r="117"/>
+      <circle cx="192" cy="191" r="78"/>
+    </g>
+    <circle cx="192" cy="194" r="152" stroke="#051637" stroke-width="12" fill="none" filter="url(#ambient)" opacity=".8"/>
+    <g transform="translate(1 4)" fill="#001332" filter="url(#contact)" opacity=".8">
+      <path d="M189 46H195V65H189ZM189 316H195V335H189ZM47 188H66V194H47ZM317 188H336V194H317Z"/>
+      <circle cx="135" cy="113" r="8"/><circle cx="265" cy="261" r="8"/>
+    </g>
+    <path d="M189 46H195V65H189ZM189 316H195V335H189ZM47 188H66V194H47ZM317 188H336V194H317Z" fill="#fff"/>
+    <circle cx="135" cy="113" r="8" fill="#fff"/><circle cx="265" cy="261" r="8" fill="#fff"/>
+    <path fill="#001c42" opacity=".21" d="M151 153L207 209L203 222L159 246L249 336L349 262V162L301 117L253 162Z"/>
+    <path d="M135 205L144 198L167 204L196 178L150 153L161 144L227 154L264 126Q282 113 301 117Q298 136 282 149L246 177L231 242L218 251L212 199L176 221L167 245L161 247L157 221Z" fill="#001333" opacity=".78" filter="url(#ambient)" transform="translate(3 6)"/>
+    <path d="M135 205L144 198L167 204L196 178L150 153L161 144L227 154L264 126Q282 113 301 117Q298 136 282 149L246 177L231 242L218 251L212 199L176 221L167 245L161 247L157 221Z" fill="url(#jet)"/>
+    <path d="M136 205L144 198L167 204L196 178L151 153L161 144L227 154L264 126Q282 113 301 117Q283 116 265 130L229 157L162 147L156 152L201 178L168 207L144 201Z" fill="#fff69a" opacity=".7"/>
+  </g>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>CBS</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <linearGradient id="ivory" x2=".29" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset=".54" stop-color="#fcfcfb"/><stop offset="1" stop-color="#f1f0ef"/></linearGradient>
+    <linearGradient id="edge" x2=".4" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity=".42"/><stop offset=".48" stop-color="#ffffff" stop-opacity=".05"/><stop offset="1" stop-color="#080e23" stop-opacity=".24"/></linearGradient>
+    <clipPath id="contour"><circle cx="192" cy="192" r="161"/></clipPath>
+    <linearGradient id="iris" x2=".28" y2="1"><stop offset="0" stop-color="#07528f"/><stop offset=".45" stop-color="#003e79"/><stop offset="1" stop-color="#002959"/></linearGradient>
+    <linearGradient id="pupil" x2=".6" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".55" stop-color="#f6f9fd"/><stop offset="1" stop-color="#e3ecf6"/></linearGradient>
+  </defs>
+  <circle cx="192" cy="192" r="161" transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity=".23"/>
+  <circle cx="192" cy="192" r="161" transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity=".19"/>
+  <g clip-path="url(#contour)">
+    <circle cx="192" cy="192" r="162" fill="url(#iris)"/>
+    <path d="M108 276L190 358H358V190L276 108Z" fill="#001a41" opacity=".55"/>
+    <path d="M192 312C125.14 312 72.68 257.87 72.68 191.49C72.68 126.13 125.14 72 192 72S311.32 126.13 311.32 191.49C311.32 257.87 258.86 312 192 312Z" fill="#001733" transform="translate(1 4)" opacity=".72" filter="url(#contact)"/>
+    <path d="M192 312C125.14 312 72.68 257.87 72.68 191.49C72.68 126.13 125.14 72 192 72S311.32 126.13 311.32 191.49C311.32 257.87 258.86 312 192 312Z" fill="url(#ivory)"/>
+    <path d="M192 260.94C246.52 260.94 285.6 226.21 303.09 191.49C290.75 164.94 253.72 123.06 192 123.06C137.48 123.06 98.4 156.76 80.91 191.49C97.37 226.2 137.48 260.94 192 260.94Z" fill="url(#iris)"/>
+    <path d="M192 254.81C157.03 254.81 128.23 226.21 128.23 191.49S157.03 128.17 192 128.17S255.77 156.77 255.77 191.49C255.77 227.23 226.97 254.81 192 254.81Z" fill="#001931" transform="translate(1 4)" opacity=".82" filter="url(#contact)"/>
+    <path d="M192 254.81C157.03 254.81 128.23 226.21 128.23 191.49S157.03 128.17 192 128.17S255.77 156.77 255.77 191.49C255.77 227.23 226.97 254.81 192 254.81Z" fill="url(#pupil)"/>
+    <circle cx="192" cy="192" r="161" fill="none" stroke="url(#edge)" stroke-width="5"/>
+  </g>
+</svg>

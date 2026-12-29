@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>ｶﾗｵｹまねきねこ</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <linearGradient id="honey" x2=".36" y2="1"><stop offset="0" stop-color="#ffdf31"/><stop offset="0.5" stop-color="#ffcb00"/><stop offset="1" stop-color="#ffa806"/></linearGradient>
+    <linearGradient id="fur" x2=".36" y2="1"><stop offset="0" stop-color="#e8a34c"/><stop offset="0.5" stop-color="#ce792b"/><stop offset="1" stop-color="#ac5422"/></linearGradient>
+    <linearGradient id="ear" x2=".36" y2="1"><stop offset="0" stop-color="#ffdfd1"/><stop offset="1" stop-color="#ff9ba7"/></linearGradient>
+    <linearGradient id="paper" x2=".36" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#fffefb"/><stop offset="1" stop-color="#eceef2"/></linearGradient>
+    <linearGradient id="patch" x2=".36" y2="1"><stop offset="0" stop-color="#c27531"/><stop offset="0.5" stop-color="#a1511d"/><stop offset="1" stop-color="#893a13"/></linearGradient>
+    <linearGradient id="coral" x2=".36" y2="1"><stop offset="0" stop-color="#ff7459"/><stop offset="0.5" stop-color="#ff413b"/><stop offset="1" stop-color="#e22e2e"/></linearGradient>
+    <linearGradient id="grille" x2=".36" y2="1"><stop offset="0" stop-color="#ff5b4b"/><stop offset="0.5" stop-color="#e73537"/><stop offset="1" stop-color="#b7272a"/></linearGradient>
+    <linearGradient id="coin" x2=".36" y2="1"><stop offset="0" stop-color="#ffe954"/><stop offset="0.5" stop-color="#ffcb04"/><stop offset="1" stop-color="#ffa112"/></linearGradient>
+    <linearGradient id="ink" x2=".36" y2="1"><stop offset="0" stop-color="#9b3921"/><stop offset="1" stop-color="#712617"/></linearGradient>
+    <clipPath id="card"><rect x="47" y="40" width="290" height="304" rx="46"/></clipPath>
+    <clipPath id="face"><path d="M70 199C70 144 123 103 191 103C248 103 302 143 298 203C294 257 248 285 183 282C120 280 70 248 70 199Z"/></clipPath>
+    <clipPath id="paw"><path d="M79 325C35 289 76 215 129 243C163 260 142 310 108 299Q91 305 94 328Z"/></clipPath>
+    <clipPath id="mic"><path d="M256 279A27 27 0 1 1 282 298L262 331Q257 337 249 332Q240 328 244 319L262 289Z"/></clipPath>
+  </defs>
+  <g transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity="0.23">
+    <rect x="47" y="40" width="290" height="304" rx="46"/>
+  </g>
+  <g transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity="0.19">
+    <rect x="47" y="40" width="290" height="304" rx="46"/>
+  </g>
+  <rect x="47" y="40" width="290" height="304" rx="46" fill="url(#honey)"/>
+  <rect x="47" y="40" width="290" height="304" rx="46" fill="none" stroke="#ffe984" stroke-width="3" stroke-opacity="0.64"/>
+  <g clip-path="url(#card)">
+    <path d="M139 63L186 110L281 78L360 157V363H127L74 310L88 247L112 149Z" fill="#bd5008" opacity="0.21"/>
+    <path d="M96 151C95 65 129 25 191 107L214 122C267 41 306 59 286 174Z" fill="#ae4c0c" opacity="0.45" transform="translate(1 4)" filter="url(#contact)"/>
+    <path d="M96 151C95 65 129 25 191 107L214 122C267 41 306 59 286 174Z" fill="url(#fur)"/>
+    <path d="M112 147C111 78 132 53 171 122ZM222 131C260 75 286 75 274 161Z" fill="url(#ear)"/>
+    <path d="M82 335C60 309 113 258 156 257H227Q285 272 296 335Z" fill="#b75502" opacity="0.34" transform="translate(1 4)" filter="url(#contact)"/>
+    <path d="M82 335C60 309 113 258 156 257H227Q285 272 296 335Z" fill="url(#paper)"/>
+    <path d="M106 267Q182 303 256 265L267 281Q195 337 100 282Z" fill="url(#coral)"/>
+    <path d="M70 199C70 144 123 103 191 103C248 103 302 143 298 203C294 257 248 285 183 282C120 280 70 248 70 199Z" fill="#a14123" opacity="0.34" transform="translate(1 5)" filter="url(#contact)"/>
+    <path d="M70 199C70 144 123 103 191 103C248 103 302 143 298 203C294 257 248 285 183 282C120 280 70 248 70 199Z" fill="url(#paper)"/>
+    <g clip-path="url(#face)">
+      <path d="M194 100C191 155 242 188 301 195L304 98Z" fill="url(#patch)"/>
+      <path d="M195 105C234 106 268 125 285 153" fill="none" stroke="#f8c885" stroke-width="3" stroke-opacity="0.65"/>
+    </g>
+    <path d="M130 181C146 160 170 170 176 192Q176 200 170 194Q152 170 135 185Q128 191 130 181ZM202 198C214 177 241 180 246 200Q247 209 241 204Q226 185 207 201Q199 206 202 198ZM182 220C170 214 174 206 187 208C200 209 201 216 188 221L184 234Q181 239 181 233ZM153 224Q151 214 157 220C168 247 199 251 213 231Q220 225 217 234C202 263 157 250 153 224Z" fill="url(#ink)"/>
+    <path d="M132 199Q111 182 91 186Q109 189 132 199ZM131 206Q106 194 90 204ZM130 212Q109 209 96 224ZM239 217Q257 205 278 213ZM239 224Q256 216 276 231ZM239 230Q259 232 266 249Z" fill="#aa3820"/>
+    <path d="M79 325C35 289 76 215 129 243C163 260 142 310 108 299Q91 305 94 328Z" fill="#76361a" opacity="0.3" transform="translate(1 4)" filter="url(#contact)"/>
+    <path d="M79 325C35 289 76 215 129 243C163 260 142 310 108 299Q91 305 94 328Z" fill="url(#paper)"/>
+    <g clip-path="url(#paw)">
+      <path d="M58 318C58 288 91 250 111 269C125 280 144 267 139 247L124 224H43V318Z" fill="url(#fur)"/>
+    </g>
+    <path d="M78 326C67 310 72 283 91 274Q100 277 106 286L107 335H91Q82 334 78 326Z" fill="#fffdfb"/>
+    <path d="M182 291A10 10 0 0 1 202 291A22 22 0 1 1 182 291Z" fill="#973e1a" opacity="0.32" transform="translate(1 4)" filter="url(#contact)"/>
+    <path d="M182 291A10 10 0 0 1 202 291A22 22 0 1 1 182 291Z" fill="url(#coin)"/>
+    <path d="M190 316A6.5 6.5 0 1 1 195 316L195 332H190Z" fill="url(#ink)"/>
+    <path d="M256 279A27 27 0 1 1 282 298L262 331Q257 337 249 332Q240 328 244 319L262 289Z" fill="#ae4214" opacity="0.45" transform="translate(1 4)" filter="url(#contact)"/>
+    <path d="M256 279A27 27 0 1 1 282 298L262 331Q257 337 249 332Q240 328 244 319L262 289Z" fill="url(#coral)"/>
+    <g clip-path="url(#mic)">
+      <circle cx="283" cy="269" r="28" fill="url(#grille)"/>
+      <path d="M250 277Q261 264 271 271L289 283Q295 288 291 297L283 304L251 288Z" fill="#ff7963"/>
+    </g>
+  </g>
+</svg>

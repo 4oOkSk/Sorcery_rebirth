@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Mixcloud</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <clipPath id="contour"><rect x="30" y="65" width="324" height="254" rx="23"/></clipPath>
+    <linearGradient id="paper" x2=".34" y2="1"><stop offset="0" stop-color="#853bff"/><stop offset="0.5" stop-color="#6212f8"/><stop offset="1" stop-color="#4300bd"/></linearGradient>
+    <linearGradient id="ivory" x2=".34" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#fbfaf7"/><stop offset="1" stop-color="#eaeaf0"/></linearGradient>
+    <linearGradient id="label" x2=".34" y2="1"><stop offset="0" stop-color="#7924ff"/><stop offset="0.5" stop-color="#6005f4"/><stop offset="1" stop-color="#5403dc"/></linearGradient>
+    <clipPath id="labelEdge"><rect x="45" y="82" width="294" height="169" rx="16"/></clipPath>
+  </defs>
+  <rect x="30" y="65" width="324" height="254" rx="23" fill="#10161c" opacity=".23" transform="translate(0 5)" filter="url(#ambient)"/>
+  <rect x="30" y="65" width="324" height="254" rx="23" fill="#10161c" opacity=".19" transform="translate(0 2)" filter="url(#contact)"/>
+  <g clip-path="url(#contour)">
+    <path d="M0 0H384V384H0Z" fill="url(#paper)"/>
+    <path d="M32 285V88Q32 67 53 67H331Q343 67 348 78" fill="none" opacity=".27" stroke="#fff" stroke-width="4"/>
+    <rect x="45" y="82" width="294" height="169" rx="16" fill="#2d007d" opacity=".54" transform="translate(1 4)" filter="url(#contact)"/>
+    <rect x="45" y="82" width="294" height="169" rx="16" fill="url(#label)"/>
+    <path d="M46 218V97Q46 83 61 83H323" fill="none" opacity=".4" stroke="#debaff" stroke-width="3"/>
+    <g clip-path="url(#labelEdge)">
+      <path d="M57 207.295L116 266.295H350V154.0875L327 131.0875L289 162L250.41 131.0875V147L274 171L260 184L238.47 162.025H178.17L146.85 130.705L103 204L84.7 130.705L57 134Z" fill="#350097" opacity=".29"/>
+      <path d="M84.6975 130.705l15.435 73.0125h3.58875l15.435 -73.0125h27.6975v76.59H132.8475v-63.9l2.61 -9.1125h-4.5225l-16.0875 73.0125H89.1075l-16.2 -73.0125h-4.39875l2.4975 9.1125v63.9H57V130.705ZM327 131.0875v16.07625L296.14125 169L327 190.83625v16.0875l-36.39375 -26.20125h-3.915l-36.2925 26.20125v-16.0875l30.7575 -21.825l-30.74625 -21.8475V131.0875l36.28125 26.3025h3.915ZM238.47375 162.025v13.95H161.67v-13.95Z" fill="#27005e" opacity=".53" transform="translate(1 4)" filter="url(#contact)"/>
+      <path d="M84.6975 130.705l15.435 73.0125h3.58875l15.435 -73.0125h27.6975v76.59H132.8475v-63.9l2.61 -9.1125h-4.5225l-16.0875 73.0125H89.1075l-16.2 -73.0125h-4.39875l2.4975 9.1125v63.9H57V130.705ZM327 131.0875v16.07625L296.14125 169L327 190.83625v16.0875l-36.39375 -26.20125h-3.915l-36.2925 26.20125v-16.0875l30.7575 -21.825l-30.74625 -21.8475V131.0875l36.28125 26.3025h3.915ZM238.47375 162.025v13.95H161.67v-13.95Z" fill="url(#ivory)"/>
+    </g>
+    <path d="M77 320L96 278Q99 270 109 270H275Q285 270 288 278L307 320Z" fill="#3700a1"/>
+    <path d="M80 320L98 281Q101 273 110 273H274Q283 273 286 281L304 320Z" fill="#5211c8"/>
+    <circle cx="127" cy="296" r="9" fill="#2a0777"/>
+    <circle cx="257" cy="296" r="9" fill="#2a0777"/>
+    <rect x="152" y="291" width="80" height="10" rx="5" fill="#9350ff"/>
+  </g>
+</svg>

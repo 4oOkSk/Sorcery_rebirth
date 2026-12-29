@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>remove.bg</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <linearGradient id="slate" x2=".32" y2="1"><stop offset="0" stop-color="#607485"/><stop offset="0.5" stop-color="#445666"/><stop offset="1" stop-color="#344452"/></linearGradient>
+    <linearGradient id="underlay" x2="1" y2=".48"><stop offset="0" stop-color="#445665"/><stop offset="1" stop-color="#2b3948"/></linearGradient>
+    <linearGradient id="sheet" x2="1" y2=".25"><stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#f9fbfb"/><stop offset="1" stop-color="#e8edf0"/></linearGradient>
+    <clipPath id="contour"><path d="M182 62Q192 57 202 62L349 141Q363 149 350 160L315 188L350 211Q363 220 349 230L202 320Q192 326 182 320L35 230Q21 220 34 211L69 188L34 160Q21 149 35 141Z"/></clipPath>
+    <linearGradient id="ivory" x2=".58" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#fdfcfa"/><stop offset="1" stop-color="#efefed"/></linearGradient>
+    <clipPath id="surface"><path d="M67.6514 174.5382l121.8894 63.7378a5.247 5.247 0 0 0 4.8972 0l121.8894 -63.7378a5.3 5.3 0 0 0 0 -9.4022l-121.9 -63.7272a5.353 5.353 0 0 0 -4.8972 0L67.6408 165.1254a5.3 5.3 0 0 0 0.0106 9.4022Z"/></clipPath>
+  </defs>
+  <path d="M182 62Q192 57 202 62L349 141Q363 149 350 160L315 188L350 211Q363 220 349 230L202 320Q192 326 182 320L35 230Q21 220 34 211L69 188L34 160Q21 149 35 141Z" fill="#10161c" opacity=".23" transform="translate(0 5)" filter="url(#ambient)"/>
+  <path d="M182 62Q192 57 202 62L349 141Q363 149 350 160L315 188L350 211Q363 220 349 230L202 320Q192 326 182 320L35 230Q21 220 34 211L69 188L34 160Q21 149 35 141Z" fill="#10161c" opacity=".19" transform="translate(0 2)" filter="url(#contact)"/>
+  <g clip-path="url(#contour)">
+    <path d="M0 0H384V384H0Z" fill="url(#underlay)"/>
+    <path d="M24 205L192 286L363 213V334H24Z" fill="#889aab" opacity=".19"/>
+    <path d="M192 285L356 211V327H192Z" fill="#121e2b" opacity=".27"/>
+    <path d="M27 153L192 67L358 153V199L192 275L26 196Z" fill="#1c2b39" opacity=".48"/>
+    <path d="M25 137L192 43L362 143V154L192 251L25 154Z" fill="url(#slate)"/>
+    <path d="M27 148L192 59L357 148" fill="none" stroke="#fff" stroke-width="4" opacity=".35"/>
+    <path d="M192 102L367 277L295 345L64 176Z" fill="#102336" opacity=".16"/>
+    <path d="M316.3274 207.43l-20.1718 -10.547 -96.8204 50.6256a15.8682 15.8682 0 0 1 -14.6598 0.0212l-96.8522 -50.6468 -20.1718 10.547a5.3 5.3 0 0 0 0 9.4128l121.8894 63.7166a5.247 5.247 0 0 0 4.8972 0l121.8894 -63.7166a5.3 5.3 0 0 0 0 -9.4128Z" fill="#15212e" opacity=".64" transform="translate(1 5)" filter="url(#contact)"/>
+    <path d="M316.3274 207.43l-20.1718 -10.547 -96.8204 50.6256a15.8682 15.8682 0 0 1 -14.6598 0.0212l-96.8522 -50.6468 -20.1718 10.547a5.3 5.3 0 0 0 0 9.4128l121.8894 63.7166a5.247 5.247 0 0 0 4.8972 0l121.8894 -63.7166a5.3 5.3 0 0 0 0 -9.4128Z" fill="url(#sheet)"/>
+    <path d="M67.6514 174.5382l121.8894 63.7378a5.247 5.247 0 0 0 4.8972 0l121.8894 -63.7378a5.3 5.3 0 0 0 0 -9.4022l-121.9 -63.7272a5.353 5.353 0 0 0 -4.8972 0L67.6408 165.1254a5.3 5.3 0 0 0 0.0106 9.4022Z" fill="#1b2935" opacity=".6" transform="translate(1 5)" filter="url(#contact)"/>
+    <path d="M67.6514 174.5382l121.8894 63.7378a5.247 5.247 0 0 0 4.8972 0l121.8894 -63.7378a5.3 5.3 0 0 0 0 -9.4022l-121.9 -63.7272a5.353 5.353 0 0 0 -4.8972 0L67.6408 165.1254a5.3 5.3 0 0 0 0.0106 9.4022Z" fill="url(#ivory)"/>
+    <g clip-path="url(#surface)">
+      <path d="M57 170H192V244Z" fill="#dce5e9" opacity=".65"/>
+      <path d="M192 170H328L192 244Z" fill="#abbac7" opacity=".25"/>
+    </g>
+  </g>
+</svg>

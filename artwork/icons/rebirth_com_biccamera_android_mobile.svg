@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>ビックカメラ</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <clipPath id="contour"><rect x="40" y="40" width="304" height="304" rx="23"/></clipPath>
+    <linearGradient id="red" x2=".55" y2="1"><stop offset="0" stop-color="#f91422"/><stop offset=".5" stop-color="#df000e"/><stop offset="1" stop-color="#b6000b"/></linearGradient>
+    <linearGradient id="paper" x2=".27" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#f4f4f4"/></linearGradient>
+  </defs>
+  <rect x="40" y="40" width="304" height="304" rx="23" transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity=".23"/>
+  <rect x="40" y="40" width="304" height="304" rx="23" transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity=".19"/>
+  <g clip-path="url(#contour)">
+    <path fill="url(#red)" d="M40 40H344V344H40Z"/>
+    <path d="M41 302V63Q41 41 63 41H321Q343 41 343 63" fill="none" stroke="#ff7880" stroke-width="4" opacity=".69"/>
+    <path fill="#810008" opacity=".44" d="M116 313L218 125L278 185L308 77L353 122V349H69Z"/>
+    <path fill="#810009" opacity=".5" filter="url(#contact)" transform="translate(2 5)" fill-rule="evenodd" d="M35 101L242 64C325 50 352 126 258 175C339 184 312 300 148 255L116 314H77L171 134L218 125L181 191C281 145 309 81 231 101L35 155ZM172 209L155 240C198 256 298 236 257 193Q250 186 236 185Q204 200 172 209Z"/>
+    <path fill="url(#paper)" fill-rule="evenodd" d="M35 101L242 64C325 50 352 126 258 175C339 184 312 300 148 255L116 314H77L171 134L218 125L181 191C281 145 309 81 231 101L35 155ZM172 209L155 240C198 256 298 236 257 193Q250 186 236 185Q204 200 172 209Z"/>
+    <path fill="#fafafa" d="M40 313H344V344H40Z"/>
+    <path fill="#e1e0df" d="M40 336Q47 341 63 341H321Q338 341 344 336V344H40Z"/>
+  </g>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Nebula</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <linearGradient id="edge" x2=".7" y2="1"><stop offset="0" stop-color="#b8bdc7"/><stop offset=".54" stop-color="#838c9b"/><stop offset="1" stop-color="#919ba9"/></linearGradient>
+    <linearGradient id="frost" x2=".27" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#fcfbf9"/><stop offset="1" stop-color="#f1f1f3"/></linearGradient>
+    <linearGradient id="graphite" x2=".53" y2="1"><stop offset="0" stop-color="#373a42"/><stop offset="0.5" stop-color="#25262b"/><stop offset="1" stop-color="#202126"/></linearGradient>
+    <clipPath id="tile"><rect x="40" y="40" width="304" height="304" rx="23"/></clipPath>
+  </defs>
+  <rect x="40" y="40" width="304" height="304" rx="23" transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity=".23"/>
+  <rect x="40" y="40" width="304" height="304" rx="23" transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity=".19"/>
+  <g clip-path="url(#tile)">
+    <rect x="40" y="40" width="304" height="304" rx="23" fill="url(#graphite)"/>
+    <path d="M40 40H222L40 222Z" fill="#fff" opacity=".026"/>
+    <path d="M131.9 248.1L241.8 358H358V233.8L250.3 126.1L202 113L135 135L118 193Z" fill="#070910" opacity=".28"/>
+    <path d="M107 100L144 116A84 84 0 0 1 275 186V273L238 258A84 84 0 0 1 107 187ZM191 138A47 48 0 1 0 191 234A47 48 0 1 0 191 138Z" transform="translate(2 5)" filter="url(#contact)" fill="#04050b" opacity=".5"/>
+    <path d="M107 100L144 116A84 84 0 0 1 275 186V273L238 258A84 84 0 0 1 107 187ZM191 138A47 48 0 1 0 191 234A47 48 0 1 0 191 138Z" fill="#b8bcc7" transform="translate(0 2)" fill-rule="evenodd"/>
+    <path d="M107 100L144 116A84 84 0 0 1 275 186V273L238 258A84 84 0 0 1 107 187ZM191 138A47 48 0 1 0 191 234A47 48 0 1 0 191 138Z" fill="url(#frost)" fill-rule="evenodd"/>
+    <path d="M107 100L144 116L107 151ZM275 273L238 258L275 223Z" fill="#79819b" opacity=".09"/>
+  </g>
+  <rect x="41.5" y="41.5" width="301" height="301" rx="21.5" fill="none" stroke="url(#edge)" stroke-width="3"/>
+</svg>

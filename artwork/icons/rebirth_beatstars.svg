@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>BeatStars</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <clipPath id="contour"><path d="M66 40H285L343 98V286L285 344H66Q47 344 47 325V59Q47 40 66 40Z"/></clipPath>
+    <linearGradient id="sleeve" x2=".36" y2="1"><stop offset="0" stop-color="#ff1a19"/><stop offset="0.5" stop-color="#ee0309"/><stop offset="1" stop-color="#c80009"/></linearGradient>
+    <linearGradient id="ivory" x2=".6" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#fefcfa"/><stop offset="1" stop-color="#eadfe3"/></linearGradient>
+  </defs>
+  <path d="M66 40H285L343 98V286L285 344H66Q47 344 47 325V59Q47 40 66 40Z" fill="#10161c" opacity=".23" transform="translate(0 5)" filter="url(#ambient)"/>
+  <path d="M66 40H285L343 98V286L285 344H66Q47 344 47 325V59Q47 40 66 40Z" fill="#10161c" opacity=".19" transform="translate(0 2)" filter="url(#contact)"/>
+  <g clip-path="url(#contour)">
+    <path d="M12 12H372V372H12Z" fill="url(#sleeve)"/>
+    <path d="M285 40V98H343Z" fill="#ff685e" opacity=".6"/>
+    <path d="M285 344V286H343Z" fill="#850008" opacity=".46"/>
+    <path d="M47 274V59Q47 40 66 40H285L290 45H67Q51 45 51 60Z" fill="#ffb5a3" opacity=".5"/>
+    <path d="M47 267V329Q47 344 68 344H285V338H69Q52 338 52 322Z" fill="#740009" opacity=".45"/>
+    <path d="M106 297L170 362H363V196L278 112L270 185L237 192L161 130Z" fill="#7e0308" opacity=".37"/>
+    <path d="M162 217L221 276H255V224L209 152L191 180L180 194Z" fill="#720704" opacity=".28"/>
+    <path d="M237.64875 191.965V255.63875H146.9725V127.11H237.64875V191.965L277.7675 178.9275V111.815L254.43125 87H106.2325V297H254.2825L277.7675 273.50625V204.99375Z" fill="#510007" opacity=".65" transform="translate(1 4)" filter="url(#contact)"/>
+    <path d="M237.64875 191.965V255.63875H146.9725V127.11H237.64875V191.965L277.7675 178.9275V111.815L254.43125 87H106.2325V297H254.2825L277.7675 273.50625V204.99375Z" fill="#ffb8b1" transform="translate(0 2)"/>
+    <path d="M237.64875 191.965V255.63875H146.9725V127.11H237.64875V191.965L277.7675 178.9275V111.815L254.43125 87H106.2325V297H254.2825L277.7675 273.50625V204.99375Z" fill="url(#ivory)"/>
+    <path d="M237.64875 191.965L208.70375 201.40625V231.83875L190.74875 207.18125L161.795 216.6225L179.67125 191.965L161.795 167.29875L190.7575 176.74875L208.695 152.0825V182.59375Z" fill="#5b0212" opacity=".64" transform="translate(2 4)" filter="url(#contact)"/>
+    <path d="M237.64875 191.965L208.70375 201.40625V231.83875L190.74875 207.18125L161.795 216.6225L179.67125 191.965L161.795 167.29875L190.7575 176.74875L208.695 152.0825V182.59375Z" fill="#fff"/>
+    <path d="M237.65 191.96L208.7 201.41V231.84L190.75 207.18L161.8 216.62L193 192Z" fill="#e0d6d5" opacity=".68"/>
+  </g>
+</svg>

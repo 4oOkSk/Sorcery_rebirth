@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Eventbrite</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <linearGradient id="top" x2=".28" y2="1"><stop offset="0" stop-color="#ff723e"/><stop offset="0.5" stop-color="#ff5018"/><stop offset="1" stop-color="#f2440d"/></linearGradient>
+    <linearGradient id="middle" x2=".8" y2="1"><stop offset="0" stop-color="#ff6531"/><stop offset="0.5" stop-color="#fc4c13"/><stop offset="1" stop-color="#f23809"/></linearGradient>
+    <linearGradient id="bottom" x2=".35" y2="1"><stop offset="0" stop-color="#ff6435"/><stop offset="0.5" stop-color="#ff501a"/><stop offset="1" stop-color="#f43b09"/></linearGradient>
+    <clipPath id="mark"><path d="M137 26H271C290 26 304 39 304 57C304 79 285 92 264 85L234 75Q229 74 232 78L292 115C312 128 318 151 306 173C296 193 272 199 253 189L210 165Q203 162 207 168L300 256C326 280 327 317 303 341C278 365 242 364 218 341L80 205C43 169 69 109 117 109H140Q146 109 142 105L116 83C94 64 105 26 137 26Z"/></clipPath>
+  </defs>
+  <path d="M137 26H271C290 26 304 39 304 57C304 79 285 92 264 85L234 75Q229 74 232 78L292 115C312 128 318 151 306 173C296 193 272 199 253 189L210 165Q203 162 207 168L300 256C326 280 327 317 303 341C278 365 242 364 218 341L80 205C43 169 69 109 117 109H140Q146 109 142 105L116 83C94 64 105 26 137 26Z" transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity=".23"/>
+  <path d="M137 26H271C290 26 304 39 304 57C304 79 285 92 264 85L234 75Q229 74 232 78L292 115C312 128 318 151 306 173C296 193 272 199 253 189L210 165Q203 162 207 168L300 256C326 280 327 317 303 341C278 365 242 364 218 341L80 205C43 169 69 109 117 109H140Q146 109 142 105L116 83C94 64 105 26 137 26Z" transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity=".19"/>
+  <g clip-path="url(#mark)">
+    <path d="M55 25H324V360H55Z" fill="url(#top)"/>
+    <path d="M103 53Q110 75 143 75H230L318 128V223L182 176L98 100Z" fill="url(#middle)"/>
+    <path d="M103 53Q110 75 143 75H230L254 99L118 85Z" fill="#ad2100" opacity=".37"/>
+    <path d="M134 109H167L252 194L204 166Z" fill="#c83001" opacity=".45"/>
+    <path d="M55 109H141Q149 109 161 120L208 167L330 279V361H60Z" fill="url(#bottom)"/>
+    <path d="M105 61Q107 26 137 26H271Q291 26 302 48Q288 31 271 31H137Q112 31 105 61ZM61 164Q63 109 116 109H141Q149 109 161 120L206 165L156 121Q148 114 140 114H117Q71 115 61 164Z" fill="#ff9b68"/>
+    <path d="M77 198L219 337C246 362 282 361 307 332L324 358L220 366Z" fill="#d03700"/>
+  </g>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>番茄小说</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <clipPath id="contour"><path d="M83 40H310Q338 40 338 68V313Q338 344 307 344H75Q46 344 46 315V77Q46 40 83 40Z"/></clipPath>
+    <clipPath id="cover"><path d="M88 40H339V279Q339 303 312 303H88Z"/></clipPath>
+    <linearGradient id="binding" x2=".17" y2="1"><stop offset="0" stop-color="#ff7d25"/><stop offset="1" stop-color="#b02b01"/></linearGradient>
+    <linearGradient id="stock" x2=".67" y2="1"><stop offset="0" stop-color="#fffefa"/><stop offset="1" stop-color="#eae4de"/></linearGradient>
+    <linearGradient id="tomato" x2=".46" y2="1"><stop offset="0" stop-color="#ff6100"/><stop offset=".61" stop-color="#fc3e00"/><stop offset="1" stop-color="#da2804"/></linearGradient>
+    <linearGradient id="bookmark" x2=".3" y2="1"><stop offset="0" stop-color="#ff5814"/><stop offset="1" stop-color="#ff7700"/></linearGradient>
+  </defs>
+  <path d="M83 40H310Q338 40 338 68V313Q338 344 307 344H75Q46 344 46 315V77Q46 40 83 40Z" transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity=".23"/>
+  <path d="M83 40H310Q338 40 338 68V313Q338 344 307 344H75Q46 344 46 315V77Q46 40 83 40Z" transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity=".19"/>
+  <g clip-path="url(#contour)">
+    <path fill="url(#binding)" d="M46 40H338V344H46Z"/>
+    <path fill="#902007" d="M74 299H310Q334 299 337 273V313Q337 341 308 341H74C48 341 48 299 74 299Z"/>
+    <path fill="url(#stock)" d="M75 304H310Q328 304 334 294V312Q334 338 307 338H75C52 338 52 304 75 304Z"/>
+    <path fill="none" stroke="#bf9b72" stroke-width="2" opacity=".38" d="M62 312H307Q322 312 333 302M58 320H307Q326 320 333 311M61 329H307Q323 329 330 322"/>
+    <path fill="#694220" filter="url(#contact)" opacity=".34" d="M62 308Q66 301 75 301H306Q323 301 334 294Q326 309 306 309Z"/>
+    <path fill="#bb3a08" d="M70 42H77V301H70Z"/>
+    <path fill="#ff6a17" d="M75 40H91V301H75Z"/>
+    <path fill="none" stroke="#ffae51" stroke-width="3" d="M48 307V74Q48 41 83 41"/>
+    <g clip-path="url(#cover)">
+      <path fill="url(#stock)" d="M88 40H339V303H88Z"/>
+      <path d="M242 40H288L340 92V161L287 108L264 92L242 108Z" fill="#90512c" opacity=".085"/>
+      <path d="M242 40H288V110L265 94L242 110Z" fill="#8e2800" opacity=".42" transform="translate(1 3)" filter="url(#contact)"/>
+      <path d="M242 40H288V108L265 92L242 108Z" fill="url(#bookmark)"/>
+      <path d="M85 189C151 103 279 114 342 201V312H85Z" fill="url(#tomato)"/>
+      <path d="M88 185C151 103 279 114 342 201" fill="none" stroke="#ff9c36" stroke-width="2"/>
+      <path d="M121 260L169 308H340V292L294 247L283 243L276 196L246 224L217 171L207 208L209 244L158 193L145 211L177 250Z" fill="#b12700" opacity=".23"/>
+      <path fill="#820700" opacity=".55" filter="url(#ambient)" transform="translate(2 5)" d="M205 209C176 155 244 155 215 209Q210 219 205 209ZM168 228C108 209 165 158 177 222Q179 231 168 228ZM244 221C257 161 313 205 251 228Q241 232 244 221ZM161 250C107 217 104 290 161 258Q169 254 161 250ZM260 250C313 217 317 290 260 258Q252 254 260 250Z"/>
+      <path fill="#fffdf6" d="M205 209C176 155 244 155 215 209Q210 219 205 209ZM168 228C108 209 165 158 177 222Q179 231 168 228ZM244 221C257 161 313 205 251 228Q241 232 244 221ZM161 250C107 217 104 290 161 258Q169 254 161 250ZM260 250C313 217 317 290 260 258Q252 254 260 250Z"/>
+    </g>
+    <path d="M78 41H309Q336 41 337 67" stroke="#fff" opacity=".6" stroke-width="3" fill="none"/>
+  </g>
+</svg>

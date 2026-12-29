@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Crisp</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <linearGradient id="sky" x2=".32" y2="1"><stop offset="0" stop-color="#1bc6ff"/><stop offset="0.5" stop-color="#0093fa"/><stop offset="1" stop-color="#0063e0"/></linearGradient>
+    <linearGradient id="paper" x2=".32" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#fdfcf9"/><stop offset="1" stop-color="#efefef"/></linearGradient>
+    <clipPath id="contour"><path d="M95 32H289A61 61 0 0 1 350 93V258A61 61 0 0 1 289 319H112L59 347Q45 354 48 338L55 304Q34 286 34 258V93A61 61 0 0 1 95 32Z"/></clipPath>
+  </defs>
+  <g transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity=".23">
+    <path d="M95 32H289A61 61 0 0 1 350 93V258A61 61 0 0 1 289 319H112L59 347Q45 354 48 338L55 304Q34 286 34 258V93A61 61 0 0 1 95 32Z"/>
+    <path d="M95 32H289A61 61 0 0 1 350 93V258A61 61 0 0 1 289 319H112L59 347Q45 354 48 338L55 304Q34 286 34 258V93A61 61 0 0 1 95 32Z" transform="translate(0 5)"/>
+  </g>
+  <g transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity=".19">
+    <path d="M95 32H289A61 61 0 0 1 350 93V258A61 61 0 0 1 289 319H112L59 347Q45 354 48 338L55 304Q34 286 34 258V93A61 61 0 0 1 95 32Z"/>
+    <path d="M95 32H289A61 61 0 0 1 350 93V258A61 61 0 0 1 289 319H112L59 347Q45 354 48 338L55 304Q34 286 34 258V93A61 61 0 0 1 95 32Z" transform="translate(0 5)"/>
+  </g>
+  <path d="M95 32H289A61 61 0 0 1 350 93V258A61 61 0 0 1 289 319H112L59 347Q45 354 48 338L55 304Q34 286 34 258V93A61 61 0 0 1 95 32Z" fill="#0056bd" transform="translate(0 5)"/>
+  <path d="M95 32H289A61 61 0 0 1 350 93V258A61 61 0 0 1 289 319H112L59 347Q45 354 48 338L55 304Q34 286 34 258V93A61 61 0 0 1 95 32Z" fill="url(#sky)"/>
+  <g clip-path="url(#contour)">
+    <path d="M55 304Q34 286 34 258V93A61 61 0 0 1 95 32H289A61 61 0 0 1 350 93" fill="none" stroke="#a6f0ff" stroke-width="7" opacity=".46"/>
+    <path d="M47 353L112 319L55 304Z" fill="#49bfff" opacity=".3"/>
+    <path d="M105 237L202 334H355V179L275 99L196 174Z" fill="#003b9f" opacity=".32"/>
+    <path d="M89 125L275 99L291 211L226 220L204 262L172 228L105 237Z" fill="#022469" opacity=".53" transform="translate(3 7)" filter="url(#ambient)"/>
+    <path d="M89 125L275 99L291 211L226 220L204 262L172 228L105 237Z" fill="#c4d9eb" transform="translate(0 3)"/>
+    <path d="M89 125L275 99L291 211L226 220L204 262L172 228L105 237Z" fill="url(#paper)"/>
+    <path d="M172 228L226 220L204 262Z" fill="#d7dfe7" opacity=".37"/>
+    <path d="M91 126L274 101" fill="none" stroke="#fff" stroke-width="3" opacity=".87"/>
+  </g>
+</svg>

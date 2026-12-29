@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Notesnook</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <linearGradient id="edge" x2=".55" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".84"/><stop offset=".52" stop-color="#eef5ff" stop-opacity=".39"/><stop offset="1" stop-color="#d9e7ff" stop-opacity=".28"/></linearGradient>
+    <linearGradient id="turn" x2="1" y2="0"><stop offset="0" stop-color="#818288" stop-opacity="0"/><stop offset=".65" stop-color="#898b93" stop-opacity=".86"/><stop offset="1" stop-color="#96999f"/></linearGradient>
+    <linearGradient id="frost" x2=".27" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#fcfbf9"/><stop offset="1" stop-color="#f1f1f3"/></linearGradient>
+    <linearGradient id="cloth" x2=".4" y2="1"><stop offset="0" stop-color="#393939"/><stop offset="0.5" stop-color="#262527"/><stop offset="1" stop-color="#17171c"/></linearGradient>
+    <linearGradient id="spine" x2="1" y2="0"><stop offset="0" stop-color="#282a2e"/><stop offset="0.5" stop-color="#414145"/><stop offset="1" stop-color="#29292b"/></linearGradient>
+    <linearGradient id="pages" x2=".12" y2="1"><stop offset="0" stop-color="#b2aea6"/><stop offset="0.5" stop-color="#fffdf7"/><stop offset="1" stop-color="#e3e0db"/></linearGradient>
+    <linearGradient id="ink" x2=".42" y2="1"><stop offset="0" stop-color="#18181b"/><stop offset="1" stop-color="#101014"/></linearGradient>
+    <clipPath id="book"><rect x="40" y="40" width="304" height="304" rx="23"/></clipPath>
+    <clipPath id="cover"><path d="M40 321V63Q40 40 63 40H321Q344 40 344 63V283Q344 310 317 310H76Q49 310 47 336Q40 329 40 321Z"/></clipPath>
+  </defs>
+  <rect x="40" y="40" width="304" height="304" rx="23" transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity=".23"/>
+  <rect x="40" y="40" width="304" height="304" rx="23" transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity=".19"/>
+  <g clip-path="url(#book)">
+    <rect x="40" y="40" width="304" height="304" rx="23" fill="url(#ink)"/>
+    <path d="M73 315H318Q337 315 342 298V314Q342 338 319 338H73C51 338 51 315 73 315Z" fill="url(#pages)"/>
+    <path d="M58 328Q61 321 79 321H320Q335 321 342 306M58 333Q61 327 79 327H320Q335 327 342 313M62 336Q70 332 79 332H320Q335 332 342 320" stroke="#a09690" stroke-width="1.6" stroke-opacity=".53" fill="none"/>
+    <path d="M40 321V63Q40 40 63 40H321Q344 40 344 63V283Q344 310 317 310H76Q49 310 47 336Q40 329 40 321Z" transform="translate(1 5)" filter="url(#contact)" fill="#090913" opacity=".83"/>
+    <g clip-path="url(#cover)">
+      <path d="M40 321V63Q40 40 63 40H321Q344 40 344 63V283Q344 310 317 310H76Q49 310 47 336Q40 329 40 321Z" fill="url(#cloth)"/>
+      <path d="M40 40H86V315L40 343Z" fill="url(#spine)"/>
+      <path d="M87 40V310" stroke="#090a0e" stroke-width="5" stroke-opacity=".8"/>
+      <path d="M91 40V310" stroke="#797779" stroke-width="2" stroke-opacity=".4"/>
+      <path d="M131.3 256.7L184.6 310H317Q341 310 341 283V159.6L284.7 103.3L152 121Z" fill="#03040a" opacity=".37"/>
+      <rect x="120" y="91" width="176" height="178" rx="50" fill="#101013"/>
+      <path d="M170.8 87C139.8775 87 115 111.8775 115 142.8V217.2C115 248.1225 139.8775 273 170.8 273H245.2C276.1225 273 301 248.1225 301 217.2V142.8C301 111.8775 276.1225 87 245.2 87ZM161.779 113.6445H208A46.22875 46.22875 0 0 1 254.21325 159.8655C254.19 173.8155 254.252 187.75 254.18225 201.69225L237.95375 194.911V159.8655A29.977 29.977 0 0 0 209.178 129.92725 29.9615 29.9615 0 0 0 188.1135 137.468 29.9615 29.9615 0 0 0 178.116 157.494C177.961 161.617 178.0385 165.74775 178.0385 169.87075L161.78675 163.074ZM161.779 177.489L178.0385 184.28575V200.119C178.0385 204.3815 178.9375 208.613 180.7045 212.49575A30.03125 30.03125 0 0 0 206.69025 230.05725C206.8995 230.096 208.14725 230.05725 209.27875 230.05725A30.039 30.039 0 0 0 236.6595 208.79125L251.741 215.09975A46.2055 46.2055 0 0 1 200.4205 245.72 46.2365 46.2365 0 0 1 161.779 200.1345Z" transform="translate(2 6)" filter="url(#contact)" fill="#000" opacity=".71"/>
+      <path d="M170.8 87C139.8775 87 115 111.8775 115 142.8V217.2C115 248.1225 139.8775 273 170.8 273H245.2C276.1225 273 301 248.1225 301 217.2V142.8C301 111.8775 276.1225 87 245.2 87ZM161.779 113.6445H208A46.22875 46.22875 0 0 1 254.21325 159.8655C254.19 173.8155 254.252 187.75 254.18225 201.69225L237.95375 194.911V159.8655A29.977 29.977 0 0 0 209.178 129.92725 29.9615 29.9615 0 0 0 188.1135 137.468 29.9615 29.9615 0 0 0 178.116 157.494C177.961 161.617 178.0385 165.74775 178.0385 169.87075L161.78675 163.074ZM161.779 177.489L178.0385 184.28575V200.119C178.0385 204.3815 178.9375 208.613 180.7045 212.49575A30.03125 30.03125 0 0 0 206.69025 230.05725C206.8995 230.096 208.14725 230.05725 209.27875 230.05725A30.039 30.039 0 0 0 236.6595 208.79125L251.741 215.09975A46.2055 46.2055 0 0 1 200.4205 245.72 46.2365 46.2365 0 0 1 161.779 200.1345Z" fill="#afb1b8" transform="translate(0 2.4)"/>
+      <path d="M170.8 87C139.8775 87 115 111.8775 115 142.8V217.2C115 248.1225 139.8775 273 170.8 273H245.2C276.1225 273 301 248.1225 301 217.2V142.8C301 111.8775 276.1225 87 245.2 87ZM161.779 113.6445H208A46.22875 46.22875 0 0 1 254.21325 159.8655C254.19 173.8155 254.252 187.75 254.18225 201.69225L237.95375 194.911V159.8655A29.977 29.977 0 0 0 209.178 129.92725 29.9615 29.9615 0 0 0 188.1135 137.468 29.9615 29.9615 0 0 0 178.116 157.494C177.961 161.617 178.0385 165.74775 178.0385 169.87075L161.78675 163.074ZM161.779 177.489L178.0385 184.28575V200.119C178.0385 204.3815 178.9375 208.613 180.7045 212.49575A30.03125 30.03125 0 0 0 206.69025 230.05725C206.8995 230.096 208.14725 230.05725 209.27875 230.05725A30.039 30.039 0 0 0 236.6595 208.79125L251.741 215.09975A46.2055 46.2055 0 0 1 200.4205 245.72 46.2365 46.2365 0 0 1 161.779 200.1345Z" fill="url(#frost)"/>
+      <path d="M317 309H76Q48 309 46 335" fill="none" stroke="#72747b" stroke-width="2" opacity=".35"/>
+    </g>
+  </g>
+  <rect x="41.5" y="41.5" width="301" height="301" rx="21.5" fill="none" stroke="url(#edge)" stroke-width="3" opacity=".69"/>
+  <path d="M301 41.5H321A21.5 21.5 0 0 1 342.5 63V283Q342.5 308.5 317 308.5H301" fill="none" stroke="url(#turn)" stroke-width="3"/>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Karakeep</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <clipPath id="contour"><path d="M33 85Q33 53 62 53H228V39Q228 34 233 34H272Q278 34 278 39V53Q295 53 306 59Q351 60 351 108V310Q351 349 313 349H62Q33 349 33 320Z"/></clipPath>
+    <clipPath id="clothClip"><path d="M33 85Q33 53 62 53H278Q319 53 319 96V292Q319 338 275 338H62Q33 338 33 310Z"/></clipPath>
+    <linearGradient id="foot" x2=".35" y2="1"><stop offset="0" stop-color="#ffaf16"/><stop offset="1" stop-color="#a04407"/></linearGradient>
+    <linearGradient id="pages" x2=".35" y2="1"><stop offset="0" stop-color="#fff8df"/><stop offset="0.5" stop-color="#ffd78f"/><stop offset="1" stop-color="#fff2e1"/></linearGradient>
+    <linearGradient id="cloth" x2=".35" y2="1"><stop offset="0" stop-color="#ffbd2a"/><stop offset="0.5" stop-color="#ffa503"/><stop offset="1" stop-color="#f98b04"/></linearGradient>
+    <linearGradient id="spine" x2="1" y2="0"><stop offset="0" stop-color="#f6922b"/><stop offset="1" stop-color="#bb4b07"/></linearGradient>
+    <linearGradient id="paper" x2=".35" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#fffefa"/><stop offset="1" stop-color="#f1eff0"/></linearGradient>
+  </defs>
+  <path d="M33 85Q33 53 62 53H228V39Q228 34 233 34H272Q278 34 278 39V53Q295 53 306 59Q351 60 351 108V310Q351 349 313 349H62Q33 349 33 320Z" fill="#10161c" transform="translate(0 5)" filter="url(#ambient)" opacity="0.23"/>
+  <path d="M33 85Q33 53 62 53H228V39Q228 34 233 34H272Q278 34 278 39V53Q295 53 306 59Q351 60 351 108V310Q351 349 313 349H62Q33 349 33 320Z" fill="#10161c" transform="translate(0 2)" filter="url(#contact)" opacity="0.19"/>
+  <g clip-path="url(#contour)">
+    <path d="M33 85Q33 53 62 53H228V39Q228 34 233 34H272Q278 34 278 39V53Q295 53 306 59Q351 60 351 108V310Q351 349 313 349H62Q33 349 33 320Z" fill="url(#foot)"/>
+    <path d="M272 59H302Q343 59 343 107V306Q343 342 308 342Q277 342 271 337Z" fill="url(#pages)"/>
+    <path d="M295 61Q339 61 339 104V305Q339 342 300 342" fill="none" stroke="#ab653a" stroke-width="2" stroke-opacity="0.51"/>
+    <path d="M289 61Q333 61 333 104V305Q333 342 294 342" fill="none" stroke="#ab653a" stroke-width="2" stroke-opacity="0.51"/>
+    <path d="M283 61Q327 61 327 104V305Q327 342 288 342" fill="none" stroke="#ab653a" stroke-width="2" stroke-opacity="0.51"/>
+    <path d="M277 61Q321 61 321 104V305Q321 342 282 342" fill="none" stroke="#ab653a" stroke-width="2" stroke-opacity="0.51"/>
+    <path d="M33 85Q33 53 62 53H278Q319 53 319 96V292Q319 338 275 338H62Q33 338 33 310Z" fill="#952e00" transform="translate(2 4)" filter="url(#contact)" opacity="0.64"/>
+    <path d="M33 85Q33 53 62 53H278Q319 53 319 96V292Q319 338 275 338H62Q33 338 33 310Z" fill="url(#cloth)"/>
+    <g clip-path="url(#clothClip)">
+      <path d="M30 49H84Q76 54 76 65V338H30Z" fill="url(#spine)"/>
+      <path d="M83 52Q76 56 76 65V338" fill="none" stroke="#8c3200" stroke-width="3" stroke-opacity="0.74"/>
+      <path d="M86 52Q79 56 79 65V338" fill="none" stroke="#ffdb72" stroke-width="3" stroke-opacity="0.64"/>
+      <path d="M278 52L322 96V342H187.5L119.6 274.1L128 267H256V141L263 132L229 98L254 70Z" fill="#b44401" opacity="0.22"/>
+      <path d="M258.1375 127.3375H125.8625C120.96875 127.3375 117 131.3125 117 136.2v131.6c0 4.89375 3.96875 8.8625 8.8625 8.8625h132.275c4.89375 0 8.8625 -3.96875 8.8625 -8.8625V136.2C267 131.3125 263.03125 127.3375 258.1375 127.3375M182.54375 254.73125a2.3125 2.3125 0 0 1 -2.3125 2.3125H139.45a2.3125 2.3125 0 0 1 -2.3125 -2.3125V148.78125a2.3125 2.3125 0 0 1 2.3125 -2.3125h40.1375a2.3125 2.3125 0 0 1 2.3125 2.3125v40.325s-0.21875 17.35 0.64375 30.96875zm63.675 0a2.31875 2.31875 0 0 1 -3.59375 1.9375l-18.59375 -12.15625a2.3125 2.3125 0 0 0 -2.625 0.0625l-16.3 11.79375a2.25 2.25 0 0 1 -2.15625 0.2625 2.3125 2.3125 0 0 1 -0.99375 -1.8875V172.4625c2.20625 -0.4375 4.6625 -0.6625 7.5 -0.6625 13.93125 0 36.7625 7.85625 36.7625 30.0625z" fill="#993300" transform="translate(2 7)" filter="url(#ambient)" opacity="0.57"/>
+      <path d="M258.1375 127.3375H125.8625C120.96875 127.3375 117 131.3125 117 136.2v131.6c0 4.89375 3.96875 8.8625 8.8625 8.8625h132.275c4.89375 0 8.8625 -3.96875 8.8625 -8.8625V136.2C267 131.3125 263.03125 127.3375 258.1375 127.3375M182.54375 254.73125a2.3125 2.3125 0 0 1 -2.3125 2.3125H139.45a2.3125 2.3125 0 0 1 -2.3125 -2.3125V148.78125a2.3125 2.3125 0 0 1 2.3125 -2.3125h40.1375a2.3125 2.3125 0 0 1 2.3125 2.3125v40.325s-0.21875 17.35 0.64375 30.96875zm63.675 0a2.31875 2.31875 0 0 1 -3.59375 1.9375l-18.59375 -12.15625a2.3125 2.3125 0 0 0 -2.625 0.0625l-16.3 11.79375a2.25 2.25 0 0 1 -2.15625 0.2625 2.3125 2.3125 0 0 1 -0.99375 -1.8875V172.4625c2.20625 -0.4375 4.6625 -0.6625 7.5 -0.6625 13.93125 0 36.7625 7.85625 36.7625 30.0625z" fill="#b14500" transform="translate(1 4)" filter="url(#contact)" opacity="0.62"/>
+      <path d="M258.1375 127.3375H125.8625C120.96875 127.3375 117 131.3125 117 136.2v131.6c0 4.89375 3.96875 8.8625 8.8625 8.8625h132.275c4.89375 0 8.8625 -3.96875 8.8625 -8.8625V136.2C267 131.3125 263.03125 127.3375 258.1375 127.3375M182.54375 254.73125a2.3125 2.3125 0 0 1 -2.3125 2.3125H139.45a2.3125 2.3125 0 0 1 -2.3125 -2.3125V148.78125a2.3125 2.3125 0 0 1 2.3125 -2.3125h40.1375a2.3125 2.3125 0 0 1 2.3125 2.3125v40.325s-0.21875 17.35 0.64375 30.96875zm63.675 0a2.31875 2.31875 0 0 1 -3.59375 1.9375l-18.59375 -12.15625a2.3125 2.3125 0 0 0 -2.625 0.0625l-16.3 11.79375a2.25 2.25 0 0 1 -2.15625 0.2625 2.3125 2.3125 0 0 1 -0.99375 -1.8875V172.4625c2.20625 -0.4375 4.6625 -0.6625 7.5 -0.6625 13.93125 0 36.7625 7.85625 36.7625 30.0625z" fill="url(#paper)" fill-rule="evenodd"/>
+      <path d="M33 85Q33 53 62 53H278Q319 53 319 96V292Q319 338 275 338H62Q33 338 33 310Z" fill="none" stroke="#ffdd8d" stroke-width="6" stroke-opacity="0.59"/>
+    </g>
+    <path d="M228 39Q228 34 233 34H272Q278 34 278 39V96Q278 101 274 98L252 82L232 98Q228 101 228 96Z" fill="#843709" transform="translate(1 5)" filter="url(#contact)" opacity="0.56"/>
+    <path d="M228 39Q228 34 233 34H272Q278 34 278 39V96Q278 101 274 98L252 82L232 98Q228 101 228 96Z" fill="url(#paper)"/>
+    <path d="M229 95V40Q229 35 234 35H274" fill="none" stroke="#fff" stroke-width="3" stroke-opacity="0.75"/>
+  </g>
+</svg>

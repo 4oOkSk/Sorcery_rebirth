@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Pi · Personal AI</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <clipPath id="disc"><circle cx="192" cy="190" r="161"/></clipPath>
+    <linearGradient id="vellum" x2=".35" y2="1"><stop offset="0" stop-color="#fffdf5"/><stop offset=".52" stop-color="#faf4ec"/><stop offset="1" stop-color="#eee6da"/></linearGradient>
+    <linearGradient id="rim" x2=".25" y2="1"><stop offset="0" stop-color="#aa9d8f"/><stop offset="1" stop-color="#c9bdaf"/></linearGradient>
+    <linearGradient id="ink" x2=".3" y2="1"><stop offset="0" stop-color="#292824"/><stop offset="1" stop-color="#0b0b0c"/></linearGradient>
+  </defs>
+  <g transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity=".23">
+    <circle cx="192" cy="190" r="161"/>
+    <circle cx="192" cy="194" r="161"/>
+  </g>
+  <g transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity=".19">
+    <circle cx="192" cy="190" r="161"/>
+    <circle cx="192" cy="194" r="161"/>
+  </g>
+  <circle cx="192" cy="194" r="161" fill="#ccc1b6"/>
+  <g clip-path="url(#disc)">
+    <circle cx="192" cy="190" r="161" fill="url(#rim)"/>
+    <circle cx="192" cy="190" r="158" fill="url(#vellum)"/>
+    <path d="M35 190A157 157 0 0 1 349 190" fill="none" stroke="#fff" stroke-width="1.8" stroke-opacity=".82"/>
+    <path d="M93 275L189 371H373V276L215 118L203 179L125 204L118 259ZM240 160L360 280V196L295 131L273 136Z" fill="#956b46" opacity=".072"/>
+    <path d="M90 116Q90 106 102 106H130C148 106 159 99 178 99C211 99 234 119 234 154C234 192 210 211 176 211C163 211 153 206 153 216V247C153 265 179 253 179 269Q179 278 168 278H100Q90 278 90 269C90 255 112 265 112 247V137C112 121 90 131 90 116ZM152 156C152 182 154 195 169 195C184 195 191 179 191 156C191 131 183 117 170 117C156 117 152 130 152 156ZM231 192C231 186 237 184 246 181L268 173Q282 168 282 181V248C282 265 298 255 298 269Q298 278 288 278H240Q230 278 230 269C230 256 247 265 247 248V208C247 197 231 202 231 192ZM270 126C260 125 259 116 266 117Q276 117 281 126C304 128 305 138 285 140C281 162 261 174 246 166C228 157 240 129 270 126ZM274 143C258 146 250 154 258 154Q268 154 274 143Z" fill="#574531" fill-rule="evenodd" opacity=".31" transform="translate(1 3)" filter="url(#contact)"/>
+    <path d="M90 116Q90 106 102 106H130C148 106 159 99 178 99C211 99 234 119 234 154C234 192 210 211 176 211C163 211 153 206 153 216V247C153 265 179 253 179 269Q179 278 168 278H100Q90 278 90 269C90 255 112 265 112 247V137C112 121 90 131 90 116ZM152 156C152 182 154 195 169 195C184 195 191 179 191 156C191 131 183 117 170 117C156 117 152 130 152 156ZM231 192C231 186 237 184 246 181L268 173Q282 168 282 181V248C282 265 298 255 298 269Q298 278 288 278H240Q230 278 230 269C230 256 247 265 247 248V208C247 197 231 202 231 192ZM270 126C260 125 259 116 266 117Q276 117 281 126C304 128 305 138 285 140C281 162 261 174 246 166C228 157 240 129 270 126ZM274 143C258 146 250 154 258 154Q268 154 274 143Z" fill="url(#ink)" fill-rule="evenodd"/>
+  </g>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Clubhouse</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <clipPath id="contour"><path d="M108 30H276A72 72 0 0 1 348 102V255Q348 308 297 325V345Q297 357 287 351L253 330H108A72 72 0 0 1 36 258V102A72 72 0 0 1 108 30Z"/></clipPath>
+    <clipPath id="hand"><path d="M152 243L115 163C105 139 134 121 144 145L169 202L173 192L141 119C130 94 162 85 170 105L200 185L202 168L176 92C168 66 200 57 207 80L231 168L232 153L216 101C209 78 239 72 245 93C252 119 256 144 269 170C279 139 296 130 309 137Q325 145 313 168C289 207 302 242 266 272C227 306 173 282 152 243Z"/></clipPath>
+    <linearGradient id="clay" x2=".58" y2="1"><stop offset="0" stop-color="#e97e50"/><stop offset=".5" stop-color="#d46138"/><stop offset="1" stop-color="#b84a26"/></linearGradient>
+    <linearGradient id="honey" x2=".54" y2="1"><stop offset="0" stop-color="#ffdc57"/><stop offset=".59" stop-color="#ffc315"/><stop offset="1" stop-color="#f4a408"/></linearGradient>
+    <linearGradient id="light" x2=".64" y2="1"><stop offset="0" stop-color="#fffae2"/><stop offset="1" stop-color="#ffe097"/></linearGradient>
+  </defs>
+  <path d="M108 30H276A72 72 0 0 1 348 102V255Q348 308 297 325V345Q297 357 287 351L253 330H108A72 72 0 0 1 36 258V102A72 72 0 0 1 108 30Z" transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity=".23"/>
+  <path d="M108 30H276A72 72 0 0 1 348 102V255Q348 308 297 325V345Q297 357 287 351L253 330H108A72 72 0 0 1 36 258V102A72 72 0 0 1 108 30Z" transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity=".19"/>
+  <g clip-path="url(#contour)">
+    <path fill="url(#clay)" d="M35 29H349V356H35Z"/>
+    <path fill="none" stroke="#ffbc82" stroke-width="4" opacity=".47" d="M37 245V102A71 71 0 0 1 108 31H276Q304 31 325 51"/>
+    <path fill="#721d0d" opacity=".44" d="M171 266L268 363H358V184L313 139L290 138L241 87L216 93L203 76L180 115L168 102L144 120L150 154L122 154Z"/>
+    <path fill="#892f19" d="M74 112Q69 109 74 101Q78 93 84 96L112 116Q117 120 113 126Q110 132 104 129ZM64 174Q57 174 58 164Q59 155 66 156L98 163Q105 164 104 172Q103 178 97 177ZM77 217L109 206Q116 204 118 211Q120 218 114 220L84 234Q77 237 74 229Q70 220 77 217Z"/>
+    <path fill="#7e230e" filter="url(#ambient)" opacity=".52" transform="translate(2 5)" d="M152 243L115 163C105 139 134 121 144 145L169 202L173 192L141 119C130 94 162 85 170 105L200 185L202 168L176 92C168 66 200 57 207 80L231 168L232 153L216 101C209 78 239 72 245 93C252 119 256 144 269 170C279 139 296 130 309 137Q325 145 313 168C289 207 302 242 266 272C227 306 173 282 152 243Z"/>
+    <g clip-path="url(#hand)">
+      <path fill="url(#honey)" d="M100 62H330V301H100Z"/>
+      <path fill="url(#light)" d="M97 54H260L254 129L230 148L227 150L199 166L169 188L137 219H109Z"/>
+      <path fill="#dd8502" d="M169 186L200 197L201 165L231 175L231 150L262 169L234 199L162 220Z"/>
+      <path fill="#ffe398" d="M134 219L165 191Q176 212 193 194C210 177 234 171 260 169L232 149L253 130L270 170L265 180C212 198 210 234 144 237Z"/>
+      <path fill="#e69503" d="M269 170Q260 205 237 212Q235 192 269 170Z"/>
+      <path fill="#fff6be" d="M147 235C205 232 221 193 265 180C218 200 208 235 147 239Z"/>
+    </g>
+  </g>
+</svg>

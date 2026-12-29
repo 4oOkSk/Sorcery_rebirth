@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Vivo</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <clipPath id="card"><rect x="40" y="40" width="304" height="304" rx="23"/></clipPath>
+    <linearGradient id="purple" x2=".34" y2="1"><stop offset="0" stop-color="#7f0caa"/><stop offset=".48" stop-color="#63038a"/><stop offset="1" stop-color="#500275"/></linearGradient>
+    <linearGradient id="edge" x2=".35" y2="1"><stop offset="0" stop-color="#ce74e4"/><stop offset="1" stop-color="#9749b8"/></linearGradient>
+    <linearGradient id="pink" x2=".3" y2="1"><stop offset="0" stop-color="#ff578f"/><stop offset=".55" stop-color="#f13978"/><stop offset="1" stop-color="#e62066"/></linearGradient>
+    <linearGradient id="cast" x2=".88" y2=".85"><stop offset="0" stop-color="#270139" stop-opacity=".54"/><stop offset="1" stop-color="#270139" stop-opacity=".09"/></linearGradient>
+  </defs>
+  <rect x="40" y="40" width="304" height="304" rx="23" fill="#10161c" filter="url(#ambient)" opacity=".23" transform="translate(0 5)"/>
+  <rect x="40" y="40" width="304" height="304" rx="23" fill="#10161c" filter="url(#contact)" opacity=".19" transform="translate(0 2)"/>
+  <g clip-path="url(#card)">
+    <path d="M40 40H344V344H40Z" fill="url(#purple)"/>
+    <path d="M158.05 154.96C145.99 142.9 141.02 125.02 145.79 108.04C151.61 87.33 170.49 73.02 192 73.02C205.07 73.02 217.16 78.31 225.95 87.09L515.95 377.09L448.05 444.96ZM216.09 164.86Q216.69 165.46 219 165L250 156Q261 152.76 267.39 159.16L557.39 449.16L506.09 454.86ZM223.79 299.94Q222.89 299.04 222 298L197 266Q196.29 265 195.57 264.29L485.57 554.29L513.79 589.94ZM124.06 291.21Q112.81 279.96 123 267L158 223Q161.42 217.53 158.76 214.86L448.76 504.86L414.06 581.21ZM110.41 197.78Q104.45 191.82 107 181L111 169Q117 151 134 156L165 165Q170 166 167 162L457 452L400.41 487.78Z" fill="url(#cast)"/>
+    <path d="M167 162A48 48 0 1 1 217 162Q214 166 219 165L250 156Q267 151 273 169L277 181Q281 198 264 203L229 213Q221 215 226 223L261 267Q272 281 258 293L248 301Q234 312 222 298L197 266Q192 259 187 266L162 298Q150 312 136 301L126 293Q112 281 123 267L158 223Q163 215 155 213L120 203Q103 198 107 181L111 169Q117 151 134 156L165 165Q170 166 167 162Z" fill="#350338" opacity=".58" transform="translate(1 4)" filter="url(#contact)"/>
+    <path d="M167 162A48 48 0 1 1 217 162Q214 166 219 165L250 156Q267 151 273 169L277 181Q281 198 264 203L229 213Q221 215 226 223L261 267Q272 281 258 293L248 301Q234 312 222 298L197 266Q192 259 187 266L162 298Q150 312 136 301L126 293Q112 281 123 267L158 223Q163 215 155 213L120 203Q103 198 107 181L111 169Q117 151 134 156L165 165Q170 166 167 162Z" fill="url(#pink)"/>
+    <path d="M154 116C155 100 171 85 188 84Q198 84 191 90C177 97 166 107 159 121Q154 128 154 116Z" fill="#fffdfb"/>
+    <path d="M112 171Q117 151 134 156L165 165M219 165L250 156Q264 152 271 165" fill="none" stroke="#ff8bac" stroke-opacity=".6" stroke-width="2"/>
+    <rect x="40" y="40" width="304" height="304" rx="23" fill="none" stroke="url(#edge)" stroke-width="5" stroke-opacity=".74"/>
+  </g>
+</svg>

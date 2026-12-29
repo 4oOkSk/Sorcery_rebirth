@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Viaplay</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <linearGradient id="paper" x2=".32" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#fffefa"/><stop offset="1" stop-color="#f1f0ed"/></linearGradient>
+    <linearGradient id="face" x2=".32" y2="1"><stop offset="0" stop-color="#ff4771"/><stop offset="0.5" stop-color="#ff214f"/><stop offset="1" stop-color="#ea073d"/></linearGradient>
+    <clipPath id="contour"><circle cx="192" cy="190" r="160"/></clipPath>
+    <linearGradient id="glint" x2=".52" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity=".92"/><stop offset="0.5" stop-color="#ffffff" stop-opacity=".24"/><stop offset="1" stop-color="#ffffff" stop-opacity=".12"/></linearGradient>
+    <linearGradient id="shadow" gradientUnits="userSpaceOnUse" x1="118" y1="90" x2="325" y2="325"><stop offset="0" stop-color="#8f002a" stop-opacity="0.39"/><stop offset="0.5" stop-color="#8f002a" stop-opacity="0.23"/><stop offset="1" stop-color="#8f002a" stop-opacity="0"/></linearGradient>
+  </defs>
+  <circle cx="192" cy="190" r="160" fill="#10161c" transform="translate(0 5)" filter="url(#ambient)" opacity=".23"/>
+  <circle cx="192" cy="190" r="160" fill="#10161c" transform="translate(0 2)" filter="url(#contact)" opacity=".19"/>
+  <circle cx="192" cy="190" r="160" fill="#b90831" transform="translate(0 4)"/>
+  <g clip-path="url(#contour)">
+    <path d="M12 12H372V372H12Z" fill="url(#face)"/>
+    <circle cx="192" cy="190" r="160" fill="none" stroke="url(#glint)" stroke-width="5" stroke-opacity="0.49"/>
+    <path d="M97.28 237.36L192 190L452 450L357.28 497.36ZM123.37 109.13L234.21 168.74L494.21 428.74L383.37 369.13ZM123.37 270.87C141.74 286.66 165.9 296 192 296C250.64 296 298 248.64 298 190C298 160.68 286.16 134.18 266.99 115.01L526.99 375.01L383.37 530.87Z" fill="url(#shadow)"/>
+    <path d="M97.277 142.638C90.189 156.815 86 172.924 86 190C86 207.076 90.189 223.185 97.277 237.362L192 190ZM192 84C165.903 84 142.061 93.344 123.374 109.131L234.207 168.736L234.207 211.264L123.374 270.869C141.738 286.656 165.903 296 192 296C250.638 296 298 248.638 298 190C298 131.362 250.638 84 192 84Z" fill="#8f002a" opacity="0.4" transform="translate(1.5 4)" filter="url(#contact)" fill-rule="evenodd"/>
+    <path d="M97.277 142.638C90.189 156.815 86 172.924 86 190C86 207.076 90.189 223.185 97.277 237.362L192 190ZM192 84C165.903 84 142.061 93.344 123.374 109.131L234.207 168.736L234.207 211.264L123.374 270.869C141.738 286.656 165.903 296 192 296C250.638 296 298 248.638 298 190C298 131.362 250.638 84 192 84Z" fill="#e5e2df" transform="translate(0 1.8)" fill-rule="evenodd"/>
+    <path d="M97.277 142.638C90.189 156.815 86 172.924 86 190C86 207.076 90.189 223.185 97.277 237.362L192 190ZM192 84C165.903 84 142.061 93.344 123.374 109.131L234.207 168.736L234.207 211.264L123.374 270.869C141.738 286.656 165.903 296 192 296C250.638 296 298 248.638 298 190C298 131.362 250.638 84 192 84Z" fill="url(#paper)" fill-rule="evenodd"/>
+    <path d="M97.45 237.36L192 190H86Q86 215 97.45 237.36Z" fill="#b293a2" opacity=".14"/>
+  </g>
+</svg>

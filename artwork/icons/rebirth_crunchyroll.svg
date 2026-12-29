@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Crunchyroll</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <linearGradient id="ivory" x2=".29" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset=".54" stop-color="#fcfcfb"/><stop offset="1" stop-color="#f1f0ef"/></linearGradient>
+    <linearGradient id="edge" x2=".4" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity=".42"/><stop offset=".48" stop-color="#ffffff" stop-opacity=".05"/><stop offset="1" stop-color="#080e23" stop-opacity=".24"/></linearGradient>
+    <clipPath id="contour"><circle cx="192" cy="192" r="161"/></clipPath>
+    <linearGradient id="orange" x2=".4" y2="1"><stop offset="0" stop-color="#ff851d"/><stop offset=".45" stop-color="#fa6201"/><stop offset="1" stop-color="#e74400"/></linearGradient>
+    <linearGradient id="moon" x2=".43" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#fff1df"/></linearGradient>
+    <clipPath id="curl"><path d="M268.2458 208.8646A43.46 43.46 0 0 1 224.8388 165.3728A43.46 43.46 0 0 1 253.586 124.5098A94.87 94.87 0 0 0 209.2038 113.5176A95.4742 95.4742 0 1 0 304.572 209.0872Q304.5614 200.109 302.982 191.5866A43.46 43.46 0 0 1 268.2352 208.8646Z"/></clipPath>
+  </defs>
+  <circle cx="192" cy="192" r="161" transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity=".23"/>
+  <circle cx="192" cy="192" r="161" transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity=".19"/>
+  <g clip-path="url(#contour)">
+    <circle cx="192" cy="192" r="162" fill="url(#orange)"/>
+    <path d="M102 282L183 363H360V179L282 101Z" fill="#a92901" opacity=".3"/>
+    <path d="M95.6354 207.2216C95.6884 145.466 145.8052 95.4658 207.5608 95.5188C266.6664 95.5718 315.013 141.5122 318.9668 199.6002Q319.1894 195.8796 319.2 192.1166C319.2742 121.881 262.384 64.8636 192.1272 64.8S64.8742 121.616 64.8 191.8728S121.616 319.1364 191.8728 319.2Q196.24 319.2 200.5118 318.9138C141.9362 315.331 95.5718 266.677 95.6354 207.211Z" fill="#8d2700" opacity=".52" transform="translate(1 4)" filter="url(#contact)"/>
+    <path d="M95.6354 207.2216C95.6884 145.466 145.8052 95.4658 207.5608 95.5188C266.6664 95.5718 315.013 141.5122 318.9668 199.6002Q319.1894 195.8796 319.2 192.1166C319.2742 121.881 262.384 64.8636 192.1272 64.8S64.8742 121.616 64.8 191.8728S121.616 319.1364 191.8728 319.2Q196.24 319.2 200.5118 318.9138C141.9362 315.331 95.5718 266.677 95.6354 207.211Z" fill="url(#moon)"/>
+    <path d="M268.2458 208.8646A43.46 43.46 0 0 1 224.8388 165.3728A43.46 43.46 0 0 1 253.586 124.5098A94.87 94.87 0 0 0 209.2038 113.5176A95.4742 95.4742 0 1 0 304.572 209.0872Q304.5614 200.109 302.982 191.5866A43.46 43.46 0 0 1 268.2352 208.8646Z" transform="translate(1 4)" fill="#8d2700" opacity=".52" filter="url(#contact)"/>
+    <path d="M268.2458 208.8646A43.46 43.46 0 0 1 224.8388 165.3728A43.46 43.46 0 0 1 253.586 124.5098A94.87 94.87 0 0 0 209.2038 113.5176A95.4742 95.4742 0 1 0 304.572 209.0872Q304.5614 200.109 302.982 191.5866A43.46 43.46 0 0 1 268.2352 208.8646Z" fill="url(#ivory)"/>
+    <g clip-path="url(#curl)">
+      <path d="M237 196L319 278L321 182L257 138Z" fill="#b98466" opacity=".1"/>
+    </g>
+    <circle cx="192" cy="192" r="161" fill="none" stroke="url(#edge)" stroke-width="5"/>
+  </g>
+</svg>

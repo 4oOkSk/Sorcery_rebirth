@@ -1,13 +1,13 @@
 {
-  "svg_icons": 18,
-  "png_icons": 658,
+  "svg_icons": 675,
+  "png_icons": 1,
   "rebirth_icons": 676,
   "original_icons": 1683,
   "original_mappings": 124,
   "svg_migration": {
     "total": 675,
-    "completed": 18,
-    "remaining": 657
+    "completed": 675,
+    "remaining": 0
   },
   "total_icons": 2359,
   "component_mappings": 4886,

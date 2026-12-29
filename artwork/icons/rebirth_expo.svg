@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Expo</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <clipPath id="contour"><circle cx="192" cy="192" r="161"/></clipPath>
+    <linearGradient id="shell" x2=".32" y2="1"><stop offset="0" stop-color="#525860"/><stop offset="0.5" stop-color="#353a43"/><stop offset="1" stop-color="#2a2e37"/></linearGradient>
+    <linearGradient id="ivory" x2=".38" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#fefdfb"/><stop offset="1" stop-color="#efede9"/></linearGradient>
+    <linearGradient id="shade" x2=".85" y2=".85"><stop offset="0" stop-color="#070911"/><stop offset="1" stop-color="#070911" stop-opacity=".26"/></linearGradient>
+    <linearGradient id="graphite" x2=".32" y2="1"><stop offset="0" stop-color="#353b43"/><stop offset="0.5" stop-color="#202329"/><stop offset="1" stop-color="#181b20"/></linearGradient>
+    <clipPath id="peak"><path d="M81.6 258.3728C81.9956 263.2488 83.716 268.1524 88.2056 274.7304C93.5416 282.5412 102.7048 286.8284 109.3932 279.9468C113.9012 275.3008 162.698 190.0076 186.2132 157.6788A7.0012 7.0012 0 0 1 197.6948 157.6788C221.21 190.0076 270.0068 275.3008 274.5148 279.9468C281.2032 286.8284 290.3664 282.5412 295.7024 274.7304C300.9464 267.0484 302.4 261.6664 302.4 255.9072C302.4 251.988 226.408 110.5656 218.7536 98.7896C211.3936 87.4736 209.1488 85.008 196.7012 84.6032H187.2068C174.7592 85.008 172.5144 87.4644 165.1452 98.7896C157.6564 110.3172 84.636 246.1736 81.6 255.484Z"/></clipPath>
+    <linearGradient id="glint" gradientUnits="userSpaceOnUse" x1="40" y1="36" x2="40.0" y2="192.0"><stop offset="0" stop-color="#d6e7f2"/><stop offset=".57" stop-color="#d6e7f2" stop-opacity=".89"/><stop offset="1" stop-color="#d6e7f2" stop-opacity="0"/></linearGradient>
+  </defs>
+  <circle cx="192" cy="192" r="161" fill="#10161c" opacity=".23" transform="translate(0 5)" filter="url(#ambient)"/>
+  <circle cx="192" cy="192" r="161" fill="#10161c" opacity=".19" transform="translate(0 2)" filter="url(#contact)"/>
+  <g clip-path="url(#contour)">
+    <circle cx="192" cy="192" r="161" fill="url(#shell)"/>
+    <circle cx="192" cy="192" r="149" fill="url(#graphite)"/>
+    <path d="M33 192A159 159 0 0 1 351 192" fill="none" stroke="url(#glint)" stroke-width="3" stroke-opacity=".22"/>
+    <path d="M85 266L182 363H377V259L210 92L191 112Z" fill="url(#shade)" opacity=".64"/>
+    <circle cx="192" cy="192" r="159" fill="none" stroke="#c4d4e5" stroke-width="4" stroke-opacity=".16"/>
+    <path d="M81.6 258.3728C81.9956 263.2488 83.716 268.1524 88.2056 274.7304C93.5416 282.5412 102.7048 286.8284 109.3932 279.9468C113.9012 275.3008 162.698 190.0076 186.2132 157.6788A7.0012 7.0012 0 0 1 197.6948 157.6788C221.21 190.0076 270.0068 275.3008 274.5148 279.9468C281.2032 286.8284 290.3664 282.5412 295.7024 274.7304C300.9464 267.0484 302.4 261.6664 302.4 255.9072C302.4 251.988 226.408 110.5656 218.7536 98.7896C211.3936 87.4736 209.1488 85.008 196.7012 84.6032H187.2068C174.7592 85.008 172.5144 87.4644 165.1452 98.7896C157.6564 110.3172 84.636 246.1736 81.6 255.484Z" fill="#080c10" opacity=".6" transform="translate(1 4)" filter="url(#contact)"/>
+    <path d="M81.6 258.3728C81.9956 263.2488 83.716 268.1524 88.2056 274.7304C93.5416 282.5412 102.7048 286.8284 109.3932 279.9468C113.9012 275.3008 162.698 190.0076 186.2132 157.6788A7.0012 7.0012 0 0 1 197.6948 157.6788C221.21 190.0076 270.0068 275.3008 274.5148 279.9468C281.2032 286.8284 290.3664 282.5412 295.7024 274.7304C300.9464 267.0484 302.4 261.6664 302.4 255.9072C302.4 251.988 226.408 110.5656 218.7536 98.7896C211.3936 87.4736 209.1488 85.008 196.7012 84.6032H187.2068C174.7592 85.008 172.5144 87.4644 165.1452 98.7896C157.6564 110.3172 84.636 246.1736 81.6 255.484Z" fill="url(#ivory)" fill-rule="evenodd"/>
+    <g clip-path="url(#peak)">
+      <path d="M187 155L215 89L312 286H266Z" fill="#a3acbd" opacity=".25"/>
+      <path d="M187 155L215 89L193 160Z" fill="#777f8b" opacity=".29"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>阿里巴巴1688</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <clipPath id="contour"><path d="M60 84L86 54Q92 47 102 47H284Q294 47 300 54L325 84Q334 72 340 81L354 103Q358 111 350 117L333 131V297Q333 308 325 316L306 333Q298 340 286 340H82Q52 340 52 310V135L31 117Q24 111 29 103L45 81Q51 74 60 84Z"/></clipPath>
+    <clipPath id="panel"><path d="M52 117H307V318Q307 340 284 340H82Q52 340 52 310Z"/></clipPath>
+    <linearGradient id="carton" x2=".46" y2="1"><stop offset="0" stop-color="#ff7817"/><stop offset=".5" stop-color="#ff5000"/><stop offset="1" stop-color="#ef3900"/></linearGradient>
+    <linearGradient id="flap" x2=".32" y2="1"><stop offset="0" stop-color="#ffb03e"/><stop offset="1" stop-color="#ff7714"/></linearGradient>
+    <linearGradient id="side" x2=".18" y2="1"><stop offset="0" stop-color="#f45a00"/><stop offset="1" stop-color="#b52900"/></linearGradient>
+  </defs>
+  <path d="M60 84L86 54Q92 47 102 47H284Q294 47 300 54L325 84Q334 72 340 81L354 103Q358 111 350 117L333 131V297Q333 308 325 316L306 333Q298 340 286 340H82Q52 340 52 310V135L31 117Q24 111 29 103L45 81Q51 74 60 84Z" transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity=".23"/>
+  <path d="M60 84L86 54Q92 47 102 47H284Q294 47 300 54L325 84Q334 72 340 81L354 103Q358 111 350 117L333 131V297Q333 308 325 316L306 333Q298 340 286 340H82Q52 340 52 310V135L31 117Q24 111 29 103L45 81Q51 74 60 84Z" transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity=".19"/>
+  <g clip-path="url(#contour)">
+    <path d="M50 47H334V340H50Z" fill="url(#side)"/>
+    <path d="M51 101L94 52H292L332 99V130H51Z" fill="#982600"/>
+    <path d="M71 91L92 68H153L142 91V128H71ZM148 91L162 67H230L222 91V129H148ZM228 91L240 68H288L307 91V126H228Z" fill="url(#flap)"/>
+    <path d="M71 91H142V125H71ZM148 91H222V126H148ZM228 91H307V121H228Z" fill="url(#side)"/>
+    <path d="M177 91L189 67H208L196 91V109H177Z" fill="#ffd33b"/>
+    <path d="M177 91H196V109H177Z" fill="#ffa801"/>
+    <g clip-path="url(#panel)">
+      <path fill="url(#carton)" d="M52 117H308V341H52Z"/>
+      <path d="M52 119H308" fill="none" stroke="#ffae58" stroke-width="3"/>
+      <path fill="#be2500" opacity=".25" d="M84 246L174 336L306 348V163L273 130L128 179Z"/>
+      <path fill="#ae2700" opacity=".55" transform="translate(2 4)" filter="url(#contact)" d="M195 231C141 266 84 264 78 238C70 197 154 133 233 125C279 120 297 151 268 185C216 246 217 244 294 220C267 246 213 270 205 241C199 220 278 171 272 149C267 127 222 130 172 153L125 203C71 238 104 257 195 231Z"/>
+      <path fill="#fff" d="M195 231C141 266 84 264 78 238C70 197 154 133 233 125C279 120 297 151 268 185C219 242 218 244 294 220C267 246 213 270 205 241C199 220 278 171 272 149Q267 137 243 135L249 142Q201 152 155 168L159 177L144 192Q181 196 204 179L197 172Q212 174 213 190L207 183Q179 204 135 195L134 211C74 238 102 258 195 231Z"/>
+      <path fill="#fff" fill-rule="evenodd" d="M102 275L124 268V326H111V283L105 285ZM169 268L166 279Q151 278 145 292C159 282 175 291 175 308C175 334 131 335 131 306Q131 265 169 268ZM144 307A9 9 0 1 0 162 307A9 9 0 1 0 144 307ZM187 295C173 284 183 267 199 267S226 284 212 295C231 308 218 328 199 328S168 308 187 295ZM191.5 283A7.5 7.5 0 1 0 206.5 283A7.5 7.5 0 1 0 191.5 283ZM190.5 310A8.5 8.5 0 1 0 207.5 310A8.5 8.5 0 1 0 190.5 310ZM233 295C219 284 229 267 245 267S272 284 258 295C277 308 264 328 245 328S214 308 233 295ZM237.5 283A7.5 7.5 0 1 0 252.5 283A7.5 7.5 0 1 0 237.5 283ZM236.5 310A8.5 8.5 0 1 0 253.5 310A8.5 8.5 0 1 0 236.5 310Z"/>
+    </g>
+    <path d="M24 112L66 153L101 119L58 81ZM279 117L315 154L359 114L330 78Z" fill="#921700" opacity=".62" filter="url(#contact)"/>
+    <path d="M24 111L62 147Q65 150 68 147L98 117L54 75H27ZM281 117L310 147Q314 151 318 147L359 113V76H334Z" fill="url(#flap)"/>
+  </g>
+</svg>

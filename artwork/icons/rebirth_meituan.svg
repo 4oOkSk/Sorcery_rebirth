@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>美团 · Meituan</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <linearGradient id="yellow" x2=".32" y2="1"><stop offset="0" stop-color="#ffdf1c"/><stop offset="0.5" stop-color="#ffd000"/><stop offset="1" stop-color="#ffc002"/></linearGradient>
+    <linearGradient id="edge" x2=".32" y2="1"><stop offset="0" stop-color="#fff377"/><stop offset="0.5" stop-color="#ffd32b"/><stop offset="1" stop-color="#e9a909"/></linearGradient>
+    <linearGradient id="ink" x2=".32" y2="1"><stop offset="0" stop-color="#211b0f"/><stop offset="0.5" stop-color="#070604"/><stop offset="1" stop-color="#090600"/></linearGradient>
+    <clipPath id="paper"><rect x="40" y="40" width="304" height="304" rx="23"/></clipPath>
+  </defs>
+  <g transform="translate(0 5)" fill="#10161c" opacity=".23" filter="url(#ambient)"><rect x="40" y="40" width="304" height="304" rx="23"/></g>
+  <g transform="translate(0 2)" fill="#10161c" opacity=".19" filter="url(#contact)"><rect x="40" y="40" width="304" height="304" rx="23"/></g>
+  <g clip-path="url(#paper)">
+    <rect x="40" y="40" width="304" height="304" rx="23" fill="url(#yellow)"/>
+    <path d="M74 249L179 354H361V189.5L310.75 138.25H204V159L188 143L179 143L169 133L154 148L119 143L109 133L97 149L75 155L83 163L79 175L87 183L77 195L86 204L75 216L90 231Z" fill="#d88200" opacity=".135"/>
+    <path d="M75 143H96L94 133H109L111 143H152L154 133H169L167 143H188V155H139V163H185V175H139V183H187V195H139V204H189V216H143Q157 232 191 235L185 249Q149 245 132 223Q115 245 74 249L79 235Q107 233 121 216H75V204H125V195H77V183H125V175H79V163H125V155H75Z" fill="#ad7000" opacity=".24" transform="translate(1 3)" filter="url(#contact)"/>
+    <path d="M75 143H96L94 133H109L111 143H152L154 133H169L167 143H188V155H139V163H185V175H139V183H187V195H139V204H189V216H143Q157 232 191 235L185 249Q149 245 132 223Q115 245 74 249L79 235Q107 233 121 216H75V204H125V195H77V183H125V175H79V163H125V155H75Z" fill="url(#ink)"/>
+    <path d="M203 136H304Q313 136 313 145V248H211Q203 248 203 240ZM217 149V235H299V149ZM223 164H267V155H281V164H294V176H281V211Q281 222 277 230H262Q267 222 267 209V176H256Q252 207 239 230H224Q237 208 242 176H223Z" fill="#ad7000" opacity=".24" transform="translate(1 3)" filter="url(#contact)" fill-rule="evenodd"/>
+    <path d="M203 136H304Q313 136 313 145V248H211Q203 248 203 240ZM217 149V235H299V149ZM223 164H267V155H281V164H294V176H281V211Q281 222 277 230H262Q267 222 267 209V176H256Q252 207 239 230H224Q237 208 242 176H223Z" fill="url(#ink)" fill-rule="evenodd"/>
+    <rect x="40" y="40" width="304" height="304" rx="23" fill="none" stroke="url(#edge)" stroke-width="7" stroke-opacity="1"/>
+  </g>
+</svg>

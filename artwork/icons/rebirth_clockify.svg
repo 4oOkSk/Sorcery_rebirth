@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Clockify</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <clipPath id="contour">
+      <path d="M169 70V55H164Q156 55 156 47V36Q156 28 164 28H220Q228 28 228 36V47Q228 55 220 55H215V70ZM97 116L82 98Q77 102 72 96L66 88Q62 82 69 76L103 50Q109 46 114 52L121 61Q125 67 119 71L134 90ZM287 116L302 98Q307 102 312 96L318 88Q322 82 315 76L281 50Q275 46 270 52L263 61Q259 67 265 71L250 90Z"/>
+      <circle cx="192" cy="211" r="144"/>
+    </clipPath>
+    <clipPath id="dial"><circle cx="192" cy="208" r="143"/></clipPath>
+    <linearGradient id="aqua" x2=".44" y2="1"><stop offset="0" stop-color="#13bcff"/><stop offset=".55" stop-color="#039df6"/><stop offset="1" stop-color="#007de1"/></linearGradient>
+    <linearGradient id="knob" x2=".2" y2="1"><stop offset="0" stop-color="#17b7ff"/><stop offset="1" stop-color="#006ace"/></linearGradient>
+    <linearGradient id="index" x2=".5" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#f3f7fd"/></linearGradient>
+  </defs>
+  <g transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity=".23">
+    <path d="M169 70V55H164Q156 55 156 47V36Q156 28 164 28H220Q228 28 228 36V47Q228 55 220 55H215V70ZM97 116L82 98Q77 102 72 96L66 88Q62 82 69 76L103 50Q109 46 114 52L121 61Q125 67 119 71L134 90ZM287 116L302 98Q307 102 312 96L318 88Q322 82 315 76L281 50Q275 46 270 52L263 61Q259 67 265 71L250 90Z"/>
+    <circle cx="192" cy="211" r="144"/>
+  </g>
+  <g transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity=".19">
+    <path d="M169 70V55H164Q156 55 156 47V36Q156 28 164 28H220Q228 28 228 36V47Q228 55 220 55H215V70ZM97 116L82 98Q77 102 72 96L66 88Q62 82 69 76L103 50Q109 46 114 52L121 61Q125 67 119 71L134 90ZM287 116L302 98Q307 102 312 96L318 88Q322 82 315 76L281 50Q275 46 270 52L263 61Q259 67 265 71L250 90Z"/>
+    <circle cx="192" cy="211" r="144"/>
+  </g>
+  <path fill="#0453a3" d="M169 48H215V79H169ZM80 95L114 66L139 95L105 124ZM304 95L270 66L245 95L279 124Z"/>
+  <path fill="#0078c9" d="M171 60H204V77H171ZM87 101L112 81L125 100L102 119ZM295 101L270 81L257 100L280 119Z"/>
+  <g fill="url(#knob)" stroke="#07478c" stroke-width="1" stroke-opacity=".24">
+    <rect x="156" y="28" width="72" height="28" rx="8"/>
+    <rect x="63" y="60" width="64" height="28" rx="8" transform="rotate(-39 95 74)"/>
+    <rect x="257" y="60" width="64" height="28" rx="8" transform="rotate(39 289 74)"/>
+  </g>
+  <path d="M162 31H222M67 82L106 51M278 51L317 82" fill="none" stroke="#91e2ff" stroke-width="3" opacity=".48"/>
+  <circle cx="192" cy="211" r="144" fill="#0058ab"/>
+  <g clip-path="url(#dial)">
+    <circle cx="192" cy="208" r="143" fill="url(#aqua)"/>
+    <path d="M49 208A143 143 0 0 1 335 208C323 30 61 30 49 208Z" fill="#8ce3ff" opacity=".36"/>
+    <path fill="#013a9d" opacity=".18" d="M126 276L222 372L371 338V249L265 143L249 160L231 125L215 139L152 140L108 201Z"/>
+    <g fill="#004894" opacity=".55" filter="url(#contact)" transform="translate(2 5)">
+      <path d="M227 122A94 94 0 1 0 227 296A12 12 0 0 0 218 274A70 70 0 1 1 218 144A12 12 0 0 0 227 122ZM216 175L248 143A12 12 0 0 1 265 160L233 192A12 12 0 0 1 216 175ZM216 243L248 275A12 12 0 0 0 265 258L233 226A12 12 0 0 0 216 243Z"/>
+      <circle cx="193" cy="209" r="14"/>
+    </g>
+    <path fill="url(#index)" d="M227 122A94 94 0 1 0 227 296A12 12 0 0 0 218 274A70 70 0 1 1 218 144A12 12 0 0 0 227 122ZM216 175L248 143A12 12 0 0 1 265 160L233 192A12 12 0 0 1 216 175ZM216 243L248 275A12 12 0 0 0 265 258L233 226A12 12 0 0 0 216 243Z"/>
+    <circle cx="193" cy="209" r="14" fill="#fff"/>
+  </g>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Udemy</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <linearGradient id="paper" x2=".32" y2="1"><stop offset="0" stop-color="#b74bfa"/><stop offset=".5" stop-color="#941ce6"/><stop offset="1" stop-color="#7210be"/></linearGradient>
+    <linearGradient id="ink" x2=".22" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset=".5" stop-color="#fbfaf8"/><stop offset="1" stop-color="#f1f0ef"/></linearGradient>
+    <clipPath id="contour"><path d="M87 37H317Q337 37 337 57V327Q337 347 317 347H87Q47 347 47 307V77Q47 37 87 37Z"/></clipPath>
+    <linearGradient id="pages" x2=".13" y2="1"><stop offset="0" stop-color="#c8b3ed"/><stop offset=".5" stop-color="#fffaff"/><stop offset="1" stop-color="#edddff"/></linearGradient>
+  </defs>
+  <path d="M87 37H317Q337 37 337 57V327Q337 347 317 347H87Q47 347 47 307V77Q47 37 87 37Z" transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity=".23"/>
+  <path d="M87 37H317Q337 37 337 57V327Q337 347 317 347H87Q47 347 47 307V77Q47 37 87 37Z" transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity=".19"/>
+  <g clip-path="url(#contour)">
+    <path d="M24 24H360V360H24Z" fill="url(#paper)"/>
+    <path d="M47 324V37H83V314Q51 314 47 324Z" fill="#5f0eac" opacity=".45"/>
+    <path d="M83 39V301" stroke="#d791ff" opacity=".62" stroke-width="3" fill="none"/>
+    <path d="M49 89V78Q49 39 87 39H317" stroke="#e0a2ff" stroke-width="4" fill="none"/>
+    <path d="M138 136L292 290H337V196L246 105L211 83Z" fill="#530895" opacity=".38"/>
+    <path d="M151 270L202 321H337V254L246 163L217 205L166 163L148 189Z" fill="#530895" opacity=".38"/>
+    <path d="M337 279Q337 299 317 299H87Q47 299 47 322V348H337Z" fill="#500b89"/>
+    <path d="M87 305H321Q315 318 321 335H87Q65 335 65 320Q65 305 87 305Z" fill="url(#pages)"/>
+    <path d="M262 305H294V344L278 334L262 344Z" fill="#c055fb"/>
+    <g transform="translate(1 4)" filter="url(#contact)" fill="#490384" opacity=".64">
+      <path d="M192 74L137.8375 105.26375v31.2725l54.15375 -31.2725 54.17125 31.2725V105.26375zM137.8375 162.795v71.26c0 16.1875 5.15375 28.37625 15.23375 37.0475S176.04875 284 191.76375 284s28.60375 -4.2175 38.92 -12.8975c10.31625 -8.67125 15.47 -21.34125 15.47 -37.7475v-70.56h-28.3675v68.6875c0 17.815 -13.20375 26.73125 -25.795 26.73125 -12.495 0 -25.78625 -8.67125 -25.78625 -26.48625v-68.9325z"/>
+    </g>
+    <path fill="url(#ink)" d="M192 74L137.8375 105.26375v31.2725l54.15375 -31.2725 54.17125 31.2725V105.26375zM137.8375 162.795v71.26c0 16.1875 5.15375 28.37625 15.23375 37.0475S176.04875 284 191.76375 284s28.60375 -4.2175 38.92 -12.8975c10.31625 -8.67125 15.47 -21.34125 15.47 -37.7475v-70.56h-28.3675v68.6875c0 17.815 -13.20375 26.73125 -25.795 26.73125 -12.495 0 -25.78625 -8.67125 -25.78625 -26.48625v-68.9325z"/>
+    <path d="M192 74L246 105V136L192 105Z" fill="#d7c7f1" opacity=".53"/>
+  </g>
+</svg>

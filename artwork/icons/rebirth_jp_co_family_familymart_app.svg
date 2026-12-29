@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>ファミペイ FamiPay</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <linearGradient id="paper" x2=".36" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#fffefb"/><stop offset="1" stop-color="#eceef2"/></linearGradient>
+    <linearGradient id="green" x2=".36" y2="1"><stop offset="0" stop-color="#00b863"/><stop offset="0.5" stop-color="#009c4a"/><stop offset="1" stop-color="#008039"/></linearGradient>
+    <linearGradient id="blue" x2=".36" y2="1"><stop offset="0" stop-color="#009fe2"/><stop offset="1" stop-color="#007fca"/></linearGradient>
+    <linearGradient id="pocket" x2=".36" y2="1"><stop offset="0" stop-color="#00ac51"/><stop offset="0.5" stop-color="#009749"/><stop offset="1" stop-color="#007634"/></linearGradient>
+    <linearGradient id="turn" x2=".36" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e3ebe4"/></linearGradient>
+    <clipPath id="ticketCut"><path d="M51 228V77Q51 46 82 46H296L334 84V228Z"/></clipPath>
+    <clipPath id="pocketCut"><path d="M40 206C89 225 247 238 335 210Q344 207 344 205V298Q344 338 304 338H80Q40 338 40 298Z"/></clipPath>
+  </defs>
+  <g transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity="0.23">
+    <rect x="40" y="200" width="304" height="93" rx="12"/>
+    <path d="M51 228V77Q51 46 82 46H296L334 84V228Z"/>
+    <path d="M40 206C89 225 247 238 335 210Q344 207 344 205V298Q344 338 304 338H80Q40 338 40 298Z"/>
+  </g>
+  <g transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity="0.19">
+    <rect x="40" y="200" width="304" height="93" rx="12"/>
+    <path d="M51 228V77Q51 46 82 46H296L334 84V228Z"/>
+    <path d="M40 206C89 225 247 238 335 210Q344 207 344 205V298Q344 338 304 338H80Q40 338 40 298Z"/>
+  </g>
+  <rect x="40" y="200" width="304" height="93" rx="12" fill="#014d2f"/>
+  <path d="M51 228V77Q51 46 82 46H296L334 84V228Z" fill="url(#paper)"/>
+  <g clip-path="url(#ticketCut)">
+    <path d="M63 133V74Q63 69 68 69H296V79L321 104V133Z" fill="url(#green)"/>
+    <rect x="63" y="151" width="258" height="81" fill="url(#blue)"/>
+    <path d="M296 79L321 104V79Z" fill="#38574e" opacity="0.18"/>
+    <path d="M296 46L329 79H296Z" fill="#203e36" opacity="0.28" transform="translate(0 2)" filter="url(#contact)"/>
+    <path d="M296 46L329 79H296Z" fill="url(#turn)"/>
+    <path d="M51 228V77Q51 46 82 46H296L334 84V228" fill="none" stroke="#a1b8b1" stroke-width="6" stroke-opacity="0.9"/>
+    <path d="M55 204V77Q55 50 82 50H293" fill="none" stroke="#fff" stroke-width="2"/>
+    <path d="M51 203C129 227 264 226 334 203V228H51Z" fill="#073553" opacity="0.12"/>
+  </g>
+  <path d="M40 206C89 225 247 238 335 210Q344 207 344 205V298Q344 338 304 338H80Q40 338 40 298Z" fill="url(#pocket)"/>
+  <path d="M41 207C93 227 251 238 335 211L343 207" fill="none" stroke="#65e89b" stroke-width="2.5" stroke-opacity="0.66"/>
+  <g clip-path="url(#pocketCut)">
+    <g fill="#002b1a" opacity="0.48">
+      <path d="M140 250H160L250 340H172L140 308Z" opacity="0.77"/>
+      <path d="M175 250H210L300 340H207L175 308Z" opacity="0.94"/>
+      <path d="M225 250H245L335 340H257L225 308Z"/>
+    </g>
+    <path d="M140 250H160V308H140ZM175 250H210V308H175ZM225 250H245V308H225Z" fill="#024631" opacity="0.5" transform="translate(1 4)" filter="url(#contact)"/>
+    <path d="M140 250H160V308H140ZM175 250H210V308H175ZM225 250H245V308H225Z" fill="url(#paper)"/>
+  </g>
+</svg>

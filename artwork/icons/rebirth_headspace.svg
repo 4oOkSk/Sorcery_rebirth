@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Headspace</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <clipPath id="contour"><rect x="40" y="40" width="304" height="304" rx="23"/></clipPath>
+    <linearGradient id="apricot" x2=".32" y2="1"><stop offset="0" stop-color="#ff963e"/><stop offset="0.5" stop-color="#ff771c"/><stop offset="1" stop-color="#f15e08"/></linearGradient>
+    <linearGradient id="ridge" x2=".32" y2="1"><stop offset="0" stop-color="#ff8b2e"/><stop offset="1" stop-color="#e95408"/></linearGradient>
+    <linearGradient id="paper" x2=".32" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#fdfcfb"/><stop offset="1" stop-color="#f0efed"/></linearGradient>
+    <linearGradient id="rim" x2=".45" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".42"/><stop offset=".53" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#231529" stop-opacity=".19"/></linearGradient>
+  </defs>
+  <rect x="40" y="40" width="304" height="304" rx="23" fill="#10161c" transform="translate(0 5)" filter="url(#ambient)" opacity=".23"/>
+  <rect x="40" y="40" width="304" height="304" rx="23" fill="#10161c" transform="translate(0 2)" filter="url(#contact)" opacity=".19"/>
+  <g clip-path="url(#contour)">
+    <path d="M16 16H368V368H16Z" fill="url(#apricot)"/>
+    <path d="M26 252Q93 229 172 247T360 226V361H26Z" fill="url(#ridge)"/>
+    <path d="M31 300C134 333 209 234 361 275V358H31Z" fill="#ffb347" opacity=".46"/>
+    <path d="M117 259L219 361H358V199L266 107C312 193 232 302 117 259Z" fill="#a63311" opacity=".21"/>
+    <path d="M297.34568 182.77856C299.80088 216.9912 283.90632 236.3996 274.32928 249.97272C259.42208 265.686 240.53992 287.11136 192.56848 288.30992C151.87992 289.91768 131.88632 272.02288 115.09856 256.48032C93.21296 232.42464 87.49648 218.18976 86.40176 182.77856C86.29792 161.06896 94.67112 139.4016 109.30376 120.33904C129.8192 91.36768 162.43904 81.65512 192.56848 79.65488C224.18072 78.42992 249.32232 94.37112 266.48232 111.54608C288.44976 134.70768 295.19584 154.59832 297.32984 182.77856Z" fill="#a33811" transform="translate(1 5)" filter="url(#contact)" opacity=".44"/>
+    <path d="M297.34568 182.77856C299.80088 216.9912 283.90632 236.3996 274.32928 249.97272C259.42208 265.686 240.53992 287.11136 192.56848 288.30992C151.87992 289.91768 131.88632 272.02288 115.09856 256.48032C93.21296 232.42464 87.49648 218.18976 86.40176 182.77856C86.29792 161.06896 94.67112 139.4016 109.30376 120.33904C129.8192 91.36768 162.43904 81.65512 192.56848 79.65488C224.18072 78.42992 249.32232 94.37112 266.48232 111.54608C288.44976 134.70768 295.19584 154.59832 297.32984 182.77856Z" fill="url(#paper)"/>
+    <rect x="40" y="40" width="304" height="304" rx="23" fill="none" stroke="url(#rim)" stroke-width="5"/>
+  </g>
+</svg>

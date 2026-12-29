@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>GoldPoint</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <clipPath id="contour"><rect x="40" y="40" width="304" height="304" rx="45"/></clipPath>
+    <linearGradient id="leather" x2=".58" y2="1"><stop offset="0" stop-color="#ffcb26"/><stop offset="1" stop-color="#a65600"/></linearGradient>
+    <linearGradient id="pocket" x2=".51" y2="1"><stop offset="0" stop-color="#ffda3d"/><stop offset=".55" stop-color="#f8b404"/><stop offset="1" stop-color="#e28c00"/></linearGradient>
+    <linearGradient id="card" x2=".05" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#d8d4c8"/></linearGradient>
+    <linearGradient id="paper" x2=".48" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#f7f4ed"/></linearGradient>
+  </defs>
+  <rect x="40" y="40" width="304" height="304" rx="45" transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity=".23"/>
+  <rect x="40" y="40" width="304" height="304" rx="45" transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity=".19"/>
+  <g clip-path="url(#contour)">
+    <path fill="url(#leather)" d="M40 40H344V344H40Z"/>
+    <path d="M40 110V40H344V99Q341 44 300 44H86Q44 44 40 110Z" fill="#fff08d" opacity=".72"/>
+    <rect x="87" y="77" width="218" height="60" rx="15" fill="#7c3c00" filter="url(#ambient)" opacity=".65"/>
+    <rect x="85" y="74" width="218" height="50" rx="15" fill="url(#card)"/>
+    <rect x="40" y="103" width="304" height="236" rx="44" fill="url(#pocket)"/>
+    <path d="M41 165V147Q41 103 84 103H300Q344 103 344 147Q339 108 300 108H84Q44 108 41 150Z" fill="#ffed8e"/>
+    <path fill="#a55300" opacity=".23" d="M154 305L192 343H347V212L276 145L218 184L177 145L134 149L184 245Z"/>
+    <path fill="none" stroke="#8b4402" stroke-width="3.2" d="M85 55L94.6 55M102.1 55L111.7 55M119.2 55L128.8 55M136.3 55L145.9 55M153.4 55L163 55M170.5 55L180 55M187.6 55L197.1 55M204.7 55L214.2 55M221.8 55L231.3 55M238.9 55L248.4 55M255.9 55L265.5 55M273 55L282.6 55M290.1 55L299.7 55M307.1 56.1L315.8 60M321.6 64.8L327 72.7M329.4 79.8L330 89.3M330 96.8L330 106.4M330 113.9L330 123.5M330 131L330 140.6M330 148.1L330 157.7M330 165.2L330 174.8M330 182.3L330 191.9M330 199.4L330 209M330 216.5L330 226.1M330 233.6L330 243.2M330 250.7L330 260.2M330 267.8L330 277.3M330 284.9L330 294.4M329.4 301.9L326.2 310.9M321.8 317L314.4 322.9M307.4 325.8L298 327M290.5 327L280.9 327M273.4 327L263.8 327M256.3 327L246.7 327M239.2 327L229.6 327M222.1 327L212.5 327M205 327L195.4 327M187.9 327L178.3 327M170.8 327L161.2 327M153.7 327L144.1 327M136.6 327L127 327M119.5 327L109.9 327M102.4 327L92.8 327M85.3 327L75.9 325.6M69 322.6L61.7 316.5M57.5 310.3L54.4 301.2M54 293.7L54 284.2M54 276.6L54 267.1M54 259.5L54 250M54 242.4L54 232.9M54 225.3L54 215.8M54 208.3L54 198.7M54 191.2L54 181.6M54 174.1L54 164.5M54 157L54 147.4M54 139.9L54 130.3M54 122.8L54 113.2M54 105.7L54 96.1M54 88.6L54.8 79.1M57.3 72L62.9 64.3M68.8 59.6L77.6 55.9" opacity=".64" transform="translate(0 2)"/>
+    <path fill="none" stroke="#ffed97" stroke-width="3.2" d="M85 55L94.6 55M102.1 55L111.7 55M119.2 55L128.8 55M136.3 55L145.9 55M153.4 55L163 55M170.5 55L180 55M187.6 55L197.1 55M204.7 55L214.2 55M221.8 55L231.3 55M238.9 55L248.4 55M255.9 55L265.5 55M273 55L282.6 55M290.1 55L299.7 55M307.1 56.1L315.8 60M321.6 64.8L327 72.7M329.4 79.8L330 89.3M330 96.8L330 106.4M330 113.9L330 123.5M330 131L330 140.6M330 148.1L330 157.7M330 165.2L330 174.8M330 182.3L330 191.9M330 199.4L330 209M330 216.5L330 226.1M330 233.6L330 243.2M330 250.7L330 260.2M330 267.8L330 277.3M330 284.9L330 294.4M329.4 301.9L326.2 310.9M321.8 317L314.4 322.9M307.4 325.8L298 327M290.5 327L280.9 327M273.4 327L263.8 327M256.3 327L246.7 327M239.2 327L229.6 327M222.1 327L212.5 327M205 327L195.4 327M187.9 327L178.3 327M170.8 327L161.2 327M153.7 327L144.1 327M136.6 327L127 327M119.5 327L109.9 327M102.4 327L92.8 327M85.3 327L75.9 325.6M69 322.6L61.7 316.5M57.5 310.3L54.4 301.2M54 293.7L54 284.2M54 276.6L54 267.1M54 259.5L54 250M54 242.4L54 232.9M54 225.3L54 215.8M54 208.3L54 198.7M54 191.2L54 181.6M54 174.1L54 164.5M54 157L54 147.4M54 139.9L54 130.3M54 122.8L54 113.2M54 105.7L54 96.1M54 88.6L54.8 79.1M57.3 72L62.9 64.3M68.8 59.6L77.6 55.9"/>
+    <path fill="#8c4600" transform="translate(2 6)" opacity=".62" filter="url(#ambient)" d="M132 145H175L206 203L237 145H280L193 306H151L185 244Z"/>
+    <path fill="url(#paper)" d="M132 145H175L206 203L237 145H280L193 306H151L185 244Z"/>
+    <path fill="#ded7cb" opacity=".55" d="M185 244L163 203H206Z"/>
+  </g>
+</svg>

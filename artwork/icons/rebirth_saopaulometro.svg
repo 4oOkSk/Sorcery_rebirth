@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>São Paulo Metro</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <linearGradient id="enamel" x2=".32" y2="1"><stop offset="0" stop-color="#105aaa"/><stop offset="0.5" stop-color="#004393"/><stop offset="1" stop-color="#002e75"/></linearGradient>
+    <linearGradient id="sign" x2=".75" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#f9fafb"/><stop offset="1" stop-color="#e0e9f6"/></linearGradient>
+    <clipPath id="contour"><rect x="40" y="40" width="304" height="304" rx="23"/></clipPath>
+    <clipPath id="signFace"><path d="M203.9525 144.25125l44.555 47.74 -44.555 47.74V144.25125ZM297 87v210H87V87h210ZM248.5075 191.99125l15.28625 -16.38L191.79 103.625l-71.98625 71.995 15.28625 16.37125 -15.28625 16.37125 71.98625 72.00375 71.995 -72.00375 -15.2775 -16.37125ZM179.645 239.7225V144.25125l-44.555 47.74 44.555 47.73125Z"/></clipPath>
+  </defs>
+  <rect x="40" y="40" width="304" height="304" rx="23" fill="#10161c" opacity=".23" transform="translate(0 5)" filter="url(#ambient)"/>
+  <rect x="40" y="40" width="304" height="304" rx="23" fill="#10161c" opacity=".19" transform="translate(0 2)" filter="url(#contact)"/>
+  <g clip-path="url(#contour)">
+    <path d="M0 0H384V384H0Z" fill="url(#enamel)"/>
+    <path d="M40 321V63A23 23 0 0 1 63 40H321L63 44A19 19 0 0 0 44 63Z" fill="#fff" opacity=".36"/>
+    <path d="M344 63V321A23 23 0 0 1 321 344H63L321 340A19 19 0 0 0 340 321Z" fill="#091121" opacity=".18"/>
+    <path d="M41 192L192 41L343 192L192 343Z" fill="#2d69b8" opacity=".28"/>
+    <path d="M87 297L162 372H364V154L297 87Z" fill="#001d56" opacity=".42"/>
+    <path d="M203.9525 144.25125l44.555 47.74 -44.555 47.74V144.25125ZM297 87v210H87V87h210ZM248.5075 191.99125l15.28625 -16.38L191.79 103.625l-71.98625 71.995 15.28625 16.37125 -15.28625 16.37125 71.98625 72.00375 71.995 -72.00375 -15.2775 -16.37125ZM179.645 239.7225V144.25125l-44.555 47.74 44.555 47.73125Z" fill="#002255" opacity=".73" transform="translate(2 5)" filter="url(#contact)"/>
+    <path d="M203.9525 144.25125l44.555 47.74 -44.555 47.74V144.25125ZM297 87v210H87V87h210ZM248.5075 191.99125l15.28625 -16.38L191.79 103.625l-71.98625 71.995 15.28625 16.37125 -15.28625 16.37125 71.98625 72.00375 71.995 -72.00375 -15.2775 -16.37125ZM179.645 239.7225V144.25125l-44.555 47.74 44.555 47.73125Z" fill="url(#sign)"/>
+    <g clip-path="url(#signFace)">
+      <path d="M85 192H298V302H85Z" fill="#c5d6eb" opacity=".22"/>
+      <path d="M85 192L191 85H85ZM298 192L191 85H298Z" fill="#ffffff" opacity=".57"/>
+    </g>
+  </g>
+</svg>

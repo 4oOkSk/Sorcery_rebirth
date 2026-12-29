@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>三井のｶｰｼｪｱｰｽﾞ</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <linearGradient id="tires" x2=".36" y2="1"><stop offset="0" stop-color="#0b1634"/><stop offset="1" stop-color="#26476d"/></linearGradient>
+    <linearGradient id="green" x2=".36" y2="1"><stop offset="0" stop-color="#23d132"/><stop offset="0.5" stop-color="#02ac23"/><stop offset="1" stop-color="#01832b"/></linearGradient>
+    <linearGradient id="blue" x2=".36" y2="1"><stop offset="0" stop-color="#0757cc"/><stop offset="0.5" stop-color="#0046b6"/><stop offset="1" stop-color="#00318b"/></linearGradient>
+    <linearGradient id="glass" x2=".36" y2="1"><stop offset="0" stop-color="#feffff"/><stop offset="1" stop-color="#dce9f8"/></linearGradient>
+    <linearGradient id="stripe" x2=".36" y2="1"><stop offset="0" stop-color="#ff3441"/><stop offset="0.5" stop-color="#ff001e"/><stop offset="1" stop-color="#d5001a"/></linearGradient>
+    <linearGradient id="lamp" x2=".36" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#fffefb"/><stop offset="1" stop-color="#eceef2"/></linearGradient>
+    <clipPath id="hood"><path d="M29 235C29 201 42 176 63 158Q75 146 90 146H294Q309 146 321 158C342 176 355 201 355 235C355 294 343 313 300 313H84C41 313 29 294 29 235Z"/></clipPath>
+    <clipPath id="glassCut"><path d="M79 151L104 84Q108 73 120 72Q192 68 264 72Q276 73 280 84L305 151Z"/></clipPath>
+  </defs>
+  <g transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity="0.23">
+    <rect x="56" y="277" width="50" height="66" rx="16"/>
+    <rect x="278" y="277" width="50" height="66" rx="16"/>
+    <path d="M56 173L51 155H39Q24 155 24 139Q24 122 40 122H51Q66 122 68 138L73 160ZM328 173L333 155H345Q360 155 360 139Q360 122 344 122H333Q318 122 316 138L311 160Z"/>
+    <path d="M57 149L92 64Q100 45 122 43Q190 37 262 43Q284 45 292 64L327 149Z"/>
+    <path d="M29 235C29 201 42 176 63 158Q75 146 90 146H294Q309 146 321 158C342 176 355 201 355 235C355 294 343 313 300 313H84C41 313 29 294 29 235Z"/>
+  </g>
+  <g transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity="0.19">
+    <rect x="56" y="277" width="50" height="66" rx="16"/>
+    <rect x="278" y="277" width="50" height="66" rx="16"/>
+    <path d="M56 173L51 155H39Q24 155 24 139Q24 122 40 122H51Q66 122 68 138L73 160ZM328 173L333 155H345Q360 155 360 139Q360 122 344 122H333Q318 122 316 138L311 160Z"/>
+    <path d="M57 149L92 64Q100 45 122 43Q190 37 262 43Q284 45 292 64L327 149Z"/>
+    <path d="M29 235C29 201 42 176 63 158Q75 146 90 146H294Q309 146 321 158C342 176 355 201 355 235C355 294 343 313 300 313H84C41 313 29 294 29 235Z"/>
+  </g>
+  <rect x="56" y="277" width="50" height="66" rx="16" fill="url(#tires)"/>
+  <rect x="56" y="277" width="50" height="66" rx="16" fill="none" stroke="#91b7df" stroke-width="3.5" stroke-opacity="0.74"/>
+  <rect x="278" y="277" width="50" height="66" rx="16" fill="url(#tires)"/>
+  <rect x="278" y="277" width="50" height="66" rx="16" fill="none" stroke="#91b7df" stroke-width="3.5" stroke-opacity="0.74"/>
+  <path d="M57 149L92 64Q100 45 122 43Q190 37 262 43Q284 45 292 64L327 149Z" fill="url(#green)"/>
+  <path d="M62 141L94 65Q101 47 123 45Q190 39 261 45Q282 47 290 65L321 141" fill="none" stroke="#aaf683" stroke-width="3" stroke-opacity="0.59"/>
+  <path d="M79 151L104 84Q108 73 120 72Q192 68 264 72Q276 73 280 84L305 151Z" fill="url(#glass)"/>
+  <path d="M79 151L104 84Q108 73 120 72Q192 68 264 72Q276 73 280 84L305 151Z" fill="none" stroke="#004e56" stroke-width="3" stroke-opacity="0.48"/>
+  <g clip-path="url(#glassCut)">
+    <path d="M63 156L176 43H214L101 156ZM120 156L233 43H246L133 156Z" fill="#fff" opacity="0.55"/>
+  </g>
+  <path d="M56 173L51 155H39Q24 155 24 139Q24 122 40 122H51Q66 122 68 138L73 160ZM328 173L333 155H345Q360 155 360 139Q360 122 344 122H333Q318 122 316 138L311 160Z" fill="url(#blue)"/>
+  <path d="M26 139Q26 124 40 124H51Q64 124 66 139M318 139Q320 124 333 124H344Q358 124 358 139" fill="none" stroke="#7bb0ff" stroke-width="3" stroke-opacity="0.56"/>
+  <path d="M29 235C29 201 42 176 63 158Q75 146 90 146H294Q309 146 321 158C342 176 355 201 355 235C355 294 343 313 300 313H84C41 313 29 294 29 235Z" fill="#151e32" opacity="0.25" transform="translate(1 4)" filter="url(#contact)"/>
+  <path d="M29 235C29 201 42 176 63 158Q75 146 90 146H294Q309 146 321 158C342 176 355 201 355 235C355 294 343 313 300 313H84C41 313 29 294 29 235Z" fill="url(#blue)"/>
+  <path d="M29 235C29 201 42 176 63 158Q75 146 90 146H294Q309 146 321 158C342 176 355 201 355 235" fill="none" stroke="#548be0" stroke-width="2.8" stroke-opacity="0.65"/>
+  <g clip-path="url(#hood)">
+    <path d="M300 159L365 224V313H153L81 241L93 222L81 210L94 191L81 178Z" fill="#001f69" opacity="0.28"/>
+    <path d="M81 159H300L281 178H81ZM81 191H273L254 210H81ZM81 222H249L230 241H81Z" fill="#170a38" opacity="0.36" transform="translate(1 4)" filter="url(#contact)"/>
+    <path d="M81 159H300L281 178H81ZM81 191H273L254 210H81ZM81 222H249L230 241H81Z" fill="url(#stripe)"/>
+    <path d="M81 160H298M81 192H271M81 223H247" fill="none" stroke="#ff9189" stroke-width="2" stroke-opacity="0.6"/>
+    <path d="M48 259Q46 246 59 248C95 254 101 259 108 275Q113 286 102 286H72Q52 286 48 259ZM336 259Q338 246 325 248C289 254 283 259 276 275Q271 286 282 286H312Q332 286 336 259Z" fill="#001834" opacity="0.36" transform="translate(1 4)" filter="url(#contact)"/>
+    <path d="M48 259Q46 246 59 248C95 254 101 259 108 275Q113 286 102 286H72Q52 286 48 259ZM336 259Q338 246 325 248C289 254 283 259 276 275Q271 286 282 286H312Q332 286 336 259Z" fill="url(#lamp)"/>
+    <path d="M59 301H325Q315 313 300 313H84Q69 313 59 301Z" fill="#012568" opacity="0.28"/>
+  </g>
+  <path d="M29 235C29 294 41 313 84 313H300C343 313 355 294 355 235" fill="none" stroke="#548be0" stroke-width="2.8" stroke-opacity=".65"/>
+</svg>

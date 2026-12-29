@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>CBC Mobile</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <linearGradient id="wallet" x2=".3" y2="1"><stop offset="0" stop-color="#1166da"/><stop offset=".53" stop-color="#0049b9"/><stop offset="1" stop-color="#013ca2"/></linearGradient>
+    <linearGradient id="cyan" x2=".35" y2="1"><stop offset="0" stop-color="#20c1f6"/><stop offset=".5" stop-color="#00a9eb"/><stop offset="1" stop-color="#0095d5"/></linearGradient>
+    <clipPath id="card"><path d="M40 102Q40 60 80 60H293Q332 60 332 102V298H40Z"/></clipPath>
+  </defs>
+  <rect x="40" y="42" width="304" height="299" rx="41" transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity=".23"/>
+  <rect x="40" y="42" width="304" height="299" rx="41" transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity=".19"/>
+  <rect x="40" y="42" width="304" height="299" rx="41" fill="url(#wallet)"/>
+  <path d="M43 85Q43 44 82 44H302" fill="none" stroke="#438eed" stroke-width="3"/>
+  <g clip-path="url(#card)">
+    <path d="M40 59H334V302H40Z" fill="url(#cyan)"/>
+    <path d="M41 273V102Q41 61 80 61H293" fill="none" stroke="#87e2ff" stroke-width="3" stroke-opacity=".74"/>
+    <path d="M166 153L198 185L88 189L119 220L95 248L165 318H353V214L295 155L268 162L217 99Z" fill="#034d97" opacity=".24"/>
+    <g fill="#005b9c" filter="url(#contact)" transform="translate(1 4)" opacity=".43">
+      <circle cx="192" cy="127" r="37"/>
+      <path d="M88 172Q119 165 155 161C174 181 204 178 219 157L295 155V189H88ZM150 204V223C137 214 113 216 113 229C113 242 136 244 150 234V254C126 264 85 258 85 229C85 200 126 194 150 204ZM295 204V223C282 214 258 216 258 229C258 242 281 244 295 234V254C271 264 230 258 230 229C230 200 271 194 295 204ZM159 201H208Q227 201 227 216Q227 225 215 229Q228 231 228 242Q228 257 208 257H159Z"/>
+    </g>
+    <circle cx="192" cy="127" r="37" fill="#fff"/>
+    <path d="M88 172Q119 165 155 161C174 181 204 178 219 157L295 155V189H88ZM150 204V223C137 214 113 216 113 229C113 242 136 244 150 234V254C126 264 85 258 85 229C85 200 126 194 150 204ZM295 204V223C282 214 258 216 258 229C258 242 281 244 295 234V254C271 264 230 258 230 229C230 200 271 194 295 204ZM159 201H208Q227 201 227 216Q227 225 215 229Q228 231 228 242Q228 257 208 257H159ZM183 213V224H197Q204 224 204 218Q204 213 197 213ZM183 234V245H197Q204 245 204 239Q204 234 197 234Z" fill="#fff" fill-rule="evenodd"/>
+  </g>
+  <path d="M40 278Q42 289 58 289H325Q342 289 344 278V300Q344 341 303 341H81Q40 341 40 300Z" fill="url(#wallet)"/>
+  <path d="M43 285Q48 290 58 290H325" fill="none" stroke="#2a82e7" stroke-width="3"/>
+</svg>

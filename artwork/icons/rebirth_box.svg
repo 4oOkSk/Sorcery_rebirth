@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Box</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <linearGradient id="blue" x2=".36" y2="1"><stop offset="0" stop-color="#13b3f4"/><stop offset=".55" stop-color="#0098df"/><stop offset="1" stop-color="#0685ce"/></linearGradient>
+    <linearGradient id="lid" x2=".7" y2="1"><stop offset="0" stop-color="#52d4ff"/><stop offset="1" stop-color="#009ee9"/></linearGradient>
+    <clipPath id="box"><rect x="40" y="40" width="304" height="304" rx="23"/></clipPath>
+  </defs>
+  <rect x="40" y="40" width="304" height="304" rx="23" transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity=".23"/>
+  <rect x="40" y="40" width="304" height="304" rx="23" transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity=".19"/>
+  <g clip-path="url(#box)">
+    <path d="M40 40H344V344H40Z" fill="url(#blue)"/>
+    <path d="M40 40H344L305 75H79Z" fill="url(#lid)"/>
+    <path d="M40 40L79 75H40ZM344 40L305 75H344Z" fill="#006aad" opacity=".48"/>
+    <path d="M40 76H344" stroke="#00699c" stroke-width="3" stroke-opacity=".4"/>
+    <path d="M42 315V63Q42 42 63 42H320M40 78H344" fill="none" stroke="#a8edff" stroke-width="3" stroke-opacity=".46"/>
+    <path d="M87 239L211 363H352V211L307 166L276 192L249 166L230 185L199 169L134 171L90 129Z" fill="#00558d" opacity=".22"/>
+    <path d="M74 206V134A9 9 0 0 1 92 134V170A44.5 44.5 0 1 1 74 206ZM93 206A25.5 25.5 0 1 0 144 206A25.5 25.5 0 1 0 93 206ZM151 206A44.5 44.5 0 1 0 240 206A44.5 44.5 0 1 0 151 206ZM170 206A25.5 25.5 0 1 1 221 206A25.5 25.5 0 1 1 170 206ZM237 177A9.4 9.4 0 0 1 251 165L272 191L293 165A9.4 9.4 0 0 1 307 177L284 206L307 235A9.4 9.4 0 0 1 293 247L272 221L251 247A9.4 9.4 0 0 1 237 235L260 206Z" transform="translate(1 4)" filter="url(#contact)" fill="#03517c" opacity=".44"/>
+    <path d="M74 206V134A9 9 0 0 1 92 134V170A44.5 44.5 0 1 1 74 206ZM93 206A25.5 25.5 0 1 0 144 206A25.5 25.5 0 1 0 93 206Z" fill="#fff" fill-rule="evenodd"/>
+    <path d="M151 206A44.5 44.5 0 1 0 240 206A44.5 44.5 0 1 0 151 206ZM170 206A25.5 25.5 0 1 1 221 206A25.5 25.5 0 1 1 170 206ZM237 177A9.4 9.4 0 0 1 251 165L272 191L293 165A9.4 9.4 0 0 1 307 177L284 206L307 235A9.4 9.4 0 0 1 293 247L272 221L251 247A9.4 9.4 0 0 1 237 235L260 206Z" fill="#fff" fill-rule="evenodd"/>
+    <path d="M40 317Q40 340 64 340H320Q344 340 344 317V346H40Z" fill="#046fa7"/>
+  </g>
+</svg>

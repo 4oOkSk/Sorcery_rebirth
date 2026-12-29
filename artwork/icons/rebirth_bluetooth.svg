@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Bluetooth</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <linearGradient id="radio" x2=".56" y2="1"><stop offset="0" stop-color="#18a0ff"/><stop offset=".5" stop-color="#0078f6"/><stop offset="1" stop-color="#005acb"/></linearGradient>
+    <linearGradient id="rune" x2=".37" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#eaf2ff"/></linearGradient>
+    <clipPath id="button"><circle cx="192" cy="188" r="158"/></clipPath>
+  </defs>
+  <circle cx="192" cy="194" r="159" transform="translate(0 5)" fill="#10161c" opacity=".23" filter="url(#ambient)"/>
+  <circle cx="192" cy="194" r="159" transform="translate(0 2)" fill="#10161c" opacity=".19" filter="url(#contact)"/>
+  <circle cx="192" cy="196" r="158" fill="#004899"/>
+  <g clip-path="url(#button)">
+    <circle cx="192" cy="188" r="158" fill="url(#radio)"/>
+    <path d="M34 190A158 158 0 0 1 320 95A159 159 0 0 0 34 190Z" fill="#67bdff"/>
+    <path d="M183 68L354 239V359H233L183 308V281L129 238L169 188L129 138L143 125L183 164Z" fill="#003888" opacity=".28"/>
+    <path d="M182.9638875 68.0486l72.24705 72.2482125L207.50775 188l47.7031875 47.7031875 -72.24705 72.2482125V212.703125l-39.73425 39.7575 -14.440575 -14.463825L178.6486875 188l-49.859625 -49.9968 14.440575 -14.4626625 39.73425 39.7563375V68.0486zm20.3205 49.338825v46.1361375l23.06865 -23.0674875 -23.06865 -23.06865zm0 95.1111v46.11405l23.06865 -23.06865 -23.06865 -23.0454Z" transform="translate(2 5)" fill-rule="evenodd" fill="#002d68" opacity=".62" filter="url(#contact)"/>
+    <path d="M182.9638875 68.0486l72.24705 72.2482125L207.50775 188l47.7031875 47.7031875 -72.24705 72.2482125V212.703125l-39.73425 39.7575 -14.440575 -14.463825L178.6486875 188l-49.859625 -49.9968 14.440575 -14.4626625 39.73425 39.7563375V68.0486zm20.3205 49.338825v46.1361375l23.06865 -23.0674875 -23.06865 -23.06865zm0 95.1111v46.11405l23.06865 -23.06865 -23.06865 -23.0454Z" fill-rule="evenodd" fill="url(#rune)"/>
+  </g>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>腾讯会议</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <linearGradient id="lens" x2=".72" y2="1"><stop offset="0" stop-color="#1288ff"/><stop offset="1" stop-color="#0049e0"/></linearGradient>
+    <linearGradient id="group" x2=".28" y2="1"><stop offset="0" stop-color="#0865f6"/><stop offset="1" stop-color="#003bb8"/></linearGradient>
+    <linearGradient id="camera" x2=".72" y2="1"><stop offset="0" stop-color="#118bff"/><stop offset="1" stop-color="#0064f6"/></linearGradient>
+    <linearGradient id="ribbon" x2=".42" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#eff5ff"/></linearGradient>
+    <linearGradient id="fold" x2=".26" y2="1"><stop offset="0" stop-color="#cae4ff"/><stop offset="1" stop-color="#6aa1ff"/></linearGradient>
+    <clipPath id="screen"><rect x="30" y="62" width="260" height="190" rx="18"/></clipPath>
+  </defs>
+  <path d="M30 104Q30 62 72 62H248Q290 62 290 104V132L326 106Q354 89 354 120V230Q354 261 327 246L290 220V280Q290 322 248 322H72Q30 322 30 280Z" transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity=".23"/>
+  <path d="M30 104Q30 62 72 62H248Q290 62 290 104V132L326 106Q354 89 354 120V230Q354 261 327 246L290 220V280Q290 322 248 322H72Q30 322 30 280Z" transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity=".19"/>
+  <path fill="url(#group)" d="M30 104Q30 62 72 62H248Q290 62 290 104V132L326 106Q354 89 354 120V230Q354 261 327 246L290 220V280Q290 322 248 322H72Q30 322 30 280Z"/>
+  <path fill="url(#lens)" d="M273 144L326 106Q354 89 354 120V227Q354 258 327 241L273 203Z"/>
+  <path fill="#003ba8" opacity=".4" d="M290 131L310 117V232L290 219Z"/>
+  <path fill="#002e95" opacity=".5" d="M30 207H290V238Q290 258 270 258H50Q30 258 30 238Z"/>
+  <path fill="url(#camera)" d="M30 104Q30 60 72 60H248Q290 60 290 104V232Q290 251 271 251H49Q30 251 30 232Z"/>
+  <path fill="#96d5ff" opacity=".53" d="M30 202V104Q30 60 72 60H248Q280 60 288 88Q277 63 248 63H72Q33 63 33 104Z"/>
+  <g clip-path="url(#screen)">
+    <path d="M73 203L128 258H300V173L203 100L164 140L128 100Z" fill="#003799" opacity=".25"/>
+    <path d="M87 215L64 193Q51 180 64 165L128 100L165 138L203 100L262 164Q276 178 262 193L240 215L203 178L165 215L128 178Z" fill="#053b98" filter="url(#contact)" transform="translate(1 4)" opacity=".55"/>
+    <path d="M87 215L64 193Q51 180 64 165L128 100L165 138L203 100L262 164Q276 178 262 193L240 215L203 178L165 215L128 178Z" fill="url(#ribbon)"/>
+    <path d="M87 215L64 193Q51 180 64 165L128 100V178Z" fill="#dbeeff"/>
+    <path d="M128 100L165 138L128 178Z" fill="url(#fold)"/>
+  </g>
+  <path fill="#002579" opacity=".33" d="M88 310L100 322H174L128 276L112 277ZM180 310L192 322H248L264 320L220 276L204 277Z"/>
+  <g fill="url(#ribbon)">
+    <circle cx="115" cy="274" r="15"/><circle cx="207" cy="274" r="15"/>
+    <path d="M85 310C85 281 145 281 145 310ZM177 310C177 281 237 281 237 310Z"/>
+  </g>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Wise</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <clipPath id="face"><circle cx="192" cy="189" r="158"/></clipPath>
+    <linearGradient id="edge" x2=".3" y2="1"><stop offset="0" stop-color="#bbff89"/><stop offset="1" stop-color="#459d0e"/></linearGradient>
+    <linearGradient id="lime" x2=".6" y2="1"><stop offset="0" stop-color="#a9ff57"/><stop offset=".56" stop-color="#85ef39"/><stop offset="1" stop-color="#63dd1b"/></linearGradient>
+    <linearGradient id="flag" x2=".46" y2="1"><stop offset="0" stop-color="#194721"/><stop offset="1" stop-color="#0b3016"/></linearGradient>
+    <clipPath id="symbol"><path d="M142.392 151.221L84 219.45H188.265L199.974 187.266H155.298L182.595 155.703L182.685 154.875L164.937 124.32H244.794L182.892 294.645H225.246L300 89.355H106.887L142.392 151.221Z"/></clipPath>
+  </defs>
+  <circle cx="192" cy="192" r="161" transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity=".23"/>
+  <circle cx="192" cy="192" r="161" transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity=".19"/>
+  <circle cx="192" cy="192" r="161" fill="url(#edge)"/>
+  <circle cx="192" cy="189" r="158" fill="url(#lime)"/>
+  <g clip-path="url(#face)">
+    <path fill="#efffdc" opacity=".4" d="M34 190V29H352V154Q320 36 192 35Q59 36 34 190Z"/>
+    <path fill="#276600" opacity=".12" d="M84 219.45L225 360.45H352V141.35L300 89.35H107L142.4 151.25Z"/>
+    <path d="M142.392 151.221L84 219.45H188.265L199.974 187.266H155.298L182.595 155.703L182.685 154.875L164.937 124.32H244.794L182.892 294.645H225.246L300 89.355H106.887L142.392 151.221Z" fill="#295f0e" opacity=".45" transform="translate(1 4)" filter="url(#contact)"/>
+    <path d="M142.392 151.221L84 219.45H188.265L199.974 187.266H155.298L182.595 155.703L182.685 154.875L164.937 124.32H244.794L182.892 294.645H225.246L300 89.355H106.887L142.392 151.221Z" fill="url(#flag)"/>
+    <path d="M103 89H300L244 124H165L143 151Z" fill="#fff" opacity=".079" clip-path="url(#symbol)"/>
+  </g>
+</svg>

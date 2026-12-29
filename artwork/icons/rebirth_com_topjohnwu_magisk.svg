@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Magisk</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <clipPath id="contour"><circle cx="192" cy="192" r="161"/></clipPath>
+    <clipPath id="mask"><circle cx="192" cy="188" r="157"/></clipPath>
+    <linearGradient id="turquoise" x2=".57" y2="1"><stop offset="0" stop-color="#19ccc4"/><stop offset=".52" stop-color="#00aca3"/><stop offset="1" stop-color="#00928f"/></linearGradient>
+    <linearGradient id="porcelain" x2=".35" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#dff9f8"/></linearGradient>
+    <linearGradient id="gold" x2=".51" y2="1"><stop offset="0" stop-color="#ffdc20"/><stop offset="1" stop-color="#ff9e00"/></linearGradient>
+    <linearGradient id="flame" x2=".5" y2="1"><stop offset="0" stop-color="#ff7831"/><stop offset="1" stop-color="#ef421f"/></linearGradient>
+    <linearGradient id="cobalt" x2=".13" y2="1"><stop offset="0" stop-color="#1d3e9a"/><stop offset="1" stop-color="#1d2465"/></linearGradient>
+    <linearGradient id="blush" x2=".46" y2="1"><stop offset="0" stop-color="#ffd9e2"/><stop offset="1" stop-color="#ffabbc"/></linearGradient>
+    <linearGradient id="ink" x2=".49" y2="1"><stop offset="0" stop-color="#292b30"/><stop offset="1" stop-color="#0e1117"/></linearGradient>
+  </defs>
+  <circle cx="192" cy="192" r="161" transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity=".23"/>
+  <circle cx="192" cy="192" r="161" transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity=".19"/>
+  <circle cx="192" cy="192" r="161" fill="#006b69"/>
+  <g clip-path="url(#contour)">
+    <circle cx="192" cy="184" r="161" fill="url(#turquoise)"/>
+    <path fill="#8afff2" opacity=".53" d="M31 187V29H349V159Q314 36 192 36Q57 36 31 187Z"/>
+  </g>
+  <g clip-path="url(#mask)">
+    <path fill="#003a41" opacity=".17" d="M103 234L224 355L357 288V177L264 84L226 101L192 101L147 68L113 114L125 211Z"/>
+    <path fill="#002b37" opacity=".57" transform="translate(2 5)" filter="url(#contact)" d="M153 65Q191 51 191 98V190Q180 166 174 111Q173 76 153 65ZM231 65Q193 51 193 98V190Q204 166 210 111Q211 76 231 65ZM120 84Q130 72 147 68C169 88 152 111 178 155Q142 126 120 84ZM264 84Q254 72 237 68C215 88 232 111 206 155Q242 126 264 84ZM115 88Q135 127 170 154C125 134 82 128 115 88ZM269 88Q249 127 214 154C259 134 302 128 269 88ZM99 119C113 152 152 138 171 164Q113 200 99 119ZM285 119C271 152 232 138 213 164Q271 200 285 119ZM97 137Q117 205 174 173Q137 192 129 220Q94 211 97 137ZM287 137Q267 205 210 173Q247 192 255 220Q290 211 287 137ZM123 246Q151 263 177 224Q164 267 175 303Q149 284 123 246ZM261 246Q233 263 207 224Q220 267 209 303Q235 284 261 246ZM180 228Q192 242 204 228Q212 263 192 338Q172 263 180 228Z"/>
+    <path fill="url(#gold)" d="M153 65Q191 51 191 98V190Q180 166 174 111Q173 76 153 65ZM231 65Q193 51 193 98V190Q204 166 210 111Q211 76 231 65Z"/>
+    <path fill="url(#porcelain)" d="M120 84Q130 72 147 68C169 88 152 111 178 155Q142 126 120 84ZM264 84Q254 72 237 68C215 88 232 111 206 155Q242 126 264 84Z"/>
+    <path fill="url(#flame)" d="M115 88Q135 127 170 154C125 134 82 128 115 88ZM269 88Q249 127 214 154C259 134 302 128 269 88Z"/>
+    <path fill="url(#cobalt)" d="M99 119C113 152 152 138 171 164Q113 200 99 119ZM285 119C271 152 232 138 213 164Q271 200 285 119Z"/>
+    <path fill="url(#blush)" d="M97 137Q117 205 174 173Q137 192 129 220Q94 211 97 137ZM287 137Q267 205 210 173Q247 192 255 220Q290 211 287 137Z"/>
+    <path fill="url(#porcelain)" d="M123 246Q151 263 177 224Q164 267 175 303Q149 284 123 246ZM261 246Q233 263 207 224Q220 267 209 303Q235 284 261 246Z"/>
+    <path fill="#00353e" opacity=".6" transform="translate(1 5)" filter="url(#contact)" d="M84 199Q118 253 154 209C174 182 202 196 188 214C160 209 153 252 118 241Q93 232 84 199ZM300 199Q266 253 230 209C210 182 182 196 196 214C224 209 231 252 266 241Q291 232 300 199Z"/>
+    <path fill="url(#ink)" d="M84 199Q118 253 154 209C174 182 202 196 188 214C160 209 153 252 118 241Q93 232 84 199ZM300 199Q266 253 230 209C210 182 182 196 196 214C224 209 231 252 266 241Q291 232 300 199ZM180 228Q192 242 204 228Q212 263 192 338Q172 263 180 228Z"/>
+    <path fill="#000" opacity=".2" d="M192 235L204 228Q212 263 192 338Z"/>
+  </g>
+</svg>

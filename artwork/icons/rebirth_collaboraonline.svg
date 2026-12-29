@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Collabora Office</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <clipPath id="contour"><path d="M55 88Q55 76 67 76H117L121 57Q123 46 134 48L178 55L182 37Q184 26 195 28L317 53Q328 55 325 67L282 226L291 235L165 357L135 331H67Q55 331 55 319Z"/></clipPath>
+    <clipPath id="front"><rect x="55" y="76" width="149" height="255" rx="11"/></clipPath>
+    <linearGradient id="slides" x2=".33" y2="1"><stop offset="0" stop-color="#ff9805"/><stop offset="1" stop-color="#f04a00"/></linearGradient>
+    <linearGradient id="sheet" x2=".57" y2="1"><stop offset="0" stop-color="#18cf59"/><stop offset="1" stop-color="#008234"/></linearGradient>
+    <linearGradient id="paper" x2=".22" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#e9edf2"/></linearGradient>
+    <linearGradient id="fold" x2=".52" y2="1"><stop offset="0" stop-color="#6b53ae"/><stop offset="1" stop-color="#3d2d80"/></linearGradient>
+  </defs>
+  <path d="M55 88Q55 76 67 76H117L121 57Q123 46 134 48L178 55L182 37Q184 26 195 28L317 53Q328 55 325 67L282 226L291 235L165 357L135 331H67Q55 331 55 319Z" transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity=".23"/>
+  <path d="M55 88Q55 76 67 76H117L121 57Q123 46 134 48L178 55L182 37Q184 26 195 28L317 53Q328 55 325 67L282 226L291 235L165 357L135 331H67Q55 331 55 319Z" transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity=".19"/>
+  <path fill="url(#slides)" d="M148 174L182 37Q184 26 195 28L317 53Q328 55 325 67L282 234Z"/>
+  <path fill="#fff" opacity=".38" d="M181 43Q182 25 195 28L317 53Q324 55 325 60L316 56L195 32Q185 30 181 43Z"/>
+  <g transform="rotate(11 287 87)" fill="#fff">
+    <path fill-rule="evenodd" d="M266 65H312V109H266ZM271 70V104H307V70Z"/>
+    <path d="M288 75A12 12 0 1 0 300 88H288ZM291 74V85H302A11 11 0 0 0 291 74Z"/>
+  </g>
+  <path fill="#633200" opacity=".44" filter="url(#ambient)" transform="translate(4 4)" d="M145 50L255 68Q267 70 265 82L248 207L144 169Z"/>
+  <path fill="url(#sheet)" d="M96 188L121 57Q123 46 134 48L255 68Q267 70 265 82L244 231Z"/>
+  <path fill="#e2ffeb" opacity=".41" d="M120 63Q121 45 134 48L255 68Q262 69 264 74L255 71L134 52Q124 50 120 63Z"/>
+  <path d="M213 87H252V132H213ZM232.5 87V132M213 102H252M213 117H252" fill="none" stroke="#fff" stroke-width="4"/>
+  <path fill="#15422c" d="M115 77H194Q204 77 204 88V179L115 172Z" opacity=".56" transform="translate(3 3)" filter="url(#ambient)"/>
+  <rect x="55" y="76" width="149" height="255" rx="11" fill="url(#paper)"/>
+  <path d="M71 104H144M71 122H130M71 140H115" fill="none" stroke="#513192" stroke-width="9"/>
+  <g clip-path="url(#front)">
+    <path d="M104 174L168 239L104 302L135 331H204V145L165 107Z" fill="#332c58" opacity=".26" filter="url(#contact)" transform="translate(2 5)"/>
+  </g>
+  <path fill="url(#fold)" d="M104 169L165 108L292 234L165 357L104 297L168 233Z"/>
+  <path fill="#331765" d="M104 297L167 233L196 273Z"/>
+  <path fill="#7c69c3" d="M105 169L165 108L292 234L165 114L109 172Z"/>
+  <path fill="#c8c9d0" stroke="#fff" stroke-width="4" d="M100 169L167 234L100 299Z"/>
+</svg>

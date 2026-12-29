@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>VirusTotal</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <clipPath id="contour"><path d="M43 54H331Q352 54 352 75V309Q352 330 331 330H43Q26 330 35 314L104 192L35 70Q26 54 43 54Z"/></clipPath>
+    <linearGradient id="paper" x2=".32" y2="1"><stop offset="0" stop-color="#405cfc"/><stop offset="0.5" stop-color="#2948fb"/><stop offset="1" stop-color="#1931db"/></linearGradient>
+    <linearGradient id="inlay" x2=".32" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#fdfcfa"/><stop offset="1" stop-color="#ecebea"/></linearGradient>
+  </defs>
+  <path d="M43 54H331Q352 54 352 75V309Q352 330 331 330H43Q26 330 35 314L104 192L35 70Q26 54 43 54Z" fill="#10161c" transform="translate(0 5)" filter="url(#ambient)" opacity=".23"/>
+  <path d="M43 54H331Q352 54 352 75V309Q352 330 331 330H43Q26 330 35 314L104 192L35 70Q26 54 43 54Z" fill="#10161c" transform="translate(0 2)" filter="url(#contact)" opacity=".19"/>
+  <g clip-path="url(#contour)">
+    <path d="M20 20H364V364H20Z" fill="url(#paper)"/>
+    <path d="M43 54H331Q352 54 352 75V309Q352 330 331 330H43Q26 330 35 314L104 192L35 70Q26 54 43 54Z" fill="none" stroke="#fff" stroke-width="5" stroke-opacity=".26" transform="translate(0 1)"/>
+    <path d="M32 54L104 192L199 192Z" fill="#8eabff" opacity=".15"/>
+    <path d="M32 330L104 192H199Z" fill="#101fa3" opacity=".34"/>
+    <path d="M94 285.45L150 341.45H362V156.55L304 98.55L294 108V276H112Z" fill="#050f85" opacity=".28"/>
+    <path d="M189.1125 192L94 285.45h210V98.55H94zM283 266.55H140.2l75.57375 -73.92L140.2 117.45H283z" fill="#081578" transform="translate(1 4)" filter="url(#contact)" opacity=".48"/>
+    <path d="M189.1125 192L94 285.45h210V98.55H94zM283 266.55H140.2l75.57375 -73.92L140.2 117.45H283z" fill="url(#inlay)"/>
+    <path d="M94 98.55L140.2 117.45L215.77 192.63L189.11 192Z" fill="#e6ecff"/>
+    <path d="M94 285.45L140.2 266.55L215.77 192.63L189.11 192Z" fill="#fff"/>
+  </g>
+</svg>

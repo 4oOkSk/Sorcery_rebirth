@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>コスモの公式</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <linearGradient id="under" x2=".36" y2="1"><stop offset="0" stop-color="#039796"/><stop offset="1" stop-color="#00575d"/></linearGradient>
+    <linearGradient id="card" x2=".36" y2="1"><stop offset="0" stop-color="#2dc7ba"/><stop offset="0.5" stop-color="#00a79e"/><stop offset="1" stop-color="#008a84"/></linearGradient>
+    <linearGradient id="indigo" x2=".36" y2="1"><stop offset="0" stop-color="#044691"/><stop offset="0.5" stop-color="#002479"/><stop offset="1" stop-color="#001054"/></linearGradient>
+    <linearGradient id="red" x2=".36" y2="1"><stop offset="0" stop-color="#ff5925"/><stop offset="0.5" stop-color="#ff3000"/><stop offset="1" stop-color="#e21a03"/></linearGradient>
+    <linearGradient id="ivory" x2=".36" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#fffefb"/><stop offset="1" stop-color="#eceef2"/></linearGradient>
+    <linearGradient id="ink" x2=".36" y2="1"><stop offset="0" stop-color="#262b38"/><stop offset="0.5" stop-color="#0b1021"/><stop offset="1" stop-color="#080f15"/></linearGradient>
+    <clipPath id="plate"><rect x="40" y="40" width="304" height="299" rx="23"/></clipPath>
+  </defs>
+  <g transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity="0.23">
+    <rect x="40" y="41" width="304" height="303" rx="23"/>
+  </g>
+  <g transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity="0.19">
+    <rect x="40" y="41" width="304" height="303" rx="23"/>
+  </g>
+  <rect x="40" y="41" width="304" height="303" rx="23" fill="url(#under)"/>
+  <rect x="40" y="40" width="304" height="299" rx="23" fill="url(#card)"/>
+  <g clip-path="url(#plate)">
+    <path d="M49 132Q102 72 175 46H319Q336 46 336 64V187Q290 234 227 260H75Q49 260 49 236Z" fill="url(#indigo)"/>
+    <path d="M49 167C75 114 149 72 234 46H318Q345 46 336 78V121C307 186 166 251 92 250Q49 250 49 220Z" fill="#09194e" opacity="0.38" transform="translate(1 4)" filter="url(#contact)"/>
+    <path d="M49 167C75 114 149 72 234 46H318Q345 46 336 78V121C307 186 166 251 92 250Q49 250 49 220Z" fill="url(#red)"/>
+    <path d="M50 167C75 114 149 72 234 46H318Q342 46 336 78" fill="none" stroke="#ff916e" stroke-width="2.5" stroke-opacity="0.62"/>
+    <path d="M68 188C68 136 201 57 271 58C304 58 320 68 318 91C313 143 177 217 108 217C82 217 68 207 68 188Z" fill="#991801" opacity="0.4" transform="translate(1 4)" filter="url(#contact)"/>
+    <path d="M68 188C68 136 201 57 271 58C304 58 320 68 318 91C313 143 177 217 108 217C82 217 68 207 68 188Z" fill="url(#ivory)"/>
+    <path d="M68 188C68 136 201 57 271 58C304 58 320 68 318 91C298 58 245 60 188 86C127 114 89 151 68 188Z" fill="#fff" opacity="0.78"/>
+    <path d="M104 273H86A24 24 0 0 0 86 321H104V310H86A13 13 0 0 1 86 284H104ZM107 297A26 25 0 1 0 159 297A26 25 0 1 0 107 297ZM119 297A14 14 0 1 0 147 297A14 14 0 1 0 119 297ZM200 273H176A14.5 14.5 0 0 0 176 302H188A4 4 0 0 1 188 310H163V321H188A14.5 14.5 0 0 0 188 292H176A4 4 0 0 1 176 284H200ZM207 321V273H249Q264 273 264 289V321H252V290Q252 284 246 284H241V321H229V284H219V321ZM268 297C268 283 279 272 294 272C311 272 323 287 323 307Q323 323 307 323Q268 323 268 297ZM280 297Q280 311 305 311Q311 311 311 305C311 294 304 283 294 283A14 14 0 0 0 280 297Z" fill="#064947" opacity="0.53" fill-rule="evenodd" transform="translate(1 4)" filter="url(#contact)"/>
+    <path d="M104 273H86A24 24 0 0 0 86 321H104V310H86A13 13 0 0 1 86 284H104ZM107 297A26 25 0 1 0 159 297A26 25 0 1 0 107 297ZM119 297A14 14 0 1 0 147 297A14 14 0 1 0 119 297ZM200 273H176A14.5 14.5 0 0 0 176 302H188A4 4 0 0 1 188 310H163V321H188A14.5 14.5 0 0 0 188 292H176A4 4 0 0 1 176 284H200ZM207 321V273H249Q264 273 264 289V321H252V290Q252 284 246 284H241V321H229V284H219V321ZM268 297C268 283 279 272 294 272C311 272 323 287 323 307Q323 323 307 323Q268 323 268 297ZM280 297Q280 311 305 311Q311 311 311 305C311 294 304 283 294 283A14 14 0 0 0 280 297Z" fill="url(#ink)" fill-rule="evenodd"/>
+  </g>
+  <rect x="40" y="40" width="304" height="299" rx="23" fill="none" stroke="#9afcf1" stroke-width="3" stroke-opacity="0.32"/>
+</svg>

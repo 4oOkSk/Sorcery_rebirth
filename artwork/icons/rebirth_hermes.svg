@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Hermes</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <clipPath id="contour"><path d="M77 62H338Q358 62 353 82L297 306Q293 322 276 322H46Q26 322 31 302L57 198L34 99Q25 62 77 62Z"/></clipPath>
+    <linearGradient id="air" x2=".32" y2="1"><stop offset="0" stop-color="#29baf2"/><stop offset="0.5" stop-color="#009cde"/><stop offset="1" stop-color="#007cbf"/></linearGradient>
+    <linearGradient id="paper" x2=".32" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#fdfcfb"/><stop offset="1" stop-color="#f0efed"/></linearGradient>
+    <linearGradient id="rim" x2=".45" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".42"/><stop offset=".53" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#231529" stop-opacity=".19"/></linearGradient>
+  </defs>
+  <path d="M77 62H338Q358 62 353 82L297 306Q293 322 276 322H46Q26 322 31 302L57 198L34 99Q25 62 77 62Z" fill="#10161c" transform="translate(0 5)" filter="url(#ambient)" opacity=".23"/>
+  <path d="M77 62H338Q358 62 353 82L297 306Q293 322 276 322H46Q26 322 31 302L57 198L34 99Q25 62 77 62Z" fill="#10161c" transform="translate(0 2)" filter="url(#contact)" opacity=".19"/>
+  <g clip-path="url(#contour)">
+    <path d="M16 16H368V368H16Z" fill="url(#air)"/>
+    <path d="M57 198L93 329H22Z" fill="#0067a7"/>
+    <path d="M57 198L166 62H320L91 322Z" fill="#71dafe" opacity=".13"/>
+    <path d="M57 198L91 322L165 248Z" fill="#0080c1"/>
+    <path d="M104.06 156.63L279 331.57H345L359 162.16L312 115.16L283 123L188 140Z" fill="#003f84" opacity=".26"/>
+    <path d="M290.18 115.16L279.68 156.64H301.43L312 115.16M266.1 210.4H287.8L298.2 169.6H276.42M252.32 264.83H273.86L284.42 223.36H262.82M264.75 169.59H127.5V178.79L160.91 210.4H254.4M278.5 115.15H72V126.31L104.06 156.63H268M184.28 232.43L218.58 264.83H240.63L251.13 223.36H184.28" fill="#004077" transform="translate(1 4)" filter="url(#contact)" opacity=".5"/>
+    <path d="M290.18 115.16L279.68 156.64H301.43L312 115.16M266.1 210.4H287.8L298.2 169.6H276.42M252.32 264.83H273.86L284.42 223.36H262.82" fill="#e1f5ff"/>
+    <path d="M264.75 169.59H127.5V178.79L160.91 210.4H254.4M278.5 115.15H72V126.31L104.06 156.63H268M184.28 232.43L218.58 264.83H240.63L251.13 223.36H184.28" fill="url(#paper)"/>
+    <path d="M77 62H338Q358 62 353 82L297 306Q293 322 276 322H46Q26 322 31 302L57 198L34 99Q25 62 77 62Z" fill="none" stroke="url(#rim)" stroke-width="5"/>
+  </g>
+</svg>

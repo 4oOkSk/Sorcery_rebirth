@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Radarr</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <linearGradient id="tray" x2=".3" y2="1"><stop offset="0" stop-color="#505158"/><stop offset="1" stop-color="#27292e"/></linearGradient>
+    <linearGradient id="back" x2=".5" y2="1"><stop offset="0" stop-color="#ffb608"/><stop offset="1" stop-color="#d87900"/></linearGradient>
+    <linearGradient id="frame" x2=".54" y2="1"><stop offset="0" stop-color="#ffdb30"/><stop offset="1" stop-color="#ffb708"/></linearGradient>
+    <linearGradient id="fold" x2=".37" y2="1"><stop offset="0" stop-color="#49474b"/><stop offset="1" stop-color="#1a1b20"/></linearGradient>
+    <linearGradient id="tab" x2=".36" y2="1"><stop offset="0" stop-color="#ffeb78"/><stop offset="1" stop-color="#ffc600"/></linearGradient>
+    <clipPath id="folder"><path d="M47 328L55 145Q56 124 74 124H98Q105 124 111 114L115 109Q119 101 130 101H210Q218 101 223 94L230 85Q235 78 245 78H308Q329 78 329 98V328Z"/></clipPath>
+  </defs>
+  <path d="M31 282Q31 268 49 260L63 66Q64 49 83 49H191L210 31H265Q281 31 281 54H288Q303 54 303 78H311Q329 78 329 97V259Q353 265 353 282V329Q353 353 329 353H55Q31 353 31 329Z" transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity=".23"/>
+  <path d="M31 282Q31 268 49 260L63 66Q64 49 83 49H191L210 31H265Q281 31 281 54H288Q303 54 303 78H311Q329 78 329 97V259Q353 265 353 282V329Q353 353 329 353H55Q31 353 31 329Z" transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity=".19"/>
+  <path d="M30 281Q30 261 69 254H315Q354 261 354 281V329Q354 354 329 354H55Q30 354 30 329Z" fill="#24252b" stroke="#71737a" stroke-width="3"/>
+  <path d="M45 274L63 67Q64 49 83 49H186Q193 49 199 41L202 37Q207 30 216 30H265Q281 30 281 46V274Z" fill="url(#back)" stroke="#ffc83b" stroke-width="3"/>
+  <g fill="url(#fold)"><rect x="75" y="62" width="18" height="13" rx="4"/><rect x="73" y="83" width="18" height="13" rx="4"/><rect x="71" y="104" width="18" height="13" rx="4"/></g>
+  <path d="M68 245L85 92Q86 74 104 74H202Q210 74 215 67L220 60Q225 54 233 54H288Q303 54 303 70V245Z" fill="#f6f2ee" stroke="#fff" stroke-width="3"/>
+  <g fill="#34353b"><rect x="98" y="87" width="18" height="13" rx="4"/><rect x="96" y="108" width="18" height="13" rx="4"/></g>
+  <g clip-path="url(#folder)">
+    <path d="M44 75H330V330H44Z" fill="url(#frame)"/>
+    <path d="M146 280L207 341H344V252L284 192L176 130Z" fill="#c87500" opacity=".22"/>
+    <g fill="url(#fold)">
+      <rect x="71" y="138" width="21" height="15" rx="4"/><rect x="70" y="164" width="21" height="15" rx="4"/><rect x="69" y="190" width="21" height="15" rx="4"/><rect x="68" y="216" width="21" height="15" rx="4"/><rect x="67" y="242" width="21" height="15" rx="4"/><rect x="66" y="268" width="21" height="15" rx="4"/><rect x="65" y="294" width="21" height="15" rx="4"/>
+      <path d="M156 273Q136 272 136 254V153C136 127 160 113 182 126L274 180Q296 193 287 221Q285 210 270 201L171 144Q156 135 156 152Z"/>
+      <path d="M146 278Q157 283 169 276L274 215Q287 228 272 237L181 291Q159 304 146 278Z"/>
+      <path d="M177 168L244 207L177 246Z"/>
+    </g>
+    <path d="M55 145Q56 124 74 124H98Q105 124 111 114L115 109Q119 101 130 101H210Q218 101 223 94L230 85Q235 78 245 78H308Q329 78 329 98" fill="none" stroke="#fff7ae" stroke-width="6" stroke-opacity=".6"/>
+  </g>
+  <path d="M30 278C35 286 58 281 58 300V312Q58 322 68 322H265Q271 322 276 315H320Q328 315 328 305V299C328 283 350 285 354 278V329Q354 354 329 354H55Q30 354 30 329Z" fill="url(#tray)" stroke="#899099" stroke-opacity=".48" stroke-width="3"/>
+  <path d="M249 295Q249 281 263 281H283Q309 281 309 307V321H318Q324 321 321 326L305 345Q301 350 297 345L281 326Q278 321 284 321H292V307Q292 298 283 298H253Q249 298 249 295Z" fill="#171921" transform="translate(1 4)" opacity=".68" filter="url(#contact)"/>
+  <path d="M249 295Q249 281 263 281H283Q309 281 309 307V321H318Q324 321 321 326L305 345Q301 350 297 345L281 326Q278 321 284 321H292V307Q292 298 283 298H253Q249 298 249 295Z" fill="url(#tab)"/>
+</svg>

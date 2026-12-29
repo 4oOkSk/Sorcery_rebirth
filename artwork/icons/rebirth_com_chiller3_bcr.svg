@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>BCR</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <clipPath id="contour"><circle cx="192" cy="192" r="160"/></clipPath>
+    <linearGradient id="leaf" x2=".68" y2="1"><stop offset="0" stop-color="#56b84c"/><stop offset=".45" stop-color="#32953f"/><stop offset="1" stop-color="#16752d"/></linearGradient>
+    <linearGradient id="handset" x2=".6" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#eff6ef"/></linearGradient>
+  </defs>
+  <circle cx="192" cy="192" r="160" transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity=".23"/>
+  <circle cx="192" cy="192" r="160" transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity=".19"/>
+  <g clip-path="url(#contour)">
+    <circle cx="192" cy="192" r="160" fill="url(#leaf)"/>
+    <path d="M32 192A160 160 0 0 1 352 192C341 -14 43 -14 32 192Z" fill="#b9ee9b" opacity=".52"/>
+    <path d="M111 252L109 212L96 150L138 124L326 312L201 370L102 277Z" fill="#094824" opacity=".3"/>
+    <path d="M121 196V253M94 252A27 27 0 0 0 148 252M121 280V295" stroke="#104e24" stroke-width="8" filter="url(#contact)" transform="translate(1 4)" fill="none"/>
+    <path d="M94 252A27 27 0 0 0 148 252M121 280V295" stroke="#fff" stroke-width="8" fill="none"/>
+    <g fill="#fff"><circle cx="94" cy="252" r="4"/><circle cx="121" cy="295" r="4"/><rect x="110" y="210" width="22" height="54" rx="11"/></g>
+    <path fill="#11421c" opacity=".6" transform="translate(3 5)" filter="url(#ambient)" d="M80 137Q80 119 97 119H125Q138 119 142 133L149 160Q152 169 144 177L120 201Q147 244 187 267L211 242Q219 234 230 237L258 244Q271 247 271 262V291Q271 307 255 307C173 307 80 219 80 137Z"/>
+    <path fill="url(#handset)" d="M80 137Q80 119 97 119H125Q138 119 142 133L149 160Q152 169 144 177L120 201Q147 244 187 267L211 242Q219 234 230 237L258 244Q271 247 271 262V291Q271 307 255 307C173 307 80 219 80 137Z"/>
+    <path fill="#dbe9db" d="M80 137C83 218 175 302 255 303Q269 303 271 289Q272 307 255 307C173 307 80 219 80 137Z"/>
+  </g>
+</svg>

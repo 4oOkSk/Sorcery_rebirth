@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>PicPay</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <linearGradient id="paper" x2=".28" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".49" stop-color="#fffefa"/><stop offset="1" stop-color="#eeece8"/></linearGradient>
+    <clipPath id="contour"><path d="M40 108Q40 86 66 79L272 36Q297 31 302 53L311 85H322Q344 85 344 109V308Q344 334 318 334H66Q40 334 40 308Z"/></clipPath>
+    <linearGradient id="bill" x2=".42" y2="1"><stop offset="0" stop-color="#54d47d"/><stop offset="1" stop-color="#037532"/></linearGradient>
+    <linearGradient id="wallet" x2=".35" y2="1"><stop offset="0" stop-color="#2fc86a"/><stop offset=".5" stop-color="#13ad51"/><stop offset="1" stop-color="#00943c"/></linearGradient>
+  </defs>
+  <path d="M40 108Q40 86 66 79L272 36Q297 31 302 53L311 85H322Q344 85 344 109V308Q344 334 318 334H66Q40 334 40 308Z" transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity=".23"/>
+  <path d="M40 108Q40 86 66 79L272 36Q297 31 302 53L311 85H322Q344 85 344 109V308Q344 334 318 334H66Q40 334 40 308Z" transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity=".19"/>
+  <g clip-path="url(#contour)">
+    <path d="M40 33H344V334H40Z" fill="url(#bill)"/>
+    <path d="M62 79L292 32L302 43L72 92Z" fill="#097c39"/>
+    <path d="M40 102Q40 83 66 83H323Q350 83 350 112V340H40Z" fill="#036e32"/>
+    <path d="M40 109Q40 92 62 92H329Q344 92 344 110V328H40Z" fill="url(#wallet)"/>
+    <path d="M42 298V109Q42 94 62 94H326" stroke="#a0f8bb" stroke-width="4" fill="none" stroke-opacity=".54"/>
+    <path d="M84 301.726L123.274 341H352V318L197 163L170 171H117.93L117 185H84ZM232.167 182.116L352 301.949V166.283L300 114.283Z" fill="#05612e" opacity=".33"/>
+    <path d="M232.167 182.116H300V114.283H232.167Z" fill="#0da04b"/>
+    <path d="M40 310Q40 331 63 331H324Q344 331 344 310V337H40Z" fill="#057332"/>
+    <path d="M232.167 114.283V182.116H300V114.283ZM243.471 125.587H288.696V170.812H243.471ZM254.775 136.891V159.508H277.392V136.891ZM117.93 148.195V176.77H148.314C167.592 176.77 178.536 186.13 178.536 203.221C178.536 220.744 167.592 230.32 148.314 230.32H117.921V176.77H84V301.726H117.921V258.886H150.051C189.048 258.886 211.386 237.718 211.386 202.006C211.386 168.067 189.048 148.204 150.06 148.204Z" fill-rule="evenodd" transform="translate(1 4)" filter="url(#contact)" fill="#034f24" opacity=".65"/>
+    <path d="M232.167 114.283V182.116H300V114.283ZM243.471 125.587H288.696V170.812H243.471ZM254.775 136.891V159.508H277.392V136.891ZM117.93 148.195V176.77H148.314C167.592 176.77 178.536 186.13 178.536 203.221C178.536 220.744 167.592 230.32 148.314 230.32H117.921V176.77H84V301.726H117.921V258.886H150.051C189.048 258.886 211.386 237.718 211.386 202.006C211.386 168.067 189.048 148.204 150.06 148.204Z" fill="url(#paper)" fill-rule="evenodd"/>
+    <path d="M84 176.77H117.92V230Z" fill="#fff"/>
+  </g>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>ElevenLabs</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <linearGradient id="rim" x2=".56" y2="1"><stop offset="0" stop-color="#494c55"/><stop offset="0.5" stop-color="#30333a"/><stop offset="1" stop-color="#22252a"/></linearGradient>
+    <linearGradient id="felt" x2=".5" y2="1"><stop offset="0" stop-color="#22252b"/><stop offset="0.5" stop-color="#0f1116"/><stop offset="1" stop-color="#191b1f"/></linearGradient>
+    <linearGradient id="rib" x2="1" y2=".08"><stop offset="0" stop-color="#393c42"/><stop offset="0.5" stop-color="#25292e"/><stop offset="1" stop-color="#1d1e23"/></linearGradient>
+    <linearGradient id="paper" x2=".42" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#fffefb"/><stop offset="1" stop-color="#e7e9ef"/></linearGradient>
+    <clipPath id="grille"><rect x="62" y="65" width="260" height="248" rx="20"/></clipPath>
+  </defs>
+  <rect x="36" y="44" width="312" height="296" rx="34" transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity=".23"/>
+  <rect x="36" y="44" width="312" height="296" rx="34" transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity=".19"/>
+  <rect x="36" y="44" width="312" height="296" rx="34" fill="url(#rim)"/>
+  <path d="M36 195V78Q36 44 70 44H314Q343 44 348 76Q341 48 314 48H70Q41 48 40 78Z" fill="#747883"/>
+  <path d="M36 305Q40 335 71 335H314Q344 335 348 305Q348 340 314 340H70Q36 340 36 305Z" fill="#15161a"/>
+  <rect x="62" y="69" width="260" height="248" rx="20" fill="#55575f"/>
+  <g clip-path="url(#grille)">
+    <path d="M62 65H322V313H62Z" fill="url(#felt)"/>
+    <g fill="url(#rib)">
+      <path d="M62 65H89V313H62Z"/><path d="M112 65H137V313H112Z"/>
+      <path d="M160 65H185V313H160Z"/><path d="M208 65H233V313H208Z"/>
+      <path d="M256 65H281V313H256Z"/><path d="M304 65H323V313H304Z"/>
+    </g>
+    <rect x="62" y="65" width="260" height="248" rx="20" stroke="#07090c" stroke-width="11" fill="none" opacity=".62" filter="url(#ambient)"/>
+    <path d="M136 282L173 319H331V185L247 102L211 141L173 102Z" fill="#020309" opacity=".43"/>
+    <path d="M136.52625 102V282H173.514V102ZM210.486 102V282H247.47375V102Z" transform="translate(3 5)" fill="#000" opacity=".78" filter="url(#contact)"/>
+    <path d="M136.52625 102V282H173.514V102ZM210.486 102V282H247.47375V102Z" fill="url(#paper)"/>
+  </g>
+</svg>

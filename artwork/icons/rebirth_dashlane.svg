@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Dashlane</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <clipPath id="tile"><rect x="40" y="40" width="298" height="297" rx="48"/></clipPath>
+    <linearGradient id="mint" x2=".57" y2="1"><stop offset="0" stop-color="#55f5cf"/><stop offset="1" stop-color="#13cdb5"/></linearGradient>
+    <linearGradient id="ocean" x2=".8" y2="1"><stop offset="0" stop-color="#05474e"/><stop offset="1" stop-color="#002c36"/></linearGradient>
+    <linearGradient id="paper" x2=".43" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#eaf9f8"/></linearGradient>
+  </defs>
+  <g transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity=".23">
+    <rect x="40" y="40" width="298" height="297" rx="48"/>
+    <rect x="46" y="47" width="298" height="297" rx="48"/>
+  </g>
+  <g transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity=".19">
+    <rect x="40" y="40" width="298" height="297" rx="48"/>
+    <rect x="46" y="47" width="298" height="297" rx="48"/>
+  </g>
+  <rect x="46" y="47" width="298" height="297" rx="48" fill="url(#mint)"/>
+  <g clip-path="url(#tile)">
+    <path fill="url(#ocean)" d="M40 40H338V337H40Z"/>
+    <path fill="#97f9ee" opacity=".23" d="M40 281V40H299L320 51Q308 43 290 43H89Q43 43 43 89Z"/>
+    <path fill="#001722" opacity=".33" d="M117 284L192 359H361V211L274 124L254 137L222 106L210 121L181 92H117Z"/>
+    <path fill="#00191e" opacity=".86" filter="url(#contact)" transform="translate(2 5)" d="M116 82Q116 75 123 78L145 87Q150 89 150 94V290Q150 298 143 295L121 286Q116 284 116 279ZM158 82Q158 75 165 78L187 87Q192 89 192 94V149Q192 156 185 153L163 144Q158 142 158 137ZM199 109Q199 102 206 105L228 114Q233 116 233 121V174Q233 181 226 178L204 169Q199 167 199 162ZM241 141Q241 134 248 137L270 146Q275 148 275 153V240Q275 247 268 244L246 235Q241 233 241 228ZM199 207Q199 200 206 203L228 212Q233 214 233 219V273Q233 280 226 277L204 268Q199 266 199 261ZM158 225Q158 218 165 221L187 230Q192 232 192 237V290Q192 297 185 294L163 285Q158 283 158 278Z"/>
+    <path fill="url(#paper)" d="M116 82Q116 75 123 78L145 87Q150 89 150 94V290Q150 298 143 295L121 286Q116 284 116 279ZM158 82Q158 75 165 78L187 87Q192 89 192 94V149Q192 156 185 153L163 144Q158 142 158 137ZM199 109Q199 102 206 105L228 114Q233 116 233 121V174Q233 181 226 178L204 169Q199 167 199 162ZM241 141Q241 134 248 137L270 146Q275 148 275 153V240Q275 247 268 244L246 235Q241 233 241 228ZM199 207Q199 200 206 203L228 212Q233 214 233 219V273Q233 280 226 277L204 268Q199 266 199 261ZM158 225Q158 218 165 221L187 230Q192 232 192 237V290Q192 297 185 294L163 285Q158 283 158 278Z"/>
+  </g>
+</svg>

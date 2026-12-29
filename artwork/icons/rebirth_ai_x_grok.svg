@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Grok</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <linearGradient id="rim" x2=".24" y2="1"><stop offset="0" stop-color="#96969b"/><stop offset=".46" stop-color="#6b6c71"/><stop offset="1" stop-color="#57595f"/></linearGradient>
+    <linearGradient id="obsidian" x2=".32" y2="1"><stop offset="0" stop-color="#333335"/><stop offset="0.5" stop-color="#222223"/><stop offset="1" stop-color="#0e0e10"/></linearGradient>
+    <linearGradient id="porcelain" x2=".32" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#f7f7f6"/><stop offset="1" stop-color="#e9ecef"/></linearGradient>
+    <clipPath id="face"><circle cx="192" cy="191" r="156"/></clipPath>
+  </defs>
+  <g transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity=".23">
+    <circle cx="192" cy="191" r="161"/>
+    <path d="M253 109A102 102 0 0 0 110 250L50 326L147 241C114 220 111 171 141 140Q181 102 229 127ZM133 276L158 257C218 291 291 222 254 158L152 232L334 48L276 136A102 102 0 0 1 133 276Z"/>
+  </g>
+  <g transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity=".19">
+    <circle cx="192" cy="191" r="161"/>
+    <path d="M253 109A102 102 0 0 0 110 250L50 326L147 241C114 220 111 171 141 140Q181 102 229 127ZM133 276L158 257C218 291 291 222 254 158L152 232L334 48L276 136A102 102 0 0 1 133 276Z"/>
+  </g>
+  <circle cx="192" cy="191" r="161" fill="#0b0b0f" transform="translate(0 4)"/>
+  <circle cx="192" cy="191" r="161" fill="url(#rim)"/>
+  <circle cx="192" cy="191" r="156" fill="url(#obsidian)"/>
+  <g clip-path="url(#face)">
+    <path d="M119 123L240 99L278 134L363 219V364H220L133 276L115 261Z" fill="#000" opacity=".39"/>
+    <path d="M152 232L314 70L338 94L189 269Z" fill="#050508" opacity=".43"/>
+  </g>
+  <path d="M253 109A102 102 0 0 0 110 250L50 326L147 241C114 220 111 171 141 140Q181 102 229 127ZM133 276L158 257C218 291 291 222 254 158L152 232L334 48L276 136A102 102 0 0 1 133 276Z" fill="#000" opacity=".67" transform="translate(2 6)" filter="url(#ambient)"/>
+  <path d="M253 109A102 102 0 0 0 110 250L50 326L147 241C114 220 111 171 141 140Q181 102 229 127ZM133 276L158 257C218 291 291 222 254 158L152 232L334 48L276 136A102 102 0 0 1 133 276Z" fill="#b6bcc0" transform="translate(0 2)"/>
+  <path d="M253 109A102 102 0 0 0 110 250L50 326L147 241C114 220 111 171 141 140Q181 102 229 127ZM133 276L158 257C218 291 291 222 254 158L152 232L334 48L276 136A102 102 0 0 1 133 276Z" fill="url(#porcelain)"/>
+  <path d="M152 232L334 48L264 142Z" fill="#fff" opacity=".64"/>
+</svg>

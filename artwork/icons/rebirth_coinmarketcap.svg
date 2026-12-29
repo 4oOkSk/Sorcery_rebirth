@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>CoinMarketCap</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <clipPath id="contour"><circle cx="192" cy="192" r="161"/></clipPath>
+    <clipPath id="disk"><circle cx="192" cy="188" r="156"/></clipPath>
+    <linearGradient id="rim" x2=".25" y2="1"><stop offset="0" stop-color="#5283ff"/><stop offset=".5" stop-color="#193ede"/><stop offset="1" stop-color="#001491"/></linearGradient>
+    <linearGradient id="azure" x2=".49" y2="1"><stop offset="0" stop-color="#3269ff"/><stop offset="1" stop-color="#0036ef"/></linearGradient>
+    <linearGradient id="blue" x2=".63" y2="1"><stop offset="0" stop-color="#284cff"/><stop offset="1" stop-color="#002fca"/></linearGradient>
+  </defs>
+  <circle cx="192" cy="192" r="161" transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity=".23"/>
+  <circle cx="192" cy="192" r="161" transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity=".19"/>
+  <circle cx="192" cy="192" r="161" fill="url(#rim)"/>
+  <circle cx="192" cy="188" r="156" fill="url(#azure)"/>
+  <circle cx="192" cy="190" r="137" fill="url(#blue)" stroke="#719dff" stroke-width="2" stroke-opacity=".26"/>
+  <g clip-path="url(#disk)">
+    <path fill="#00148c" opacity=".36" d="M119 251L226 358L353 323L365 230L263 128L267 198L227 158L213 179L185 151L174 186L149 208Z"/>
+    <g transform="translate(2 5)" opacity=".62" filter="url(#contact)" fill="#051a8b">
+      <path d="M253 254A91 91 0 1 1 283 189C283 226 240 225 240 192V174Q240 148 226 169L196 211Q182 230 182 205V164Q182 140 168 163L118 243" stroke="#051a8b" stroke-width="19" fill="none"/>
+      <circle cx="253" cy="254" r="9.5"/>
+    </g>
+    <path d="M253 254A91 91 0 1 1 283 189C283 226 240 225 240 192V174Q240 148 226 169L196 211Q182 230 182 205V164Q182 140 168 163L118 243" stroke="#fff" stroke-width="19" fill="none"/>
+    <circle cx="253" cy="254" r="9.5" fill="#fff"/>
+  </g>
+</svg>

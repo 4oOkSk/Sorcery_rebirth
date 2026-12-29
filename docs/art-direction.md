@@ -8,7 +8,7 @@ Design each illustration from the application's actual purpose and recognizable 
 
 ## SVG migration
 
-The migration covers all 675 GPT illustrations; [stats](../catalog/stats.json) records progress. Batch 1 includes 18 redraws, 13 with early edge deformation. For each batch, choose subjects individually, draw clean contours and preserve intentional negative space. Avoid automatic tracing or stock containers. Keep the previous method, model and digest under `authoring.previous`. `authoring.kind` identifies `svg-redraw`, `gpt` and `optical` sources. Keep one file per ID, set `format` and recompute the top-level `source_sha256` over that file.
+The migration covers all 675 former GPT illustrations across Batches 1–25 (675/675 completed); [stats](../catalog/stats.json) records counts. For each batch, choose subjects individually, draw clean contours and preserve intentional negative space. Avoid automatic tracing or stock containers. Keep the previous method, model and digest under `authoring.previous`. `authoring.kind` identifies `svg-redraw`, `gpt` and `optical` sources. Keep one file per ID, set `format` and recompute the top-level `source_sha256` over that file.
 
 Use a `0 0 384 384` viewBox, path-based lettering, restrained 45° cast shadows and a subtle upper-left highlight. Match the silhouette with separate contact and ambient Gaussian blurs. SVGs are self-contained; the [validator](../tools/artwork.py) accepts a bounded set of shapes, gradients, clips and filters with local references. Review sheets at 384, 192 and 48 px on both light and dark backgrounds, checking silhouettes, corners, shadow falloff and legibility. Retain transparent clearance on all sides.
 

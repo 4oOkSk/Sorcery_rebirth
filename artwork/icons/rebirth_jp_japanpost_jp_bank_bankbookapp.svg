@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>ゆうちょ通帳</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <clipPath id="contour"><path d="M36 273L73 116Q79 91 105 89L307 73Q341 70 343 107L349 271Q350 300 322 300H290Q281 311 264 311H62Q30 311 36 273Z"/></clipPath>
+    <clipPath id="leafClip"><path d="M32 278L63 147Q68 124 96 123L310 120Q316 120 319 122L287 286Q283 315 261 315H58Q26 315 32 278Z"/></clipPath>
+    <linearGradient id="green" x2=".35" y2="1"><stop offset="0" stop-color="#1cb52a"/><stop offset="0.5" stop-color="#009617"/><stop offset="1" stop-color="#00770d"/></linearGradient>
+    <linearGradient id="crease" x2="1" y2=".1"><stop offset="0" stop-color="#579800"/><stop offset="0.5" stop-color="#97da03"/><stop offset="1" stop-color="#d0fa2a"/></linearGradient>
+    <linearGradient id="ink" x2=".35" y2="1"><stop offset="0" stop-color="#079912"/><stop offset="1" stop-color="#007810"/></linearGradient>
+    <linearGradient id="leaf" x2=".35" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="0.5" stop-color="#fff"/><stop offset="1" stop-color="#efefed"/></linearGradient>
+  </defs>
+  <path d="M36 273L73 116Q79 91 105 89L307 73Q341 70 343 107L349 271Q350 300 322 300H290Q281 311 264 311H62Q30 311 36 273Z" fill="#10161c" transform="translate(0 5)" filter="url(#ambient)" opacity="0.23"/>
+  <path d="M36 273L73 116Q79 91 105 89L307 73Q341 70 343 107L349 271Q350 300 322 300H290Q281 311 264 311H62Q30 311 36 273Z" fill="#10161c" transform="translate(0 2)" filter="url(#contact)" opacity="0.19"/>
+  <g clip-path="url(#contour)">
+    <path d="M36 273L73 116Q79 91 105 89L307 73Q341 70 343 107L349 271Q350 300 322 300H290Q281 311 264 311H62Q30 311 36 273Z" fill="url(#green)"/>
+    <path d="M60 150L75 112Q81 92 105 91L307 75Q332 73 340 94" fill="none" stroke="#a1ed69" stroke-width="4" stroke-opacity="0.65"/>
+    <path d="M237 121H308Q321 120 324 136L349 277Q350 300 322 300H265Z" fill="url(#crease)"/>
+    <path d="M255 125H318L300 300H260Z" fill="#588400" opacity="0.5"/>
+    <path d="M32 278L63 147Q68 124 96 123L310 120Q316 120 319 122L287 286Q283 315 261 315H58Q26 315 32 278Z" fill="#284405" transform="translate(4 4)" filter="url(#ambient)" opacity="0.54"/>
+    <path d="M32 278L63 147Q68 124 96 123L310 120Q316 120 319 122L287 286Q283 315 261 315H58Q26 315 32 278Z" fill="url(#leaf)"/>
+    <g clip-path="url(#leafClip)">
+      <path d="M207.2 186.4L310 289.2V315H250.4L164.8 229.4ZM162.44 242.56L235 315.12H181.24L135.56 269.44Z" fill="#517669" opacity="0.072"/>
+      <path d="M85 154Q88 137 101 137L282 135Q297 135 293 152Q291 167 280 167L94 169Q81 169 85 154Z" fill="url(#ink)"/>
+      <path d="M85 155Q88 138 101 138L282 136Q293 136 293 146" fill="none" stroke="#045c0a" stroke-width="3" stroke-opacity="0.56"/>
+      <path d="M180 237A30 30 0 1 1 192 237C197 279 186 297 167 312H144C169 299 187 280 180 237ZM130 256A19 19 0 1 0 168 256A19 19 0 1 0 130 256ZM200 256A19 19 0 1 0 238 256A19 19 0 1 0 200 256Z" fill="#084514" transform="translate(1 4)" filter="url(#contact)" opacity="0.22"/>
+      <path d="M180 237A30 30 0 1 1 192 237C197 279 186 297 167 312H144C169 299 187 280 180 237ZM130 256A19 19 0 1 0 168 256A19 19 0 1 0 130 256ZM200 256A19 19 0 1 0 238 256A19 19 0 1 0 200 256Z" fill="url(#ink)"/>
+      <path d="M32 278L63 147Q68 124 96 123L310 120Q316 120 319 122L287 286Q283 315 261 315H58Q26 315 32 278Z" fill="none" stroke="#fff" stroke-width="5" stroke-opacity="0.62"/>
+    </g>
+  </g>
+</svg>

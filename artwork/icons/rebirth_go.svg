@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Яндекс Go · Yandex Go</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <linearGradient id="yellow" x2=".55" y2="1"><stop offset="0" stop-color="#ffe742"/><stop offset="0.5" stop-color="#ffda00"/><stop offset="1" stop-color="#ffce00"/></linearGradient>
+    <linearGradient id="black" x2=".78" y2="1"><stop offset="0" stop-color="#303033"/><stop offset="0.5" stop-color="#17171b"/><stop offset="1" stop-color="#08080a"/></linearGradient>
+    <linearGradient id="bumper" x2=".54" y2="1"><stop offset="0" stop-color="#4b4b53"/><stop offset="1" stop-color="#3b3b42"/></linearGradient>
+    <linearGradient id="rim" x2=".85" y2="1"><stop offset="0" stop-color="#777780"/><stop offset="1" stop-color="#60616b"/></linearGradient>
+    <linearGradient id="stripe" x2=".7" y2=".6"><stop offset="0" stop-color="#ffbf12"/><stop offset="1" stop-color="#ff9900"/></linearGradient>
+    <clipPath id="tile"><rect x="40" y="40" width="304" height="304" rx="64"/></clipPath>
+    <clipPath id="inset"><rect x="45" y="45" width="294" height="294" rx="59"/></clipPath>
+  </defs>
+  <rect x="40" y="40" width="304" height="304" rx="64" transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity=".23"/>
+  <rect x="40" y="40" width="304" height="304" rx="64" transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity=".19"/>
+  <g clip-path="url(#tile)">
+    <path d="M40 40H344V344H40Z" fill="url(#yellow)"/>
+    <path d="M40 200V103Q41 40 105 40H277Q319 40 338 79Q316 44 277 44H105Q45 44 44 103Z" fill="#fff58d" opacity=".72"/>
+    <path d="M62 266L143 347L345 212L345 177L306 138L243 197L215 158L220 128L231 107L268 144L231 189L191 177L158 221Z" fill="#c67900" opacity=".13" clip-path="url(#inset)"/>
+    <path d="M146 344L344 216V344Z" fill="url(#rim)"/>
+    <path d="M146 344L344 216V344Z" fill="url(#bumper)" clip-path="url(#inset)"/>
+    <path d="M146 344L344 216V245L162 344Z" fill="url(#stripe)"/>
+    <path d="M162 344L344 245V252L176 344Z" fill="#17171c" opacity=".42" clip-path="url(#inset)"/>
+    <path d="M263 291H282L280 309H261ZM301 291H320L318 309H299ZM280 309H299L297 327H278Z" fill="#ffdb00"/>
+    <path d="M215 158H184C207 109 201 96 173 117C150 134 115 195 115 222C115 247 146 223 166 191H134L147 170H211C183 230 139 278 89 278C32 278 48 196 79 148C111 97 160 66 191 66C237 66 240 108 215 158ZM283 132C328 132 319 190 282 228C245 268 184 263 204 206C217 170 255 132 283 132ZM279 158C264 160 230 220 245 224C258 229 297 157 279 158Z" fill-rule="evenodd" fill="#9d5800" transform="translate(3 6)" opacity=".53" filter="url(#contact)"/>
+    <path d="M215 158H184C207 109 201 96 173 117C150 134 115 195 115 222C115 247 146 223 166 191H134L147 170H211C183 230 139 278 89 278C32 278 48 196 79 148C111 97 160 66 191 66C237 66 240 108 215 158ZM283 132C328 132 319 190 282 228C245 268 184 263 204 206C217 170 255 132 283 132ZM279 158C264 160 230 220 245 224C258 229 297 157 279 158Z" fill-rule="evenodd" fill="url(#black)"/>
+  </g>
+</svg>

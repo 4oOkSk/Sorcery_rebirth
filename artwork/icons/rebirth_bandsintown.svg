@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Bandsintown</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <clipPath id="contour"><rect x="40" y="40" width="304" height="304" rx="23"/></clipPath>
+    <linearGradient id="teal" x2=".36" y2="1"><stop offset="0" stop-color="#0cdbcd"/><stop offset="0.5" stop-color="#00c6bc"/><stop offset="1" stop-color="#00a99f"/></linearGradient>
+    <linearGradient id="ivory" x2=".6" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#fffdfe"/><stop offset="1" stop-color="#e0f6f5"/></linearGradient>
+  </defs>
+  <rect x="40" y="40" width="304" height="304" rx="23" fill="#10161c" opacity=".23" transform="translate(0 5)" filter="url(#ambient)"/>
+  <rect x="40" y="40" width="304" height="304" rx="23" fill="#10161c" opacity=".19" transform="translate(0 2)" filter="url(#contact)"/>
+  <g clip-path="url(#contour)">
+    <path d="M40 40H344V344H40Z" fill="url(#teal)"/>
+    <path d="M40 302V63Q40 40 63 40H321Q344 40 344 63V130L341 63Q340 44 321 44H63Q44 44 44 63Z" fill="#fff" opacity=".24"/>
+    <path d="M40 287L43 319Q44 339 63 339H321Q339 339 341 320L344 255V344H40Z" fill="#100f30" opacity=".22"/>
+    <path d="M40 157L157 40H224L40 224Z" fill="#dafff6" opacity=".085"/>
+    <path d="M87 297L141 351H350V140L297 87H255V143L241 129H199V143L185 129H171L129 87H87Z" fill="#005e60" opacity=".3"/>
+    <path d="M129 87L157 115V199H129ZM143 185H185V129L199 143V199H157ZM199 185H241V129L255 143V199H213ZM255 185H297V87L350 140V238L297 185V199H269Z" fill="#005d68" opacity=".19"/>
+    <path d="M142.99125 199V241H255V255H128.99125V87H87V297H297V199H142.99125ZM185 129H142.99125V185H185V129ZM241 129H199V185H241V129ZM297 87H255V185H297V87Z" fill="#00433f" opacity=".54" transform="translate(1 4)" filter="url(#contact)"/>
+    <path d="M142.99125 199V241H255V255H128.99125V87H87V297H297V199H142.99125ZM185 129H142.99125V185H185V129ZM241 129H199V185H241V129ZM297 87H255V185H297V87Z" fill="#9ee0d8" transform="translate(0 2)"/>
+    <path d="M142.99125 199V241H255V255H128.99125V87H87V297H297V199H142.99125ZM185 129H142.99125V185H185V129ZM241 129H199V185H241V129ZM297 87H255V185H297V87Z" fill="url(#ivory)"/>
+    <path d="M87 297L129 255H255L297 297Z" fill="#accfda" opacity=".35"/>
+    <path d="M143 199H297L255 241H143Z" fill="#fff" opacity=".48"/>
+    <path d="M143 129H185V141H143ZM199 129H241V141H199ZM255 87H297V99H255Z" fill="#fff" opacity=".75"/>
+  </g>
+</svg>

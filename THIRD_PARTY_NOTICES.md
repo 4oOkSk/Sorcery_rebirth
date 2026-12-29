@@ -1,6 +1,6 @@
 # Artwork and source notices
 
-Sorcery_rebirth is a modified icon pack maintained by **4oOkSk**. Batch 1 replaces 18 of 675 GPT illustrations with layered SVG redraws. The other 657 GPT illustrations and the Snapchat adjustment use PNG sources. The catalog tools, Android dashboard and packaging code written for Sorcery_rebirth are licensed under GNU GPL version 2 only (`GPL-2.0-only`, historically `GPL-2.0`). Original Sorcery material follows the upstream terms below. Individual third-party artwork and gallery thumbnails retain their applicable rights and licenses.
+Sorcery_rebirth is a modified icon pack maintained by **4oOkSk**. All 675 former GPT illustrations have been replaced with custom layered SVG redraws (prior provenance is retained in `catalog/icons.json`); the optically adjusted Snapchat remains a PNG source. The catalog tools, Android dashboard and packaging code written for Sorcery_rebirth are licensed under GNU GPL version 2 only (`GPL-2.0-only`, historically `GPL-2.0`). Original Sorcery material follows the upstream terms below. Individual third-party artwork and gallery thumbnails retain their applicable rights and licenses.
 
 ## SorceryIconPack
 

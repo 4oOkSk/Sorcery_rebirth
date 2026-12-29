@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>American Airlines</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <clipPath id="tail"><path d="M31 313L201 63Q220 36 258 36H335Q361 36 358 63L325 323Q323 339 306 339H47Q16 339 31 313Z"/></clipPath>
+    <linearGradient id="metal" x2=".32" y2="1"><stop offset="0" stop-color="#39caff"/><stop offset="0.5" stop-color="#039ff4"/><stop offset="1" stop-color="#0176db"/></linearGradient>
+    <linearGradient id="scarlet" x2=".32" y2="1"><stop offset="0" stop-color="#ff4951"/><stop offset="0.5" stop-color="#f90b21"/><stop offset="1" stop-color="#c50114"/></linearGradient>
+    <linearGradient id="navy" x2=".32" y2="1"><stop offset="0" stop-color="#0869d1"/><stop offset="0.5" stop-color="#003d9c"/><stop offset="1" stop-color="#011953"/></linearGradient>
+    <linearGradient id="white" gradientUnits="userSpaceOnUse" x1="217" y1="197" x2="251" y2="269"><stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#fdfdff"/><stop offset="1" stop-color="#e1eeff"/></linearGradient>
+    <clipPath id="wing"><path d="M262.84 221.3435C246.2845 221.922 230.132 233.492 230.756 243.5475L248.306 272.7065C253.74 281.4425 262.7035 285.414 273.864 285.414H319L266.155 221.376A36.075 36.075 0 0 0 262.84 221.3435Z"/></clipPath>
+  </defs>
+  <path d="M31 313L201 63Q220 36 258 36H335Q361 36 358 63L325 323Q323 339 306 339H47Q16 339 31 313Z" fill="#10161c" opacity=".23" transform="translate(1 11)" filter="url(#ambient)"/>
+  <path d="M31 313L201 63Q220 36 258 36H335Q361 36 358 63L325 323Q323 339 306 339H47Q16 339 31 313Z" fill="#10161c" opacity=".19" transform="translate(1 8)" filter="url(#contact)"/>
+  <path d="M31 313L201 63Q220 36 258 36H335Q361 36 358 63L325 323Q323 339 306 339H47Q16 339 31 313Z" fill="#014989" transform="translate(1 6)"/>
+  <path d="M31 313L201 63Q220 36 258 36H335Q361 36 358 63L325 323Q323 339 306 339H47Q16 339 31 313Z" fill="#0164b1" transform="translate(1 3)"/>
+  <path d="M31 313L201 63Q220 36 258 36H335Q361 36 358 63L325 323Q323 339 306 339H47Q16 339 31 313Z" fill="url(#metal)"/>
+  <g clip-path="url(#tail)">
+    <path d="M31 313L201 63Q220 36 258 36H335Q361 36 358 63L325 323Q323 339 306 339H47Q16 339 31 313Z" fill="none" stroke="#99e4ff" stroke-width="7" stroke-opacity=".44"/>
+    <path d="M31 313L220 35H268L46 340H28Z" fill="#8bdefc" opacity=".1"/>
+    <path d="M197 188L213 204L228 246L244 272L319 347H359V271L290 202L257 195L200 139Z" fill="#03286a" opacity=".23"/>
+  </g>
+  <g>
+    <path d="M163 132.586H184.216C193.1665 132.586 196.839 136.2455 200.4595 139.84C204.6 143.61 217.1645 160.614 243.73 193.8095H214.9805C203.222 193.8095 199.5105 191.8075 194.9605 184.872Z" fill="#003c73" opacity=".34" transform="translate(1 3)" filter="url(#contact)"/>
+    <path d="M231 240Q226 211 254 205L266.155 221.376L287 264L261 276Q243 268 231 240Z" fill="#06459a"/>
+    <path d="M262.84 221.3435C246.2845 221.922 230.132 233.492 230.756 243.5475L248.306 272.7065C253.74 281.4425 262.7035 285.414 273.864 285.414H319L266.155 221.376A36.075 36.075 0 0 0 262.84 221.3435Z" fill="#063576" opacity=".38" transform="translate(1 4)" filter="url(#contact)"/>
+    <path d="M262.84 221.3435C246.2845 221.922 230.132 233.492 230.756 243.5475L248.306 272.7065C253.74 281.4425 262.7035 285.414 273.864 285.414H319L266.155 221.376A36.075 36.075 0 0 0 262.84 221.3435Z" fill="url(#navy)"/>
+    <g clip-path="url(#wing)">
+      <path d="M226 217Q235 229 318 287L278 217Z" fill="#368cec" opacity=".24"/>
+    </g>
+    <path d="M194 183Q201 191 219 191H238L243.73 193.8095H254C277 193.8095 292 198 298 214C268 208 237 222 239 246Q240 266 255 280C245 275 239 266 231 253L206 216Q196 202 224 198Q201 198 194 183Z" fill="#001d56" opacity=".65" transform="translate(3 6)" filter="url(#ambient)"/>
+    <path d="M194 183Q201 191 219 191H238L243.73 193.8095H254C277 193.8095 292 198 298 214C268 208 237 222 239 246Q240 266 255 280C245 275 239 266 231 253L206 216Q196 202 224 198Q201 198 194 183Z" fill="#002a64" opacity=".68" transform="translate(1 3)" filter="url(#contact)"/>
+    <path d="M194 183Q201 191 219 191H238L243.73 193.8095H254C277 193.8095 292 198 298 214C268 208 237 222 239 246Q240 266 255 280C245 275 239 266 231 253L206 216Q196 202 224 198Q201 198 194 183Z" fill="url(#white)"/>
+    <path d="M230.756 243.554L214.9805 217.4695C213.0825 214.512 212.5625 211.9185 212.5625 208.9025C212.5625 205.5875 213.973 203.7675 219.407 200.888C225.7315 197.859 238.4715 196.533 251.608 196.533C272.9475 196.533 278.063 203.3905 280.2405 210.781C280.2405 210.781 277.2245 209.5785 270.1395 209.5785C247.656 209.5785 229.69 220.4985 229.69 237.015C229.69 240.486 230.756 243.554 230.756 243.554Z" fill="url(#white)"/>
+    <path d="M163 132.586H184.216C193.1665 132.586 196.839 136.2455 200.4595 139.84C204.6 143.61 217.1645 160.614 243.73 193.8095H214.9805C203.222 193.8095 199.5105 191.8075 194.9605 184.872Z" fill="url(#scarlet)"/>
+  </g>
+</svg>

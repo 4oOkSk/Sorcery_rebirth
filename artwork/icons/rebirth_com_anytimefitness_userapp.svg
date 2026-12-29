@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>AF App</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <clipPath id="contour"><path d="M192 78C262 78 281 99 303 126Q313 138 331 138Q355 138 355 166V218Q355 246 331 246Q313 246 303 258C281 285 262 306 192 306C122 306 103 285 81 258Q71 246 53 246Q29 246 29 218V166Q29 138 53 138Q71 138 81 126C103 99 122 78 192 78Z"/></clipPath>
+    <clipPath id="plate"><rect x="64" y="79" width="256" height="222" rx="108"/></clipPath>
+    <linearGradient id="strap" x2=".51" y2="1"><stop offset="0" stop-color="#a644ed"/><stop offset=".48" stop-color="#560c96"/><stop offset="1" stop-color="#280650"/></linearGradient>
+    <linearGradient id="grape" x2=".67" y2="1"><stop offset="0" stop-color="#9137d3"/><stop offset=".47" stop-color="#6217a4"/><stop offset="1" stop-color="#3d0075"/></linearGradient>
+    <linearGradient id="motion" x2=".95" y2=".2"><stop offset="0" stop-color="#ff81f9"/><stop offset="1" stop-color="#ce38fc"/></linearGradient>
+  </defs>
+  <path d="M192 78C262 78 281 99 303 126Q313 138 331 138Q355 138 355 166V218Q355 246 331 246Q313 246 303 258C281 285 262 306 192 306C122 306 103 285 81 258Q71 246 53 246Q29 246 29 218V166Q29 138 53 138Q71 138 81 126C103 99 122 78 192 78Z" transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity=".23"/>
+  <path d="M192 78C262 78 281 99 303 126Q313 138 331 138Q355 138 355 166V218Q355 246 331 246Q313 246 303 258C281 285 262 306 192 306C122 306 103 285 81 258Q71 246 53 246Q29 246 29 218V166Q29 138 53 138Q71 138 81 126C103 99 122 78 192 78Z" transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity=".19"/>
+  <g clip-path="url(#contour)">
+    <path fill="url(#strap)" d="M28 76H356V307H28Z"/>
+    <rect x="44" y="170" width="11" height="46" rx="5.5" fill="#270344" stroke="#9e50d4" stroke-width="1.6"/>
+    <rect x="329" y="170" width="11" height="46" rx="5.5" fill="#270344" stroke="#9e50d4" stroke-width="1.6"/>
+    <rect x="64" y="84" width="256" height="222" rx="108" fill="#21013c" filter="url(#ambient)"/>
+    <rect x="64" y="79" width="256" height="222" rx="108" fill="url(#grape)" stroke="#b773f5" stroke-opacity=".5" stroke-width="2"/>
+    <g clip-path="url(#plate)">
+      <path fill="#2a0042" opacity=".36" d="M100 227L183 310L275 302L333 250L267 183L264 153H199L188 176L181 177L158 154L125 201Z"/>
+      <path fill="#2f014f" opacity=".68" filter="url(#contact)" transform="translate(2 5)" d="M97 228L132 161Q145 142 159 161L187 213V171Q187 151 206 151H267L270 169H210Q205 169 205 175V181H268Q274 190 268 199H205V228H182Q173 228 168 217L146 173L136 193H147L156 211H127L118 228Z"/>
+      <path fill="#fff" d="M97 228L132 161Q145 142 159 161L187 213V171Q187 151 206 151H267L270 169H210Q205 169 205 175V181H268Q274 190 268 199H205V228H182Q173 228 168 217L146 173L136 193H147L156 211H127L118 228Z"/>
+      <path fill="#fff" d="M273 151H281V153H278V161H276V153H273ZM283 161V151H286L289 157L292 151H295V161H293V154L290 161H288L285 154V161Z"/>
+      <path fill="url(#motion)" d="M132 145C170 108 246 93 286 129C243 109 174 122 132 145ZM94 248C143 268 211 252 254 221C214 269 136 288 94 248Z"/>
+    </g>
+  </g>
+</svg>

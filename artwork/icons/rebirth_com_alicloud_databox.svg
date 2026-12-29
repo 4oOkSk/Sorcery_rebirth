@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>阿里云盘</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <clipPath id="contour"><path d="M54 196C47 143 86 97 139 97C181 20 305 44 305 145C399 169 359 347 232 321Q172 343 123 309C47 339 0 247 54 196Z"/></clipPath>
+    <linearGradient id="haze" x2=".63" y2="1"><stop offset="0" stop-color="#64d0ff"/><stop offset=".55" stop-color="#6a70fe"/><stop offset="1" stop-color="#4521cb"/></linearGradient>
+    <linearGradient id="violet" x2=".95" y2=".41"><stop offset="0" stop-color="#4553f1"/><stop offset="1" stop-color="#ae73ff"/></linearGradient>
+    <linearGradient id="sky" x2=".76" y2=".85"><stop offset="0" stop-color="#7ce2ff"/><stop offset=".49" stop-color="#3688ff"/><stop offset="1" stop-color="#383de4"/></linearGradient>
+    <linearGradient id="wing" x2=".86" y2=".52"><stop offset="0" stop-color="#3ab8ff"/><stop offset=".58" stop-color="#3879ff"/><stop offset="1" stop-color="#604ff8"/></linearGradient>
+    <linearGradient id="loop" x2=".38" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#f7f5ff"/></linearGradient>
+  </defs>
+  <path d="M54 196C47 143 86 97 139 97C181 20 305 44 305 145C399 169 359 347 232 321Q172 343 123 309C47 339 0 247 54 196Z" transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity=".23"/>
+  <path d="M54 196C47 143 86 97 139 97C181 20 305 44 305 145C399 169 359 347 232 321Q172 343 123 309C47 339 0 247 54 196Z" transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity=".19"/>
+  <g clip-path="url(#contour)">
+    <path d="M20 34H362V345H20Z" fill="url(#haze)"/>
+    <path d="M137 100C181 20 305 44 305 145" stroke="#d1f3ff" stroke-width="7" stroke-opacity=".36" fill="none"/>
+    <path d="M202 220Q220 128 307 145L373 151V246Q327 317 251 298Z" fill="#1d1388" opacity=".57" filter="url(#ambient)" transform="translate(-2 5)"/>
+    <path d="M202 220Q220 128 307 145L373 151V246Q327 317 251 298Z" fill="url(#violet)"/>
+    <path d="M30 230V92H139C213 93 251 161 219 223Z" fill="#172dbe" opacity=".53" filter="url(#ambient)" transform="translate(5 3)"/>
+    <path d="M30 238V92H139C213 93 251 161 219 223Z" fill="url(#sky)"/>
+    <path d="M54 196C47 143 86 97 139 97Q176 98 200 118Q168 98 134 101C86 105 51 144 54 196Z" fill="#b4edff" opacity=".63"/>
+    <path d="M19 236Q56 166 120 186C137 124 206 110 243 158L253 216L285 224Q278 300 223 326L15 345Z" fill="#1a158a" opacity=".46" filter="url(#ambient)" transform="translate(4 4)"/>
+    <path d="M19 236Q56 166 120 186C137 124 206 110 243 158L253 216L285 224Q278 300 223 326L15 345Z" fill="url(#wing)"/>
+    <path d="M54 196Q78 176 111 184Q76 181 54 200Z" fill="#9ee2ff" opacity=".65"/>
+    <path fill="#201291" opacity=".21" d="M133 268L211 346L367 334L373 307L284 222L264 215L239 164L168 134L135 183Z"/>
+    <path d="M264 215C276 103 123 82 107 185C89 304 256 324 287 222L256 212C233 285 126 266 138 190C149 129 241 139 234 205Q233 210 237 211Z" fill="#151265" opacity=".6" transform="translate(1 6)" filter="url(#ambient)"/>
+    <path fill="url(#loop)" d="M264 215C276 103 123 82 107 185C89 304 256 324 287 222L256 212C233 285 126 266 138 190C149 129 241 139 234 205Q233 210 237 211Z"/>
+  </g>
+</svg>

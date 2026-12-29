@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Stremio</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <linearGradient id="paper" x2=".32" y2="1"><stop offset="0" stop-color="#8063ff"/><stop offset=".5" stop-color="#5b3dea"/><stop offset="1" stop-color="#3b21bf"/></linearGradient>
+    <linearGradient id="ink" x2=".22" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset=".5" stop-color="#fbfaf8"/><stop offset="1" stop-color="#f1f0ef"/></linearGradient>
+    <clipPath id="contour"><path d="M169 38Q192 15 215 38L346 169Q369 192 346 215L215 346Q192 369 169 346L38 215Q15 192 38 169Z"/></clipPath>
+    <linearGradient id="fold" x2="1" y2=".5"><stop offset="0" stop-color="#7448ff"/><stop offset="1" stop-color="#4434d8"/></linearGradient>
+  </defs>
+  <path d="M169 38Q192 15 215 38L346 169Q369 192 346 215L215 346Q192 369 169 346L38 215Q15 192 38 169Z" transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity=".23"/>
+  <path d="M169 38Q192 15 215 38L346 169Q369 192 346 215L215 346Q192 369 169 346L38 215Q15 192 38 169Z" transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity=".19"/>
+  <g clip-path="url(#contour)">
+    <path d="M24 24H360V360H24Z" fill="url(#paper)"/>
+    <path fill="#b599ff" opacity=".26" d="M26 192L192 26V192Z"/>
+    <path fill="url(#fold)" d="M192 26L358 192H192Z"/>
+    <path fill="#3323af" opacity=".4" d="M192 192H360L192 360Z"/>
+    <path fill="none" stroke="#c2b3ff" stroke-width="4" opacity=".65" d="M29 194Q28 182 40 170L170 40Q192 18 214 40L288 114"/>
+    <path fill="#220f8a" opacity=".36" d="M200 81L358 239L239 358L81 200L145 137Z"/>
+    <path fill="#9266ff" opacity=".48" d="M174 150L233 192L174 192Z"/>
+    <g transform="translate(1 4)" filter="url(#contact)" fill="#210969" opacity=".64">
+      <path d="M192 78a11.4 11.4 0 0 0 -8.075 3.363L81.3535 183.925c-4.465 4.465 -4.465 11.6565 0 16.1215L183.925 302.6465a11.4 11.4 0 0 0 16.15 0l102.5715 -102.6c4.465 -4.465 4.465 -11.647 0 -16.112L200.075 81.363A11.4 11.4 0 0 0 192 78zm-15.903 72.067a1.9 1.9 0 0 1 0.019 0 1.9 1.9 0 0 1 1.2255 0.38l54.4255 40.033a1.9 1.9 0 0 1 0 3.0685l-54.435 40.0235a1.9 1.9 0 0 1 -3.0115 -1.52v-80.085a1.9 1.9 0 0 1 1.7765 -1.9z"/>
+    </g>
+    <path fill="url(#ink)" d="M192 78a11.4 11.4 0 0 0 -8.075 3.363L81.3535 183.925c-4.465 4.465 -4.465 11.6565 0 16.1215L183.925 302.6465a11.4 11.4 0 0 0 16.15 0l102.5715 -102.6c4.465 -4.465 4.465 -11.647 0 -16.112L200.075 81.363A11.4 11.4 0 0 0 192 78zm-15.903 72.067a1.9 1.9 0 0 1 0.019 0 1.9 1.9 0 0 1 1.2255 0.38l54.4255 40.033a1.9 1.9 0 0 1 0 3.0685l-54.435 40.0235a1.9 1.9 0 0 1 -3.0115 -1.52v-80.085a1.9 1.9 0 0 1 1.7765 -1.9z"/>
+    <path d="M83 202L183 302Q192 311 201 302L301 202Q274 221 247 229L192 275Z" fill="#cbcced" opacity=".26"/>
+  </g>
+</svg>

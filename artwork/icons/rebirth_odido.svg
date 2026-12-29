@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Odido</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <linearGradient id="paper" x2=".28" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".49" stop-color="#fffefa"/><stop offset="1" stop-color="#eeece8"/></linearGradient>
+    <clipPath id="contour"><circle cx="192" cy="192" r="161"/></clipPath>
+    <linearGradient id="blue" x2=".24" y2="1"><stop offset="0" stop-color="#1986ff"/><stop offset=".55" stop-color="#005bff"/><stop offset="1" stop-color="#0045dc"/></linearGradient>
+    <linearGradient id="blueFold" x2="1" y2=".5"><stop offset="0" stop-color="#083dbb"/><stop offset="1" stop-color="#024bfc"/></linearGradient>
+    <linearGradient id="halves" x2="1" y2=".3"><stop offset="0" stop-color="#e2ebff"/><stop offset=".45" stop-color="#fff"/><stop offset="1" stop-color="#f0f4ff"/></linearGradient>
+  </defs>
+  <circle cx="192" cy="192" r="161" transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity=".23"/>
+  <circle cx="192" cy="192" r="161" transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity=".19"/>
+  <g clip-path="url(#contour)">
+    <circle cx="192" cy="192" r="161" fill="url(#blue)"/>
+    <path d="M31 192A161 161 0 0 1 353 192A161 156 0 0 0 31 192Z" fill="#88c9ff"/>
+    <path d="M192 31C106 31 31 102 31 192H192Z" fill="#fff" opacity=".057"/>
+    <path d="M192 353A161 161 0 0 0 353 192H192Z" fill="url(#blueFold)" opacity=".37"/>
+    <path d="M75.47 214.85L222.62 362H364V224.56L308.59 169.15L287 183L271 184L246.93 159.69L233 179L229 180.8L208.15 159.69L201 182H188L159.93 169.15H147V195L121.16 169.15Z" fill="#042790" opacity=".27"/>
+    <path d="M285.6915 224.3085A32.3085 32.3085 0 1 0 285.6915 159.6915A32.3085 32.3085 0 0 0 285.6915 224.3085M98.3085 224.3085A32.3085 32.3085 0 1 0 98.3085 159.6915A32.3085 32.3085 0 0 0 98.3085 224.3085M137.0745 224.3085A32.3085 32.3085 0 0 0 137.0745 159.6915ZM246.9255 224.3085A32.3085 32.3085 0 0 1 246.9255 159.6915ZM208.149 159.6915H175.8405V224.3085H208.149Z" transform="translate(1 4)" filter="url(#contact)" fill="#001973" opacity=".55"/>
+    <path d="M285.6915 224.3085A32.3085 32.3085 0 1 0 285.6915 159.6915A32.3085 32.3085 0 0 0 285.6915 224.3085M98.3085 224.3085A32.3085 32.3085 0 1 0 98.3085 159.6915A32.3085 32.3085 0 0 0 98.3085 224.3085M137.0745 224.3085A32.3085 32.3085 0 0 0 137.0745 159.6915ZM246.9255 224.3085A32.3085 32.3085 0 0 1 246.9255 159.6915ZM208.149 159.6915H175.8405V224.3085H208.149Z" fill="url(#paper)"/>
+    <path d="M137.0745 224.3085A32.3085 32.3085 0 0 0 137.0745 159.6915ZM246.9255 224.3085A32.3085 32.3085 0 0 1 246.9255 159.6915Z" fill="url(#halves)"/>
+  </g>
+</svg>

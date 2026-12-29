@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Google Authenticator</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <linearGradient id="leaf" x2=".66" y2=".5"><stop offset="0" stop-color="#39ca60"/><stop offset="0.5" stop-color="#18b242"/><stop offset="1" stop-color="#099732"/></linearGradient>
+    <linearGradient id="blue" gradientUnits="userSpaceOnUse" x1="185" y1="48" x2="266" y2="336"><stop offset="0" stop-color="#419dff"/><stop offset="0.5" stop-color="#1a7afa"/><stop offset="1" stop-color="#0a60df"/></linearGradient>
+    <linearGradient id="edge" gradientUnits="userSpaceOnUse" x1="192" y1="48" x2="192" y2="340"><stop offset="0" stop-color="#dd8d00"/><stop offset=".4" stop-color="#dd8d00"/><stop offset=".41" stop-color="#087635"/><stop offset=".6" stop-color="#087635"/><stop offset=".62" stop-color="#243657"/><stop offset="1" stop-color="#243657"/></linearGradient>
+    <linearGradient id="yellow" x2=".48" y2="1"><stop offset="0" stop-color="#ffda30"/><stop offset="0.5" stop-color="#ffbe00"/><stop offset="1" stop-color="#f9a300"/></linearGradient>
+    <linearGradient id="red" x2=".55" y2="1"><stop offset="0" stop-color="#ff5746"/><stop offset="0.5" stop-color="#f83427"/><stop offset="1" stop-color="#dd211b"/></linearGradient>
+    <linearGradient id="paper" x2=".31" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#fffffd"/><stop offset="1" stop-color="#eeece9"/></linearGradient>
+    <clipPath id="asterisk"><path d="M123.9195 48.06165A27.17955 27.17955 0 0 0 111 51.6999C97.9455 59.23695 93.47025 75.92835 101.0073 88.98285L144.723 164.70975H57.29025C42.21615 164.70975 30 176.92725 30 192C30 207.0741 42.2175 219.29025 57.29025 219.29025H144.723L101.0073 295.01715C93.47025 308.07165 97.9455 324.76305 111 332.3001C124.0545 339.8358 140.7459 335.36055 148.28295 322.30605L192 246.6075L235.71705 322.3074C243.2541 335.3619 259.9455 339.83715 273 332.30145C286.0545 324.7644 290.52975 308.073 282.9927 295.0185L239.277 219.2916H326.70975C341.78385 219.29025 354 207.07275 354 192C354 176.9259 341.7825 164.70975 326.70975 164.70975H239.277L282.9927 88.98285C290.52975 75.92835 286.0545 59.23695 273 51.6999C259.9455 44.1642 243.2541 48.63945 235.71705 61.69395L192 137.3925L148.28295 61.69395C143.103 52.71915 133.599 47.81055 123.9195 48.06165Z"/></clipPath>
+  </defs>
+  <path d="M123.9195 48.06165A27.17955 27.17955 0 0 0 111 51.6999C97.9455 59.23695 93.47025 75.92835 101.0073 88.98285L144.723 164.70975H57.29025C42.21615 164.70975 30 176.92725 30 192C30 207.0741 42.2175 219.29025 57.29025 219.29025H144.723L101.0073 295.01715C93.47025 308.07165 97.9455 324.76305 111 332.3001C124.0545 339.8358 140.7459 335.36055 148.28295 322.30605L192 246.6075L235.71705 322.3074C243.2541 335.3619 259.9455 339.83715 273 332.30145C286.0545 324.7644 290.52975 308.073 282.9927 295.0185L239.277 219.2916H326.70975C341.78385 219.29025 354 207.07275 354 192C354 176.9259 341.7825 164.70975 326.70975 164.70975H239.277L282.9927 88.98285C290.52975 75.92835 286.0545 59.23695 273 51.6999C259.9455 44.1642 243.2541 48.63945 235.71705 61.69395L192 137.3925L148.28295 61.69395C143.103 52.71915 133.599 47.81055 123.9195 48.06165Z" transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity=".23"/>
+  <path d="M123.9195 48.06165A27.17955 27.17955 0 0 0 111 51.6999C97.9455 59.23695 93.47025 75.92835 101.0073 88.98285L144.723 164.70975H57.29025C42.21615 164.70975 30 176.92725 30 192C30 207.0741 42.2175 219.29025 57.29025 219.29025H144.723L101.0073 295.01715C93.47025 308.07165 97.9455 324.76305 111 332.3001C124.0545 339.8358 140.7459 335.36055 148.28295 322.30605L192 246.6075L235.71705 322.3074C243.2541 335.3619 259.9455 339.83715 273 332.30145C286.0545 324.7644 290.52975 308.073 282.9927 295.0185L239.277 219.2916H326.70975C341.78385 219.29025 354 207.07275 354 192C354 176.9259 341.7825 164.70975 326.70975 164.70975H239.277L282.9927 88.98285C290.52975 75.92835 286.0545 59.23695 273 51.6999C259.9455 44.1642 243.2541 48.63945 235.71705 61.69395L192 137.3925L148.28295 61.69395C143.103 52.71915 133.599 47.81055 123.9195 48.06165Z" transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity=".19"/>
+  <g transform="translate(0 4)">
+    <g clip-path="url(#asterisk)">
+      <path d="M28 44H356V340H28Z" fill="url(#edge)"/>
+      <path d="M192 44H310V164H192ZM192 219H310V340H192Z" fill="#064fb4"/>
+      <path d="M90 219H192V340H90Z" fill="#bd251c"/>
+    </g>
+  </g>
+  <g clip-path="url(#asterisk)">
+    <path d="M80 40H304V345H80Z" fill="url(#blue)"/>
+    <path d="M80 40H192V165H80Z" fill="url(#yellow)"/>
+    <path d="M97.5 76C98 43 140 39 150 66C134 43 104 49 97.5 76ZM234 65C247 37 286 44 286.5 76C280 49 251 43 234 65Z" fill="#fff" opacity=".38"/>
+    <path d="M29 164.71H355V219.29H29Z" fill="url(#leaf)"/>
+    <path d="M30 192Q31 165 57 165H327Q351 165 354 192Q348 169 327 169H57Q34 169 30 192Z" fill="#b6ffae" opacity=".49"/>
+    <path d="M239.277 164.71L293.857 219.29H217L207 192Z" fill="#004a3d" opacity=".29"/>
+    <path d="M192 137.393L232 68L285 86L223.517 192H192Z" fill="url(#blue)"/>
+    <path d="M70 219.29H207.77L192 246.608V345H70Z" fill="url(#red)"/>
+    <path d="M144.723 219.29L184.69 259.26L207.77 219.29Z" fill="#a01e12" opacity=".27"/>
+    <path d="M207.77 219.29L192 246.608L222 276.608L252 219.29Z" fill="#0a388e" opacity=".25"/>
+    <path d="M192 137.393L239.277 219.29H144.723Z" fill="#381c18" opacity=".56" transform="translate(2 5)" filter="url(#contact)"/>
+    <path d="M192 137.393L239.277 219.29H144.723Z" fill="url(#paper)"/>
+    <path d="M192 138V219H239Z" fill="#bfccdd" opacity=".21"/>
+  </g>
+</svg>

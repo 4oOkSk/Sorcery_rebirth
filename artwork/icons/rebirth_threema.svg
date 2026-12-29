@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <title>Threema</title>
+  <defs>
+    <filter id="ambient" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur stdDeviation="5.1"/></filter>
+    <filter id="contact" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="1.95"/></filter>
+    <clipPath id="contour"><path d="M52 151A126 126 0 0 1 286 86C344 137 349 246 299 304L311 343Q314 354 303 351L264 335C207 369 60 355 61 275Q55 274 58 267L76 225Q52 193 52 151Z"/></clipPath>
+    <linearGradient id="verdant" x2=".48" y2="1"><stop offset="0" stop-color="#08ae63"/><stop offset="0.5" stop-color="#00894c"/><stop offset="1" stop-color="#006f3a"/></linearGradient>
+    <linearGradient id="paper" x2=".25" y2="1"><stop offset="0" stop-color="#fafcfb"/><stop offset="0.5" stop-color="#fffefa"/><stop offset="1" stop-color="#f4f1ec"/></linearGradient>
+    <linearGradient id="paperEdge" x2=".78" y2=".9"><stop offset="0" stop-color="#92a7a2"/><stop offset=".55" stop-color="#a9bcb5"/><stop offset="1" stop-color="#cddbd2"/></linearGradient>
+    <linearGradient id="dots" x2=".22" y2="1"><stop offset="0" stop-color="#8affc4"/><stop offset="0.5" stop-color="#42ff99"/><stop offset="1" stop-color="#26e77e"/></linearGradient>
+    <linearGradient id="lock" x2=".58" y2="1"><stop offset="0" stop-color="#2f3234"/><stop offset="0.5" stop-color="#111212"/><stop offset="1" stop-color="#040506"/></linearGradient>
+    <clipPath id="bubble"><path d="M52 151A126 126 0 1 1 112 258L65 277Q53 280 58 267L76 225Q52 193 52 151Z"/></clipPath>
+  </defs>
+  <path d="M52 151A126 126 0 0 1 286 86C344 137 349 246 299 304L311 343Q314 354 303 351L264 335C207 369 60 355 61 275Q55 274 58 267L76 225Q52 193 52 151Z" transform="translate(0 5)" filter="url(#ambient)" fill="#10161c" opacity=".23"/>
+  <path d="M52 151A126 126 0 0 1 286 86C344 137 349 246 299 304L311 343Q314 354 303 351L264 335C207 369 60 355 61 275Q55 274 58 267L76 225Q52 193 52 151Z" transform="translate(0 2)" filter="url(#contact)" fill="#10161c" opacity=".19"/>
+  <g clip-path="url(#contour)">
+    <path d="M52 151A126 126 0 0 1 286 86C344 137 349 246 299 304L311 343Q314 354 303 351L264 335C207 369 60 355 61 275Z" fill="url(#verdant)"/>
+    <path d="M291 95C343 148 347 244 297 303L309 348" fill="none" stroke="#26b567" stroke-width="4" opacity=".66"/>
+    <path d="M52 151A126 126 0 1 1 112 258L65 277Q53 280 58 267L76 225Q52 193 52 151Z" transform="translate(2 6)" filter="url(#contact)" fill="#00381d" opacity=".56"/>
+    <path d="M52 151A126 126 0 1 1 112 258L65 277Q53 280 58 267L76 225Q52 193 52 151Z" fill="url(#paper)"/>
+    <g clip-path="url(#bubble)">
+      <path d="M134 208L209 283H309V204L207 102L171 99L145 125Z" fill="#1c3648" opacity=".09"/>
+      <path fill-rule="evenodd" d="M143 139V122A37 37 0 0 1 217 122V139Q231 139 231 153V197Q231 210 218 210H142Q129 210 129 197V153Q129 139 143 139ZM158 139H202V122A22 22 0 0 0 158 122Z" transform="translate(1 4)" filter="url(#contact)" fill="#182a38" opacity=".22"/>
+      <path fill="url(#lock)" fill-rule="evenodd" d="M143 139V122A37 37 0 0 1 217 122V139Q231 139 231 153V197Q231 210 218 210H142Q129 210 129 197V153Q129 139 143 139ZM158 139H202V122A22 22 0 0 0 158 122Z"/>
+      <path d="M142 139H217L226 143H135Z" fill="#fff" opacity=".11"/>
+      <path d="M52 151A126 126 0 1 1 112 258L65 277Q53 280 58 267L76 225Q52 193 52 151Z" fill="none" stroke="#fff" stroke-width="13" stroke-opacity=".8"/>
+      <path d="M52 151A126 126 0 1 1 112 258L65 277Q53 280 58 267L76 225Q52 193 52 151Z" fill="none" stroke="url(#paperEdge)" stroke-width="9.5"/>
+    </g>
+    <path d="M110 304A18 18 0 1 0 146 304A18 18 0 1 0 110 304ZM167 304A18 18 0 1 0 203 304A18 18 0 1 0 167 304ZM224 304A18 18 0 1 0 260 304A18 18 0 1 0 224 304Z" transform="translate(1 3)" filter="url(#contact)" fill="#004023" opacity=".54"/>
+    <path fill="url(#dots)" d="M110 304A18 18 0 1 0 146 304A18 18 0 1 0 110 304ZM167 304A18 18 0 1 0 203 304A18 18 0 1 0 167 304ZM224 304A18 18 0 1 0 260 304A18 18 0 1 0 224 304Z"/>
+  </g>
+</svg>
